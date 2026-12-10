@@ -1,0 +1,6 @@
+{
+  "name": "Rabbit Hole",
+  "description": "How deep does your knowledge go? A free daily browser trivia game where rarer answers dig your rabbit deeper down the hole, with verified source receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "status": "verified",
+  "prompts": [
+    {
+      "id": "tech-killed-off",
+      "prompt": "Name a popular app, website, or tech product that got shut down",
+      "category": "Digital Graveyard",
+      "answers": [
+        {"text": "Vine", "aliases": ["vine app", "twitter vine"], "tier": "common", "fact": "Twitter bought the 6-second looping video app before it even launched in 2012, then shut down uploads in 2016.", "source": "https://en.wikipedia.org/wiki/Vine_(service)"},
+        {"text": "Club Penguin", "aliases": ["disney club penguin"], "tier": "common", "fact": "Disney bought the snow-covered multiplayer world in 2007 for $350 million and shut the original game down in 2017.", "source": "https://en.wikipedia.org/wiki/Club_Penguin"},
+        {"text": "Blockbuster", "aliases": ["blockbuster video"], "tier": "common", "fact": "At its 2004 peak it had over 9,000 stores worldwide. Today only one franchised store remains open, in Bend, Oregon.", "source": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)"},
+        {"text": "Google Glass", "aliases": ["project glass"], "tier": "uncommon", "fact": "Sold to ' Glass Explorers' for $1,500 in 2013, the smart glasses sparked privacy backlash before the consumer edition was pulled in 2015.", "source": "https://en.wikipedia.org/wiki/Google_Glass"},
+        {"text": "Google Stadia", "aliases": ["stadia"], "tier": "uncommon", "fact": "Google's cloud gaming service launched in 2019 and shut down in January 2023, with Google refunding all hardware and game purchases.", "source": "https://en.wikipedia.org/wiki/Google_Stadia"},
+        {"text": "LimeWire", "aliases": ["lime wire", "kazaa", "napster"], "tier": "uncommon", "fact": "A federal court injunction forced the peer-to-peer file-sharing program offline in October 2010 after a lawsuit by the RIAA.", "source": "https://en.wikipedia.org/wiki/LimeWire"},
+        {"text": "Quibi", "aliases": ["quick bites"], "tier": "rare", "fact": "Founded by Jeffrey Katzenberg and Meg Whitman with $1.75 billion in funding, the short-form mobile streaming app lasted just six months in 2020.", "source": "https://en.wikipedia.org/wiki/Quibi"},
+        {"text": "Google Reader", "aliases": ["greader"], "tier": "rare", "fact": "Google's beloved RSS feed aggregator was retired in July 2013, prompting the creation of the 'Killed by Google' graveyard list.", "source": "https://en.wikipedia.org/wiki/Google_Reader"},
+        {"text": "Windows Phone", "aliases": ["zune", "microsoft zune", "kin"], "tier": "rare", "fact": "Microsoft wrote off $7.6 billion after buying Nokia's phone business and officially ended Windows 10 Mobile support in December 2019.", "source": "https://en.wikipedia.org/wiki/Windows_Phone"},
+        {"text": "Yik Yak", "aliases": ["yikyak"], "tier": "rare", "fact": "The anonymous location-based college message board raised over $70 million before shutting down its original service in 2017.", "source": "https://en.wikipedia.org/wiki/Yik_Yak"},
+        {"text": "Juicero", "aliases": ["juicero press"], "tier": "deep", "fact": "A Silicon Valley startup raised $120 million for a $699 Wi-Fi-connected juice press—until reporters showed you could squeeze its packets by hand.", "source": "https://en.wikipedia.org/wiki/Juicero"},
+        {"text": "CNN+", "aliases": ["cnn plus"], "tier": "deep", "fact": "CNN's standalone subscription streaming service launched on March 29, 2022, and was shut down just 32 days later.", "source": "https://en.wikipedia.org/wiki/CNN%2B"},
+        {"text": "Beeper Mini", "aliases": ["beeper", "nothing chats"], "tier": "deep", "fact": "In December 2023, the app reverse-engineered Apple's iMessage protocol to give Android users blue bubbles; Apple blocked it within days.", "source": "https://en.wikipedia.org/wiki/Beeper_(company)"}
+      ]
+    },
+    {
+      "id": "bizarre-modern-news",
+      "prompt": "Name a bizarre real-world news event from the 2020s that dominated the internet",
+      "category": "Modern Rabbit Holes",
+      "answers": [
+        {"text": "Ever Given blocking the Suez Canal", "aliases": ["ever given", "suez canal ship", "evergreen ship", "suez canal"], "keywords": [["suez", "ship"], ["suez", "canal"], ["ever", "given"]], "tier": "common", "fact": "In March 2021, the 400-meter container ship Ever Given wedged sideways in the Suez Canal for six days, freezing billions in global trade.", "source": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"},
+        {"text": "Chinese spy balloon", "aliases": ["spy balloon", "chinese balloon", "weather balloon"], "keywords": [["balloon"]], "tier": "common", "fact": "In February 2023, a high-altitude balloon drifted across North America before an F-22 fighter jet shot it down off South Carolina.", "source": "https://en.wikipedia.org/wiki/2023_Chinese_balloon_incident"},
+        {"text": "Titan submersible implosion", "aliases": ["oceangate", "titan sub", "titanic sub", "titan submersible"], "keywords": [["oceangate"], ["titan", "sub"], ["titanic", "sub"]], "tier": "common", "fact": "In June 2023, OceanGate's carbon-fiber submersible lost contact diving to the Titanic wreck, triggering a massive multi-day search.", "source": "https://en.wikipedia.org/wiki/Titan_submersible_implosion"},
+        {"text": "GameStop short squeeze", "aliases": ["gamestop", "wallstreetbets", "gme", "roaring kitty"], "keywords": [["gamestop"]], "tier": "uncommon", "fact": "In January 2021, retail traders on Reddit's r/WallStreetBets drove GameStop's stock up over 1,500%, squeezing hedge funds like Melvin Capital.", "source": "https://en.wikipedia.org/wiki/GameStop_short_squeeze"},
+        {"text": "CrowdStrike global outage", "aliases": ["crowdstrike", "blue screen outage", "crowdstrike update"], "keywords": [["crowdstrike"]], "tier": "uncommon", "fact": "In July 2024, a faulty sensor configuration update from cybersecurity firm CrowdStrike crashed 8.5 million Windows machines worldwide.", "source": "https://en.wikipedia.org/wiki/2024_CrowdStrike_incident"},
+        {"text": "Utah monolith", "aliases": ["desert monolith", "metal monolith", "monolith"], "keywords": [["monolith"]], "tier": "uncommon", "fact": "In November 2020, state biologists counting bighorn sheep from a helicopter found a 10-foot stainless-steel pillar hidden in a red-rock canyon.", "source": "https://en.wikipedia.org/wiki/Utah_monolith"},
+        {"text": "Willy's Chocolate Experience", "aliases": ["glasgow willy wonka", "willy wonka experience", "the unknown"], "keywords": [["wonka"], ["willy", "chocolate"]], "tier": "rare", "fact": "In February 2024, an AI-advertised family event in Glasgow turned out to be an almost empty warehouse, prompting parents to call police.", "source": "https://en.wikipedia.org/wiki/Willy%27s_Chocolate_Experience"},
+        {"text": "Orcas attacking boats", "aliases": ["orca boat attacks", "white gladis", "iberian orcas"], "keywords": [["orca"]], "tier": "rare", "fact": "Starting in 2020, a subpopulation of Iberian orcas began ramming and snapping the rudders off sailboats near the Strait of Gibraltar.", "source": "https://en.wikipedia.org/wiki/Iberian_orca_attacks"},
+        {"text": "Four Seasons Total Landscaping", "aliases": ["four seasons landscaping"], "keywords": [["four seasons"]], "tier": "rare", "fact": "In November 2020, a campaign press conference was held outside a Philadelphia landscaping business between a crematorium and an adult bookshop.", "source": "https://en.wikipedia.org/wiki/Four_Seasons_Total_Landscaping_press_conference"},
+        {"text": "Chess anal beads cheating scandal", "aliases": ["hans niemann", "niemann carlsen", "chess cheating scandal"], "keywords": [["niemann"], ["chess", "cheating"]], "tier": "deep", "fact": "After 19-year-old Hans Niemann beat world champion Magnus Carlsen in September 2022, wild internet rumors forced chess governing bodies to launch a formal probe.", "source": "https://en.wikipedia.org/wiki/Carlsen%E2%80%93Niemann_controversy"},
+        {"text": "Lead weights in fishing tournament", "aliases": ["walleye cheating scandal", "lake erie fishing scandal", "we got weights in fish"], "keywords": [["weights", "fish"], ["walleye"]], "tier": "deep", "fact": "At a 2022 Lake Erie walleye tournament, officials cut open the winning catch on video and found lead sinkers stuffed inside the fish.", "source": "https://en.wikipedia.org/wiki/Lake_Erie_Walleye_Trail_cheating_scandal"}
+      ]
+    },
+    {
+      "id": "hidden-everyday-things",
+      "prompt": "Name something hidden in everyday life that most people walk right past",
+      "category": "Hidden in Plain Sight",
+      "answers": [
+        {"text": "FedEx arrow", "aliases": ["fedex logo arrow", "fedex"], "keywords": [["fedex"]], "tier": "common", "fact": "Designed by Lindon Leader in 1994, the negative space between the 'E' and 'x' in the FedEx wordmark forms a right-pointing arrow.", "source": "https://en.wikipedia.org/wiki/FedEx"},
+        {"text": "Fake building facades hiding subways or vents", "aliases": ["58 joralemon street", "23inster gardens", "fake houses", "transformer buildings"], "keywords": [["fake", "building"], ["joralemon"]], "tier": "uncommon", "fact": "58 Joralemon Street in Brooklyn looks like an 1847 brick townhouse, but inside it's actually a subway ventilation shaft and emergency exit.", "source": "https://en.wikipedia.org/wiki/58_Joralemon_Street"},
+        {"text": "Cell tower disguised as a tree", "aliases": ["fake tree cell tower", "stealth cell tower", "pine tree tower", "monopalm"], "keywords": [["cell", "tree"], ["tower", "tree"]], "tier": "uncommon", "fact": "Known in telecom as 'concealment sites' or 'monopalms', thousands of cell antennas are disguised as oversized plastic pine trees, cacti, or church steeples.", "source": "https://en.wikipedia.org/wiki/Cell_site"},
+        {"text": "Hostile architecture", "aliases": ["anti homeless benches", "skate stoppers", "defensive architecture"], "keywords": [["hostile", "architecture"]], "tier": "uncommon", "fact": "Sloped bus-stop seats, center armrests on park benches, and metal ledges bolts are deliberately engineered to stop sleeping or skateboarding.", "source": "https://en.wikipedia.org/wiki/Hostile_architecture"},
+        {"text": "33 Thomas Street", "aliases": ["att long lines building", "titanpointe", "windowless skyscraper"], "keywords": [["33 thomas"], ["long lines"], ["titanpointe"]], "tier": "rare", "fact": "A 550-foot windowless brutalist skyscraper in Lower Manhattan built to withstand nuclear fallout and house AT&T telecom switches.", "source": "https://en.wikipedia.org/wiki/33_Thomas_Street"},
+        {"text": "Yellow tracking dots from color printers", "aliases": ["machine identification codes", "printer tracking dots", "yellow printer dots"], "keywords": [["printer", "dots"], ["yellow", "dots"]], "tier": "rare", "fact": "Many color laser printers print a nearly invisible grid of tiny yellow dots on every page encoding the printer's serial number and timestamp.", "source": "https://en.wikipedia.org/wiki/Machine_Identification_Code"},
+        {"text": "EURion constellation on banknotes", "aliases": ["eurion", "omron rings", "banknote rings"], "keywords": [["eurion"]], "tier": "deep", "fact": "A pattern of five small rings hidden in the artwork of US dollars, euros, and other bills that causes color photocopiers to refuse to print.", "source": "https://en.wikipedia.org/wiki/EURion_constellation"},
+        {"text": "Dazzle camouflage", "aliases": ["razzle dazzle", "test car wrap"], "keywords": [["dazzle"]], "tier": "deep", "fact": "Originally painted on WWI warships to confuse enemy rangefinders, swirling geometric patterns are used today by automakers on prototype cars on public roads.", "source": "https://en.wikipedia.org/wiki/Dazzle_camouflage"},
+        {"text": "Survey benchmarks", "aliases": ["usgs benchmark", "geodetic marker", "brass survey marker"], "keywords": [["benchmark"], ["survey", "marker"]], "tier": "deep", "fact": "Bronze disks embedded into sidewalks, bridges, and mountain peaks mark exact latitude, longitude, and elevation for national mapping grids.", "source": "https://en.wikipedia.org/wiki/Benchmark_(surveying)"}
+      ]
+    },
+    {
+      "id": "secret-programs",
+      "prompt": "Name a secret government program that's been declassified",
+      "category": "Spycraft",
+      "answers": [
+        {"text": "MKUltra", "aliases": ["mk ultra", "mk-ultra", "project mkultra", "mkultra program"], "tier": "common", "fact": "A CIA mind-control research program (1953–1973) that dosed people with LSD, often without their knowledge.", "source": "https://en.wikipedia.org/wiki/MKUltra"},
+        {"text": "Manhattan Project", "aliases": ["the manhattan project"], "tier": "common", "fact": "The secret WWII program that built the first atomic bombs.", "source": "https://en.wikipedia.org/wiki/Manhattan_Project"},
+        {"text": "COINTELPRO", "aliases": ["cointel pro", "cointel"], "tier": "uncommon", "fact": "An FBI program (1956–1971) that spied on and disrupted US political groups. It was exposed after activists took files from an FBI office in Media, Pennsylvania, in 1971.", "source": "https://en.wikipedia.org/wiki/COINTELPRO"},
+        {"text": "Project Blue Book", "aliases": ["blue book"], "tier": "uncommon", "fact": "The US Air Force's study of UFO reports, which ran from 1952 to 1969.", "source": "https://en.wikipedia.org/wiki/Project_Blue_Book"},
+        {"text": "Operation Paperclip", "aliases": ["paperclip", "project paperclip"], "tier": "uncommon", "fact": "After WWII, the US secretly brought over German scientists, including former Nazi Party members, to work on American programs.", "source": "https://en.wikipedia.org/wiki/Operation_Paperclip"},
+        {"text": "Operation Northwoods", "aliases": ["northwoods"], "tier": "rare", "fact": "A 1962 proposal from the Joint Chiefs of Staff to stage attacks blamed on Cuba to justify war. The Kennedy administration rejected it.", "source": "https://en.wikipedia.org/wiki/Operation_Northwoods"},
+        {"text": "Stargate Project", "aliases": ["project stargate", "stargate", "star gate"], "tier": "rare", "fact": "A US Army and intelligence unit that studied psychic 'remote viewing' for spying. It was shut down in 1995.", "source": "https://en.wikipedia.org/wiki/Stargate_Project"},
+        {"text": "Operation Mongoose", "aliases": ["mongoose", "cuban project"], "tier": "rare", "fact": "A covert US campaign (1961–1962) to overthrow Fidel Castro's government in Cuba.", "source": "https://en.wikipedia.org/wiki/Operation_Mongoose"},
+        {"text": "Operation Midnight Climax", "aliases": ["midnight climax"], "tier": "deep", "fact": "An MKUltra subproject in which CIA safehouses in San Francisco were used to dose unsuspecting men with LSD while agents watched.", "source": "https://en.wikipedia.org/wiki/Operation_Midnight_Climax"},
+        {"text": "Project Azorian", "aliases": ["azorian", "project jennifer", "glomar explorer"], "tier": "deep", "fact": "A secret 1974 CIA effort to raise a sunken Soviet submarine, using a ship presented to the public as a deep-sea mining vessel.", "source": "https://en.wikipedia.org/wiki/Project_Azorian"},
+        {"text": "Operation CHAOS", "aliases": ["chaos", "mhchaos", "operation mhchaos"], "tier": "deep", "fact": "A CIA program (1967–1974) that spied on Americans in the antiwar movement and other groups.", "source": "https://en.wikipedia.org/wiki/Operation_CHAOS"},
+        {"text": "Operation Popeye", "aliases": ["popeye"], "tier": "deep", "fact": "A US cloud-seeding program during the Vietnam War meant to extend the monsoon season over enemy supply routes.", "source": "https://en.wikipedia.org/wiki/Operation_Popeye"}
+      ]
+    },
+    {
+      "id": "political-scandals",
+      "prompt": "Name a political scandal",
+      "category": "What Really Happened",
+      "answers": [
+        {"text": "Watergate", "aliases": ["watergate scandal"], "tier": "common", "fact": "A 1972 break-in at Democratic headquarters and its cover-up led to Richard Nixon's resignation in 1974.", "source": "https://en.wikipedia.org/wiki/Watergate_scandal"},
+        {"text": "Clinton–Lewinsky scandal", "aliases": ["lewinsky", "monica lewinsky", "lewinsky scandal", "clinton lewinsky"], "tier": "common", "fact": "It led to Bill Clinton's impeachment by the House in 1998. The Senate acquitted him.", "source": "https://en.wikipedia.org/wiki/Lewinsky_scandal"},
+        {"text": "Iran-Contra", "aliases": ["iran contra", "iran contra affair"], "tier": "uncommon", "fact": "Reagan administration officials secretly sold arms to Iran and used the money to fund Nicaraguan Contra rebels despite a congressional ban.", "source": "https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair"},
+        {"text": "Pentagon Papers", "aliases": ["the pentagon papers"], "tier": "uncommon", "fact": "A secret government history of the Vietnam War, leaked in 1971, that showed officials had misled the public.", "source": "https://en.wikipedia.org/wiki/Pentagon_Papers"},
+        {"text": "Teapot Dome", "aliases": ["teapot dome scandal"], "tier": "rare", "fact": "In the 1920s, Interior Secretary Albert Fall took bribes to lease federal oil reserves. He became the first cabinet member sent to prison.", "source": "https://en.wikipedia.org/wiki/Teapot_Dome_scandal"},
+        {"text": "Abscam", "aliases": ["abscam sting"], "tier": "deep", "fact": "A late-1970s FBI sting with a fake Arab sheikh that led to the convictions of a US senator and several congressmen for bribery.", "source": "https://en.wikipedia.org/wiki/Abscam"},
+        {"text": "Whiskey Ring", "aliases": ["whiskey ring scandal", "whisky ring"], "tier": "deep", "fact": "In the 1870s, distillers and Treasury officials skimmed millions in liquor taxes during the Grant administration.", "source": "https://en.wikipedia.org/wiki/Whiskey_Ring"},
+        {"text": "Crédit Mobilier scandal", "aliases": ["credit mobilier"], "tier": "deep", "fact": "A railroad construction company handed out its stock to members of Congress. It was exposed in 1872.", "source": "https://en.wikipedia.org/wiki/Cr%C3%A9dit_Mobilier_scandal"},
+        {"text": "Keating Five", "aliases": ["keating 5"], "tier": "deep", "fact": "Five US senators were investigated in 1989 for intervening on behalf of savings-and-loan executive Charles Keating.", "source": "https://en.wikipedia.org/wiki/Keating_Five"}
+      ]
+    },
+    {
+      "id": "accidental-inventions",
+      "prompt": "Name something invented by accident",
+      "category": "Who Really Invented It",
+      "answers": [
+        {"text": "Microwave oven", "aliases": ["microwave", "microwaves"], "tier": "common", "fact": "Engineer Percy Spencer noticed a candy bar melting in his pocket while working near radar equipment in the 1940s.", "source": "https://en.wikipedia.org/wiki/Microwave_oven"},
+        {"text": "Post-it Notes", "aliases": ["post it", "post its", "postit", "sticky notes", "post it notes"], "tier": "common", "fact": "Chemist Spencer Silver made a 'failed' weak adhesive in 1968. It found its use years later as the Post-it Note.", "source": "https://en.wikipedia.org/wiki/Post-it_Note"},
+        {"text": "Penicillin", "aliases": [], "tier": "common", "fact": "In 1928, Alexander Fleming noticed that mold in a forgotten petri dish was killing bacteria.", "source": "https://en.wikipedia.org/wiki/Penicillin"},
+        {"text": "Super Glue", "aliases": ["superglue", "crazy glue", "krazy glue", "cyanoacrylate"], "tier": "uncommon", "fact": "Discovered in the 1940s while researchers were trying to make clear plastic gun sights. It was rejected at first for being too sticky.", "source": "https://en.wikipedia.org/wiki/Cyanoacrylate"},
+        {"text": "Teflon", "aliases": ["ptfe", "nonstick coating", "non stick"], "tier": "uncommon", "fact": "In 1938, DuPont chemist Roy Plunkett found that a refrigerant gas had turned into a slippery white solid.", "source": "https://en.wikipedia.org/wiki/Polytetrafluoroethylene"},
+        {"text": "Corn flakes", "aliases": ["cornflakes", "kelloggs corn flakes"], "tier": "rare", "fact": "Flaked cereal came out of an accident by the Kellogg brothers, who left cooked grain out and then rolled it anyway.", "source": "https://en.wikipedia.org/wiki/Corn_flakes"},
+        {"text": "Play-Doh", "aliases": ["playdoh", "play doh"], "tier": "rare", "fact": "It was first sold as wallpaper cleaner before being remarketed as a children's toy.", "source": "https://en.wikipedia.org/wiki/Play-Doh"},
+        {"text": "Slinky", "aliases": ["slinkies"], "tier": "rare", "fact": "Naval engineer Richard James got the idea after watching a spring fall off a shelf in 1943.", "source": "https://en.wikipedia.org/wiki/Slinky"},
+        {"text": "X-rays", "aliases": ["xray", "x ray", "xrays", "x rays"], "tier": "rare", "fact": "In 1895, Wilhelm Röntgen noticed a screen glowing across his lab during cathode-ray experiments.", "source": "https://en.wikipedia.org/wiki/X-ray"},
+        {"text": "Vulcanized rubber", "aliases": ["vulcanization", "vulcanized"], "tier": "rare", "fact": "Charles Goodyear said he discovered it in 1839 when a rubber-and-sulfur mix touched a hot stove.", "source": "https://en.wikipedia.org/wiki/Vulcanization"},
+        {"text": "Saccharin", "aliases": ["sweet n low", "sweetnlow"], "tier": "deep", "fact": "In 1879, chemist Constantin Fahlberg noticed a sweet taste on his hands after lab work.", "source": "https://en.wikipedia.org/wiki/Saccharin"},
+        {"text": "Safety glass", "aliases": ["laminated glass", "shatterproof glass"], "tier": "deep", "fact": "In 1903, chemist Édouard Bénédictus dropped a flask coated with plastic that cracked but didn't shatter.", "source": "https://en.wikipedia.org/wiki/Laminated_glass"},
+        {"text": "Implantable pacemaker", "aliases": ["pacemaker", "pacemakers"], "tier": "deep", "fact": "Wilson Greatbatch installed the wrong resistor in a circuit, and it pulsed like a heartbeat.", "source": "https://en.wikipedia.org/wiki/Wilson_Greatbatch"}
+      ]
+    },
+    {
+      "id": "whistleblowers",
+      "prompt": "Name a famous whistleblower",
+      "category": "Whistleblowers",
+      "answers": [
+        {"text": "Edward Snowden", "aliases": ["snowden"], "tier": "common", "fact": "An NSA contractor who leaked documents about mass surveillance programs in 2013.", "source": "https://en.wikipedia.org/wiki/Edward_Snowden"},
+        {"text": "Chelsea Manning", "aliases": ["manning", "bradley manning"], "tier": "common", "fact": "An Army intelligence analyst who leaked classified military and diplomatic records to WikiLeaks in 2010.", "source": "https://en.wikipedia.org/wiki/Chelsea_Manning"},
+        {"text": "Daniel Ellsberg", "aliases": ["ellsberg"], "tier": "uncommon", "fact": "He leaked the Pentagon Papers in 1971. His Espionage Act case was dismissed in 1973 because of government misconduct.", "source": "https://en.wikipedia.org/wiki/Daniel_Ellsberg"},
+        {"text": "Mark Felt", "aliases": ["deep throat", "felt", "w mark felt"], "tier": "uncommon", "fact": "The FBI's number two official was 'Deep Throat', the secret Watergate source. He revealed his identity in 2005.", "source": "https://en.wikipedia.org/wiki/Mark_Felt"},
+        {"text": "Frances Haugen", "aliases": ["haugen"], "tier": "uncommon", "fact": "A former Facebook product manager who leaked internal research about the platform's harms in 2021.", "source": "https://en.wikipedia.org/wiki/Frances_Haugen"},
+        {"text": "Reality Winner", "aliases": ["winner"], "tier": "uncommon", "fact": "An NSA contractor who leaked a report on Russian interference in the 2016 election. She was sentenced to more than five years in prison.", "source": "https://en.wikipedia.org/wiki/Reality_Winner"},
+        {"text": "Jeffrey Wigand", "aliases": ["wigand"], "tier": "rare", "fact": "A tobacco executive who went public in the 1990s about what his company knew about nicotine addiction.", "source": "https://en.wikipedia.org/wiki/Jeffrey_Wigand"},
+        {"text": "Sherron Watkins", "aliases": ["watkins"], "tier": "rare", "fact": "An Enron vice president who warned CEO Kenneth Lay about accounting fraud in 2001.", "source": "https://en.wikipedia.org/wiki/Sherron_Watkins"},
+        {"text": "Karen Silkwood", "aliases": ["silkwood"], "tier": "rare", "fact": "A plutonium plant worker who raised safety concerns. She died in a 1974 car crash on her way to meet a reporter.", "source": "https://en.wikipedia.org/wiki/Karen_Silkwood"},
+        {"text": "Frank Serpico", "aliases": ["serpico"], "tier": "rare", "fact": "An NYPD officer who exposed widespread police corruption and testified before the Knapp Commission in 1971.", "source": "https://en.wikipedia.org/wiki/Frank_Serpico"},
+        {"text": "Peter Buxtun", "aliases": ["buxtun"], "tier": "deep", "fact": "A Public Health Service employee who exposed the Tuskegee syphilis study to the press in 1972.", "source": "https://en.wikipedia.org/wiki/Peter_Buxtun"},
+        {"text": "Thomas Drake", "aliases": ["drake", "thomas andrews drake"], "tier": "deep", "fact": "An NSA senior executive who raised concerns about waste and privacy. His Espionage Act case collapsed in 2011.", "source": "https://en.wikipedia.org/wiki/Thomas_Andrews_Drake"},
+        {"text": "Cynthia Cooper", "aliases": ["cooper"], "tier": "deep", "fact": "A WorldCom internal auditor who uncovered billions of dollars in accounting fraud in 2002.", "source": "https://en.wikipedia.org/wiki/Cynthia_Cooper_(accountant)"}
+      ]
+    },
+    {
+      "id": "companies-caught",
+      "prompt": "Name a company that got caught hiding something",
+      "category": "Cover-ups",
+      "answers": [
+        {"text": "Enron", "aliases": ["enron scandal"], "tier": "common", "fact": "Used accounting tricks to hide billions in debt, then collapsed in 2001.", "source": "https://en.wikipedia.org/wiki/Enron_scandal"},
+        {"text": "Volkswagen", "aliases": ["vw", "dieselgate", "volkswagon"], "tier": "common", "fact": "Used software to cheat diesel emissions tests. It was exposed in 2015.", "source": "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal"},
+        {"text": "Theranos", "aliases": ["elizabeth holmes"], "tier": "common", "fact": "Claimed its device could run many blood tests from a finger prick. Founder Elizabeth Holmes was convicted of fraud in 2022.", "source": "https://en.wikipedia.org/wiki/Theranos"},
+        {"text": "Facebook", "aliases": ["meta", "cambridge analytica"], "tier": "uncommon", "fact": "The 2018 Cambridge Analytica scandal revealed that data from up to 87 million Facebook users had been harvested without consent.", "source": "https://en.wikipedia.org/wiki/Cambridge_Analytica"},
+        {"text": "Purdue Pharma", "aliases": ["purdue", "oxycontin", "sackler", "sacklers"], "tier": "uncommon", "fact": "The maker of OxyContin pleaded guilty to federal charges over how it marketed the drug, in 2007 and again in 2020.", "source": "https://en.wikipedia.org/wiki/Purdue_Pharma"},
+        {"text": "Wells Fargo", "aliases": ["wellsfargo"], "tier": "uncommon", "fact": "Employees opened millions of fake accounts to hit sales targets. The bank was fined in 2016.", "source": "https://en.wikipedia.org/wiki/Wells_Fargo_cross-selling_scandal"},
+        {"text": "Boeing", "aliases": ["737 max", "boeing 737 max"], "tier": "uncommon", "fact": "In a 2021 settlement, Boeing admitted that employees misled the FAA about the 737 MAX, which was involved in two crashes that killed 346 people.", "source": "https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings"},
+        {"text": "Big Tobacco", "aliases": ["philip morris", "tobacco companies", "tobacco", "rj reynolds", "brown and williamson"], "tier": "uncommon", "fact": "Internal documents showed the tobacco industry knew about smoking's harms and addictiveness. That led to the 1998 Master Settlement Agreement.", "source": "https://en.wikipedia.org/wiki/Tobacco_Master_Settlement_Agreement"},
+        {"text": "Exxon", "aliases": ["exxonmobil", "exxon mobil"], "tier": "uncommon", "fact": "Exxon's own scientists studied and modeled global warming in the 1970s and 80s, while the company publicly emphasized doubt.", "source": "https://en.wikipedia.org/wiki/ExxonMobil_climate_change_denial"},
+        {"text": "Ford", "aliases": ["ford pinto", "pinto"], "tier": "rare", "fact": "The 1970s Pinto's fuel tank could catch fire in rear-end crashes. Ford faced criminal charges over it and was acquitted in 1980.", "source": "https://en.wikipedia.org/wiki/Ford_Pinto"},
+        {"text": "DuPont", "aliases": ["dupont c8", "c8", "pfoa"], "tier": "rare", "fact": "Lawsuits revealed DuPont knew about health risks of PFOA (C8), a chemical used in making Teflon.", "source": "https://en.wikipedia.org/wiki/Perfluorooctanoic_acid"},
+        {"text": "WorldCom", "aliases": ["world com", "mci worldcom"], "tier": "rare", "fact": "An accounting fraud worth billions was uncovered in 2002, and the company went bankrupt.", "source": "https://en.wikipedia.org/wiki/WorldCom_scandal"},
+        {"text": "FTX", "aliases": ["sam bankman fried", "sbf", "alameda research"], "tier": "deep", "fact": "The crypto exchange secretly funneled $8 billion in customer funds to its sister trading firm Alameda Research before collapsing in November 2022.", "source": "https://en.wikipedia.org/wiki/Bankruptcy_of_FTX"}
+      ]
+    },
+    {
+      "id": "inventors",
+      "prompt": "Name a famous inventor",
+      "category": "Who Really Invented It",
+      "answers": [
+        {"text": "Thomas Edison", "aliases": ["edison"], "tier": "common", "fact": "He held 1,093 US patents and ran an 'invention factory' at Menlo Park with a team of workers.", "source": "https://en.wikipedia.org/wiki/Thomas_Edison"},
+        {"text": "Nikola Tesla", "aliases": ["tesla"], "tier": "common", "fact": "Pioneered the AC power system that runs the grid today. He died broke in a New York hotel room in 1943.", "source": "https://en.wikipedia.org/wiki/Nikola_Tesla"},
+        {"text": "Alexander Graham Bell", "aliases": ["graham bell", "bell"], "tier": "common", "fact": "He got the first US telephone patent in 1876. Italian inventor Antonio Meucci had done earlier work, which the US House honored in 2002.", "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"},
+        {"text": "Wright brothers", "aliases": ["wright brothers", "orville wright", "wilbur wright", "the wrights"], "tier": "common", "fact": "Bicycle shop owners who made the first powered, controlled airplane flight in 1903.", "source": "https://en.wikipedia.org/wiki/Wright_brothers"},
+        {"text": "Benjamin Franklin", "aliases": ["ben franklin", "franklin"], "tier": "common", "fact": "Invented the lightning rod and bifocals, and chose not to patent his inventions.", "source": "https://en.wikipedia.org/wiki/Benjamin_Franklin"},
+        {"text": "Leonardo da Vinci", "aliases": ["da vinci", "davinci", "leonardo"], "tier": "common", "fact": "He sketched flying machines and other inventions, but most of them were never built in his lifetime.", "source": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"},
+        {"text": "Henry Ford", "aliases": ["ford"], "tier": "uncommon", "fact": "He didn't invent the car. He made it affordable by introducing the moving assembly line for cars in 1913.", "source": "https://en.wikipedia.org/wiki/Henry_Ford"},
+        {"text": "George Washington Carver", "aliases": ["carver", "george carver"], "tier": "uncommon", "fact": "He developed hundreds of uses for peanuts, but he did NOT invent peanut butter. That's a myth.", "source": "https://en.wikipedia.org/wiki/George_Washington_Carver"},
+        {"text": "Grace Hopper", "aliases": ["hopper", "admiral hopper"], "tier": "uncommon", "fact": "A computing pioneer who built early compilers. Her team logged a real moth found in a computer in 1947 as the 'first actual case of bug being found.'", "source": "https://en.wikipedia.org/wiki/Grace_Hopper"},
+        {"text": "Hedy Lamarr", "aliases": ["lamarr"], "tier": "rare", "fact": "A Hollywood star who co-patented a frequency-hopping system in 1942, an idea later used in wireless communication.", "source": "https://en.wikipedia.org/wiki/Hedy_Lamarr"},
+        {"text": "Garrett Morgan", "aliases": ["morgan"], "tier": "rare", "fact": "He patented a three-position traffic signal in 1923 and a smoke hood used in a 1916 tunnel rescue.", "source": "https://en.wikipedia.org/wiki/Garrett_Morgan"},
+        {"text": "Philo Farnsworth", "aliases": ["farnsworth"], "tier": "rare", "fact": "He built the first fully electronic television system.", "source": "https://en.wikipedia.org/wiki/Philo_Farnsworth"},
+        {"text": "Madam C. J. Walker", "aliases": ["madam cj walker", "cj walker", "madame cj walker"], "tier": "rare", "fact": "She built a hair-care empire and is widely cited as America's first female self-made millionaire.", "source": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"},
+        {"text": "Thomas Midgley Jr.", "aliases": ["thomas midgley", "midgley"], "tier": "deep", "fact": "He gave the world both leaded gasoline and the CFCs that damaged the ozone layer.", "source": "https://en.wikipedia.org/wiki/Thomas_Midgley_Jr."}
+      ]
+    },
+    {
+      "id": "once-legal",
+      "prompt": "Name something that used to be legal (or sold in stores) that's wild now",
+      "category": "Not Advertised",
+      "answers": [
+        {"text": "Cocaine in Coca-Cola", "aliases": ["cocaine", "coke with cocaine", "coca cola cocaine"], "keywords": [["coca", "cocaine"], ["coke", "cocaine"]], "tier": "common", "fact": "Coca-Cola's original recipe contained coca leaf extract, the source of cocaine. It was effectively removed around 1903.", "source": "https://en.wikipedia.org/wiki/Coca-Cola"},
+        {"text": "Heroin cough medicine", "aliases": ["heroin"], "keywords": [["heroin"]], "tier": "uncommon", "fact": "Starting in 1898, Bayer marketed heroin as a cough suppressant.", "source": "https://en.wikipedia.org/wiki/Heroin"},
+        {"text": "Leaded gasoline", "aliases": ["leaded gas", "lead gas", "tetraethyllead"], "keywords": [["lead", "gas"]], "tier": "uncommon", "fact": "Leaded gasoline was banned for US cars in 1996.", "source": "https://en.wikipedia.org/wiki/Tetraethyllead"},
+        {"text": "Lead paint", "aliases": ["lead based paint"], "keywords": [["lead", "paint"]], "tier": "uncommon", "fact": "Lead-based paint was banned for US homes in 1978.", "source": "https://en.wikipedia.org/wiki/Lead_paint"},
+        {"text": "DDT", "aliases": ["ddt pesticide"], "tier": "uncommon", "fact": "This pesticide was sprayed widely, even around people, before being banned for most US uses in 1972.", "source": "https://en.wikipedia.org/wiki/DDT"},
+        {"text": "Cigarette ads on TV", "aliases": ["tv cigarette ads", "cigarette commercials"], "keywords": [["cigarette", "ad"], ["cigarette", "commercial"], ["tobacco", "ad"]], "tier": "uncommon", "fact": "Cigarette commercials were on US TV until a federal ban took effect in 1971.", "source": "https://en.wikipedia.org/wiki/Public_Health_Cigarette_Smoking_Act"},
+        {"text": "Asbestos", "aliases": [], "tier": "rare", "fact": "Used everywhere in buildings for decades. The EPA banned the last type still in use in the US in 2024.", "source": "https://en.wikipedia.org/wiki/Asbestos"},
+        {"text": "Radium products", "aliases": ["radium water", "radithor", "radium"], "keywords": [["radium"]], "tier": "rare", "fact": "Radioactive 'health' drinks like Radithor were sold in the 1920s. One famous user died of radiation poisoning in 1932.", "source": "https://en.wikipedia.org/wiki/Radithor"},
+        {"text": "Laudanum", "aliases": ["opium tincture"], "tier": "rare", "fact": "An opium-based medicine that was sold freely for all kinds of complaints in the 1800s.", "source": "https://en.wikipedia.org/wiki/Laudanum"},
+        {"text": "Mrs. Winslow's Soothing Syrup", "aliases": ["mrs winslows soothing syrup", "soothing syrup", "winslows syrup"], "keywords": [["soothing", "syrup"]], "tier": "deep", "fact": "A syrup for teething babies that contained morphine.", "source": "https://en.wikipedia.org/wiki/Mrs._Winslow%27s_Soothing_Syrup"}
+      ]
+    },
+    {
+      "id": "secret-societies",
+      "prompt": "Name a secret society or private club of powerful people",
+      "category": "Circles",
+      "answers": [
+        {"text": "Freemasons", "aliases": ["freemasonry", "masons", "the masons"], "tier": "common", "fact": "A fraternal order traced to London in 1717. George Washington was a member.", "source": "https://en.wikipedia.org/wiki/Freemasonry"},
+        {"text": "Illuminati", "aliases": ["the illuminati", "bavarian illuminati"], "tier": "common", "fact": "The real Bavarian Illuminati was founded in 1776 and banned by 1785. Most modern claims about it are myths.", "source": "https://en.wikipedia.org/wiki/Illuminati"},
+        {"text": "Skull and Bones", "aliases": ["skull & bones", "skull n bones"], "tier": "uncommon", "fact": "A Yale secret society. Both major 2004 presidential candidates, George W. Bush and John Kerry, were members.", "source": "https://en.wikipedia.org/wiki/Skull_and_Bones"},
+        {"text": "Bilderberg", "aliases": ["bilderberg group", "bilderberg meeting"], "tier": "uncommon", "fact": "A private yearly conference of politicians, executives and royals, held since 1954.", "source": "https://en.wikipedia.org/wiki/Bilderberg_meeting"},
+        {"text": "Knights Templar", "aliases": ["templars", "the templars"], "tier": "uncommon", "fact": "A medieval military order that grew rich and powerful before it was dissolved in 1312.", "source": "https://en.wikipedia.org/wiki/Knights_Templar"},
+        {"text": "Bohemian Grove", "aliases": ["bohemian club"], "tier": "rare", "fact": "The Bohemian Club's private summer camp in the California redwoods, whose members have included US presidents.", "source": "https://en.wikipedia.org/wiki/Bohemian_Grove"},
+        {"text": "Trilateral Commission", "aliases": ["trilateral"], "tier": "rare", "fact": "A private group founded in 1973 by David Rockefeller to bring together North American, European and Japanese elites.", "source": "https://en.wikipedia.org/wiki/Trilateral_Commission"},
+        {"text": "Council on Foreign Relations", "aliases": ["cfr"], "tier": "rare", "fact": "Not secret: an influential foreign-policy think tank that publishes the journal Foreign Affairs.", "source": "https://en.wikipedia.org/wiki/Council_on_Foreign_Relations"},
+        {"text": "Rosicrucians", "aliases": ["rosicrucian", "rosicrucianism"], "tier": "rare", "fact": "A mystical movement that began with anonymous manifestos published in the early 1600s.", "source": "https://en.wikipedia.org/wiki/Rosicrucianism"},
+        {"text": "Hellfire Club", "aliases": ["hell fire club"], "tier": "deep", "fact": "Eighteenth-century clubs of British aristocrats. One group met in caves at West Wycombe.", "source": "https://en.wikipedia.org/wiki/Hellfire_Club"},
+        {"text": "Scroll and Key", "aliases": ["scroll & key"], "tier": "deep", "fact": "Yale's second-oldest senior secret society, after Skull and Bones.", "source": "https://en.wikipedia.org/wiki/Scroll_and_Key"}
+      ]
+    },
+    {
+      "id": "common-myths",
+      "prompt": "Name a \"fact\" lots of people believe that's actually a myth",
+      "category": "Myth or Real",
+      "answers": [
+        {"text": "We only use 10% of our brains", "keywords": [["10", "brain"], ["ten", "brain"]], "tier": "common", "fact": "Myth. Brain scans show we use virtually all of our brain.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Napoleon was short", "keywords": [["napoleon"]], "tier": "common", "fact": "Myth. He was about average height for his time. The confusion comes from French vs English units, plus British propaganda.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "The Great Wall is visible from space", "keywords": [["great wall"]], "tier": "common", "fact": "Myth. Astronauts say it's not visible to the naked eye from orbit.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Einstein failed math", "keywords": [["einstein"]], "tier": "uncommon", "fact": "Myth. He was excellent at math from a young age.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Vikings wore horned helmets", "keywords": [["viking"]], "tier": "uncommon", "fact": "Myth. The look mostly comes from 1800s costume designs, including Wagner's operas.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Goldfish have a 3-second memory", "keywords": [["goldfish"]], "tier": "uncommon", "fact": "Myth. Studies show goldfish can remember things for months.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Bulls hate the color red", "keywords": [["bull", "red"]], "tier": "uncommon", "fact": "Myth. Bulls react to the cape's movement, not its color.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Lightning never strikes the same place twice", "keywords": [["lightning"]], "tier": "uncommon", "fact": "Myth. The Empire State Building gets hit around 20 times a year.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Sugar makes kids hyper", "keywords": [["sugar"]], "tier": "rare", "fact": "Myth. Controlled studies haven't found that sugar causes hyperactivity.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Cracking your knuckles causes arthritis", "keywords": [["knuckle"]], "tier": "rare", "fact": "Myth. One doctor cracked the knuckles of only one hand for 60 years and found no difference.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "George Washington had wooden teeth", "keywords": [["washington", "teeth"], ["wooden teeth"]], "tier": "rare", "fact": "Myth. His dentures were made of ivory, metal and real teeth, and records show some teeth were bought from enslaved people.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Columbus proved the Earth was round", "keywords": [["columbus"]], "tier": "rare", "fact": "Myth. Educated people had known the Earth was round since ancient Greece.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"},
+        {"text": "Marie Antoinette said 'Let them eat cake'", "keywords": [["antoinette"], ["eat cake"]], "tier": "deep", "fact": "Myth. The line appears in Rousseau's writing from when she was still a child in Austria.", "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions"}
+      ]
+    },
+    {
+      "id": "died-broke",
+      "prompt": "Name a famous person who died broke",
+      "category": "What Really Happened",
+      "answers": [
+        {"text": "Nikola Tesla", "aliases": ["tesla"], "tier": "common", "fact": "He died in debt in a New York hotel room in 1943. Days later, the government seized his papers.", "source": "https://en.wikipedia.org/wiki/Nikola_Tesla"},
+        {"text": "Vincent van Gogh", "aliases": ["van gogh", "vincent"], "tier": "common", "fact": "He sold very few paintings in his lifetime and relied on his brother for money.", "source": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"},
+        {"text": "Edgar Allan Poe", "aliases": ["poe", "edgar poe"], "tier": "uncommon", "fact": "He died poor in Baltimore in 1849, and the circumstances of his death are still a mystery.", "source": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe"},
+        {"text": "Mozart", "aliases": ["wolfgang amadeus mozart", "wolfgang mozart"], "tier": "uncommon", "fact": "He died in debt at 35. His 'pauper's grave' was a common grave, standard practice in Vienna at the time.", "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"},
+        {"text": "Oscar Wilde", "aliases": ["wilde"], "tier": "rare", "fact": "After prison, he died nearly penniless in a Paris hotel in 1900.", "source": "https://en.wikipedia.org/wiki/Oscar_Wilde"},
+        {"text": "Rembrandt", "aliases": ["rembrandt van rijn"], "tier": "rare", "fact": "He went insolvent in 1656, and his house and art collection were auctioned off.", "source": "https://en.wikipedia.org/wiki/Rembrandt"},
+        {"text": "Ulysses S. Grant", "aliases": ["grant", "ulysses grant"], "tier": "rare", "fact": "A business partner's fraud ruined him in 1884. He wrote his memoirs while dying to support his family.", "source": "https://en.wikipedia.org/wiki/Ulysses_S._Grant"},
+        {"text": "Thomas Jefferson", "aliases": ["jefferson"], "tier": "rare", "fact": "He died deeply in debt in 1826. Monticello and the people he enslaved were sold to pay it.", "source": "https://en.wikipedia.org/wiki/Thomas_Jefferson"},
+        {"text": "Joe Louis", "aliases": ["louis"], "tier": "deep", "fact": "The boxing champion owed the IRS more than $1 million in back taxes.", "source": "https://en.wikipedia.org/wiki/Joe_Louis"},
+        {"text": "Stephen Foster", "aliases": ["foster"], "tier": "deep", "fact": "America's first great songwriter died in 1864 with only a few cents in his pocket.", "source": "https://en.wikipedia.org/wiki/Stephen_Foster"},
+        {"text": "Mathew Brady", "aliases": ["matthew brady", "brady"], "tier": "deep", "fact": "The famous Civil War photographer died broke in 1896.", "source": "https://en.wikipedia.org/wiki/Mathew_Brady"}
+      ]
+    }
+  ]
+}

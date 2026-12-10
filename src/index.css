@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --font-pixel: "Press Start 2P", monospace;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-soil-top: #5C3D24;
+  --color-soil-roots: #442C1A;
+  --color-soil-burrow: #311F13;
+  --color-soil-bedrock: #343438;
+  --color-soil-vault: #1D1E22;
+  --color-soil-eyes: #111114;
+  --color-paper: #F4EBD9;
+  --color-paper-border: #D4C5A9;
+  --color-ink: #1A1612;
+  --color-stamp: #C0392B;
+}
+
+body {
+  margin: 0;
+  background-color: #21150D;
+  color: #F4EBD9;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+@keyframes rabbit-thud {
+  0% {
+    transform: translateY(0) scaleX(1) scaleY(1);
+  }
+  30% {
+    transform: translateY(4px) scaleX(1.18) scaleY(0.82);
+  }
+  65% {
+    transform: translateY(-2px) scaleX(0.95) scaleY(1.05);
+  }
+  100% {
+    transform: translateY(0) scaleX(1) scaleY(1);
+  }
+}
+
+@keyframes stamp-slam {
+  0% {
+    opacity: 0;
+    transform: scale(1.65) rotate(-8deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(0.95) rotate(-6deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-6deg);
+  }
+}
+
+@keyframes dirt-burst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx, 16px), var(--dy, -22px)) scale(0.5);
+  }
+}
+
+@keyframes input-shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20%, 60% {
+    transform: translateX(-6px);
+  }
+  40%, 80% {
+    transform: translateX(6px);
+  }
+}
+
+.animate-rabbit-thud {
+  animation: rabbit-thud 380ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-stamp-slam {
+  animation: stamp-slam 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-dirt-particle {
+  animation: dirt-burst 480ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-input-shake {
+  animation: input-shake 320ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 120ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-rabbit-thud,
+  .animate-stamp-slam,
+  .animate-dirt-particle,
+  .animate-input-shake {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
