@@ -8,7 +8,7 @@ Local models make up facts and links, so everything they write is a **draft**. I
 
 ## How to run it
 
-1. In your local app (Ollama, LM Studio, Open WebUI or similar), paste **Prompt A** as the system prompt and send `go`. You get a list of topics. Save it.
+1. Pick topics from `rabbit-hole-topics.md` (the master list, 137 topics). Prompt A is only for when you want more topic ideas.
 2. New chat. Paste **Prompt B** as the system prompt. Send one topic at a time, like `TOPIC: Famous inventors`. One topic per chat keeps small models from mixing things up.
 3. Save each reply as a file named after its slug, like `famous-inventors.json`, and put it in `content/pending/` in the rabbit-hole repo (GitHub website: Add file, Upload files).
 4. Tell me when a batch is in. I check the sources, fix or cut what's wrong, and move the good ones into the game and the wiki.
