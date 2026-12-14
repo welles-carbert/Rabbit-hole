@@ -5,10 +5,6 @@ import {
   getMsUntilNextLocalMidnight,
 } from "../lib/seed";
 import { buildShareText } from "../lib/share";
-import {
-  loadAnswerTelemetry,
-  loadPendingSuggestions,
-} from "../lib/storage";
 import { DailyResult, PlayerStats, Tier } from "../types/content";
 import { AdSlot } from "./AdSlot";
 import { Tunnel } from "./Tunnel";
@@ -17,7 +13,6 @@ interface EndScreenProps {
   result: DailyResult;
   stats: PlayerStats;
   onReplayPractice: () => void;
-  onPlayNextFile: () => void;
   isPracticeRun?: boolean;
 }
 
@@ -25,23 +20,11 @@ export const EndScreen: React.FC<EndScreenProps> = ({
   result,
   stats,
   onReplayPractice,
-  onPlayNextFile,
   isPracticeRun = false,
 }) => {
   const [copiedToast, setCopiedToast] = useState(false);
-  const [dataExportToast, setDataExportToast] = useState(false);
-  const [showDataVault, setShowDataVault] = useState(false);
   const [countdown, setCountdown] = useState(() =>
     formatCountdown(getMsUntilNextLocalMidnight())
-  );
-
-  const telemetryEvents = useMemo(
-    () => loadAnswerTelemetry(),
-    [result, showDataVault]
-  );
-  const pendingSuggestions = useMemo(
-    () => loadPendingSuggestions(),
-    [result, showDataVault]
   );
 
   const tierBreakdown = useMemo(() => {
@@ -101,23 +84,6 @@ export const EndScreen: React.FC<EndScreenProps> = ({
     }
   };
 
-  const handleExportCollectedData = async () => {
-    const payload = {
-      exportedAt: new Date().toISOString(),
-      stats,
-      pendingSuggestions,
-      telemetryEvents,
-    };
-    const jsonStr = JSON.stringify(payload, null, 2);
-    try {
-      await navigator.clipboard.writeText(jsonStr);
-      setDataExportToast(true);
-      window.setTimeout(() => setDataExportToast(false), 2500);
-    } catch {
-      // ignore
-    }
-  };
-
   return (
     <div className="w-full space-y-5">
       {/* Big Result Banner + Rabbit sitting at that layer */}
@@ -134,30 +100,32 @@ export const EndScreen: React.FC<EndScreenProps> = ({
         <Tunnel totalFeet={result.totalFeet} pose="idle" compact={true} />
 
         {/* 4-Tier Run Distribution Pills */}
-        <div className="mt-3 grid grid-cols-5 gap-1.5 text-center text-[11px] tabular-nums">
-          <div className="border border-[#1A1612] bg-[#6E492D] text-[#F4EBD9] p-1.5">
+        <div className="mt-3 grid grid-cols-5 gap-1 sm:gap-1.5 text-center text-[11px] tabular-nums">
+          <div className="border border-[#1A1612] bg-[#6E492D] text-[#F4EBD9] px-0.5 py-1.5 sm:p-1.5">
             <div className="font-pixel text-xs">{tierBreakdown.common}</div>
-            <div className="text-[10px]">Common</div>
+            <div className="text-[9px] sm:text-[10px]">Common</div>
           </div>
-          <div className="border border-[#1A1612] bg-[#B8860B] text-[#1A1612] p-1.5">
+          <div className="border border-[#1A1612] bg-[#B8860B] text-[#1A1612] px-0.5 py-1.5 sm:p-1.5">
             <div className="font-pixel text-xs">{tierBreakdown.uncommon}</div>
-            <div className="text-[10px] font-semibold">Uncommon</div>
+            <div className="text-[9px] sm:text-[10px] font-semibold">
+              Uncommon
+            </div>
           </div>
-          <div className="border border-[#1A1612] bg-[#C0392B] text-[#F4EBD9] p-1.5">
+          <div className="border border-[#1A1612] bg-[#C0392B] text-[#F4EBD9] px-0.5 py-1.5 sm:p-1.5">
             <div className="font-pixel text-xs">{tierBreakdown.rare}</div>
-            <div className="text-[10px]">Rare</div>
+            <div className="text-[9px] sm:text-[10px]">Rare</div>
           </div>
-          <div className="border border-[#1A1612] bg-[#1A1612] text-[#F4EBD9] p-1.5">
+          <div className="border border-[#1A1612] bg-[#1A1612] text-[#F4EBD9] px-0.5 py-1.5 sm:p-1.5">
             <div className="font-pixel text-xs">{tierBreakdown.deep}</div>
-            <div className="text-[10px]">Deep</div>
+            <div className="text-[9px] sm:text-[10px]">Deep</div>
           </div>
-          <div className="border border-[#1A1612] bg-[#D4C5A9] text-[#1A1612] p-1.5">
+          <div className="border border-[#1A1612] bg-[#D4C5A9] text-[#1A1612] px-0.5 py-1.5 sm:p-1.5">
             <div className="font-pixel text-xs">{tierBreakdown.miss}</div>
-            <div className="text-[10px]">Miss</div>
+            <div className="text-[9px] sm:text-[10px]">Miss</div>
           </div>
         </div>
 
-        {/* Share + Replay + New File Dossier buttons */}
+        {/* Share + Replay Same File buttons */}
         <div className="mt-4 flex flex-col gap-2.5">
           <button
             type="button"
@@ -167,23 +135,13 @@ export const EndScreen: React.FC<EndScreenProps> = ({
             {copiedToast ? "Copied!" : "Share"}
           </button>
 
-          <div className="flex flex-col sm:flex-row gap-2.5">
-            <button
-              type="button"
-              onClick={onReplayPractice}
-              className="flex-1 min-h-[44px] border-2 border-[#1A1612] bg-[#E8DCC4] px-4 py-2.5 font-pixel text-[10px] text-[#1A1612] shadow-[3px_3px_0px_#1A1612] hover:bg-[#D4C5A9] active:translate-y-0.5 cursor-pointer whitespace-nowrap"
-            >
-              Replay Same File
-            </button>
-
-            <button
-              type="button"
-              onClick={onPlayNextFile}
-              className="flex-1 min-h-[44px] border-2 border-[#1A1612] bg-[#362213] px-4 py-2.5 font-pixel text-[10px] text-[#E6B85C] shadow-[3px_3px_0px_#1A1612] hover:bg-[#442C1A] active:translate-y-0.5 cursor-pointer whitespace-nowrap"
-            >
-              Pull New File
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={onReplayPractice}
+            className="w-full min-h-[44px] border-2 border-[#1A1612] bg-[#E8DCC4] px-4 py-2.5 font-pixel text-[10px] text-[#1A1612] shadow-[3px_3px_0px_#1A1612] hover:bg-[#D4C5A9] active:translate-y-0.5 cursor-pointer whitespace-nowrap"
+          >
+            Replay Same File
+          </button>
 
           {copiedToast && (
             <div
@@ -215,6 +173,8 @@ export const EndScreen: React.FC<EndScreenProps> = ({
                 <div className="font-bold text-[#1A1612] mt-0.5 truncate">
                   {item.matchedAnswer
                     ? item.matchedAnswer.text
+                    : item.timedOut
+                    ? "Time's up"
                     : item.playerInput
                     ? `"${item.playerInput}" (Miss)`
                     : "Skipped (Miss)"}
@@ -231,94 +191,6 @@ export const EndScreen: React.FC<EndScreenProps> = ({
             </div>
           ))}
         </div>
-      </div>
-
-      {/* Collected Answer & Suggestion Data Vault */}
-      <div className="border-2 border-[#1A1612] bg-[#F4EBD9] p-4 text-[#1A1612] shadow-[4px_4px_0px_#1A1612]">
-        <div className="flex items-center justify-between gap-2">
-          <div>
-            <h3 className="font-pixel text-xs text-[#1A1612] uppercase">
-              Collected Answer Data
-            </h3>
-            <p className="text-xs text-[#5C3D24] mt-0.5 tabular-nums">
-              {telemetryEvents.length} logged answers ·{" "}
-              {pendingSuggestions.length} unmatched suggestions queued
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={() => setShowDataVault((v) => !v)}
-            className="min-h-[40px] border-2 border-[#1A1612] bg-[#E8DCC4] px-3 py-1.5 font-pixel text-[9px] text-[#1A1612] hover:bg-[#D4C5A9] cursor-pointer whitespace-nowrap"
-          >
-            {showDataVault ? "Hide Data" : "Inspect Data"}
-          </button>
-        </div>
-
-        {showDataVault && (
-          <div className="mt-3 border-t-2 border-[#D4C5A9] pt-3 space-y-3 text-xs">
-            <div className="flex items-center justify-between">
-              <span className="font-bold text-[#5C3D24]">
-                Unmatched Suggestions (`pendingSuggestions`):
-              </span>
-              <button
-                type="button"
-                onClick={handleExportCollectedData}
-                className="border border-[#1A1612] bg-[#362213] px-2.5 py-1 font-pixel text-[9px] text-[#E6B85C] hover:bg-[#442C1A] cursor-pointer whitespace-nowrap"
-              >
-                {dataExportToast ? "Copied JSON!" : "Copy JSON"}
-              </button>
-            </div>
-
-            {pendingSuggestions.length === 0 ? (
-              <div className="text-[#5C3D24] italic">
-                No unmatched inputs recorded yet.
-              </div>
-            ) : (
-              <div className="max-h-36 overflow-y-auto border border-[#1A1612] bg-[#FFFDF9] divide-y divide-[#D4C5A9]">
-                {pendingSuggestions.map((s, i) => (
-                  <div
-                    key={i}
-                    className="px-2.5 py-1.5 flex items-center justify-between gap-2"
-                  >
-                    <span className="font-bold text-[#96281B]">
-                      &ldquo;{s.inputText}&rdquo;
-                    </span>
-                    <span className="text-[11px] text-[#5C3D24] truncate">
-                      {s.promptId} · {s.date}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            )}
-
-            <div className="font-bold text-[#5C3D24]">
-              Recent Answer Telemetry Log ({telemetryEvents.length}):
-            </div>
-            <div className="max-h-44 overflow-y-auto border border-[#1A1612] bg-[#FFFDF9] divide-y divide-[#D4C5A9]">
-              {telemetryEvents
-                .slice()
-                .reverse()
-                .map((ev, i) => (
-                  <div
-                    key={i}
-                    className="px-2.5 py-1.5 flex items-center justify-between gap-2 tabular-nums"
-                  >
-                    <div className="min-w-0 flex-1 truncate">
-                      <span className="font-bold text-[#1A1612]">
-                        {ev.inputText || "(Skipped)"}
-                      </span>
-                      <span className="text-[#5C3D24] ml-1.5">
-                        → {ev.matchedAnswerText ?? "Unmatched"}
-                      </span>
-                    </div>
-                    <span className="shrink-0 font-pixel text-[9px] text-[#5C3D24] uppercase">
-                      {TIER_LABELS[ev.tier]} (+{ev.feet}ft)
-                    </span>
-                  </div>
-                ))}
-            </div>
-          </div>
-        )}
       </div>
 
       {/* Stats Grid: current streak, best streak, games played, deepest dig ever */}

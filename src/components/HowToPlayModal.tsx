@@ -1,4 +1,5 @@
 import React from "react";
+import { PROMPT_TIMER_SECONDS, ROUND_SIZE } from "../config";
 import { DEPTH_LAYERS } from "../lib/scoring";
 
 interface HowToPlayModalProps {
@@ -40,8 +41,9 @@ export const HowToPlayModal: React.FC<HowToPlayModalProps> = ({
         {/* 3 short steps */}
         <ol className="space-y-2.5 text-sm leading-snug mb-5 list-decimal list-inside font-medium">
           <li>
-            <strong>Read the daily file:</strong> Each round has 8 prompts asking
-            you to &ldquo;Name a ___&rdquo; in 30 seconds each.
+            <strong>Read the daily file:</strong> Each round has {ROUND_SIZE}{" "}
+            prompts asking you to &ldquo;Name a ___&rdquo; in{" "}
+            {PROMPT_TIMER_SECONDS} seconds each.
           </li>
           <li>
             <strong>Dig deeper with niche answers:</strong> Any right answer
@@ -108,7 +110,7 @@ export const HowToPlayModal: React.FC<HowToPlayModalProps> = ({
         {/* Depth Layer list */}
         <div className="mb-5">
           <h3 className="font-pixel text-[11px] text-[#5C3D24] mb-2 uppercase">
-            Depth Layers (Max 800 ft)
+            Depth Layers
           </h3>
           <div className="grid grid-cols-2 gap-1.5 text-xs tabular-nums">
             {DEPTH_LAYERS.map((layer) => (

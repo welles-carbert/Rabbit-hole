@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Rabbit Hole</title>
+    <meta
+      name="description"
+      content="About Rabbit Hole — a free daily browser trivia game where every answer comes with a verified source receipt."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-color: #21150d;
+        color: #f4ebd9;
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 16px;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        width: 100%;
+        max-width: 480px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 2px solid #5c3d24;
+        padding-bottom: 12px;
+        margin-bottom: 24px;
+      }
+      .brand {
+        font-family: "Press Start 2P", monospace;
+        font-size: 14px;
+        color: #f4ebd9;
+        text-decoration: none;
+        letter-spacing: -0.02em;
+      }
+      .brand:hover {
+        color: #e6b85c;
+      }
+      .card {
+        border: 2px solid #1a1612;
+        background-color: #f4ebd9;
+        color: #1a1612;
+        padding: 20px;
+        box-shadow: 4px 4px 0 #1a1612;
+      }
+      h1 {
+        font-family: "Press Start 2P", monospace;
+        font-size: 14px;
+        margin: 0 0 16px;
+        text-transform: uppercase;
+        line-height: 1.5;
+      }
+      p {
+        font-size: 14px;
+        line-height: 1.65;
+        margin: 0 0 14px;
+      }
+      a.inline-link {
+        color: #96281b;
+        font-weight: 700;
+        text-decoration: underline;
+      }
+      a.inline-link:hover {
+        color: #1a1612;
+      }
+      .btn {
+        display: inline-block;
+        margin-top: 8px;
+        min-height: 44px;
+        border: 2px solid #1a1612;
+        background-color: #c0392b;
+        color: #f4ebd9;
+        padding: 12px 20px;
+        font-family: "Press Start 2P", monospace;
+        font-size: 11px;
+        text-decoration: none;
+        box-shadow: 3px 3px 0 #1a1612;
+      }
+      .btn:hover {
+        background-color: #a52f23;
+      }
+      footer {
+        margin-top: 32px;
+        border-top: 2px solid #5c3d24;
+        padding-top: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-size: 12px;
+        color: #d4c5a9;
+      }
+      footer a {
+        color: #d4c5a9;
+        text-decoration: none;
+        padding: 6px;
+      }
+      footer a:hover {
+        color: #f4ebd9;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div>
+        <header>
+          <a href="./" class="brand">RABBIT HOLE</a>
+        </header>
+
+        <main class="card">
+          <h1>About Rabbit Hole</h1>
+          <p>
+            Every answer in Rabbit Hole has a receipt. We only use facts with a
+            source, and every answer is checked before it goes in the files.
+          </p>
+          <p>
+            Each day brings a fresh file of 8 prompts. Any matching answer
+            counts, and deeper, less-obvious answers drop your rabbit further
+            down the shaft through Topsoil, Roots, Burrow, Bedrock, The Vault,
+            and Eyes Only.
+          </p>
+          <p>
+            Spot something wrong?
+            <a
+              href="mailto:{{CONTACT_EMAIL}}?subject=Rabbit%20Hole%20Fact%20Check"
+              class="inline-link"
+              >Tell us</a
+            >
+            or visit our
+            <a href="./contact.html" class="inline-link">Contact page</a>.
+          </p>
+          <a href="./" class="btn">Back to Game</a>
+        </main>
+      </div>
+
+      <footer>
+        <a href="./">Play</a>
+        <span aria-hidden="true">·</span>
+        <a href="./about.html">About</a>
+        <span aria-hidden="true">·</span>
+        <a href="./privacy.html">Privacy</a>
+        <span aria-hidden="true">·</span>
+        <a href="./contact.html">Contact</a>
+      </footer>
+    </div>
+  </body>
+</html>

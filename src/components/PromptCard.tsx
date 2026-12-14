@@ -12,6 +12,7 @@ interface PromptCardProps {
   onResolved: (result: {
     playerInput: string;
     matchedAnswer: Answer | null;
+    timedOut: boolean;
   }) => void;
 }
 
@@ -55,7 +56,7 @@ export const PromptCard: React.FC<PromptCardProps> = ({
     }
   }, [prompt.id, fuzzyCandidate, triedGuesses.length]);
 
-  // 30-second countdown timer that pauses while fuzzy confirmation is open
+  // Countdown timer that pauses while fuzzy confirmation is open
   useEffect(() => {
     resolvedRef.current = false;
     setRemainingMs(PROMPT_TIMER_SECONDS * 1000);
@@ -85,6 +86,7 @@ export const PromptCard: React.FC<PromptCardProps> = ({
             onResolved({
               playerInput: fallbackInput,
               matchedAnswer: null,
+              timedOut: true,
             });
           }, 0);
         }
@@ -120,11 +122,12 @@ export const PromptCard: React.FC<PromptCardProps> = ({
       onResolved({
         playerInput: trimmed,
         matchedAnswer: outcome.answer,
+        timedOut: false,
       });
     } else if (outcome.status === "fuzzy") {
       setFuzzyCandidate(outcome.answer);
     } else {
-      // Let the player keep guessing until the 30-second timer runs out!
+      // Let the player keep guessing until the timer runs out
       triggerRejectionFeedback(trimmed);
     }
   };
@@ -135,6 +138,7 @@ export const PromptCard: React.FC<PromptCardProps> = ({
     onResolved({
       playerInput: inputVal.trim(),
       matchedAnswer: fuzzyCandidate,
+      timedOut: false,
     });
   };
 
@@ -150,6 +154,7 @@ export const PromptCard: React.FC<PromptCardProps> = ({
     onResolved({
       playerInput: fallbackInput,
       matchedAnswer: null,
+      timedOut: false,
     });
   };
 
@@ -287,7 +292,7 @@ export const PromptCard: React.FC<PromptCardProps> = ({
               type="text"
               value={inputVal}
               onChange={(e) => setInputVal(e.target.value)}
-              placeholder="Type an answer (keep trying before 0s)..."
+              placeholder="Type an answer..."
               autoComplete="off"
               autoCorrect="off"
               spellCheck={false}

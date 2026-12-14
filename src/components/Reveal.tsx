@@ -2,7 +2,6 @@ import React, { useMemo, useState } from "react";
 import { ROUND_SIZE } from "../config";
 import {
   getCommonHintAnswer,
-  getDeepestAnswersForReveal,
   TIER_FEET,
   TIER_LABELS,
 } from "../lib/scoring";
@@ -39,14 +38,8 @@ export const Reveal: React.FC<RevealProps> = ({
   result,
   onNext,
 }) => {
-  const [expandedDeepAnswer, setExpandedDeepAnswer] = useState<Answer | null>(
-    null
-  );
+  const [inspectedAnswer, setInspectedAnswer] = useState<Answer | null>(null);
 
-  const deepestAnswers = getDeepestAnswersForReveal(
-    prompt.answers,
-    result.matchedAnswer
-  );
   const hintAnswer =
     result.matchedAnswer === null ? getCommonHintAnswer(prompt.answers) : null;
 
@@ -80,7 +73,7 @@ export const Reveal: React.FC<RevealProps> = ({
             </span>
           ) : (
             <span className="font-bold text-sm text-[#F4EBD9]">
-              Not in the files yet
+              {result.timedOut ? "Time's up" : "Not in the files yet"}
             </span>
           )}
         </div>
@@ -108,8 +101,13 @@ export const Reveal: React.FC<RevealProps> = ({
         className="border-2 border-[#1A1612] bg-[#F4EBD9] p-3.5 text-[#1A1612] shadow-[4px_4px_0px_#1A1612]"
         aria-label="4-Tier Dossier Breakdown"
       >
-        <div className="font-pixel text-[10px] text-[#5C3D24] uppercase mb-2.5">
-          4-Tier Dossier Breakdown
+        <div className="flex items-baseline justify-between gap-2 mb-2.5">
+          <div className="font-pixel text-[10px] text-[#5C3D24] uppercase">
+            4-Tier Dossier Breakdown
+          </div>
+          <div className="text-[11px] text-[#5C3D24]">
+            Tap any answer for receipt
+          </div>
         </div>
         <div className="space-y-2">
           {TIER_ORDER.map((t) => {
@@ -135,7 +133,7 @@ export const Reveal: React.FC<RevealProps> = ({
                       {TIER_DESCRIPTIONS[t]}
                     </span>
                   </div>
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex items-center gap-1.5 shrink-0">
                     {isPlayerTier && (
                       <span className="font-pixel text-[8px] text-[#C0392B] uppercase">
                         YOUR PICK
@@ -152,14 +150,15 @@ export const Reveal: React.FC<RevealProps> = ({
                       result.matchedAnswer?.text.toLowerCase() ===
                       a.text.toLowerCase();
                     const isInspected =
-                      expandedDeepAnswer?.text.toLowerCase() ===
+                      inspectedAnswer?.text.toLowerCase() ===
                       a.text.toLowerCase();
                     return (
                       <button
                         key={a.text}
                         type="button"
+                        aria-expanded={isInspected}
                         onClick={() =>
-                          setExpandedDeepAnswer(isInspected ? null : a)
+                          setInspectedAnswer(isInspected ? null : a)
                         }
                         className={`border border-[#1A1612] px-2 py-1 text-xs font-bold transition-colors cursor-pointer ${
                           isPicked
@@ -179,51 +178,17 @@ export const Reveal: React.FC<RevealProps> = ({
             );
           })}
         </div>
+
+        {inspectedAnswer && (
+          <div className="mt-3">
+            <ReceiptCard
+              answer={inspectedAnswer}
+              headingPrefix="From the files:"
+              animateStamp={false}
+            />
+          </div>
+        )}
       </div>
-
-      {/* Deepest answers in the files (up to 3 deep/rare answers, tappable chips) */}
-      {deepestAnswers.length > 0 && (
-        <div className="border-2 border-[#1A1612] bg-[#2B1C12] p-3.5 text-[#F4EBD9]">
-          <div className="text-xs font-semibold text-[#D4C5A9] mb-2.5">
-            Deepest answers in the files (tap to inspect receipt):
-          </div>
-          <div className="flex flex-wrap gap-2">
-            {deepestAnswers.map((ans) => {
-              const isSelected = expandedDeepAnswer?.text === ans.text;
-              return (
-                <button
-                  key={ans.text}
-                  type="button"
-                  onClick={() =>
-                    setExpandedDeepAnswer(isSelected ? null : ans)
-                  }
-                  aria-expanded={isSelected}
-                  className={`min-h-[40px] border-2 border-[#1A1612] px-3 py-1.5 text-left text-xs font-bold transition-colors cursor-pointer ${
-                    isSelected
-                      ? "bg-[#C0392B] text-[#F4EBD9]"
-                      : "bg-[#F4EBD9] text-[#1A1612] hover:bg-[#E5D3B3]"
-                  }`}
-                >
-                  <span>{ans.text}</span>
-                  <span className="ml-1.5 font-pixel text-[9px] uppercase opacity-80">
-                    ({TIER_LABELS[ans.tier]})
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-
-          {expandedDeepAnswer && (
-            <div className="mt-3">
-              <ReceiptCard
-                answer={expandedDeepAnswer}
-                headingPrefix="From the files:"
-                animateStamp={false}
-              />
-            </div>
-          )}
-        </div>
-      )}
 
       {/* Next Button */}
       <button

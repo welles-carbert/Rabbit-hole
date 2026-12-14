@@ -31,12 +31,12 @@ export interface DepthLayerInfo {
 }
 
 export const DEPTH_LAYERS: DepthLayerInfo[] = [
-  { name: "Topsoil", minFeet: 0, maxFeet: 99 },
-  { name: "Roots", minFeet: 100, maxFeet: 199 },
-  { name: "Burrow", minFeet: 200, maxFeet: 349 },
-  { name: "Bedrock", minFeet: 350, maxFeet: 499 },
-  { name: "The Vault", minFeet: 500, maxFeet: 649 },
-  { name: "Eyes Only", minFeet: 650, maxFeet: null },
+  { name: "Topsoil", minFeet: 0, maxFeet: 39 },
+  { name: "Roots", minFeet: 40, maxFeet: 99 },
+  { name: "Burrow", minFeet: 100, maxFeet: 179 },
+  { name: "Bedrock", minFeet: 180, maxFeet: 279 },
+  { name: "The Vault", minFeet: 280, maxFeet: 399 },
+  { name: "Eyes Only", minFeet: 400, maxFeet: null },
 ];
 
 export function getFeetForTier(tier: Tier | "miss"): number {
@@ -44,11 +44,11 @@ export function getFeetForTier(tier: Tier | "miss"): number {
 }
 
 export function getDepthLayer(totalFeet: number): DepthLayerName {
-  if (totalFeet >= 650) return "Eyes Only";
-  if (totalFeet >= 500) return "The Vault";
-  if (totalFeet >= 350) return "Bedrock";
-  if (totalFeet >= 200) return "Burrow";
-  if (totalFeet >= 100) return "Roots";
+  if (totalFeet >= 400) return "Eyes Only";
+  if (totalFeet >= 280) return "The Vault";
+  if (totalFeet >= 180) return "Bedrock";
+  if (totalFeet >= 100) return "Burrow";
+  if (totalFeet >= 40) return "Roots";
   return "Topsoil";
 }
 

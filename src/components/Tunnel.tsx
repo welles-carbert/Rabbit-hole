@@ -128,13 +128,29 @@ interface WallArtifactDef {
 }
 
 const WALL_ARTIFACTS: WallArtifactDef[] = [
-  { kind: "folder", side: "left", depthFt: 25, label: "Redacted Folder" },
-  { kind: "bulb", side: "right", depthFt: 110, label: "Old Light Bulb" },
-  { kind: "key", side: "left", depthFt: 215, label: "Rusty Key" },
-  { kind: "cassette", side: "right", depthFt: 330, label: "Cassette Tape" },
-  { kind: "map", side: "left", depthFt: 470, label: "Rolled Map" },
-  { kind: "coil", side: "right", depthFt: 620, label: "Copper Coil" },
+  { kind: "folder", side: "left", depthFt: 20, label: "Redacted Folder" },
+  { kind: "bulb", side: "right", depthFt: 70, label: "Old Light Bulb" },
+  { kind: "key", side: "left", depthFt: 140, label: "Rusty Key" },
+  { kind: "cassette", side: "right", depthFt: 230, label: "Cassette Tape" },
+  { kind: "map", side: "left", depthFt: 340, label: "Rolled Map" },
+  { kind: "coil", side: "right", depthFt: 450, label: "Copper Coil" },
 ];
+
+const LAYER_STOPS = [0, 40, 100, 180, 280, 400, 520];
+
+function getLayerProgressFraction(totalFeet: number): number {
+  if (totalFeet <= 0) return 0;
+  const segments = LAYER_STOPS.length - 1; // 6 equal columns
+  for (let i = 0; i < segments; i++) {
+    const start = LAYER_STOPS[i];
+    const end = LAYER_STOPS[i + 1];
+    if (totalFeet < end) {
+      const within = (totalFeet - start) / (end - start);
+      return (i + within) / segments;
+    }
+  }
+  return 1;
+}
 
 function getLayerTheme(totalFeet: number): {
   wallBg: string;
@@ -142,7 +158,7 @@ function getLayerTheme(totalFeet: number): {
   stoneAccent: string;
   isVault: boolean;
 } {
-  if (totalFeet >= 650) {
+  if (totalFeet >= 400) {
     return {
       wallBg: "#111114",
       shaftBg: "#0A0A0D",
@@ -150,7 +166,7 @@ function getLayerTheme(totalFeet: number): {
       isVault: true,
     };
   }
-  if (totalFeet >= 500) {
+  if (totalFeet >= 280) {
     return {
       wallBg: "#1D1E22",
       shaftBg: "#131417",
@@ -158,7 +174,7 @@ function getLayerTheme(totalFeet: number): {
       isVault: true,
     };
   }
-  if (totalFeet >= 350) {
+  if (totalFeet >= 180) {
     return {
       wallBg: "#343438",
       shaftBg: "#232326",
@@ -166,7 +182,7 @@ function getLayerTheme(totalFeet: number): {
       isVault: false,
     };
   }
-  if (totalFeet >= 200) {
+  if (totalFeet >= 100) {
     return {
       wallBg: "#311F13",
       shaftBg: "#1E120A",
@@ -174,7 +190,7 @@ function getLayerTheme(totalFeet: number): {
       isVault: false,
     };
   }
-  if (totalFeet >= 100) {
+  if (totalFeet >= 40) {
     return {
       wallBg: "#442C1A",
       shaftBg: "#28190E",
@@ -202,19 +218,19 @@ export const Tunnel: React.FC<TunnelProps> = ({
   // Pick 2 nearby wall artifacts based on current depth so the walls scroll past artifacts as you dig
   const leftArtifact =
     WALL_ARTIFACTS.filter((a) => a.side === "left").find(
-      (a) => Math.abs(a.depthFt - totalFeet) <= 220
+      (a) => Math.abs(a.depthFt - totalFeet) <= 160
     ) ?? WALL_ARTIFACTS[0];
 
   const rightArtifact =
     WALL_ARTIFACTS.filter((a) => a.side === "right").find(
-      (a) => Math.abs(a.depthFt - totalFeet) <= 220
+      (a) => Math.abs(a.depthFt - totalFeet) <= 160
     ) ?? WALL_ARTIFACTS[1];
 
   // Vertical scroll offset effect (compositor transform)
   const strataShift = (totalFeet * 0.6) % 24;
 
-  // Progress along 0..800 ft max scale
-  const progressFraction = Math.max(0, Math.min(1, totalFeet / 800));
+  // Piecewise progress aligned with the 6-column layer ruler
+  const progressFraction = getLayerProgressFraction(totalFeet);
 
   return (
     <div className="w-full space-y-2">
@@ -225,8 +241,8 @@ export const Tunnel: React.FC<TunnelProps> = ({
         style={{ backgroundColor: theme.wallBg }}
         aria-label={`Tunnel depth: ${totalFeet} ft, Layer: ${layerName}`}
       >
-        {/* Top surface grass/crust rim if near Topsoil */}
-        {totalFeet < 60 && (
+        {/* Top surface grass/crust rim if in Topsoil */}
+        {totalFeet < 40 && (
           <div
             className="absolute inset-x-0 top-0 h-2.5 bg-[#4A5D23] border-b-2 border-[#2A1B10]"
             aria-hidden="true"
@@ -281,7 +297,7 @@ export const Tunnel: React.FC<TunnelProps> = ({
           )}
 
           {/* Top depth & layer readout */}
-          <div className="z-10 flex items-center justify-center gap-1.5 text-[9px] sm:text-[11px] font-pixel tracking-tight text-[#F4EBD9] tabular-nums whitespace-nowrap">
+          <div className="z-10 flex items-center justify-center gap-1 text-[8px] sm:text-[10px] font-pixel tracking-tight text-[#F4EBD9] tabular-nums whitespace-nowrap">
             <span>{totalFeet} FT</span>
             <span aria-hidden="true">·</span>
             <span className="text-[#E6B85C]">{layerName.toUpperCase()}</span>
@@ -333,9 +349,9 @@ export const Tunnel: React.FC<TunnelProps> = ({
         </div>
       </div>
 
-      {/* 0 ft -> 800 ft Depth Strata Ruler Bar */}
+      {/* Depth Strata Ruler Bar (fits cleanly at 375px with zero ellipsis) */}
       <div
-        className="border-2 border-[#1A1612] bg-[#2B1C12] p-2 text-[10px] text-[#D4C5A9]"
+        className="border-2 border-[#1A1612] bg-[#2B1C12] p-1.5 sm:p-2 text-[#D4C5A9]"
         aria-label="Depth layer progression"
       >
         <div className="relative h-2.5 w-full border border-[#1A1612] bg-[#1A1612] overflow-hidden mb-1.5">
@@ -344,14 +360,14 @@ export const Tunnel: React.FC<TunnelProps> = ({
             style={{ transform: `scaleX(${progressFraction})` }}
           />
         </div>
-        <div className="grid grid-cols-6 gap-1 text-center tabular-nums">
+        <div className="grid grid-cols-6 gap-0.5 text-center tabular-nums">
           {DEPTH_LAYERS.map((l) => {
             const isActive = l.name === layerName;
             const isReached = totalFeet >= l.minFeet;
             return (
               <div
                 key={l.name}
-                className={`truncate px-0.5 py-0.5 ${
+                className={`flex flex-col items-center justify-between px-0.5 py-1 ${
                   isActive
                     ? "bg-[#C0392B] text-[#F4EBD9] font-bold"
                     : isReached
@@ -359,8 +375,12 @@ export const Tunnel: React.FC<TunnelProps> = ({
                     : "text-[#8B6F4E]"
                 }`}
               >
-                <div className="truncate">{l.name}</div>
-                <div className="text-[9px] opacity-80">{l.minFeet}ft</div>
+                <div className="text-[9px] sm:text-[10px] leading-[1.15] break-normal">
+                  {l.name}
+                </div>
+                <div className="text-[8px] sm:text-[9px] opacity-80 mt-0.5">
+                  {l.minFeet}ft
+                </div>
               </div>
             );
           })}

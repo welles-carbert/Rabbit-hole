@@ -29,6 +29,7 @@ export interface PromptResult {
   matchedAnswer: Answer | null;
   tier: Tier | "miss";
   feet: number;
+  timedOut?: boolean;
 }
 
 export interface DailyResult {

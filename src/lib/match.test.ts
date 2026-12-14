@@ -170,12 +170,17 @@ describe("scoring, seed, and share", () => {
     expect(getFeetForTier("miss")).toBe(0);
 
     expect(getDepthLayer(0)).toBe("Topsoil");
-    expect(getDepthLayer(99)).toBe("Topsoil");
-    expect(getDepthLayer(100)).toBe("Roots");
-    expect(getDepthLayer(200)).toBe("Burrow");
-    expect(getDepthLayer(350)).toBe("Bedrock");
-    expect(getDepthLayer(500)).toBe("The Vault");
-    expect(getDepthLayer(650)).toBe("Eyes Only");
+    expect(getDepthLayer(39)).toBe("Topsoil");
+    expect(getDepthLayer(40)).toBe("Roots");
+    expect(getDepthLayer(99)).toBe("Roots");
+    expect(getDepthLayer(100)).toBe("Burrow");
+    expect(getDepthLayer(179)).toBe("Burrow");
+    expect(getDepthLayer(180)).toBe("Bedrock");
+    expect(getDepthLayer(279)).toBe("Bedrock");
+    expect(getDepthLayer(280)).toBe("The Vault");
+    expect(getDepthLayer(399)).toBe("The Vault");
+    expect(getDepthLayer(400)).toBe("Eyes Only");
+    expect(getDepthLayer(800)).toBe("Eyes Only");
   });
 
   it("computes daily file number and deterministic prompt selection", () => {
@@ -195,25 +200,22 @@ describe("scoring, seed, and share", () => {
     expect(runA).toEqual(runB);
   });
 
-  it("builds exact share text", () => {
-    const text = buildShareText(
-      {
-        fileNumber: 1,
-        dateKey: "2026-12-09",
-        totalFeet: 185,
-        layer: "Roots",
-        results: [
-          { promptId: "1", promptText: "P1", playerInput: "x", matchedAnswer: null, tier: "common", feet: 10 },
-          { promptId: "2", promptText: "P2", playerInput: "x", matchedAnswer: null, tier: "uncommon", feet: 25 },
-          { promptId: "3", promptText: "P3", playerInput: "x", matchedAnswer: null, tier: "rare", feet: 50 },
-          { promptId: "4", promptText: "P4", playerInput: "x", matchedAnswer: null, tier: "deep", feet: 100 },
-          { promptId: "5", promptText: "P5", playerInput: "x", matchedAnswer: null, tier: "miss", feet: 0 },
-        ],
-      },
-      "https://rabbithole.game"
-    );
+  it("builds exact share text using configured SITE_URL by default", () => {
+    const text = buildShareText({
+      fileNumber: 1,
+      dateKey: "2026-12-09",
+      totalFeet: 185,
+      layer: "Bedrock",
+      results: [
+        { promptId: "1", promptText: "P1", playerInput: "x", matchedAnswer: null, tier: "common", feet: 10 },
+        { promptId: "2", promptText: "P2", playerInput: "x", matchedAnswer: null, tier: "uncommon", feet: 25 },
+        { promptId: "3", promptText: "P3", playerInput: "x", matchedAnswer: null, tier: "rare", feet: 50 },
+        { promptId: "4", promptText: "P4", playerInput: "x", matchedAnswer: null, tier: "deep", feet: 100 },
+        { promptId: "5", promptText: "P5", playerInput: "x", matchedAnswer: null, tier: "miss", feet: 0 },
+      ],
+    });
     expect(text).toBe(
-      "🐇 Rabbit Hole #1\n🟫🟨🟥⬛⬜\n185 ft · Roots\nhttps://rabbithole.game"
+      "🐇 Rabbit Hole #1\n🟫🟨🟥⬛⬜\n185 ft · Bedrock\nhttps://welles-carbert.github.io/Rabbit-hole/"
     );
   });
 });
