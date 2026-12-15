@@ -1,12 +1,12 @@
 # Rabbit Hole v2: the complete game (AI Studio prompt)
 
-**Updated 14 Dec 2026, 9:20 PM (Welles: "played just like Krillion but in this different style").** It plays the way Krillion does: a daily set of quick "Name a ___" prompts, a timer, type any answer, and rarer answers score more. Rabbit Hole keeps its own look, names and extras: the pixel rabbit digging a shaft, feet instead of points, receipts with a source, and "Gem" answers.
+**Updated 14 Dec 2026, 9:35 PM: still rabbit-hole topics. Earlier: 9:20 PM (Welles: "played just like Krillion but in this different style").** It plays the way Krillion does: a daily set of quick "Name a ___" prompts, a timer, type any answer, and rarer answers score more. Rabbit Hole keeps its own look, names and extras: the pixel rabbit digging a shaft, feet instead of points, receipts with a source, and "Gem" answers.
 
 **What stays different from Krillion (on purpose, so it's yours and not a clone):** soil and a rabbit instead of the ocean, feet and soil layers, our own tier names (Common, Uncommon, Rare, Deep, Gem), the source receipt on every answer, and Wikidata lists. Don't copy their name, tier names ("One in a Krillion", "Too Clever"), wording or look.
 
 **Assumptions I made (change any in the block before you paste):**
 - 7 prompts a day, 25 seconds each, same as Krillion. You can keep typing until you hit a valid answer or time runs out.
-- Each day's prompts are mixed topics, ordered easier to harder.
+- Each day's prompts are mixed rabbit-hole topics (mysteries, spies, heists, hoaxes, lost places, cryptids, internet lore...), ordered easier to harder. Every list still comes complete from Wikidata.
 - Rarity = how many language Wikipedias have a page on that answer (Wikidata "sitelinks"), plus my hand pass for overrides and gems.
 - Lists are built by a script that runs as a free GitHub Action when you press Run. No backend. "% of players" comes later with a backend.
 - First batch: 210 prompts (30 days). Target 500.
@@ -17,7 +17,7 @@
 Rebuild Rabbit Hole's gameplay to work like a fast daily "name a ___" rarity game. Keep the pixel look, colors, fonts, the rabbit and shaft art, the trust pages, the GitHub Pages build (vite base "./", output to docs/), and the typo-matching code in src/lib/match.ts. Replace the content system and the round flow as described below. Static only: no server, no API calls from the game at runtime.
 
 1. THE DAILY DIG
-- Every day everyone gets the same Dig #N (days since LAUNCH_DATE + 1): 7 prompts, each "Name a ___", mixed topics, ordered from easier to harder.
+- Every day everyone gets the same Dig #N (days since LAUNCH_DATE + 1): 7 prompts, each "Name a ___" about a rabbit-hole topic (see 7), mixed, ordered from easier to harder.
 - The day's 7 prompts come from data/schedule.json. After the last scheduled day, loop from day 1.
 - Also a Practice mode: random prompts from the whole bank, endless, doesn't count for the streak.
 
@@ -53,17 +53,19 @@ Rebuild Rabbit Hole's gameplay to work like a fast daily "name a ___" rarity gam
   (one square per prompt: Common 🟫, Uncommon 🟨, Rare 🟥, Deep ⬛, Gem 💎, miss ⬜)
 
 6. DATA FORMAT (the game reads these JSON files from docs/data/ at runtime)
-- data/schedule.json: [["planets", "dog-breeds", ...7 ids], ...one array per day]
-- data/prompts/planets.json:
-  { "id": "planets", "prompt": "Name a planet", "topic": "Space", "answers": [
-    { "name": "Mars", "aliases": ["red planet"], "desc": "fourth planet from the Sun", "url": "https://en.wikipedia.org/wiki/Mars", "rank": 3, "tier": "common" } ] }
+- data/schedule.json: [["famous-hoaxes", "cryptids", ...7 ids], ...one array per day]
+- data/prompts/cryptids.json:
+  { "id": "cryptids", "prompt": "Name a cryptid", "topic": "Mysteries", "answers": [
+    { "name": "Bigfoot", "aliases": ["sasquatch"], "desc": "ape-like creature in North American folklore", "url": "https://en.wikipedia.org/wiki/Bigfoot", "rank": 1, "tier": "common" } ] }
 - Answers are sorted by rank. Tiers by rank within each prompt: top 20% common, next 30% uncommon, next 30% rare, last 20% deep. A gem is set by hand (see 7).
 
 7. THE LIST BUILDER (runs once per batch, not in the game)
-- scripts/prompts-src.json: the prompt definitions. Each one has id, prompt, topic, a Wikidata SPARQL query, and optional "overrides": { "Pluto": "common" } to pin a tier and "gem": { "name": "...", "fact": "one true sentence" } for one hand-picked answer worth 100 ft. Every query returns ?item, ?itemLabel, ?itemDescription, ?sitelinks (wikibase:sitelinks), the English Wikipedia article URL, and English aliases (skos:altLabel), grouped per item.
+- scripts/prompts-src.json: the prompt definitions. Each one has id, prompt, topic, a Wikidata SPARQL query, and optional "overrides": { "Mothman": "common" } to pin a tier and "gem": { "name": "...", "fact": "one true sentence" } for one hand-picked answer worth 100 ft. Every query returns ?item, ?itemLabel, ?itemDescription, ?sitelinks (wikibase:sitelinks), the English Wikipedia article URL, and English aliases (skos:altLabel), grouped per item.
 - scripts/build-prompts.mjs (Node 20, no extra packages): for each prompt, run the query against https://query.wikidata.org/sparql with the header "User-Agent: RabbitHoleBuilder/1.0 (https://github.com/welles-carbert/Rabbit-hole)". Wait 2 seconds between queries. Drop items with no English Wikipedia article. Rank by sitelinks (most first), assign tiers, apply overrides and the gem, cap at 400 answers, and write public/data/prompts/*.json. Then build public/data/schedule.json: 7 prompts per day, no two from the same topic on one day, ordered by list size (bigger, easier lists first), and no prompt repeated until all have been used. Print a report: answers per prompt, and a WARNING for any prompt with fewer than 15 answers.
 - .github/workflows/build-prompts.yml: a manually run workflow (workflow_dispatch) that runs the script, runs npm ci and npm run build, and commits public/data and docs/ back to main. Give it "permissions: contents: write".
-- Write 210 prompts in prompts-src.json. Each one must be a closed set (a complete list exists: countries, planets, Pokémon, US presidents, dog breeds, Beatles songs, Olympic host cities, chemical elements, NBA teams, Disney animated films). Never open-ended prompts like "Name a famous hoax". Every prompt must have at least 15 real answers. Mix topics evenly: space, animals, geography, history, music, film and TV, sport, food, science, games, inventions, art, books. Nothing sexual, no gore, no hate groups, no living private people.
+- Write 210 prompts in prompts-src.json. The theme is RABBIT HOLES: every prompt is the kind of thing people fall down an internet rabbit hole about. Topics (spread evenly): mysteries and the unexplained (cryptids, UFO incidents, unexplained disappearances, undeciphered scripts, lost treasures), secrets and spies (declassified operations, spies, codes and ciphers, secret societies), crime and capers (heists, con artists, prison escapes, pirates, outlaws), strange history (hoaxes, forgeries, odd wars, mass hysterias, historic disasters, shipwrecks), lost and abandoned places (ghost towns, lost cities, abandoned places, micronations, underground cities), weird science and nature (extinct animals, deep-sea creatures, strange weather, space mysteries, failed space missions), internet and tech (lost media, internet memes, video game easter eggs, discontinued products, format wars), myths and culture (urban legends, mythical creatures, folklore monsters, famous curses).
+- Every prompt must still be a closed set that Wikidata can list in full, usually through "instance of" a class (for example: instance of hoax, cryptid, UFO sighting, shipwreck, ghost town, heist, micronation, internet meme, lost film, legendary creature). Never a vague prompt that no list can cover. Every prompt must have at least 15 real answers.
+- Conspiracy and legend prompts name the thing, never claim it's true: "Name a famous conspiracy theory" is fine; "Name a real alien encounter" is not. Nothing sexual, no gore or graphic crime detail, no hate groups, no living private people, no recent crimes (nothing in the last 20 years).
 
 8. CLEANUP
 - Remove the old content/approved/prompts.json flow, the "In this file" tier counts, the 4-tier dossier screen, the Clue button and the "Did you mean" pop-up. Keep content/prompts/ (my notes).
