@@ -58,6 +58,7 @@ Rebuild Rabbit Hole's gameplay around "one hole a day". Keep the pixel look, col
     { "level": "Topsoil", "prompt": "Name a planet", "answers": [
       { "name": "Mars", "aliases": ["red planet"], "desc": "fourth planet from the Sun", "url": "https://en.wikipedia.org/wiki/Mars", "rank": 3, "tier": "common" } ] } ] }
 - Answers are sorted by rank. Tiers by rank within each prompt: top 20% common, next 30% uncommon, next 30% rare, last 20% deep.
+- Hand overrides: a level in holes-src.json may have "overrides": { "Pluto": "common" } to pin an answer's tier, and "gem": { "name": "...", "fact": "one true sentence" } for one hand-picked deep answer per level. A gem always scores 100 ft and its answer card shows the fact with a small "Gem" stamp. The builder applies overrides after ranking.
 
 7. THE LIST BUILDER (runs once per batch, not in the game)
 - scripts/holes-src.json: the hole definitions. Each hole has id, theme, and 5 levels, each with a prompt and a Wikidata SPARQL query. Every query returns ?item, ?itemLabel, ?itemDescription, ?sitelinks (wikibase:sitelinks), the English Wikipedia article URL, and English aliases (skos:altLabel), grouped per item.
