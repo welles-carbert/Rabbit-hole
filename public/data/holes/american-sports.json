@@ -1,0 +1,2754 @@
+{
+  "id": "american-sports",
+  "theme": "American Pro Sports",
+  "levels": [
+    {
+      "level": "Topsoil",
+      "prompt": "Name an NFL team",
+      "answers": [
+        {
+          "name": "New England Patriots",
+          "aliases": [
+            "Patriots",
+            "Pats",
+            "Boston Patriots",
+            "The New England Patriots"
+          ],
+          "desc": "National Football League franchise in Foxborough, Massachusetts",
+          "url": "https://en.wikipedia.org/wiki/New_England_Patriots",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Green Bay Packers",
+          "aliases": [
+            "Packers",
+            "Green Bay",
+            "GNB"
+          ],
+          "desc": "American football team",
+          "url": "https://en.wikipedia.org/wiki/Green_Bay_Packers",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Kansas City Chiefs",
+          "aliases": [
+            "Chiefs",
+            "Dallas Texans",
+            "KC Chiefs"
+          ],
+          "desc": "National Football League franchise in Kansas City, Missouri",
+          "url": "https://en.wikipedia.org/wiki/Kansas_City_Chiefs",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Chicago Bears",
+          "aliases": [
+            "Bears",
+            "Da Bears",
+            "Los Kundes",
+            "Monsters of the Midway."
+          ],
+          "desc": "American football team",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Bears",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "New York Giants",
+          "aliases": [
+            "Giants",
+            "NYG",
+            "NY Giants"
+          ],
+          "desc": "professional American football team",
+          "url": "https://en.wikipedia.org/wiki/New_York_Giants",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Washington Commanders",
+          "aliases": [
+            "Commanders",
+            "Boston Braves",
+            "Redskins",
+            "Boston Redskins",
+            "Washington Football Team",
+            "Washington Redskins"
+          ],
+          "desc": "American football team in the National Football League",
+          "url": "https://en.wikipedia.org/wiki/Washington_Commanders",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Atlanta Falcons",
+          "aliases": [
+            "Falcons"
+          ],
+          "desc": "American football team",
+          "url": "https://en.wikipedia.org/wiki/Atlanta_Falcons",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Philadelphia Eagles",
+          "aliases": [
+            "The Birds",
+            "Eagles"
+          ],
+          "desc": "National Football League franchise in Philadelphia, Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/Philadelphia_Eagles",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Pittsburgh Steelers",
+          "aliases": [
+            "Steelers",
+            "Pittsburgh Pirates",
+            "Rooneymen"
+          ],
+          "desc": "professional American football team based in Pittsburgh, Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/Pittsburgh_Steelers",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Seattle Seahawks",
+          "aliases": [],
+          "desc": "American football team",
+          "url": "https://en.wikipedia.org/wiki/Seattle_Seahawks",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Cincinnati Bengals",
+          "aliases": [],
+          "desc": "National Football League franchise in Cincinnati, Ohio",
+          "url": "https://en.wikipedia.org/wiki/Cincinnati_Bengals",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Dallas Cowboys",
+          "aliases": [
+            "Cowboys"
+          ],
+          "desc": "American football team",
+          "url": "https://en.wikipedia.org/wiki/Dallas_Cowboys",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Las Vegas Raiders",
+          "aliases": [
+            "Raiders",
+            "Los Angeles Raiders",
+            "Oakland Raiders"
+          ],
+          "desc": "National Football League franchise in Las Vegas, Nevada",
+          "url": "https://en.wikipedia.org/wiki/Las_Vegas_Raiders",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Los Angeles Rams",
+          "aliases": [
+            "Cleveland Rams",
+            "L.A. Rams",
+            "Los Angles Rams",
+            "St. Louis Rams"
+          ],
+          "desc": "NFL franchise in Inglewood, California, United States",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Rams",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "San Francisco 49ers",
+          "aliases": [
+            "49ers",
+            "Forty Niners Football Co. LLC",
+            "Forty Niners Football Company LLC"
+          ],
+          "desc": "National Football League franchise in Santa Clara, California",
+          "url": "https://en.wikipedia.org/wiki/San_Francisco_49ers",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Denver Broncos",
+          "aliases": [
+            "Broncos"
+          ],
+          "desc": "National Football League franchise in Denver, Colorado",
+          "url": "https://en.wikipedia.org/wiki/Denver_Broncos",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Detroit Lions",
+          "aliases": [],
+          "desc": "National Football League franchise in Detroit, Michigan",
+          "url": "https://en.wikipedia.org/wiki/Detroit_Lions",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "Indianapolis Colts",
+          "aliases": [
+            "Indianapolis"
+          ],
+          "desc": "National Football League franchise in Indianapolis, Indiana",
+          "url": "https://en.wikipedia.org/wiki/Indianapolis_Colts",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "Los Angeles Chargers",
+          "aliases": [
+            "Chargers",
+            "San Diego Chargers",
+            "LA Chargers"
+          ],
+          "desc": "National Football League franchise in Inglewood, California",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Chargers",
+          "rank": 19,
+          "tier": "rare"
+        },
+        {
+          "name": "Minnesota Vikings",
+          "aliases": [
+            "Vikings",
+            "Vikes"
+          ],
+          "desc": "National Football League team",
+          "url": "https://en.wikipedia.org/wiki/Minnesota_Vikings",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "New Orleans Saints",
+          "aliases": [
+            "Saints"
+          ],
+          "desc": "National Football League franchise in New Orleans, Louisiana",
+          "url": "https://en.wikipedia.org/wiki/New_Orleans_Saints",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "Tennessee Titans",
+          "aliases": [
+            "Titans",
+            "Houston Oilers",
+            "Tennessee Oilers"
+          ],
+          "desc": "American football team in the National Football League",
+          "url": "https://en.wikipedia.org/wiki/Tennessee_Titans",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "Arizona Cardinals",
+          "aliases": [
+            "Chicago Cardinals",
+            "St. Louis Cardinals",
+            "Morgan Athletic Club",
+            "Phoenix Cardinals",
+            "Racine Cardinals"
+          ],
+          "desc": "National Football League franchise in Glendale, Arizona",
+          "url": "https://en.wikipedia.org/wiki/Arizona_Cardinals",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "Baltimore Ravens",
+          "aliases": [],
+          "desc": "National Football League franchise in Baltimore, Maryland",
+          "url": "https://en.wikipedia.org/wiki/Baltimore_Ravens",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "Buffalo Bills",
+          "aliases": [],
+          "desc": "National Football League franchise in Orchard Park, New York",
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "Cleveland Browns",
+          "aliases": [
+            "Browns"
+          ],
+          "desc": "National Football League franchise in Cleveland, Ohio",
+          "url": "https://en.wikipedia.org/wiki/Cleveland_Browns",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Houston Texans",
+          "aliases": [
+            "Texans"
+          ],
+          "desc": "National Football League franchise in Houston, Texas",
+          "url": "https://en.wikipedia.org/wiki/Houston_Texans",
+          "rank": 27,
+          "tier": "deep"
+        },
+        {
+          "name": "Jacksonville Jaguars",
+          "aliases": [
+            "Jaguars"
+          ],
+          "desc": "National Football League franchise in Jacksonville, Florida",
+          "url": "https://en.wikipedia.org/wiki/Jacksonville_Jaguars",
+          "rank": 28,
+          "tier": "deep"
+        },
+        {
+          "name": "Tampa Bay Buccaneers",
+          "aliases": [
+            "Buccaneers",
+            "Bucs",
+            "Tampa Bay Bucs",
+            "Tampa Bay Bucs Football",
+            "Tampa Bucs",
+            "TB Buccaneers"
+          ],
+          "desc": "National Football League franchise in Tampa, Florida",
+          "url": "https://en.wikipedia.org/wiki/Tampa_Bay_Buccaneers",
+          "rank": 29,
+          "tier": "deep"
+        },
+        {
+          "name": "Carolina Panthers",
+          "aliases": [],
+          "desc": "National Football League franchise in Charlotte, North Carolina",
+          "url": "https://en.wikipedia.org/wiki/Carolina_Panthers",
+          "rank": 30,
+          "tier": "deep"
+        },
+        {
+          "name": "Miami Dolphins",
+          "aliases": [
+            "Miami",
+            "Dolphins"
+          ],
+          "desc": "National Football League franchise in Miami, Florida",
+          "url": "https://en.wikipedia.org/wiki/Miami_Dolphins",
+          "rank": 31,
+          "tier": "deep"
+        },
+        {
+          "name": "New York Jets",
+          "aliases": [
+            "Jets",
+            "New York Titans",
+            "Titans of New York"
+          ],
+          "desc": "National Football League franchise in East Rutherford, New Jersey, USA",
+          "url": "https://en.wikipedia.org/wiki/New_York_Jets",
+          "rank": 32,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Roots",
+      "prompt": "Name a Major League Baseball team",
+      "answers": [
+        {
+          "name": "New York Yankees",
+          "aliases": [
+            "Yankees",
+            "Highlanders",
+            "Bombers",
+            "Bronx Bombers",
+            "NYY",
+            "New York Highlanders",
+            "NY Yankees"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in the Bronx, New York, United States",
+          "url": "https://en.wikipedia.org/wiki/New_York_Yankees",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Boston Red Sox",
+          "aliases": [
+            "BoSox",
+            "Boston Americans",
+            "Red Sox",
+            "redsox",
+            "redsoxs",
+            "Sox"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Boston, Massachusetts, United States",
+          "url": "https://en.wikipedia.org/wiki/Boston_Red_Sox",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Los Angeles Dodgers",
+          "aliases": [
+            "Bridegrooms",
+            "Brooklyn Atlantics",
+            "Brooklyn Bridegrooms",
+            "Brooklyn Grays",
+            "Brooklyn Grooms",
+            "Brooklyn Robins",
+            "Brooklyn Superbas",
+            "Grooms",
+            "LA Dodgers",
+            "Superbas"
+          ],
+          "desc": "Major League Baseball franchise in Los Angeles, California",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Dodgers",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Chicago Cubs",
+          "aliases": [
+            "Orphans",
+            "Colts",
+            "Remnants",
+            "Cubbies",
+            "Cubs",
+            "Chicago Colts",
+            "Chicago Orphans",
+            "Chicago White Stockings",
+            "Chicago Whites",
+            "North Siders"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Chicago, Illinois, United States",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Cubs",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Atlanta Braves",
+          "aliases": [
+            "Bees",
+            "Doves",
+            "Boston Braves",
+            "Braves",
+            "Milwaukee Braves",
+            "Rustlers",
+            "Boston Beaneaters",
+            "Beaneaters",
+            "Boston Bees",
+            "Boston Doves"
+          ],
+          "desc": "Major League Baseball team in Cumberland, Georgia",
+          "url": "https://en.wikipedia.org/wiki/Atlanta_Braves",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Baltimore Orioles",
+          "aliases": [
+            "Birds",
+            "Orioles",
+            "The O's",
+            "O's"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Baltimore, Maryland, United States",
+          "url": "https://en.wikipedia.org/wiki/Baltimore_Orioles",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Chicago White Sox",
+          "aliases": [
+            "CHW",
+            "White Sox",
+            "ChiSox",
+            "South Siders"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Chicago, Illinois, United States",
+          "url": "https://en.wikipedia.org/wiki/Chicago_White_Sox",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "New York Mets",
+          "aliases": [
+            "Mets",
+            "NYM",
+            "Metropolitans"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Queens, New York, United States",
+          "url": "https://en.wikipedia.org/wiki/New_York_Mets",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "San Francisco Giants",
+          "aliases": [
+            "Giants",
+            "New York Gothams",
+            "SFG",
+            "New York Giants",
+            "Gothams",
+            "SF Giants"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in San Francisco, California, United States",
+          "url": "https://en.wikipedia.org/wiki/San_Francisco_Giants",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Toronto Blue Jays",
+          "aliases": [
+            "Bluejays",
+            "Blue Jays",
+            "Jays",
+            "TBJ",
+            "Toronto Bluejays",
+            "Toronto Jays"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Toronto, Ontario, Canada",
+          "url": "https://en.wikipedia.org/wiki/Toronto_Blue_Jays",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Detroit Tigers",
+          "aliases": [
+            "Tigers"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Detroit, Michigan, United States of America",
+          "url": "https://en.wikipedia.org/wiki/Detroit_Tigers",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Los Angeles Angels",
+          "aliases": [
+            "Angels",
+            "LAA",
+            "Anaheim Angels",
+            "California Angels",
+            "LA Angels",
+            "Los Angeles Angels of Anaheim"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Anaheim, California, United States",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Angels",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Miami Marlins",
+          "aliases": [
+            "Marlins"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Miami, Florida, United States",
+          "url": "https://en.wikipedia.org/wiki/Miami_Marlins",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "San Diego Padres",
+          "aliases": [
+            "SDP",
+            "Padres"
+          ],
+          "desc": "Major League Baseball franchise in San Diego, California, United States",
+          "url": "https://en.wikipedia.org/wiki/San_Diego_Padres",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Seattle Mariners",
+          "aliases": [
+            "Mariners",
+            "M's"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Seattle, Washington, United States",
+          "url": "https://en.wikipedia.org/wiki/Seattle_Mariners",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Texas Rangers",
+          "aliases": [
+            "Senators",
+            "Rangers",
+            "Washington Senators"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Arlington, Texas, United States",
+          "url": "https://en.wikipedia.org/wiki/Texas_Rangers_(baseball)",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "Athletics",
+          "aliases": [
+            "The A's",
+            "A's",
+            "Las Vegas Athletics",
+            "The White Elephants"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Sacramento, California, United States",
+          "url": "https://en.wikipedia.org/wiki/Athletics_(baseball)",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "Philadelphia Phillies",
+          "aliases": [
+            "Phils",
+            "Philadelphia Quakers",
+            "Phillies",
+            "Quakers"
+          ],
+          "desc": "Major League Baseball franchise in Philadelphia, Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/Philadelphia_Phillies",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "Pittsburgh Pirates",
+          "aliases": [
+            "Pirates",
+            "Pittsburg Pirates",
+            "Bucs",
+            "Alleghenys",
+            "Buccos",
+            "Pittsburgh Alleghenys"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Pittsburgh, Pennsylvania, United States",
+          "url": "https://en.wikipedia.org/wiki/Pittsburgh_Pirates",
+          "rank": 19,
+          "tier": "rare"
+        },
+        {
+          "name": "St. Louis Cardinals",
+          "aliases": [
+            "Cardinals",
+            "Red Birds",
+            "St. Louis Browns",
+            "Cards",
+            "St. Louis Brown Stockings",
+            "Browns",
+            "Brown Stockings",
+            "Perfectos",
+            "Saint Louis Cardinals",
+            "St. Louis Perfectos"
+          ],
+          "desc": "Major League Baseball franchise in St. Louis, Missouri",
+          "url": "https://en.wikipedia.org/wiki/St._Louis_Cardinals",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "Tampa Bay Rays",
+          "aliases": [
+            "TBR",
+            "Rays",
+            "Devil Rays",
+            "Tampa Bay Devil Rays",
+            "Tampa Rays"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in St. Petersburg, Florida, United States",
+          "url": "https://en.wikipedia.org/wiki/Tampa_Bay_Rays",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "Cincinnati Reds",
+          "aliases": [
+            "Reds",
+            "Cincinnati Red Stockings",
+            "Redlegs",
+            "Red Stockings",
+            "Cincinnati Redlegs"
+          ],
+          "desc": "professional baseball team in Cincinnati, Ohio, United States",
+          "url": "https://en.wikipedia.org/wiki/Cincinnati_Reds",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "Washington Nationals",
+          "aliases": [
+            "Nationals",
+            "Nats",
+            "Nasty Nats"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Washington, D.C., United States",
+          "url": "https://en.wikipedia.org/wiki/Washington_Nationals",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "Arizona Diamondbacks",
+          "aliases": [
+            "Diamondbacks",
+            "Arizona D-Backs",
+            "D-Backs",
+            "Diamond Backs"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Phoenix, Arizona, United States",
+          "url": "https://en.wikipedia.org/wiki/Arizona_Diamondbacks",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "Houston Astros",
+          "aliases": [
+            "Astros",
+            "'Stros",
+            "Colt .45's",
+            "Houston Colt .45's"
+          ],
+          "desc": "Major League Baseball franchise in Houston, Texas",
+          "url": "https://en.wikipedia.org/wiki/Houston_Astros",
+          "rank": 25,
+          "tier": "deep"
+        },
+        {
+          "name": "Kansas City Royals",
+          "aliases": [
+            "Royals",
+            "KCR",
+            "KC Royals"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Kansas City, Missouri, United States",
+          "url": "https://en.wikipedia.org/wiki/Kansas_City_Royals",
+          "rank": 26,
+          "tier": "deep"
+        },
+        {
+          "name": "Cleveland Guardians",
+          "aliases": [
+            "The Tribe",
+            "Indians",
+            "Blues",
+            "Cleveland Blues",
+            "Cleveland Indians",
+            "Guardians",
+            "Naps",
+            "Cleveland Broncos",
+            "Cleveland Naps",
+            "Cleveland Bluebirds"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Cleveland, Ohio",
+          "url": "https://en.wikipedia.org/wiki/Cleveland_Guardians",
+          "rank": 27,
+          "tier": "deep"
+        },
+        {
+          "name": "Colorado Rockies",
+          "aliases": [
+            "Rox",
+            "Rockies"
+          ],
+          "desc": "Major League Baseball franchise in Denver, Colorado, United States",
+          "url": "https://en.wikipedia.org/wiki/Colorado_Rockies",
+          "rank": 28,
+          "tier": "deep"
+        },
+        {
+          "name": "Minnesota Twins",
+          "aliases": [
+            "Senators",
+            "Twins",
+            "Washington Senators",
+            "Twinkies"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Minneapolis, Minnesota, United States",
+          "url": "https://en.wikipedia.org/wiki/Minnesota_Twins",
+          "rank": 29,
+          "tier": "deep"
+        },
+        {
+          "name": "Milwaukee Brewers",
+          "aliases": [
+            "Brewers",
+            "Pilots",
+            "Seattle Pilots",
+            "Brew Crew"
+          ],
+          "desc": "baseball team and Major League Baseball franchise in Milwaukee, Wisconsin, United States",
+          "url": "https://en.wikipedia.org/wiki/Milwaukee_Brewers",
+          "rank": 30,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Burrow",
+      "prompt": "Name an NHL team",
+      "answers": [
+        {
+          "name": "Montreal Canadiens",
+          "aliases": [
+            "Habs",
+            "Canadiens de Montreal",
+            "Club de hockey Canadien, inc.",
+            "le Club de hockey Canadien"
+          ],
+          "desc": "National Hockey League team in Montreal, Quebec",
+          "url": "https://en.wikipedia.org/wiki/Montreal_Canadiens",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Vancouver Canucks",
+          "aliases": [],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Vancouver_Canucks",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Philadelphia Flyers",
+          "aliases": [
+            "Flyers",
+            "Philly Flyers"
+          ],
+          "desc": "National Hockey League franchise in Philadelphia, Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/Philadelphia_Flyers",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Anaheim Ducks",
+          "aliases": [
+            "Mighty Ducks of Anaheim"
+          ],
+          "desc": "National Hockey League franchise in Anaheim, California, U.S.",
+          "url": "https://en.wikipedia.org/wiki/Anaheim_Ducks",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "New York Rangers",
+          "aliases": [],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/New_York_Rangers",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Toronto Maple Leafs",
+          "aliases": [
+            "Maple Leafs",
+            "The Toronto Maple Leafs"
+          ],
+          "desc": "National Hockey League franchise in Toronto, Ontario, Canada",
+          "url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Boston Bruins",
+          "aliases": [
+            "Bruins"
+          ],
+          "desc": "National Hockey League team in Boston, Massachusetts",
+          "url": "https://en.wikipedia.org/wiki/Boston_Bruins",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Calgary Flames",
+          "aliases": [
+            "Flames"
+          ],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Calgary_Flames",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Detroit Red Wings",
+          "aliases": [],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Detroit_Red_Wings",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tampa Bay Lightning",
+          "aliases": [
+            "Lightning",
+            "Bolts",
+            "The Tampa Bay Lightning"
+          ],
+          "desc": "ice hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Tampa_Bay_Lightning",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Washington Capitals",
+          "aliases": [
+            "Caps",
+            "Capitals",
+            "Washington Caps"
+          ],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Washington_Capitals",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Carolina Hurricanes",
+          "aliases": [],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Carolina_Hurricanes",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Edmonton Oilers",
+          "aliases": [
+            "Alberta Oilers",
+            "Oilers"
+          ],
+          "desc": "National Hockey League team in Alberta",
+          "url": "https://en.wikipedia.org/wiki/Edmonton_Oilers",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Pittsburgh Penguins",
+          "aliases": [
+            "Pens",
+            "Pittsburgh Pens"
+          ],
+          "desc": "National Hockey League franchise in Pittsburgh, Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/Pittsburgh_Penguins",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Arizona Coyotes",
+          "aliases": [
+            "AZ Coyotes",
+            "Phoenix Coyotes"
+          ],
+          "desc": "National Hockey League franchise in Glendale, Arizona (1996-2024)",
+          "url": "https://en.wikipedia.org/wiki/Arizona_Coyotes",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Buffalo Sabres",
+          "aliases": [],
+          "desc": "National Hockey League franchise in Buffalo, New York",
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Sabres",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Columbus Blue Jackets",
+          "aliases": [
+            "Jackets"
+          ],
+          "desc": "National Hockey League team in Columbus, Ohio",
+          "url": "https://en.wikipedia.org/wiki/Columbus_Blue_Jackets",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Florida Panthers",
+          "aliases": [],
+          "desc": "National Hockey League team in Sunrise, Florida",
+          "url": "https://en.wikipedia.org/wiki/Florida_Panthers",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "Los Angeles Kings",
+          "aliases": [
+            "LA Kings"
+          ],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Kings",
+          "rank": 19,
+          "tier": "rare"
+        },
+        {
+          "name": "New Jersey Devils",
+          "aliases": [
+            "The Devils",
+            "Devils",
+            "NJ Devils"
+          ],
+          "desc": "National Hockey League team in Newark, New Jersey",
+          "url": "https://en.wikipedia.org/wiki/New_Jersey_Devils",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "Ottawa Senators",
+          "aliases": [],
+          "desc": "National Hockey League team in Ottawa, Ontario, Canada",
+          "url": "https://en.wikipedia.org/wiki/Ottawa_Senators",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "Chicago Blackhawks",
+          "aliases": [
+            "Hawks",
+            "Chicago Black Hawks",
+            "Chicago Stadium Corporation"
+          ],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Blackhawks",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "Minnesota Wild",
+          "aliases": [
+            "Wild"
+          ],
+          "desc": "ice hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Minnesota_Wild",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "New York Islanders",
+          "aliases": [],
+          "desc": "National Hockey League franchise in Long Island, New York",
+          "url": "https://en.wikipedia.org/wiki/New_York_Islanders",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "San Jose Sharks",
+          "aliases": [
+            "SJ Sharks"
+          ],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/San_Jose_Sharks",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "Colorado Avalanche",
+          "aliases": [
+            "Avs"
+          ],
+          "desc": "National Hockey League team in Denver, Colorado",
+          "url": "https://en.wikipedia.org/wiki/Colorado_Avalanche",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Dallas Stars",
+          "aliases": [],
+          "desc": "ice hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Dallas_Stars",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "Nashville Predators",
+          "aliases": [],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Nashville_Predators",
+          "rank": 28,
+          "tier": "deep"
+        },
+        {
+          "name": "St. Louis Blues",
+          "aliases": [
+            "Blues",
+            "Saint Louis Blues"
+          ],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/St._Louis_Blues",
+          "rank": 29,
+          "tier": "deep"
+        },
+        {
+          "name": "Winnipeg Jets",
+          "aliases": [],
+          "desc": "hockey team of the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Winnipeg_Jets",
+          "rank": 30,
+          "tier": "deep"
+        },
+        {
+          "name": "Vegas Golden Knights",
+          "aliases": [
+            "Golden Knights",
+            "Las Vegas Golden Knights",
+            "LV Golden Knights",
+            "LV Knights"
+          ],
+          "desc": "National Hockey League team in Paradise, Nevada",
+          "url": "https://en.wikipedia.org/wiki/Vegas_Golden_Knights",
+          "rank": 31,
+          "tier": "deep"
+        },
+        {
+          "name": "Seattle Kraken",
+          "aliases": [
+            "Seattle NHL team"
+          ],
+          "desc": "ice hockey team in the National Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Seattle_Kraken",
+          "rank": 32,
+          "tier": "deep"
+        },
+        {
+          "name": "Utah Mammoth",
+          "aliases": [
+            "Utah Hockey Club"
+          ],
+          "desc": "National Hockey League team that began play in 2024",
+          "url": "https://en.wikipedia.org/wiki/Utah_Mammoth",
+          "rank": 33,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Bedrock",
+      "prompt": "Name a Super Bowl game",
+      "answers": [
+        {
+          "name": "Super Bowl 50",
+          "aliases": [
+            "Super Bowl L",
+            "2016 Super Bowl",
+            "Super Bowl 2016"
+          ],
+          "desc": "2016 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_50",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl LII",
+          "aliases": [
+            "2018 Super Bowl",
+            "Super Bowl 2018",
+            "Super Bowl 52"
+          ],
+          "desc": "2018 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LII",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl LI",
+          "aliases": [
+            "2017 Super Bowl",
+            "Super Bowl 2017",
+            "Super Bowl 51"
+          ],
+          "desc": "2017 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LI",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl XLVI",
+          "aliases": [
+            "2012 Super Bowl",
+            "Super Bowl 2012",
+            "Super Bowl 46"
+          ],
+          "desc": "2012 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVI",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl XLIX",
+          "aliases": [
+            "2015 Super Bowl",
+            "Super Bowl 2015",
+            "Super Bowl 49"
+          ],
+          "desc": "2015 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLIX",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl I",
+          "aliases": [
+            "1967 Super Bowl",
+            "AFL-NFL World Championship Game",
+            "Super Bowl 1",
+            "Super Bowl 1967"
+          ],
+          "desc": "1967 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_I",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl XLV",
+          "aliases": [
+            "2011 Super Bowl",
+            "Super Bowl 2011",
+            "Super Bowl 45"
+          ],
+          "desc": "2011 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLV",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl LIII",
+          "aliases": [
+            "2019 Super Bowl",
+            "Super Bowl 2019",
+            "Super Bowl 53"
+          ],
+          "desc": "2019 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LIII",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl LIV",
+          "aliases": [
+            "2020 Super Bowl",
+            "Super Bowl 2020",
+            "Super Bowl 54"
+          ],
+          "desc": "2020 NFL championship game, held in Miami, Florida",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LIV",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl XLI",
+          "aliases": [
+            "2007 Super Bowl",
+            "Super Bowl 2007",
+            "Super Bowl 41"
+          ],
+          "desc": "2007 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLI",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl LVIII",
+          "aliases": [
+            "2024 Super Bowl",
+            "Super Bowl 2024",
+            "Super Bowl 58"
+          ],
+          "desc": "2024 National Football League championship game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LVIII",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl LX",
+          "aliases": [
+            "2026 Super Bowl"
+          ],
+          "desc": "2026 National Football League championship game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LX",
+          "rank": 12,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl XLII",
+          "aliases": [
+            "2008 Super Bowl",
+            "Super Bowl 2008",
+            "Super Bowl 42"
+          ],
+          "desc": "2008 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLII",
+          "rank": 13,
+          "tier": "common"
+        },
+        {
+          "name": "Super Bowl II",
+          "aliases": [
+            "1968 Super Bowl",
+            "Super Bowl 1968",
+            "Super Bowl 2"
+          ],
+          "desc": "1968 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_II",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl LIX",
+          "aliases": [
+            "2025 Super Bowl",
+            "Super Bowl 2025",
+            "Super Bowl 59"
+          ],
+          "desc": "The 59th American Super Bowl Championship Game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LIX",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl LVI",
+          "aliases": [
+            "2022 Super Bowl",
+            "Super Bowl 2022",
+            "Super Bowl 56"
+          ],
+          "desc": "NFL championship game in 2022",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LVI",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl LVII",
+          "aliases": [
+            "2023 Super Bowl",
+            "Kelce Bowl",
+            "Super Bowl 2023",
+            "Super Bowl 57",
+            "The Andy Reid Bowl",
+            "The Kelce Bowl"
+          ],
+          "desc": "2023 National Football League championship game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LVII",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXVII",
+          "aliases": [
+            "1993 Super Bowl",
+            "Super Bowl 1993",
+            "Super Bowl 27"
+          ],
+          "desc": "1993 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXXIV",
+          "aliases": [
+            "2000 Super Bowl",
+            "Super Bowl 2000",
+            "Super Bowl 34"
+          ],
+          "desc": "2000 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXIV",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXXVIII",
+          "aliases": [
+            "2004 Super Bowl",
+            "Super Bowl 2004",
+            "Super Bowl 38"
+          ],
+          "desc": "2004 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXVIII",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl LV",
+          "aliases": [
+            "2021 Super Bowl",
+            "Super Bowl 2021",
+            "Super Bowl 55"
+          ],
+          "desc": "2021 NFL championship game, held in Tampa, Florida",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LV",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XL",
+          "aliases": [
+            "2006 Super Bowl",
+            "Super Bowl 2006",
+            "Super Bowl 40"
+          ],
+          "desc": "2006 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XL",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XLIII",
+          "aliases": [
+            "2009 Super Bowl",
+            "Super Bowl 2009",
+            "Super Bowl 43"
+          ],
+          "desc": "2009 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLIII",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XLIV",
+          "aliases": [
+            "2010 Super Bowl",
+            "Super Bowl 2010",
+            "Super Bowl 44"
+          ],
+          "desc": "2010 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLIV",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XLVIII",
+          "aliases": [
+            "2014 Super Bowl",
+            "Super Bowl 2014",
+            "Super Bowl 48"
+          ],
+          "desc": "2014 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVIII",
+          "rank": 25,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXV",
+          "aliases": [
+            "1991 Super Bowl",
+            "Super Bowl 1991",
+            "Super Bowl 25"
+          ],
+          "desc": "1991 National Football League championship game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXV",
+          "rank": 26,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXXIX",
+          "aliases": [
+            "2005 Super Bowl",
+            "Super Bowl 2005",
+            "Super Bowl 39"
+          ],
+          "desc": "2005 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXIX",
+          "rank": 27,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXXVI",
+          "aliases": [
+            "2002 Super Bowl",
+            "Super Bowl 2002",
+            "Super Bowl 36"
+          ],
+          "desc": "2002 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXVI",
+          "rank": 28,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl III",
+          "aliases": [
+            "1969 Super Bowl",
+            "Super Bowl 1969",
+            "Super Bowl 3"
+          ],
+          "desc": "1969 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_III",
+          "rank": 29,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XX",
+          "aliases": [
+            "1986 Super Bowl",
+            "Super Bowl 1986",
+            "Super Bowl 20"
+          ],
+          "desc": "1986 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XX",
+          "rank": 30,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXII",
+          "aliases": [
+            "1988 Super Bowl",
+            "Super Bowl 1988",
+            "Super Bowl 22"
+          ],
+          "desc": "1988 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXII",
+          "rank": 31,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Super Bowl XXVI",
+          "aliases": [
+            "1992 Super Bowl",
+            "Super Bowl 1992",
+            "Super Bowl 26"
+          ],
+          "desc": "1992 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVI",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXXI",
+          "aliases": [
+            "1997 Super Bowl",
+            "Super Bowl 1997",
+            "Super Bowl 31"
+          ],
+          "desc": "1997 edition of the Super Bowlhggh",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXI",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXXVII",
+          "aliases": [
+            "2003 Super Bowl",
+            "Super Bowl 2003",
+            "Super Bowl 37"
+          ],
+          "desc": "2003 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXVII",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XIX",
+          "aliases": [
+            "1985 Super Bowl",
+            "Super Bowl 19",
+            "Super Bowl 1985"
+          ],
+          "desc": "1985 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XIX",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XVIII",
+          "aliases": [
+            "1984 Super Bowl",
+            "Super Bowl 18",
+            "Super Bowl 1984"
+          ],
+          "desc": "1984 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XVIII",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXI",
+          "aliases": [
+            "1987 Super Bowl",
+            "Super Bowl 1987",
+            "Super Bowl 21"
+          ],
+          "desc": "1987 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXI",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXIII",
+          "aliases": [
+            "1989 Super Bowl",
+            "Super Bowl 1989",
+            "Super Bowl 23"
+          ],
+          "desc": "1989 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXIII",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXIV",
+          "aliases": [
+            "1990 Super Bowl",
+            "Super Bowl 1990",
+            "Super Bowl 24"
+          ],
+          "desc": "1990 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXIV",
+          "rank": 39,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXVIII",
+          "aliases": [
+            "1994 Super Bowl",
+            "Super Bowl 1994",
+            "Super Bowl 28"
+          ],
+          "desc": "1994 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXVIII",
+          "rank": 40,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXX",
+          "aliases": [
+            "1996 Super Bowl",
+            "Super Bowl 1996",
+            "Super Bowl 30"
+          ],
+          "desc": "1996 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXX",
+          "rank": 41,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXXV",
+          "aliases": [
+            "2001 Super Bowl",
+            "Super Bowl 2001",
+            "Super Bowl 35"
+          ],
+          "desc": "2001 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXV",
+          "rank": 42,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl IV",
+          "aliases": [
+            "1970 Super Bowl",
+            "Super Bowl 1970",
+            "Super Bowl 4"
+          ],
+          "desc": "1970 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_IV",
+          "rank": 43,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XI",
+          "aliases": [
+            "1977 Super Bowl",
+            "Super Bowl 11",
+            "Super Bowl 1977"
+          ],
+          "desc": "1977 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XI",
+          "rank": 44,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXIX",
+          "aliases": [
+            "1995 Super Bowl",
+            "Super Bowl 1995",
+            "Super Bowl 29"
+          ],
+          "desc": "1995 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXIX",
+          "rank": 45,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXXII",
+          "aliases": [
+            "1998 Super Bowl",
+            "Super Bowl 1998",
+            "Super Bowl 32"
+          ],
+          "desc": "1998 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXII",
+          "rank": 46,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl XXXIII",
+          "aliases": [
+            "1999 Super Bowl",
+            "Super Bowl 1999",
+            "Super Bowl 33"
+          ],
+          "desc": "1999 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXIII",
+          "rank": 47,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl IX",
+          "aliases": [
+            "1975 Super Bowl",
+            "Super Bowl 1975",
+            "Super Bowl 9"
+          ],
+          "desc": "1975 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_IX",
+          "rank": 48,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl VI",
+          "aliases": [
+            "1972 Super Bowl",
+            "Super Bowl 1972",
+            "Super Bowl 6"
+          ],
+          "desc": "1972 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_VI",
+          "rank": 49,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl VII",
+          "aliases": [
+            "1973 Super Bowl",
+            "Super Bowl 1973",
+            "Super Bowl 7"
+          ],
+          "desc": "1973 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_VII",
+          "rank": 50,
+          "tier": "rare"
+        },
+        {
+          "name": "Super Bowl VIII",
+          "aliases": [
+            "1974 Super Bowl",
+            "Super Bowl 1974",
+            "Super Bowl 8"
+          ],
+          "desc": "1974 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_VIII",
+          "rank": 51,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl X",
+          "aliases": [
+            "1976 Super Bowl",
+            "Super Bowl 10",
+            "Super Bowl 1976"
+          ],
+          "desc": "1976 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_X",
+          "rank": 52,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl XII",
+          "aliases": [
+            "1978 Super Bowl",
+            "Super Bowl 12",
+            "Super Bowl 1978"
+          ],
+          "desc": "1978 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XII",
+          "rank": 53,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl XIII",
+          "aliases": [
+            "1979 Super Bowl",
+            "Super Bowl 13",
+            "Super Bowl 1979"
+          ],
+          "desc": "1979 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XIII",
+          "rank": 54,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl XIV",
+          "aliases": [
+            "1980 Super Bowl",
+            "Super Bowl 14",
+            "Super Bowl 1980"
+          ],
+          "desc": "1980 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XIV",
+          "rank": 55,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl XV",
+          "aliases": [
+            "1981 Super Bowl",
+            "Super Bowl 15",
+            "Super Bowl 1981"
+          ],
+          "desc": "1981 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XV",
+          "rank": 56,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl XVI",
+          "aliases": [
+            "1982 Super Bowl",
+            "Super Bowl 16",
+            "Super Bowl 1982"
+          ],
+          "desc": "1982 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XVI",
+          "rank": 57,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl XVII",
+          "aliases": [
+            "1983 Super Bowl",
+            "Super Bowl 17",
+            "Super Bowl 1983"
+          ],
+          "desc": "1983 edition of the Super Bowl",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XVII",
+          "rank": 58,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl LXI",
+          "aliases": [
+            "Super Bowl 61"
+          ],
+          "desc": "2027 National Football League championship game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LXI",
+          "rank": 59,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl LXII",
+          "aliases": [
+            "Super Bowl 62"
+          ],
+          "desc": "NFL championship game in 2028",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LXII",
+          "rank": 60,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl LXIII",
+          "aliases": [
+            "Super Bowl 63"
+          ],
+          "desc": "2029 National Football League championship game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LXIII",
+          "rank": 61,
+          "tier": "deep"
+        },
+        {
+          "name": "Super Bowl LXIV",
+          "aliases": [
+            "Super Bowl 64"
+          ],
+          "desc": "2030 National Football League championship game",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_LXIV",
+          "rank": 62,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "The Vault",
+      "prompt": "Name a Heisman Trophy winner",
+      "answers": [
+        {
+          "name": "O. J. Simpson",
+          "aliases": [
+            "Juice",
+            "The Juice"
+          ],
+          "desc": "American football player and actor (1947–2024)",
+          "url": "https://en.wikipedia.org/wiki/O._J._Simpson",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Tim Tebow",
+          "aliases": [
+            "Tebow"
+          ],
+          "desc": "American football and baseball player (born 1987)",
+          "url": "https://en.wikipedia.org/wiki/Tim_Tebow",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Lamar Jackson",
+          "aliases": [
+            "Lamar Jackson Jr.",
+            "Lamar Demeatrice Jackson, Jr.",
+            "Lamar Demeatrice Jackson"
+          ],
+          "desc": "American football player (born 1997)",
+          "url": "https://en.wikipedia.org/wiki/Lamar_Jackson",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Cam Newton",
+          "aliases": [
+            "Cameron Jerrell Newton"
+          ],
+          "desc": "American football player (born 1989)",
+          "url": "https://en.wikipedia.org/wiki/Cam_Newton",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Barry Sanders",
+          "aliases": [],
+          "desc": "American football player (born 1968)",
+          "url": "https://en.wikipedia.org/wiki/Barry_Sanders",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Joe Burrow",
+          "aliases": [
+            "Joe Cool",
+            "Joseph Lee Burrow"
+          ],
+          "desc": "American football player (born 1996)",
+          "url": "https://en.wikipedia.org/wiki/Joe_Burrow",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Reggie Bush",
+          "aliases": [],
+          "desc": "American football player (born 1985)",
+          "url": "https://en.wikipedia.org/wiki/Reggie_Bush",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Ernie Davis",
+          "aliases": [
+            "Ernest Davis",
+            "Ernest R. Davis"
+          ],
+          "desc": "American football player (1939–1963)",
+          "url": "https://en.wikipedia.org/wiki/Ernie_Davis",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Sam Bradford",
+          "aliases": [
+            "Samuel Jacob Bradford"
+          ],
+          "desc": "American football player (born 1987)",
+          "url": "https://en.wikipedia.org/wiki/Sam_Bradford",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Derrick Henry",
+          "aliases": [
+            "Derrick Lamar Henry Jr.",
+            "Derrick Lamar Henry"
+          ],
+          "desc": "American football player (born 1994)",
+          "url": "https://en.wikipedia.org/wiki/Derrick_Henry",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Baker Mayfield",
+          "aliases": [
+            "Baker Reagan Mayfield"
+          ],
+          "desc": "American football player (born 1995)",
+          "url": "https://en.wikipedia.org/wiki/Baker_Mayfield",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Robert Griffin III",
+          "aliases": [
+            "Robert Griffin",
+            "RG3",
+            "RGIII",
+            "Robert Lee Griffin III"
+          ],
+          "desc": "American football player (born 1990)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Griffin_III",
+          "rank": 12,
+          "tier": "common"
+        },
+        {
+          "name": "Bo Jackson",
+          "aliases": [
+            "Vincent Edward \"Bo\" Jackson"
+          ],
+          "desc": "American football and baseball player (born 1962)",
+          "url": "https://en.wikipedia.org/wiki/Bo_Jackson",
+          "rank": 13,
+          "tier": "common"
+        },
+        {
+          "name": "Charles Woodson",
+          "aliases": [
+            "Charles C. Woodson",
+            "Charles Cameron Woodson"
+          ],
+          "desc": "American football player (born 1976)",
+          "url": "https://en.wikipedia.org/wiki/Charles_Woodson",
+          "rank": 14,
+          "tier": "common"
+        },
+        {
+          "name": "Matt Leinart",
+          "aliases": [
+            "Matthew Stephen Leinart"
+          ],
+          "desc": "American football player (born 1983)",
+          "url": "https://en.wikipedia.org/wiki/Matt_Leinart",
+          "rank": 15,
+          "tier": "common"
+        },
+        {
+          "name": "Paul Hornung",
+          "aliases": [
+            "Paul Vernon Hornung"
+          ],
+          "desc": "American football player (1935–2020)",
+          "url": "https://en.wikipedia.org/wiki/Paul_Hornung",
+          "rank": 16,
+          "tier": "common"
+        },
+        {
+          "name": "Roger Staubach",
+          "aliases": [
+            "Roger Thomas Staubach"
+          ],
+          "desc": "American football player and Navy officer (born 1942)",
+          "url": "https://en.wikipedia.org/wiki/Roger_Staubach",
+          "rank": 17,
+          "tier": "common"
+        },
+        {
+          "name": "Carson Palmer",
+          "aliases": [
+            "Carson Hilton Palmer"
+          ],
+          "desc": "American football player (born 1979)",
+          "url": "https://en.wikipedia.org/wiki/Carson_Palmer",
+          "rank": 18,
+          "tier": "common"
+        },
+        {
+          "name": "Charlie Ward",
+          "aliases": [
+            "Charlie Ward Jr."
+          ],
+          "desc": "American basketball and football player",
+          "url": "https://en.wikipedia.org/wiki/Charlie_Ward",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Herschel Walker",
+          "aliases": [
+            "Herschel Junior Walker"
+          ],
+          "desc": "American diplomat and former football player (born 1962)",
+          "url": "https://en.wikipedia.org/wiki/Herschel_Walker",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jameis Winston",
+          "aliases": [
+            "Famous Jameis",
+            "Jameis Lanaed Winston",
+            "Jameis1of1"
+          ],
+          "desc": "American football player (born 1994)",
+          "url": "https://en.wikipedia.org/wiki/Jameis_Winston",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Marcus Mariota",
+          "aliases": [
+            "Marcus Ardel Taulauniu Mariota"
+          ],
+          "desc": "American football player (born 1993)",
+          "url": "https://en.wikipedia.org/wiki/Marcus_Mariota",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Doug Flutie",
+          "aliases": [
+            "Douglas Richard Flutie"
+          ],
+          "desc": "American football player",
+          "url": "https://en.wikipedia.org/wiki/Doug_Flutie",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Kyler Murray",
+          "aliases": [
+            "Kyler Cole Murray"
+          ],
+          "desc": "American football and baseball player (born 1997)",
+          "url": "https://en.wikipedia.org/wiki/Kyler_Murray",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Billy Cannon",
+          "aliases": [],
+          "desc": "American football player (1937-2018)",
+          "url": "https://en.wikipedia.org/wiki/Billy_Cannon",
+          "rank": 25,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Johnny Manziel",
+          "aliases": [
+            "Johnathan Paul Manziel",
+            "Johnny Cocaine Machine Manny",
+            "Johnny Football"
+          ],
+          "desc": "American football player (born 1992)",
+          "url": "https://en.wikipedia.org/wiki/Johnny_Manziel",
+          "rank": 26,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ricky Williams",
+          "aliases": [
+            "Errick Lynne Williams Jr."
+          ],
+          "desc": "American football player (born 1977)",
+          "url": "https://en.wikipedia.org/wiki/Ricky_Williams",
+          "rank": 27,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Caleb Williams",
+          "aliases": [],
+          "desc": "American football player (born 2002)",
+          "url": "https://en.wikipedia.org/wiki/Caleb_Williams",
+          "rank": 28,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Desmond Howard",
+          "aliases": [
+            "Desmond Kevin Howard"
+          ],
+          "desc": "American football player (born 1970)",
+          "url": "https://en.wikipedia.org/wiki/Desmond_Howard",
+          "rank": 29,
+          "tier": "uncommon"
+        },
+        {
+          "name": "DeVonta Smith",
+          "aliases": [],
+          "desc": "American football player (born 1998)",
+          "url": "https://en.wikipedia.org/wiki/DeVonta_Smith",
+          "rank": 30,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Earl Campbell",
+          "aliases": [
+            "Earl Christian Campbell"
+          ],
+          "desc": "American football player (born 1955)",
+          "url": "https://en.wikipedia.org/wiki/Earl_Campbell",
+          "rank": 31,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Eddie George",
+          "aliases": [
+            "Edward Nathan George, Jr."
+          ],
+          "desc": "American football player",
+          "url": "https://en.wikipedia.org/wiki/Eddie_George",
+          "rank": 32,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jayden Daniels",
+          "aliases": [],
+          "desc": "American football player (born 2000)",
+          "url": "https://en.wikipedia.org/wiki/Jayden_Daniels",
+          "rank": 33,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jim Plunkett",
+          "aliases": [
+            "James William Plunkett"
+          ],
+          "desc": "American football player (born 1947)",
+          "url": "https://en.wikipedia.org/wiki/Jim_Plunkett",
+          "rank": 34,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Marcus Allen",
+          "aliases": [
+            "Marcus LeMarr Allen"
+          ],
+          "desc": "American football player and analyst (born 1960)",
+          "url": "https://en.wikipedia.org/wiki/Marcus_Allen",
+          "rank": 35,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tony Dorsett",
+          "aliases": [
+            "Anthony Drew Dorsett"
+          ],
+          "desc": "American football player (born 1954)",
+          "url": "https://en.wikipedia.org/wiki/Tony_Dorsett",
+          "rank": 36,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Troy Smith",
+          "aliases": [
+            "Troy James Smith"
+          ],
+          "desc": "American football player (born 1984)",
+          "url": "https://en.wikipedia.org/wiki/Troy_Smith",
+          "rank": 37,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Vinny Testaverde",
+          "aliases": [
+            "Vincent F. Testaverde",
+            "Vincent Frank Testaverde Sr."
+          ],
+          "desc": "All-American college football player, professional football player, quarterback, Heisman Trophy winner",
+          "url": "https://en.wikipedia.org/wiki/Vinny_Testaverde",
+          "rank": 38,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mark Ingram",
+          "aliases": [
+            "Mark Ingram Jr.",
+            "Mark Valentino Ingram II"
+          ],
+          "desc": "American football player (born 1989)",
+          "url": "https://en.wikipedia.org/wiki/Mark_Ingram_II",
+          "rank": 39,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Nile Kinnick",
+          "aliases": [
+            "Nile Clarke Kinnick Jr."
+          ],
+          "desc": "American football player",
+          "url": "https://en.wikipedia.org/wiki/Nile_Kinnick",
+          "rank": 40,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Fernando Mendoza",
+          "aliases": [
+            "Fernando Gabriel Mendoza V",
+            "Nandolorian",
+            "Fernando Gabriel Mandoza"
+          ],
+          "desc": "American football quarterback (born 2003)",
+          "url": "https://en.wikipedia.org/wiki/Fernando_Mendoza",
+          "rank": 41,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Glenn Davis",
+          "aliases": [
+            "Glenn W. Davis",
+            "Glenn Woodward Davis"
+          ],
+          "desc": "American football player and Heisman Trophy winner (1924-2005)",
+          "url": "https://en.wikipedia.org/wiki/Glenn_Davis_(halfback)",
+          "rank": 42,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Johnny Lujack",
+          "aliases": [
+            "John Christopher Lujack",
+            "John Christopher Lujack, Jr."
+          ],
+          "desc": "American football player (1925-2023)",
+          "url": "https://en.wikipedia.org/wiki/Johnny_Lujack",
+          "rank": 43,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tim Brown",
+          "aliases": [
+            "Timothy Donell Brown"
+          ],
+          "desc": "American football player (born 1966)",
+          "url": "https://en.wikipedia.org/wiki/Tim_Brown_(American_football)",
+          "rank": 44,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tom Harmon",
+          "aliases": [
+            "Thomas Harmon",
+            "Old 98",
+            "Thomas Dudley Harmon"
+          ],
+          "desc": "American football player and sportscaster (1919–1990)",
+          "url": "https://en.wikipedia.org/wiki/Tom_Harmon",
+          "rank": 45,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Travis Hunter",
+          "aliases": [],
+          "desc": "American football player (born 2003)",
+          "url": "https://en.wikipedia.org/wiki/Travis_Hunter",
+          "rank": 46,
+          "tier": "rare"
+        },
+        {
+          "name": "Archie Griffin",
+          "aliases": [
+            "Archie Mason Griffin"
+          ],
+          "desc": "player of American football",
+          "url": "https://en.wikipedia.org/wiki/Archie_Griffin",
+          "rank": 47,
+          "tier": "rare"
+        },
+        {
+          "name": "Charles White",
+          "aliases": [
+            "Charles Raymond White"
+          ],
+          "desc": "American football player and coach (born 1958)",
+          "url": "https://en.wikipedia.org/wiki/Charles_White_(American_football)",
+          "rank": 48,
+          "tier": "rare"
+        },
+        {
+          "name": "Davey O'Brien",
+          "aliases": [
+            "Robert David O'Brien"
+          ],
+          "desc": "American football player (1917-1977)",
+          "url": "https://en.wikipedia.org/wiki/Davey_O%27Brien",
+          "rank": 49,
+          "tier": "rare"
+        },
+        {
+          "name": "Doak Walker",
+          "aliases": [
+            "Ewell Doak Walker II"
+          ],
+          "desc": "American football player (1927-1998)",
+          "url": "https://en.wikipedia.org/wiki/Doak_Walker",
+          "rank": 50,
+          "tier": "rare"
+        },
+        {
+          "name": "Howard Cassady",
+          "aliases": [
+            "Hopalong Cassady",
+            "Howard \"Hopalong\" Cassady"
+          ],
+          "desc": "American football player (1934–2019)",
+          "url": "https://en.wikipedia.org/wiki/Howard_Cassady",
+          "rank": 51,
+          "tier": "rare"
+        },
+        {
+          "name": "John David Crow",
+          "aliases": [],
+          "desc": "American football player and coach, college athletic administrator (1935-2015)",
+          "url": "https://en.wikipedia.org/wiki/John_David_Crow",
+          "rank": 52,
+          "tier": "rare"
+        },
+        {
+          "name": "Johnny Lattner",
+          "aliases": [
+            "John Joseph Lattner",
+            "John Lattner"
+          ],
+          "desc": "American football player, Heisman Trophy winner (1932-2016)",
+          "url": "https://en.wikipedia.org/wiki/Johnny_Lattner",
+          "rank": 53,
+          "tier": "rare"
+        },
+        {
+          "name": "Ty Detmer",
+          "aliases": [
+            "Ty Hubert Detmer"
+          ],
+          "desc": "American football player and coach (born 1967)",
+          "url": "https://en.wikipedia.org/wiki/Ty_Detmer",
+          "rank": 54,
+          "tier": "rare"
+        },
+        {
+          "name": "Angelo Bertelli",
+          "aliases": [
+            "Angelo Bortolo Bertelli"
+          ],
+          "desc": "college football player, professional football player, quarterback, All-American, Heisman Trophy winner, U.S. Marine (1921-1999)",
+          "url": "https://en.wikipedia.org/wiki/Angelo_Bertelli",
+          "rank": 55,
+          "tier": "rare"
+        },
+        {
+          "name": "Billy Sims",
+          "aliases": [
+            "Billy Ray Sims"
+          ],
+          "desc": "American football player (born 1955)",
+          "url": "https://en.wikipedia.org/wiki/Billy_Sims",
+          "rank": 56,
+          "tier": "rare"
+        },
+        {
+          "name": "Doc Blanchard",
+          "aliases": [],
+          "desc": "American football player and coach (1924-2009)",
+          "url": "https://en.wikipedia.org/wiki/Doc_Blanchard",
+          "rank": 57,
+          "tier": "rare"
+        },
+        {
+          "name": "Jay Berwanger",
+          "aliases": [
+            "Berwanger"
+          ],
+          "desc": "American football player, halfback, Heisman Trophy winner (1914-2002)",
+          "url": "https://en.wikipedia.org/wiki/Jay_Berwanger",
+          "rank": 58,
+          "tier": "rare"
+        },
+        {
+          "name": "Leon Hart",
+          "aliases": [
+            "Leon Joseph Hart"
+          ],
+          "desc": "American football player (1928-2002)",
+          "url": "https://en.wikipedia.org/wiki/Leon_Hart",
+          "rank": 59,
+          "tier": "rare"
+        },
+        {
+          "name": "Pete Dawkins",
+          "aliases": [
+            "Peter M. Dawkins",
+            "Peter Miller Dawkins"
+          ],
+          "desc": "Heisman Trophy winner, Rhodes Scholar and U.S. Army Brigadier General",
+          "url": "https://en.wikipedia.org/wiki/Pete_Dawkins",
+          "rank": 60,
+          "tier": "rare"
+        },
+        {
+          "name": "Terry Baker",
+          "aliases": [
+            "Terry Wayne Baker"
+          ],
+          "desc": "American football and basketball player",
+          "url": "https://en.wikipedia.org/wiki/Terry_Baker",
+          "rank": 61,
+          "tier": "rare"
+        },
+        {
+          "name": "Alan Ameche",
+          "aliases": [],
+          "desc": "American football player (1933–1988)",
+          "url": "https://en.wikipedia.org/wiki/Alan_Ameche",
+          "rank": 62,
+          "tier": "rare"
+        },
+        {
+          "name": "Clint Frank",
+          "aliases": [],
+          "desc": "American football player, advertising executive (1915-1992)",
+          "url": "https://en.wikipedia.org/wiki/Clint_Frank",
+          "rank": 63,
+          "tier": "rare"
+        },
+        {
+          "name": "Danny Wuerffel",
+          "aliases": [],
+          "desc": "American football player (born 1974)",
+          "url": "https://en.wikipedia.org/wiki/Danny_Wuerffel",
+          "rank": 64,
+          "tier": "rare"
+        },
+        {
+          "name": "George Rogers",
+          "aliases": [
+            "George Rogers (American football)",
+            "George Washington Rogers"
+          ],
+          "desc": "American football player",
+          "url": "https://en.wikipedia.org/wiki/George_Rogers_(American_football)",
+          "rank": 65,
+          "tier": "rare"
+        },
+        {
+          "name": "Jason White",
+          "aliases": [],
+          "desc": "American football player (born 1980)",
+          "url": "https://en.wikipedia.org/wiki/Jason_White_(American_football)",
+          "rank": 66,
+          "tier": "rare"
+        },
+        {
+          "name": "Joe Bellino",
+          "aliases": [
+            "Joseph Michael Bellino"
+          ],
+          "desc": "Player of American football (1938-2019)",
+          "url": "https://en.wikipedia.org/wiki/Joe_Bellino",
+          "rank": 67,
+          "tier": "rare"
+        },
+        {
+          "name": "John Huarte",
+          "aliases": [
+            "John Gregory Huarte"
+          ],
+          "desc": "American football player (born 1944)",
+          "url": "https://en.wikipedia.org/wiki/John_Huarte",
+          "rank": 68,
+          "tier": "rare"
+        },
+        {
+          "name": "Larry Kelley",
+          "aliases": [
+            "Lawrence Morgan Kelley"
+          ],
+          "desc": "American football player (1915-2000)",
+          "url": "https://en.wikipedia.org/wiki/Larry_Kelley",
+          "rank": 69,
+          "tier": "rare"
+        },
+        {
+          "name": "Les Horvath",
+          "aliases": [
+            "Leslie Horvath"
+          ],
+          "desc": "American football player (1921-1995)",
+          "url": "https://en.wikipedia.org/wiki/Les_Horvath",
+          "rank": 70,
+          "tier": "rare"
+        },
+        {
+          "name": "Mike Garrett",
+          "aliases": [
+            "Michael Lockett Garrett"
+          ],
+          "desc": "Player of American football, college athletics administrator",
+          "url": "https://en.wikipedia.org/wiki/Mike_Garrett",
+          "rank": 71,
+          "tier": "rare"
+        },
+        {
+          "name": "Steve Spurrier",
+          "aliases": [
+            "Head Ball Coach"
+          ],
+          "desc": "American football player and coach (born 1945)",
+          "url": "https://en.wikipedia.org/wiki/Steve_Spurrier",
+          "rank": 72,
+          "tier": "rare"
+        },
+        {
+          "name": "Bruce Smith",
+          "aliases": [
+            "Bruce Phillip Smith",
+            "Bruce Smith (halfback)"
+          ],
+          "desc": "American football player (1920-1967)",
+          "url": "https://en.wikipedia.org/wiki/Bruce_Smith_(halfback)",
+          "rank": 73,
+          "tier": "deep"
+        },
+        {
+          "name": "Chris Weinke",
+          "aliases": [
+            "Christopher Jon Weinke"
+          ],
+          "desc": "American football player",
+          "url": "https://en.wikipedia.org/wiki/Chris_Weinke",
+          "rank": 74,
+          "tier": "deep"
+        },
+        {
+          "name": "Dick Kazmaier",
+          "aliases": [],
+          "desc": "American football player (1930-2013)",
+          "url": "https://en.wikipedia.org/wiki/Dick_Kazmaier",
+          "rank": 75,
+          "tier": "deep"
+        },
+        {
+          "name": "Eric Crouch",
+          "aliases": [
+            "Eric Eugene Crouch"
+          ],
+          "desc": "American football player",
+          "url": "https://en.wikipedia.org/wiki/Eric_Crouch",
+          "rank": 76,
+          "tier": "deep"
+        },
+        {
+          "name": "Frank Sinkwich",
+          "aliases": [],
+          "desc": "Croatian-Yugoslav American football player and coach (1920–1990)",
+          "url": "https://en.wikipedia.org/wiki/Frank_Sinkwich",
+          "rank": 77,
+          "tier": "deep"
+        },
+        {
+          "name": "John Cappelletti",
+          "aliases": [],
+          "desc": "player of American football",
+          "url": "https://en.wikipedia.org/wiki/John_Cappelletti",
+          "rank": 78,
+          "tier": "deep"
+        },
+        {
+          "name": "Johnny Rodgers",
+          "aliases": [
+            "Johnny Steven Rodgers"
+          ],
+          "desc": "Player of American and Canadian football",
+          "url": "https://en.wikipedia.org/wiki/Johnny_Rodgers",
+          "rank": 79,
+          "tier": "deep"
+        },
+        {
+          "name": "Mike Rozier",
+          "aliases": [],
+          "desc": "All-American college football player, professional football player, running back, Heisman Trophy winner, College Football Hall...",
+          "url": "https://en.wikipedia.org/wiki/Mike_Rozier",
+          "rank": 80,
+          "tier": "deep"
+        },
+        {
+          "name": "Rashaan Salaam",
+          "aliases": [
+            "Rashaan Iman Salaam"
+          ],
+          "desc": "All-American college football player, professional football player, running back, Heisman Trophy winner (1974-2016)",
+          "url": "https://en.wikipedia.org/wiki/Rashaan_Salaam",
+          "rank": 81,
+          "tier": "deep"
+        },
+        {
+          "name": "Vic Janowicz",
+          "aliases": [
+            "Victor Felix Janowicz"
+          ],
+          "desc": "Player of American football (1930-1996)",
+          "url": "https://en.wikipedia.org/wiki/Vic_Janowicz",
+          "rank": 82,
+          "tier": "deep"
+        },
+        {
+          "name": "Andre Ware",
+          "aliases": [
+            "Andre Trevor Ware"
+          ],
+          "desc": "American football player and analyst (born 1968)",
+          "url": "https://en.wikipedia.org/wiki/Andre_Ware",
+          "rank": 83,
+          "tier": "deep"
+        },
+        {
+          "name": "Billy Vessels",
+          "aliases": [
+            "Billy Dale Vessels"
+          ],
+          "desc": "Player of American and Canadian football (1931-2001)",
+          "url": "https://en.wikipedia.org/wiki/Billy_Vessels",
+          "rank": 84,
+          "tier": "deep"
+        },
+        {
+          "name": "Gino Torretta",
+          "aliases": [
+            "Gino Louis Torretta"
+          ],
+          "desc": "American football player (born 1970)",
+          "url": "https://en.wikipedia.org/wiki/Gino_Torretta",
+          "rank": 85,
+          "tier": "deep"
+        },
+        {
+          "name": "Pat Sullivan",
+          "aliases": [
+            "Patrick Joseph Sullivan"
+          ],
+          "desc": "American football player (1950–2019)",
+          "url": "https://en.wikipedia.org/wiki/Pat_Sullivan_(American_football)",
+          "rank": 86,
+          "tier": "deep"
+        },
+        {
+          "name": "Ron Dayne",
+          "aliases": [
+            "Ronald Dayne"
+          ],
+          "desc": "American football player (born 1978)",
+          "url": "https://en.wikipedia.org/wiki/Ron_Dayne",
+          "rank": 87,
+          "tier": "deep"
+        },
+        {
+          "name": "Steve Owens",
+          "aliases": [],
+          "desc": "American football player and administrator (born 1947)",
+          "url": "https://en.wikipedia.org/wiki/Steve_Owens_(American_football)",
+          "rank": 88,
+          "tier": "deep"
+        },
+        {
+          "name": "Gary Beban",
+          "aliases": [
+            "Gary Joseph Beban"
+          ],
+          "desc": "American football player",
+          "url": "https://en.wikipedia.org/wiki/Gary_Beban",
+          "rank": 89,
+          "tier": "deep"
+        }
+      ]
+    }
+  ]
+}

@@ -1,221 +1,247 @@
 import { describe, expect, it } from "vitest";
-import { Answer } from "../types/content";
+import { matchAnswer, normalizeText } from "./match";
+import { assignTiersByRank } from "./rarity";
 import {
-  allowedFuzzyDistance,
-  levenshteinDistance,
-  matchAnswer,
-  normalizeText,
-} from "./match";
-import { getDepthLayer, getFeetForTier } from "./scoring";
-import { getDailyPrompts, getFileNumber } from "./seed";
+  getDeepestAnswer,
+  getDepthLayer,
+  getFeetForTier,
+  getMostCommonAnswers,
+  maskMostCommonClue,
+} from "./scoring";
+import { getHoleForNumber, getHoleNumber, getPastHoles } from "./seed";
 import { buildShareText } from "./share";
+import { getAverageFeet } from "./storage";
+import { HoleAnswer, HoleIndexEntry, HoleRunResult } from "../types/content";
 
-const SAMPLE_ANSWERS: Answer[] = [
+const SAMPLE_ANSWERS: HoleAnswer[] = [
   {
-    text: "MKUltra",
-    aliases: ["mk ultra", "mk-ultra", "project mkultra", "mkultra program"],
+    name: "Jupiter",
+    aliases: ["fifth planet"],
+    desc: "fifth planet from the Sun",
+    url: "https://en.wikipedia.org/wiki/Jupiter",
+    rank: 1,
     tier: "common",
-    fact: "A CIA mind-control research program.",
-    source: "https://en.wikipedia.org/wiki/MKUltra",
   },
   {
-    text: "Operation Midnight Climax",
-    aliases: ["midnight climax"],
-    tier: "deep",
-    fact: "An MKUltra subproject.",
-    source: "https://en.wikipedia.org/wiki/Operation_Midnight_Climax",
-  },
-  {
-    text: "Skull and Bones",
-    aliases: ["skull & bones", "skull n bones"],
+    name: "Mars",
+    aliases: ["The Red Planet"],
+    desc: "fourth planet from the Sun",
+    url: "https://en.wikipedia.org/wiki/Mars",
+    rank: 2,
     tier: "uncommon",
-    fact: "A Yale secret society.",
-    source: "https://en.wikipedia.org/wiki/Skull_and_Bones",
   },
   {
-    text: "Crédit Mobilier scandal",
-    aliases: ["credit mobilier"],
-    tier: "deep",
-    fact: "A railroad construction company handed out its stock to members of Congress.",
-    source: "https://en.wikipedia.org/wiki/Cr%C3%A9dit_Mobilier_scandal",
-  },
-  {
-    text: "We only use 10% of our brains",
-    keywords: [
-      ["10", "brain"],
-      ["ten", "brain"],
-    ],
-    tier: "common",
-    fact: "Myth. Brain scans show we use virtually all of our brain.",
-    source: "https://en.wikipedia.org/wiki/List_of_common_misconceptions",
-  },
-  {
-    text: "Ford",
-    aliases: ["ford pinto", "pinto"],
+    name: "Io",
+    aliases: ["Jupiter I"],
+    desc: "innermost Galilean moon of Jupiter",
+    url: "https://en.wikipedia.org/wiki/Io_(moon)",
+    rank: 3,
     tier: "rare",
-    fact: "The 1970s Pinto's fuel tank could catch fire.",
-    source: "https://en.wikipedia.org/wiki/Ford_Pinto",
+  },
+  {
+    name: "Joséphine Baker",
+    aliases: ["Josephine"],
+    desc: "American-born French entertainer",
+    url: "https://en.wikipedia.org/wiki/Josephine_Baker",
+    rank: 4,
+    tier: "rare",
+  },
+  {
+    name: "Enceladus",
+    aliases: ["Saturn II"],
+    desc: "sixth-largest moon of Saturn",
+    url: "https://en.wikipedia.org/wiki/Enceladus",
+    rank: 5,
+    tier: "deep",
   },
 ];
 
 describe("normalizeText", () => {
-  it("normalizes casing, accents, ampersands, punctuation, and leading articles", () => {
-    expect(normalizeText("The Manhattan Project!")).toBe("manhattan project");
-    expect(normalizeText("A   Crédit & Mobilier-Scandal")).toBe(
-      "credit and mobilier scandal"
-    );
-    expect(normalizeText("An X-Ray")).toBe("x ray");
-    expect(normalizeText("Skull & Bones")).toBe("skull and bones");
+  it("lowercases, strips accents and punctuation, and drops leading articles", () => {
+    expect(normalizeText("  The Red Planet! ")).toBe("red planet");
+    expect(normalizeText("Joséphine Baker")).toBe("josephine baker");
+    expect(normalizeText("An Astronaut")).toBe("astronaut");
+    expect(normalizeText("A Moon")).toBe("moon");
   });
 });
 
-describe("matchAnswer", () => {
-  it("matches exact text (case and article insensitive)", () => {
-    const res = matchAnswer("The MKUltra", SAMPLE_ANSWERS);
+describe("matchAnswer (v2)", () => {
+  it("matches exact answer names regardless of case or accents", () => {
+    const res = matchAnswer("josephine baker", SAMPLE_ANSWERS);
     expect(res.status).toBe("exact");
     if (res.status === "exact") {
-      expect(res.answer.text).toBe("MKUltra");
+      expect(res.answer.name).toBe("Joséphine Baker");
     }
   });
 
-  it("matches exact aliases and ampersand replacements", () => {
-    const res1 = matchAnswer("mk-ultra", SAMPLE_ANSWERS);
-    expect(res1.status).toBe("exact");
-    if (res1.status === "exact") {
-      expect(res1.answer.text).toBe("MKUltra");
-    }
-
-    const res2 = matchAnswer("Skull & Bones", SAMPLE_ANSWERS);
-    expect(res2.status).toBe("exact");
-    if (res2.status === "exact") {
-      expect(res2.answer.text).toBe("Skull and Bones");
-    }
-
-    const res3 = matchAnswer("Crédit Mobilier", SAMPLE_ANSWERS);
-    expect(res3.status).toBe("exact");
-    if (res3.status === "exact") {
-      expect(res3.answer.text).toBe("Crédit Mobilier scandal");
+  it("matches short 2-character exact answers like Io", () => {
+    const res = matchAnswer("io", SAMPLE_ANSWERS);
+    expect(res.status).toBe("exact");
+    if (res.status === "exact") {
+      expect(res.answer.name).toBe("Io");
     }
   });
 
-  it("matches keyword sets when all keywords in a set are present", () => {
-    const res1 = matchAnswer("people use 10 percent of their brain", SAMPLE_ANSWERS);
-    expect(res1.status).toBe("keywords");
-    if (res1.status === "keywords") {
-      expect(res1.answer.text).toBe("We only use 10% of our brains");
-    }
-
-    const res2 = matchAnswer("only ten percent of our brains", SAMPLE_ANSWERS);
-    expect(res2.status).toBe("keywords");
-    if (res2.status === "keywords") {
-      expect(res2.answer.text).toBe("We only use 10% of our brains");
+  it("matches aliases after dropping leading articles", () => {
+    const res = matchAnswer("red planet", SAMPLE_ANSWERS);
+    expect(res.status).toBe("exact");
+    if (res.status === "exact") {
+      expect(res.answer.name).toBe("Mars");
     }
   });
 
-  it("returns fuzzy confirmation when within allowed Levenshtein distance", () => {
-    // "mkultra" is 7 chars -> allowed distance 1
-    const res1 = matchAnswer("mkultro", SAMPLE_ANSWERS);
-    expect(res1.status).toBe("fuzzy");
-    if (res1.status === "fuzzy") {
-      expect(res1.answer.text).toBe("MKUltra");
-    }
-
-    // "operation midnight climax" is 25 chars -> allowed distance 2
-    const res2 = matchAnswer("operaton midnight climx", SAMPLE_ANSWERS);
-    expect(res2.status).toBe("fuzzy");
-    if (res2.status === "fuzzy") {
-      expect(res2.answer.text).toBe("Operation Midnight Climax");
+  it("returns fuzzy match for close spelling typos", () => {
+    const res = matchAnswer("Enceladis", SAMPLE_ANSWERS);
+    expect(res.status).toBe("fuzzy");
+    if (res.status === "fuzzy") {
+      expect(res.answer.name).toBe("Enceladus");
     }
   });
 
-  it("matches forgiving token containment and alternate prefixes", () => {
-    const res1 = matchAnswer("Project Midnight Climax", SAMPLE_ANSWERS);
-    expect(res1.status).toBe("exact");
-    if (res1.status === "exact") {
-      expect(res1.answer.text).toBe("Operation Midnight Climax");
-    }
-
-    const res2 = matchAnswer("the ford pinto fuel tank", SAMPLE_ANSWERS);
-    expect(res2.status).toBe("exact");
-    if (res2.status === "exact") {
-      expect(res2.answer.text).toBe("Ford");
-    }
-  });
-
-  it("does not allow fuzzy match for candidates 4 chars or fewer", () => {
-    expect(allowedFuzzyDistance(4)).toBe(0);
-    // "ford" is 4 chars; "fort" is distance 1 -> should not fuzzy match "ford"
-    const res = matchAnswer("fort", SAMPLE_ANSWERS);
-    expect(res.status).toBe("none");
-  });
-
-  it("rejects inputs shorter than 3 normalized characters", () => {
-    expect(matchAnswer("vw", SAMPLE_ANSWERS).status).toBe("none");
-    expect(matchAnswer("a b", SAMPLE_ANSWERS).status).toBe("none");
-    expect(matchAnswer("the a", SAMPLE_ANSWERS).status).toBe("none");
-  });
-
-  it("returns none when input does not match anything", () => {
-    expect(matchAnswer("Area 51 aliens", SAMPLE_ANSWERS).status).toBe("none");
-    expect(levenshteinDistance("kitten", "sitting")).toBe(3);
+  it("returns none for empty, 1-char, or unrelated input", () => {
+    expect(matchAnswer("", SAMPLE_ANSWERS).status).toBe("none");
+    expect(matchAnswer("x", SAMPLE_ANSWERS).status).toBe("none");
+    expect(matchAnswer("platypus", SAMPLE_ANSWERS).status).toBe("none");
   });
 });
 
-describe("scoring, seed, and share", () => {
-  it("maps tiers to feet and total feet to depth layers", () => {
+describe("scoring and clues (v2)", () => {
+  it("scores tiers with 10 / 25 / 50 / 100 / 0 ft", () => {
     expect(getFeetForTier("common")).toBe(10);
     expect(getFeetForTier("uncommon")).toBe(25);
     expect(getFeetForTier("rare")).toBe(50);
     expect(getFeetForTier("deep")).toBe(100);
     expect(getFeetForTier("miss")).toBe(0);
+  });
 
+  it("maps total feet to the 5 depth levels", () => {
     expect(getDepthLayer(0)).toBe("Topsoil");
-    expect(getDepthLayer(39)).toBe("Topsoil");
-    expect(getDepthLayer(40)).toBe("Roots");
-    expect(getDepthLayer(99)).toBe("Roots");
-    expect(getDepthLayer(100)).toBe("Burrow");
-    expect(getDepthLayer(179)).toBe("Burrow");
-    expect(getDepthLayer(180)).toBe("Bedrock");
-    expect(getDepthLayer(279)).toBe("Bedrock");
-    expect(getDepthLayer(280)).toBe("The Vault");
-    expect(getDepthLayer(399)).toBe("The Vault");
-    expect(getDepthLayer(400)).toBe("Eyes Only");
-    expect(getDepthLayer(800)).toBe("Eyes Only");
+    expect(getDepthLayer(49)).toBe("Topsoil");
+    expect(getDepthLayer(50)).toBe("Roots");
+    expect(getDepthLayer(125)).toBe("Burrow");
+    expect(getDepthLayer(225)).toBe("Bedrock");
+    expect(getDepthLayer(350)).toBe("The Vault");
+    expect(getDepthLayer(500)).toBe("The Vault");
   });
 
-  it("computes daily file number and deterministic prompt selection", () => {
-    const launch = new Date(2026, 11, 9, 12, 0, 0);
-    expect(getFileNumber(launch, "2026-12-09")).toBe(1);
-    const dayTwo = new Date(2026, 11, 10, 0, 1, 0);
-    expect(getFileNumber(dayTwo, "2026-12-09")).toBe(2);
+  it("masks the most common answer for the 2nd-miss clue", () => {
+    expect(maskMostCommonClue("Jupiter")).toBe("J _ _ _ _ _ _");
+    expect(maskMostCommonClue("Mars")).toBe("M _ _ _");
+    expect(maskMostCommonClue("New York")).toBe("N _ _  Y _ _ _");
+  });
 
-    const mockPrompts = Array.from({ length: 8 }, (_, i) => ({
-      id: `p-${i}`,
-      prompt: `Prompt ${i}`,
-      category: "Cat",
-      answers: SAMPLE_ANSWERS,
+  it("returns deepest answer and top common answers", () => {
+    expect(getDeepestAnswer(SAMPLE_ANSWERS)?.name).toBe("Enceladus");
+    expect(getMostCommonAnswers(SAMPLE_ANSWERS, 3).map((a) => a.name)).toEqual([
+      "Jupiter",
+      "Mars",
+      "Io",
+    ]);
+  });
+});
+
+describe("assignTiersByRank (20/30/30/20)", () => {
+  it("sorts by sitelinks desc and assigns 20% common, 30% uncommon, 30% rare, 20% deep", () => {
+    const raw = Array.from({ length: 10 }, (_, idx) => ({
+      name: `Item ${idx + 1}`,
+      aliases: [],
+      desc: "desc",
+      url: `https://en.wikipedia.org/wiki/Item_${idx + 1}`,
+      sitelinks: (idx + 1) * 10,
     }));
-    const runA = getDailyPrompts(mockPrompts, 1).map((p) => p.id);
-    const runB = getDailyPrompts(mockPrompts, 1).map((p) => p.id);
-    expect(runA).toEqual(runB);
+
+    const ranked = assignTiersByRank(raw);
+    expect(ranked[0].name).toBe("Item 10");
+    expect(ranked[0].rank).toBe(1);
+    expect(ranked[9].rank).toBe(10);
+    expect(ranked.map((r) => r.tier)).toEqual([
+      "common",
+      "common",
+      "uncommon",
+      "uncommon",
+      "uncommon",
+      "rare",
+      "rare",
+      "rare",
+      "deep",
+      "deep",
+    ]);
+  });
+});
+
+describe("daily hole sequencing and looping", () => {
+  const index: HoleIndexEntry[] = [
+    { n: 1, id: "space", theme: "Space" },
+    { n: 2, id: "animals", theme: "Animals" },
+    { n: 3, id: "cinema", theme: "Cinema" },
+  ];
+
+  it("computes Hole #N from LAUNCH_DATE (2026-12-09)", () => {
+    expect(getHoleNumber(new Date(2026, 11, 9))).toBe(1);
+    expect(getHoleNumber(new Date(2026, 11, 14))).toBe(6);
   });
 
-  it("builds exact share text using configured SITE_URL by default", () => {
-    const text = buildShareText({
-      fileNumber: 1,
-      dateKey: "2026-12-09",
+  it("loops sequentially after the last hole in index.json", () => {
+    expect(getHoleForNumber(index, 1)?.id).toBe("space");
+    expect(getHoleForNumber(index, 3)?.id).toBe("cinema");
+    expect(getHoleForNumber(index, 4)?.id).toBe("space");
+    expect(getHoleForNumber(index, 5)?.id).toBe("animals");
+  });
+
+  it("returns earlier holes in reverse chronological order", () => {
+    expect(getPastHoles(index, 1)).toEqual([]);
+    expect(getPastHoles(index, 3).map((h) => h.holeNumber)).toEqual([2, 1]);
+  });
+});
+
+describe("share format and stats helpers", () => {
+  it("formats the exact v2 share card", () => {
+    const run: HoleRunResult = {
+      holeNumber: 6,
+      holeId: "space",
+      theme: "Space",
+      dateKey: "2026-12-14",
       totalFeet: 185,
-      layer: "Bedrock",
+      finalLevel: "Burrow",
       results: [
-        { promptId: "1", promptText: "P1", playerInput: "x", matchedAnswer: null, tier: "common", feet: 10 },
-        { promptId: "2", promptText: "P2", playerInput: "x", matchedAnswer: null, tier: "uncommon", feet: 25 },
-        { promptId: "3", promptText: "P3", playerInput: "x", matchedAnswer: null, tier: "rare", feet: 50 },
-        { promptId: "4", promptText: "P4", playerInput: "x", matchedAnswer: null, tier: "deep", feet: 100 },
-        { promptId: "5", promptText: "P5", playerInput: "x", matchedAnswer: null, tier: "miss", feet: 0 },
+        { level: "Topsoil", prompt: "P1", playerInput: "a", matchedAnswer: SAMPLE_ANSWERS[0], tier: "common", feet: 10, totalAnswers: 5 },
+        { level: "Roots", prompt: "P2", playerInput: "b", matchedAnswer: SAMPLE_ANSWERS[1], tier: "uncommon", feet: 25, totalAnswers: 5 },
+        { level: "Burrow", prompt: "P3", playerInput: "c", matchedAnswer: SAMPLE_ANSWERS[2], tier: "rare", feet: 50, totalAnswers: 5 },
+        { level: "Bedrock", prompt: "P4", playerInput: "d", matchedAnswer: SAMPLE_ANSWERS[4], tier: "deep", feet: 100, totalAnswers: 5 },
+        { level: "The Vault", prompt: "P5", playerInput: "", matchedAnswer: null, tier: "miss", feet: 0, totalAnswers: 5, outOfTries: true },
       ],
-    });
-    expect(text).toBe(
-      "🐇 Rabbit Hole #1\n🟫🟨🟥⬛⬜\n185 ft · Bedrock\nhttps://welles-carbert.github.io/Rabbit-hole/"
-    );
+    };
+
+    const text = buildShareText(run);
+    const lines = text.split("\n");
+    expect(lines[0]).toBe("🐇 Rabbit Hole #6 · Space");
+    expect(lines[1]).toBe("🟫🟨🟥⬛⬜");
+    expect(lines[2]).toBe("185 ft");
+    expect(lines[3]).toContain("http");
+  });
+
+  it("computes average feet cleanly", () => {
+    expect(
+      getAverageFeet({
+        currentStreak: 2,
+        bestStreak: 2,
+        holesPlayed: 4,
+        deepestDigEver: 300,
+        totalFeetAccumulated: 740,
+        lastCompletedDateKey: "2026-12-14",
+        lastCompletedHoleNumber: 6,
+      })
+    ).toBe(185);
+    expect(
+      getAverageFeet({
+        currentStreak: 0,
+        bestStreak: 0,
+        holesPlayed: 0,
+        deepestDigEver: 0,
+        totalFeetAccumulated: 0,
+        lastCompletedDateKey: null,
+        lastCompletedHoleNumber: null,
+      })
+    ).toBe(0);
   });
 });

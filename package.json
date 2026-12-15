@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "clean": "rm -rf docs dist",
     "lint": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build-holes": "node scripts/build-holes.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

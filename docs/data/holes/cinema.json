@@ -1,0 +1,1325 @@
+{
+  "id": "cinema",
+  "theme": "Film & Oscars",
+  "levels": [
+    {
+      "level": "Topsoil",
+      "prompt": "Name a Best Picture Oscar winner",
+      "answers": [
+        {
+          "name": "Casablanca",
+          "aliases": [],
+          "desc": "1942 film directed by Michael Curtiz",
+          "url": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "The Silence of the Lambs",
+          "aliases": [],
+          "desc": "1991 film directed by Jonathan Demme",
+          "url": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Schindler's List",
+          "aliases": [],
+          "desc": "1993 film directed by Steven Spielberg",
+          "url": "https://en.wikipedia.org/wiki/Schindler%27s_List",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Parasite",
+          "aliases": [
+            "Gisaengchung"
+          ],
+          "desc": "2019 film directed by Bong Joon-ho",
+          "url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Lawrence of Arabia",
+          "aliases": [],
+          "desc": "1962 film directed by David Lean",
+          "url": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "The Bridge on the River Kwai",
+          "aliases": [
+            "Bridge on the River Kwai"
+          ],
+          "desc": "1957 film directed by David Lean",
+          "url": "https://en.wikipedia.org/wiki/The_Bridge_on_the_River_Kwai",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "The Sound of Music",
+          "aliases": [
+            "Sound of Music"
+          ],
+          "desc": "1965 film by Robert Wise",
+          "url": "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "All About Eve",
+          "aliases": [],
+          "desc": "1950 film by Joseph L. Mankiewicz",
+          "url": "https://en.wikipedia.org/wiki/All_About_Eve",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "The Last Emperor",
+          "aliases": [
+            "Last Emperor",
+            "L'ultimo imperatore",
+            "Le dernier empereur"
+          ],
+          "desc": "1987 film by Bernardo Bertolucci",
+          "url": "https://en.wikipedia.org/wiki/The_Last_Emperor",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Kramer vs. Kramer",
+          "aliases": [],
+          "desc": "1979 film by Robert Benton",
+          "url": "https://en.wikipedia.org/wiki/Kramer_vs._Kramer",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "On the Waterfront",
+          "aliases": [],
+          "desc": "1954 film by Elia Kazan",
+          "url": "https://en.wikipedia.org/wiki/On_the_Waterfront",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Rebecca",
+          "aliases": [],
+          "desc": "1940 film directed by Alfred Hitchcock",
+          "url": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "All Quiet on the Western Front",
+          "aliases": [
+            "À l'Ouest, rien de nouveau"
+          ],
+          "desc": "1930 film directed by Lewis Milestone",
+          "url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(1930_film)",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "My Fair Lady",
+          "aliases": [],
+          "desc": "1964 film by George Cukor",
+          "url": "https://en.wikipedia.org/wiki/My_Fair_Lady_(film)",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "From Here to Eternity",
+          "aliases": [],
+          "desc": "1953 film by Fred Zinnemann",
+          "url": "https://en.wikipedia.org/wiki/From_Here_to_Eternity",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "An American in Paris",
+          "aliases": [
+            "American in Paris"
+          ],
+          "desc": "1951 film directed by Vincente Minnelli",
+          "url": "https://en.wikipedia.org/wiki/An_American_in_Paris_(film)",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Everything Everywhere All at Once",
+          "aliases": [],
+          "desc": "2022 film by Daniel Kwan and Daniel Scheinert",
+          "url": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "It Happened One Night",
+          "aliases": [],
+          "desc": "1934 film directed by Frank Capra",
+          "url": "https://en.wikipedia.org/wiki/It_Happened_One_Night",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Midnight Cowboy",
+          "aliases": [],
+          "desc": "1969 film directed by John Schlesinger",
+          "url": "https://en.wikipedia.org/wiki/Midnight_Cowboy",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Apartment",
+          "aliases": [
+            "Apartment"
+          ],
+          "desc": "1960 film directed by Billy Wilder",
+          "url": "https://en.wikipedia.org/wiki/The_Apartment",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "How Green Was My Valley",
+          "aliases": [],
+          "desc": "1941 film by John Ford",
+          "url": "https://en.wikipedia.org/wiki/How_Green_Was_My_Valley_(film)",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The French Connection",
+          "aliases": [
+            "French Connection"
+          ],
+          "desc": "1971 film by William Friedkin",
+          "url": "https://en.wikipedia.org/wiki/The_French_Connection_(film)",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "West Side Story",
+          "aliases": [],
+          "desc": "1961 film by Robert Wise, Jerome Robbins",
+          "url": "https://en.wikipedia.org/wiki/West_Side_Story_(1961_film)",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "In the Heat of the Night",
+          "aliases": [],
+          "desc": "1967 film directed by Norman Jewison",
+          "url": "https://en.wikipedia.org/wiki/In_the_Heat_of_the_Night_(film)",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mutiny on the Bounty",
+          "aliases": [],
+          "desc": "1935 film by Frank Lloyd",
+          "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty_(1935_film)",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "Wings",
+          "aliases": [],
+          "desc": "1927 film by William A. Wellman, Harry d’Abbadie d’Arrast",
+          "url": "https://en.wikipedia.org/wiki/Wings_(1927_film)",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Grand Hotel",
+          "aliases": [],
+          "desc": "1932 film directed by Edmund Goulding",
+          "url": "https://en.wikipedia.org/wiki/Grand_Hotel_(1932_film)",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "One Battle After Another",
+          "aliases": [],
+          "desc": "2025 film directed by Paul Thomas Anderson",
+          "url": "https://en.wikipedia.org/wiki/One_Battle_After_Another",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "The Broadway Melody",
+          "aliases": [
+            "Broadway Melody"
+          ],
+          "desc": "1929 film by Harry Beaumont",
+          "url": "https://en.wikipedia.org/wiki/The_Broadway_Melody",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "A Man for All Seasons",
+          "aliases": [
+            "Man for All Seasons"
+          ],
+          "desc": "1966 film by Fred Zinnemann",
+          "url": "https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_(1966_film)",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "The Best Years of Our Lives",
+          "aliases": [
+            "Best Years of Our Lives"
+          ],
+          "desc": "1946 American drama film directed by William Wyler",
+          "url": "https://en.wikipedia.org/wiki/The_Best_Years_of_Our_Lives",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "The Lost Weekend",
+          "aliases": [
+            "Lost Weekend"
+          ],
+          "desc": "1945 film by Billy Wilder",
+          "url": "https://en.wikipedia.org/wiki/The_Lost_Weekend",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Around the World in 80 Days",
+          "aliases": [],
+          "desc": "1956 film directed by Michael Anderson",
+          "url": "https://en.wikipedia.org/wiki/Around_the_World_in_80_Days_(1956_film)",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Cimarron",
+          "aliases": [],
+          "desc": "1931 film by Wesley Ruggles",
+          "url": "https://en.wikipedia.org/wiki/Cimarron_(1931_film)",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Mrs. Miniver",
+          "aliases": [],
+          "desc": "1942 film by William Wyler",
+          "url": "https://en.wikipedia.org/wiki/Mrs._Miniver",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "All the King's Men",
+          "aliases": [],
+          "desc": "1949 film by Robert Rossen",
+          "url": "https://en.wikipedia.org/wiki/All_the_King%27s_Men_(1949_film)",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Going My Way",
+          "aliases": [],
+          "desc": "1944 film by Leo McCarey",
+          "url": "https://en.wikipedia.org/wiki/Going_My_Way",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "The Great Ziegfeld",
+          "aliases": [
+            "Great Ziegfeld"
+          ],
+          "desc": "1936 film by Robert Zigler Leonard",
+          "url": "https://en.wikipedia.org/wiki/The_Great_Ziegfeld",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "The Greatest Show on Earth",
+          "aliases": [
+            "Greatest Show on Earth"
+          ],
+          "desc": "1952 film by Cecil B. DeMille",
+          "url": "https://en.wikipedia.org/wiki/The_Greatest_Show_on_Earth_(film)",
+          "rank": 39,
+          "tier": "rare"
+        },
+        {
+          "name": "Marty",
+          "aliases": [],
+          "desc": "1955 film directed by Delbert Mann",
+          "url": "https://en.wikipedia.org/wiki/Marty_(film)",
+          "rank": 40,
+          "tier": "deep"
+        },
+        {
+          "name": "The Life of Emile Zola",
+          "aliases": [
+            "Life of Emile Zola"
+          ],
+          "desc": "1937 film by William Dieterle",
+          "url": "https://en.wikipedia.org/wiki/The_Life_of_Emile_Zola",
+          "rank": 41,
+          "tier": "deep"
+        },
+        {
+          "name": "Cavalcade",
+          "aliases": [],
+          "desc": "1933 film by Frank Lloyd",
+          "url": "https://en.wikipedia.org/wiki/Cavalcade_(1933_film)",
+          "rank": 42,
+          "tier": "deep"
+        },
+        {
+          "name": "Tom Jones",
+          "aliases": [],
+          "desc": "1963 British adventure comedy film directed by Tony Richardson",
+          "url": "https://en.wikipedia.org/wiki/Tom_Jones_(1963_film)",
+          "rank": 43,
+          "tier": "deep"
+        },
+        {
+          "name": "You Can't Take It With You",
+          "aliases": [],
+          "desc": "1938 film by Frank Capra",
+          "url": "https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_(film)",
+          "rank": 44,
+          "tier": "deep"
+        },
+        {
+          "name": "Gigi",
+          "aliases": [],
+          "desc": "1958 film by Vincente Minnelli",
+          "url": "https://en.wikipedia.org/wiki/Gigi_(1958_film)",
+          "rank": 45,
+          "tier": "deep"
+        },
+        {
+          "name": "Gentleman's Agreement",
+          "aliases": [],
+          "desc": "1947 film by Elia Kazan",
+          "url": "https://en.wikipedia.org/wiki/Gentleman%27s_Agreement",
+          "rank": 46,
+          "tier": "deep"
+        },
+        {
+          "name": "Hamlet",
+          "aliases": [],
+          "desc": "1948 film directed by Laurence Olivier",
+          "url": "https://en.wikipedia.org/wiki/Hamlet_(1948_film)",
+          "rank": 47,
+          "tier": "deep"
+        },
+        {
+          "name": "Oliver!",
+          "aliases": [],
+          "desc": "1968 film directed by Carol Reed",
+          "url": "https://en.wikipedia.org/wiki/Oliver!_(film)",
+          "rank": 48,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Roots",
+      "prompt": "Name a Walt Disney animated feature film",
+      "answers": [
+        {
+          "name": "The Lion King",
+          "aliases": [
+            "Lion King"
+          ],
+          "desc": "1994 animated film directed by Roger Allers and Rob Minkoff",
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Frozen",
+          "aliases": [],
+          "desc": "2013 animated film directed by Chris Buck and Jennifer Lee",
+          "url": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Lady and the Tramp",
+          "aliases": [],
+          "desc": "1955 animated film by Hamilton Luske, Clyde Geronimi and Wilfred Jackson",
+          "url": "https://en.wikipedia.org/wiki/Lady_and_the_Tramp",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Beauty and the Beast",
+          "aliases": [],
+          "desc": "1991 animated film directed by Gary Trousdale and Kirk Wise",
+          "url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Oliver & Company",
+          "aliases": [
+            "Oliver and Company"
+          ],
+          "desc": "1988 animated film directed by George Scribner",
+          "url": "https://en.wikipedia.org/wiki/Oliver_%26_Company",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "One Hundred and One Dalmatians",
+          "aliases": [
+            "101 Dalmatians"
+          ],
+          "desc": "1961 animated film directed by Hamilton Luske, Clyde Geronimi, and Wolfgang Reitherman",
+          "url": "https://en.wikipedia.org/wiki/One_Hundred_and_One_Dalmatians",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Tangled",
+          "aliases": [],
+          "desc": "2010 animated film directed by Nathan Greno and Byron Howard",
+          "url": "https://en.wikipedia.org/wiki/Tangled",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sleeping Beauty",
+          "aliases": [],
+          "desc": "1959 animated film",
+          "url": "https://en.wikipedia.org/wiki/Sleeping_Beauty_(1959_film)",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mulan",
+          "aliases": [],
+          "desc": "1998 animated film directed by Barry Cook and Tony Bancroft",
+          "url": "https://en.wikipedia.org/wiki/Mulan_(1998_film)",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Brother Bear",
+          "aliases": [],
+          "desc": "2003 animated film directed by Aaron Blaise and Robert Walker",
+          "url": "https://en.wikipedia.org/wiki/Brother_Bear",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Great Mouse Detective",
+          "aliases": [
+            "Basil, the Great Mouse Detective",
+            "Great Mouse Detective",
+            "The Adventures of the Great Mouse Detective"
+          ],
+          "desc": "1986 animated film directed by John Musker, David Michener, Ron Clements and Burny Mattinson",
+          "url": "https://en.wikipedia.org/wiki/The_Great_Mouse_Detective",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Hunchback of Notre Dame",
+          "aliases": [
+            "Hunchback of Notre Dame",
+            "The Bells of Notre Dame"
+          ],
+          "desc": "1996 animated film directed by Gary Trousdale and Kirk Wise",
+          "url": "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_(1996_film)",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Frozen 2",
+          "aliases": [
+            "Frozen II",
+            "Frozen Two"
+          ],
+          "desc": "2019 animated film directed by Chris Buck and Jennifer Lee",
+          "url": "https://en.wikipedia.org/wiki/Frozen_2",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Rescuers Down Under",
+          "aliases": [
+            "Rescuers Down Under"
+          ],
+          "desc": "1990 animated film directed by Hendel Butoy and Mike Gabriel",
+          "url": "https://en.wikipedia.org/wiki/The_Rescuers_Down_Under",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Wreck-It Ralph",
+          "aliases": [],
+          "desc": "2012 animated film directed by Rich Moore",
+          "url": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Pocahontas",
+          "aliases": [],
+          "desc": "1995 animated film directed by Mike Gabriel and Eric Goldberg",
+          "url": "https://en.wikipedia.org/wiki/Pocahontas_(1995_film)",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "The Emperor's New Groove",
+          "aliases": [
+            "Emperor's New Groove"
+          ],
+          "desc": "2000 animated film directed by Mark Dindal",
+          "url": "https://en.wikipedia.org/wiki/The_Emperor%27s_New_Groove",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "The Many Adventures of Winnie the Pooh",
+          "aliases": [
+            "Winnie the Pooh",
+            "Many Adventures of Winnie the Pooh"
+          ],
+          "desc": "1977 animated film directed by Wolfgang Reitherman and John Lounsbery",
+          "url": "https://en.wikipedia.org/wiki/The_Many_Adventures_of_Winnie_the_Pooh",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "Treasure Planet",
+          "aliases": [],
+          "desc": "2002 animated film directed by John Musker and Ron Clements",
+          "url": "https://en.wikipedia.org/wiki/Treasure_Planet",
+          "rank": 19,
+          "tier": "rare"
+        },
+        {
+          "name": "Raya and the Last Dragon",
+          "aliases": [],
+          "desc": "2021 animated film directed by Don Hall and Carlos López Estrada",
+          "url": "https://en.wikipedia.org/wiki/Raya_and_the_Last_Dragon",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "Dinosaur",
+          "aliases": [
+            "Disney's Dinosaur"
+          ],
+          "desc": "2000 animated film directed by Ralph Zondag and Eric Leighton",
+          "url": "https://en.wikipedia.org/wiki/Dinosaur_(2000_film)",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "Ralph Breaks the Internet",
+          "aliases": [
+            "Ralph Breaks the Internet Wreck-It Ralph 2",
+            "Ralph Breaks the Internet: Wreck-It Ralph II",
+            "Ralph Breaks the Internet: Wreck-It Ralph Two",
+            "Wreck It Ralph 2",
+            "Wreck It Ralph Breaks the Internet",
+            "Wreck It Ralph II",
+            "Wreck It Ralph Two"
+          ],
+          "desc": "2018 animated film directed by Rich Moore and Phil Johnston",
+          "url": "https://en.wikipedia.org/wiki/Ralph_Breaks_the_Internet",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "Home on the Range",
+          "aliases": [],
+          "desc": "2004 animated film directed by Will Finn and John Sanford",
+          "url": "https://en.wikipedia.org/wiki/Home_on_the_Range_(2004_film)",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "Wish",
+          "aliases": [],
+          "desc": "2023 animated film directed by Chris Buck and Fawn Veerasunthorn",
+          "url": "https://en.wikipedia.org/wiki/Wish_(film)",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "A Goofy Movie",
+          "aliases": [
+            "Goofy Movie"
+          ],
+          "desc": "1995 animated film directed by Kevin Lima",
+          "url": "https://en.wikipedia.org/wiki/A_Goofy_Movie",
+          "rank": 25,
+          "tier": "deep"
+        },
+        {
+          "name": "Strange World",
+          "aliases": [
+            "Searcher Clade"
+          ],
+          "desc": "2022 animated film directed by Don Hall",
+          "url": "https://en.wikipedia.org/wiki/Strange_World_(film)",
+          "rank": 26,
+          "tier": "deep"
+        },
+        {
+          "name": "Hexed",
+          "aliases": [
+            "Disney's Hexed"
+          ],
+          "desc": "2026 animated film directed by Fawn Veerasunthorn and Jason Hand",
+          "url": "https://en.wikipedia.org/wiki/Hexed_(2026_film)",
+          "rank": 27,
+          "tier": "deep"
+        },
+        {
+          "name": "Tarzan & Jane",
+          "aliases": [
+            "Tarzan and Jane"
+          ],
+          "desc": "2002 film by Steve Loter",
+          "url": "https://en.wikipedia.org/wiki/Tarzan_%26_Jane",
+          "rank": 28,
+          "tier": "deep"
+        },
+        {
+          "name": "Frozen 3",
+          "aliases": [
+            "Frozen III"
+          ],
+          "desc": "2027 animated film directed by Jennifer Lee",
+          "url": "https://en.wikipedia.org/wiki/Frozen_3",
+          "rank": 29,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Burrow",
+      "prompt": "Name a Pixar feature film",
+      "answers": [
+        {
+          "name": "Cars",
+          "aliases": [],
+          "desc": "2006 animated film directed by John Lasseter",
+          "url": "https://en.wikipedia.org/wiki/Cars_(film)",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Coco",
+          "aliases": [],
+          "desc": "2017 animated film directed by Lee Unkrich and Adrian Molina",
+          "url": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Incredibles 2",
+          "aliases": [
+            "The Incredibles 2"
+          ],
+          "desc": "2018 animated film directed by Brad Bird",
+          "url": "https://en.wikipedia.org/wiki/Incredibles_2",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Soul",
+          "aliases": [],
+          "desc": "2020 American computer-animated film",
+          "url": "https://en.wikipedia.org/wiki/Soul_(2020_film)",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Lightyear",
+          "aliases": [],
+          "desc": "2022 animated film by Angus MacLane",
+          "url": "https://en.wikipedia.org/wiki/Lightyear_(film)",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Cars 3",
+          "aliases": [],
+          "desc": "2017 American animated film directed by Brian Fee",
+          "url": "https://en.wikipedia.org/wiki/Cars_3",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Inside Out 2",
+          "aliases": [
+            "IO2"
+          ],
+          "desc": "2024 animated film directed by Kelsey Mann",
+          "url": "https://en.wikipedia.org/wiki/Inside_Out_2",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Planes",
+          "aliases": [],
+          "desc": "2013 animated film directed by Klay Hall",
+          "url": "https://en.wikipedia.org/wiki/Planes_(film)",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Gatto",
+          "aliases": [],
+          "desc": "upcoming animated film directed by Enrico Casarosa",
+          "url": "https://en.wikipedia.org/wiki/Gatto_(film)",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Buzz Lightyear of Star Command: The Adventure Begins",
+          "aliases": [],
+          "desc": "2000 American animated film by Tad Stones",
+          "url": "https://en.wikipedia.org/wiki/Buzz_Lightyear_of_Star_Command:_The_Adventure_Begins",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lava",
+          "aliases": [],
+          "desc": "2014 animated short film directed by James Ford Murphy",
+          "url": "https://en.wikipedia.org/wiki/Lava_(2014_film)",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Knick Knack",
+          "aliases": [],
+          "desc": "1989 film directed by John Lasseter",
+          "url": "https://en.wikipedia.org/wiki/Knick_Knack",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "The Blue Umbrella",
+          "aliases": [
+            "Blue Umbrella"
+          ],
+          "desc": "2013 short film directed by Saschka Unseld",
+          "url": "https://en.wikipedia.org/wiki/The_Blue_Umbrella_(2013_film)",
+          "rank": 13,
+          "tier": "rare"
+        },
+        {
+          "name": "Partly Cloudy",
+          "aliases": [],
+          "desc": "2009 film directed by Peter Sohn",
+          "url": "https://en.wikipedia.org/wiki/Partly_Cloudy",
+          "rank": 14,
+          "tier": "rare"
+        },
+        {
+          "name": "Sanjay's Super Team",
+          "aliases": [],
+          "desc": "2015 animated short film by Sanjay Patel",
+          "url": "https://en.wikipedia.org/wiki/Sanjay%27s_Super_Team",
+          "rank": 15,
+          "tier": "rare"
+        },
+        {
+          "name": "Care Bears: Journey to Joke-a-lot",
+          "aliases": [],
+          "desc": "2004 animated film directed by Mike Fallows",
+          "url": "https://en.wikipedia.org/wiki/Care_Bears:_Journey_to_Joke-a-lot",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "Coco 2",
+          "aliases": [],
+          "desc": "upcoming animated film directed by Lee Unkrich and Adrian Molina",
+          "url": "https://en.wikipedia.org/wiki/Coco_2",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "Pixar Short Films Collection Volume 1",
+          "aliases": [],
+          "desc": "2007 film",
+          "url": "https://en.wikipedia.org/wiki/Pixar_Short_Films_Collection,_Volume_1",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "A Spark Story",
+          "aliases": [],
+          "desc": "2021 film directed by Jason Sterman and Leanne Dare",
+          "url": "https://en.wikipedia.org/wiki/A_Spark_Story",
+          "rank": 19,
+          "tier": "deep"
+        },
+        {
+          "name": "Pixar Short Films Collection, Volume 3",
+          "aliases": [],
+          "desc": "film",
+          "url": "https://en.wikipedia.org/wiki/Pixar_Short_Films_Collection,_Volume_3",
+          "rank": 20,
+          "tier": "deep"
+        },
+        {
+          "name": "Tiny Toy Stories",
+          "aliases": [],
+          "desc": "1996 compilation of short films by Pixar",
+          "url": "https://en.wikipedia.org/wiki/Tiny_Toy_Stories",
+          "rank": 21,
+          "tier": "deep"
+        },
+        {
+          "name": "Light & Heavy",
+          "aliases": [],
+          "desc": "1991 animated short film directed by John Lasseter",
+          "url": "https://en.wikipedia.org/wiki/Light_%26_Heavy_(film)",
+          "rank": 22,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Bedrock",
+      "prompt": "Name a Studio Ghibli animated film",
+      "answers": [
+        {
+          "name": "Spirited Away",
+          "aliases": [
+            "Sen to Chihiro no Kamikakushi"
+          ],
+          "desc": "2001 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Spirited_Away",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Princess Mononoke",
+          "aliases": [
+            "Mononoke-hime"
+          ],
+          "desc": "1997 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "My Neighbor Totoro",
+          "aliases": [
+            "Tonari no Totoro"
+          ],
+          "desc": "1988 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Howl's Moving Castle",
+          "aliases": [
+            "Howl no Ugoku Shiro"
+          ],
+          "desc": "2004 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Castle in the Sky",
+          "aliases": [
+            "Laputa",
+            "Laputa: Castle in the Sky",
+            "Tenkū no Shiro Laputa",
+            "Tenkuu no Shiro Laputa"
+          ],
+          "desc": "1986 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Grave of the Fireflies",
+          "aliases": [
+            "Hotaru no Haka"
+          ],
+          "desc": "1988 anime film directed by Isao Takahata",
+          "url": "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Ponyo",
+          "aliases": [
+            "Gake no ue no Ponyo",
+            "Ponyo on the Cliff by the Sea"
+          ],
+          "desc": "2008 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Ponyo",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Porco Rosso",
+          "aliases": [
+            "Kurenai no Buta"
+          ],
+          "desc": "1992 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Porco_Rosso",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Kiki's Delivery Service",
+          "aliases": [
+            "Kiki the Little Witch",
+            "Majo no Takkyūbin",
+            "Majo no Takkyuubin",
+            "Witch Delivery Service"
+          ],
+          "desc": "1989 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Wind Rises",
+          "aliases": [
+            "Kaze Tachinu",
+            "Wind Rises"
+          ],
+          "desc": "2013 film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Arrietty",
+          "aliases": [
+            "The Secret World of Arrietty",
+            "Karigurashi no Arrietty",
+            "The Borrower Arrietty"
+          ],
+          "desc": "2010 anime film directed by Hiromasa Yonebayashi",
+          "url": "https://en.wikipedia.org/wiki/Arrietty",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Cat Returns",
+          "aliases": [
+            "Baron: The Cat Returns",
+            "Cat Returns",
+            "Neko no Ongaeshi"
+          ],
+          "desc": "2002 anime film directed by Hiroyuki Morita",
+          "url": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Boy and the Heron",
+          "aliases": [
+            "How Do You Live?",
+            "Kimitachi wa Do Ikiru ka"
+          ],
+          "desc": "2023 anime film directed by Hayao Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Only Yesterday",
+          "aliases": [
+            "Omohide Poro Poro",
+            "Omoide Poro Poro"
+          ],
+          "desc": "1991 Japanese animated film directed by Isao Takahata",
+          "url": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Whisper of the Heart",
+          "aliases": [
+            "Mimi o Sumaseba",
+            "Mimi wo Sumaseba"
+          ],
+          "desc": "1995 anime film directed by Yoshifumi Kondō",
+          "url": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+          "rank": 15,
+          "tier": "rare"
+        },
+        {
+          "name": "Tales from Earthsea",
+          "aliases": [
+            "Gedo Senki"
+          ],
+          "desc": "2006 anime film directed by Gorō Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Tales_from_Earthsea_(film)",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "The Tale of the Princess Kaguya",
+          "aliases": [
+            "Kaguya-Hime no Monogatari",
+            "Tale of the Princess Kaguya"
+          ],
+          "desc": "2013 Japanese animated film directed by Isao Takahata",
+          "url": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "When Marnie Was There",
+          "aliases": [
+            "Marnie of [My] Memories",
+            "Omoide no Marnie"
+          ],
+          "desc": "2014 anime film directed by Hiromasa Yonebayashi",
+          "url": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "Pom Poko",
+          "aliases": [
+            "Heisei Tanuki Gassen Ponpoko",
+            "Pompoko"
+          ],
+          "desc": "1994 anime film directed by Isao Takahata",
+          "url": "https://en.wikipedia.org/wiki/Pom_Poko",
+          "rank": 19,
+          "tier": "rare"
+        },
+        {
+          "name": "From Up on Poppy Hill",
+          "aliases": [
+            "Coquelicot-zaka kara",
+            "Kokuriko-zaka kara"
+          ],
+          "desc": "2011 anime film directed by Gorō Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "Ghost in the Shell 2: Innocence",
+          "aliases": [
+            "Innocence"
+          ],
+          "desc": "2004 anime film directed by Mamoru Oshii",
+          "url": "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_2:_Innocence",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "My Neighbors the Yamadas",
+          "aliases": [
+            "Hōhokekyo Tonari no Yamada-kun",
+            "My Neighbours the Yamadas"
+          ],
+          "desc": "1999 anime film directed by Isao Takahata",
+          "url": "https://en.wikipedia.org/wiki/My_Neighbors_the_Yamadas",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "The Red Turtle",
+          "aliases": [
+            "Red Turtle"
+          ],
+          "desc": "2016 feature-length animated film by Michaël Dudok de Wit",
+          "url": "https://en.wikipedia.org/wiki/The_Red_Turtle",
+          "rank": 23,
+          "tier": "deep"
+        },
+        {
+          "name": "Ocean Waves",
+          "aliases": [
+            "I Can Hear the Sea",
+            "Umi ga Kikoeru"
+          ],
+          "desc": "1993 anime television film directed by Tomomi Mochizuki",
+          "url": "https://en.wikipedia.org/wiki/Ocean_Waves",
+          "rank": 24,
+          "tier": "deep"
+        },
+        {
+          "name": "Earwig and the Witch",
+          "aliases": [
+            "Aya and the Witch",
+            "Aya to Majo"
+          ],
+          "desc": "2020 anime film directed by Gorō Miyazaki",
+          "url": "https://en.wikipedia.org/wiki/Earwig_and_the_Witch",
+          "rank": 25,
+          "tier": "deep"
+        },
+        {
+          "name": "Iblard Jikan",
+          "aliases": [],
+          "desc": "2007 animation film",
+          "url": "https://en.wikipedia.org/wiki/Iblard_Jikan",
+          "rank": 26,
+          "tier": "deep"
+        },
+        {
+          "name": "The Story of Yanagawa's Canals",
+          "aliases": [
+            "Yanagawa Horiwari Monogatari"
+          ],
+          "desc": "1987 documentary film directed by Isao Takahata",
+          "url": "https://en.wikipedia.org/wiki/The_Story_of_Yanagawa%27s_Canals",
+          "rank": 27,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "The Vault",
+      "prompt": "Name a James Bond film",
+      "answers": [
+        {
+          "name": "Dr. No",
+          "aliases": [],
+          "desc": "1962 film by Terence Young",
+          "url": "https://en.wikipedia.org/wiki/Dr._No_(film)",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Casino Royale",
+          "aliases": [],
+          "desc": "2006 film directed by Martin Campbell",
+          "url": "https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Spectre",
+          "aliases": [],
+          "desc": "2015 film by Sam Mendes",
+          "url": "https://en.wikipedia.org/wiki/Spectre_(2015_film)",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Quantum of Solace",
+          "aliases": [],
+          "desc": "2008 film by Marc Forster",
+          "url": "https://en.wikipedia.org/wiki/Quantum_of_Solace",
+          "rank": 4,
+          "tier": "uncommon"
+        },
+        {
+          "name": "From Russia with Love",
+          "aliases": [],
+          "desc": "1963 film by Terence Young",
+          "url": "https://en.wikipedia.org/wiki/From_Russia_with_Love_(film)",
+          "rank": 5,
+          "tier": "uncommon"
+        },
+        {
+          "name": "No Time to Die",
+          "aliases": [],
+          "desc": "2021 film directed by Cary Joji Fukunaga",
+          "url": "https://en.wikipedia.org/wiki/No_Time_to_Die",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "You Only Live Twice",
+          "aliases": [],
+          "desc": "1967 film directed by Lewis Gilbert",
+          "url": "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Diamonds Are Forever",
+          "aliases": [],
+          "desc": "1971 film by Guy Hamilton",
+          "url": "https://en.wikipedia.org/wiki/Diamonds_Are_Forever_(film)",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Thunderball",
+          "aliases": [],
+          "desc": "1965 film by Terence Young",
+          "url": "https://en.wikipedia.org/wiki/Thunderball_(film)",
+          "rank": 9,
+          "tier": "rare"
+        },
+        {
+          "name": "Live and Let Die",
+          "aliases": [],
+          "desc": "1973 film directed by Guy Hamilton",
+          "url": "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)",
+          "rank": 10,
+          "tier": "rare"
+        },
+        {
+          "name": "Octopussy",
+          "aliases": [],
+          "desc": "1983 film by John Glen",
+          "url": "https://en.wikipedia.org/wiki/Octopussy",
+          "rank": 11,
+          "tier": "rare"
+        },
+        {
+          "name": "On Her Majesty's Secret Service",
+          "aliases": [
+            "OHMSS"
+          ],
+          "desc": "1969 film by Peter R. Hunt",
+          "url": "https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_(film)",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "The Man with the Golden Gun",
+          "aliases": [
+            "Man with the Golden Gun"
+          ],
+          "desc": "1974 film by Guy Hamilton",
+          "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)",
+          "rank": 13,
+          "tier": "deep"
+        },
+        {
+          "name": "Licence to Kill",
+          "aliases": [
+            "License to Kill"
+          ],
+          "desc": "1989 film by John Glen",
+          "url": "https://en.wikipedia.org/wiki/Licence_to_Kill",
+          "rank": 14,
+          "tier": "deep"
+        },
+        {
+          "name": "Never Say Never Again",
+          "aliases": [],
+          "desc": "1983 film by Irvin Kershner",
+          "url": "https://en.wikipedia.org/wiki/Never_Say_Never_Again",
+          "rank": 15,
+          "tier": "deep"
+        }
+      ]
+    }
+  ]
+}

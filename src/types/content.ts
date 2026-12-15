@@ -1,67 +1,74 @@
 export type Tier = "common" | "uncommon" | "rare" | "deep";
 
-export interface Answer {
-  text: string;
-  aliases?: string[];
-  keywords?: string[][];
-  tier: Tier;
-  fact: string;
-  source: string;
-}
+export type LevelName =
+  | "Topsoil"
+  | "Roots"
+  | "Burrow"
+  | "Bedrock"
+  | "The Vault";
 
-export interface Prompt {
+export interface HoleIndexEntry {
+  n: number;
   id: string;
+  theme: string;
+}
+
+export interface HoleAnswer {
+  name: string;
+  aliases: string[];
+  desc: string;
+  url: string;
+  rank: number;
+  tier: Tier;
+}
+
+export interface HoleLevel {
+  level: LevelName;
   prompt: string;
-  category: string;
-  answers: Answer[];
+  answers: HoleAnswer[];
 }
 
-export interface ContentFile {
-  version: number;
-  status: "draft" | "verified";
-  prompts: Prompt[];
+export interface HoleData {
+  id: string;
+  theme: string;
+  levels: HoleLevel[];
 }
 
-export interface PromptResult {
-  promptId: string;
-  promptText: string;
+export interface LevelResult {
+  level: LevelName;
+  prompt: string;
   playerInput: string;
-  matchedAnswer: Answer | null;
+  matchedAnswer: HoleAnswer | null;
   tier: Tier | "miss";
   feet: number;
-  timedOut?: boolean;
+  totalAnswers: number;
+  gaveUp?: boolean;
+  outOfTries?: boolean;
 }
 
-export interface DailyResult {
-  fileNumber: number;
+export interface HoleRunResult {
+  holeNumber: number;
+  holeId: string;
+  theme: string;
   dateKey: string;
-  results: PromptResult[];
+  results: LevelResult[];
   totalFeet: number;
-  layer: string;
+  finalLevel: LevelName;
 }
 
 export interface PlayerStats {
   currentStreak: number;
   bestStreak: number;
-  gamesPlayed: number;
+  holesPlayed: number;
   deepestDigEver: number;
+  totalFeetAccumulated: number;
   lastCompletedDateKey: string | null;
-  lastCompletedFileNumber: number | null;
+  lastCompletedHoleNumber: number | null;
 }
 
 export interface PendingSuggestion {
-  promptId: string;
+  holeId: string;
+  level: LevelName;
   inputText: string;
   date: string;
-}
-
-export interface AnswerTelemetryEvent {
-  promptId: string;
-  promptText: string;
-  category: string;
-  inputText: string;
-  matchedAnswerText: string | null;
-  tier: Tier | "miss";
-  feet: number;
-  timestamp: string;
 }

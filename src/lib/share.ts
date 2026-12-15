@@ -1,5 +1,5 @@
 import { SITE_URL } from "../config";
-import { DailyResult, Tier } from "../types/content";
+import { HoleRunResult, Tier } from "../types/content";
 
 const TIER_EMOJI: Record<Tier | "miss", string> = {
   miss: "⬜",
@@ -14,16 +14,42 @@ export function getEmojiForTier(tier: Tier | "miss"): string {
 }
 
 export function buildShareText(
-  result: DailyResult,
+  result: HoleRunResult,
   siteUrl: string = SITE_URL
 ): string {
   const emojiRow = result.results
     .map((r) => getEmojiForTier(r.tier))
     .join("");
   return [
-    `🐇 Rabbit Hole #${result.fileNumber}`,
+    `🐇 Rabbit Hole #${result.holeNumber} · ${result.theme}`,
     emojiRow,
-    `${result.totalFeet} ft · ${result.layer}`,
+    `${result.totalFeet} ft`,
     siteUrl,
   ].join("\n");
 }
+
+export async function copyTextToClipboard(text: string): Promise<boolean> {
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch {
+    // fallback below
+  }
+  try {
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
+    document.body.appendChild(textarea);
+    textarea.focus();
+    textarea.select();
+    const ok = document.execCommand("copy");
+    document.body.removeChild(textarea);
+    return ok;
+  } catch {
+    return false;
+  }
+}
+

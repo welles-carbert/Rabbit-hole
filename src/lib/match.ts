@@ -1,42 +1,9 @@
-import { Answer } from "../types/content";
+import { HoleAnswer } from "../types/content";
 
 export type MatchOutcome =
-  | { status: "exact"; answer: Answer }
-  | { status: "keywords"; answer: Answer }
-  | { status: "fuzzy"; answer: Answer }
+  | { status: "exact"; answer: HoleAnswer }
+  | { status: "fuzzy"; answer: HoleAnswer }
   | { status: "none" };
-
-const STOP_WORDS = new Set([
-  "the",
-  "a",
-  "an",
-  "of",
-  "in",
-  "on",
-  "for",
-  "to",
-  "and",
-  "or",
-  "with",
-  "by",
-  "at",
-  "from",
-  "that",
-  "was",
-  "is",
-  "are",
-  "our",
-  "we",
-  "only",
-  "use",
-  "project",
-  "operation",
-  "scandal",
-  "affair",
-  "program",
-  "club",
-  "group",
-]);
 
 /**
  * Normalize both input and candidates:
@@ -55,12 +22,6 @@ export function normalizeText(raw: string): string {
     .trim()
     .replace(/^(the|a|an)\s+/i, "")
     .trim();
-}
-
-export function getSignificantTokens(normalized: string): string[] {
-  const allTokens = normalized.split(" ").filter(Boolean);
-  const sig = allTokens.filter((t) => !STOP_WORDS.has(t) && t.length >= 2);
-  return sig.length > 0 ? sig : allTokens;
 }
 
 export function levenshteinDistance(a: string, b: string): number {
@@ -91,17 +52,17 @@ export function allowedFuzzyDistance(candidateLength: number): number {
   return 2;
 }
 
-export function matchAnswer(input: string, answers: Answer[]): MatchOutcome {
+export function matchAnswer(input: string, answers: HoleAnswer[]): MatchOutcome {
   const normInput = normalizeText(input);
 
-  // Rule 4: Inputs shorter than 3 characters never match.
-  if (normInput.length < 3) {
+  // Reject empty or single-character inputs; allow 2-char exact matches (e.g. "Io", "Up", "U2")
+  if (normInput.length < 2) {
     return { status: "none" };
   }
 
-  // Rule 1: Exact: normalized input equals normalized text or any normalized alias -> match.
+  // Rule 1: Exact match against normalized name or any normalized alias
   for (const answer of answers) {
-    const candidates = [answer.text, ...(answer.aliases ?? [])];
+    const candidates = [answer.name, ...(answer.aliases ?? [])];
     for (const candidate of candidates) {
       const normCandidate = normalizeText(candidate);
       if (normCandidate.length > 0 && normInput === normCandidate) {
@@ -110,108 +71,42 @@ export function matchAnswer(input: string, answers: Answer[]): MatchOutcome {
     }
   }
 
-  // Rule 2: Keywords: for each keyword set, if the normalized input contains every keyword in the set (each keyword normalized) -> match.
-  for (const answer of answers) {
-    if (!answer.keywords) continue;
-    for (const kwSet of answer.keywords) {
-      if (kwSet.length === 0) continue;
-      const allPresent = kwSet.every((kw) => {
-        const normKw = normalizeText(kw);
-        return normKw.length > 0 && normInput.includes(normKw);
-      });
-      if (allPresent) {
-        return { status: "keywords", answer };
-      }
-    }
+  // Inputs shorter than 3 characters never fuzzy match
+  if (normInput.length < 3) {
+    return { status: "none" };
   }
 
-  // Rule 2b: Significant token containment (e.g. "project mk-ultra" matches "mk ultra",
-  // "Project Midnight Climax" matches "Operation Midnight Climax", "Blue Book UFO" matches "Project Blue Book").
-  const inputTokens = new Set(normInput.split(" ").filter(Boolean));
-  const tokenContainedMatches: Answer[] = [];
+  // Rule 2: Fuzzy match via Levenshtein distance against name and aliases
+  // Pick the unique closest fuzzy match (if tied on best distance among multiple answers, do not guess)
+  let bestDistance = Infinity;
+  let bestMatches: HoleAnswer[] = [];
 
   for (const answer of answers) {
-    const candidates = [answer.text, ...(answer.aliases ?? [])];
-    let matchedByTokens = false;
-
-    for (const candidate of candidates) {
-      const normCandidate = normalizeText(candidate);
-      if (!normCandidate || normCandidate.length < 4) continue;
-
-      // Substring containment if candidate is at least 5 chars and appears as whole words in input
-      const candidateWords = normCandidate.split(" ").filter(Boolean);
-      if (
-        candidateWords.length >= 1 &&
-        normCandidate.length >= 4 &&
-        candidateWords.every((w) => inputTokens.has(w))
-      ) {
-        matchedByTokens = true;
-        break;
-      }
-
-      // Significant token match (ignoring generic prefixes like "operation" / "project" / "scandal")
-      const sigCandidateTokens = getSignificantTokens(normCandidate);
-      if (
-        sigCandidateTokens.length >= 1 &&
-        sigCandidateTokens.join("").length >= 4 &&
-        sigCandidateTokens.every((t) => inputTokens.has(t))
-      ) {
-        matchedByTokens = true;
-        break;
-      }
-    }
-
-    if (matchedByTokens) {
-      tokenContainedMatches.push(answer);
-    }
-  }
-
-  if (tokenContainedMatches.length === 1) {
-    return { status: "exact", answer: tokenContainedMatches[0] };
-  }
-
-  // Rule 3: Fuzzy: compute Levenshtein distance from the input to text and every alias
-  // (plus significant-token strings so "Project Midnite Climax" can fuzzy-confirm "Operation Midnight Climax").
-  const fuzzyMatches: Answer[] = [];
-  const normInputSig = getSignificantTokens(normInput).join(" ");
-
-  for (const answer of answers) {
-    const candidates = [answer.text, ...(answer.aliases ?? [])];
-    let answerMatchedFuzzy = false;
+    const candidates = [answer.name, ...(answer.aliases ?? [])];
+    let minAnswerDist = Infinity;
 
     for (const candidate of candidates) {
       const normCandidate = normalizeText(candidate);
       if (!normCandidate) continue;
       const maxDist = allowedFuzzyDistance(normCandidate.length);
-      if (maxDist > 0) {
-        const dist = levenshteinDistance(normInput, normCandidate);
-        if (dist <= maxDist) {
-          answerMatchedFuzzy = true;
-          break;
-        }
-      }
-
-      // Also check significant-token string fuzzy distance
-      const sigCand = getSignificantTokens(normCandidate).join(" ");
-      const sigMaxDist = allowedFuzzyDistance(sigCand.length);
-      if (sigMaxDist > 0 && normInputSig.length >= 4) {
-        const sigDist = levenshteinDistance(normInputSig, sigCand);
-        if (sigDist <= sigMaxDist) {
-          answerMatchedFuzzy = true;
-          break;
-        }
+      if (maxDist === 0) continue;
+      const dist = levenshteinDistance(normInput, normCandidate);
+      if (dist <= maxDist && dist < minAnswerDist) {
+        minAnswerDist = dist;
       }
     }
 
-    if (answerMatchedFuzzy) {
-      fuzzyMatches.push(answer);
+    if (minAnswerDist < bestDistance) {
+      bestDistance = minAnswerDist;
+      bestMatches = [answer];
+    } else if (minAnswerDist === bestDistance && minAnswerDist !== Infinity) {
+      bestMatches.push(answer);
     }
   }
 
-  if (fuzzyMatches.length === 1) {
-    return { status: "fuzzy", answer: fuzzyMatches[0] };
+  if (bestMatches.length === 1) {
+    return { status: "fuzzy", answer: bestMatches[0] };
   }
 
-  // Rule 5: Otherwise: no match ("Not in the files yet"), 0 ft.
   return { status: "none" };
 }

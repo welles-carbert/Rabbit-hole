@@ -1,24 +1,23 @@
 import {
-  AnswerTelemetryEvent,
-  DailyResult,
+  HoleRunResult,
+  LevelName,
   PendingSuggestion,
   PlayerStats,
-  Tier,
 } from "../types/content";
 
-const STATS_KEY = "rabbithole_stats_v1";
-const TODAY_RESULT_KEY = "rabbithole_daily_result_v1";
+const STATS_KEY = "rabbithole_v2_stats";
+const TODAY_RESULT_KEY = "rabbithole_v2_daily_result";
 const PENDING_SUGGESTIONS_KEY = "pendingSuggestions";
-const TELEMETRY_LOG_KEY = "rabbithole_telemetry_log_v1";
 const MUTE_KEY = "rabbithole_muted_v1";
 
 const DEFAULT_STATS: PlayerStats = {
   currentStreak: 0,
   bestStreak: 0,
-  gamesPlayed: 0,
+  holesPlayed: 0,
   deepestDigEver: 0,
+  totalFeetAccumulated: 0,
   lastCompletedDateKey: null,
-  lastCompletedFileNumber: null,
+  lastCompletedHoleNumber: null,
 };
 
 export function loadPlayerStats(): PlayerStats {
@@ -30,22 +29,31 @@ export function loadPlayerStats(): PlayerStats {
       currentStreak:
         typeof parsed.currentStreak === "number" ? parsed.currentStreak : 0,
       bestStreak: typeof parsed.bestStreak === "number" ? parsed.bestStreak : 0,
-      gamesPlayed:
-        typeof parsed.gamesPlayed === "number" ? parsed.gamesPlayed : 0,
+      holesPlayed:
+        typeof parsed.holesPlayed === "number" ? parsed.holesPlayed : 0,
       deepestDigEver:
         typeof parsed.deepestDigEver === "number" ? parsed.deepestDigEver : 0,
+      totalFeetAccumulated:
+        typeof parsed.totalFeetAccumulated === "number"
+          ? parsed.totalFeetAccumulated
+          : 0,
       lastCompletedDateKey:
         typeof parsed.lastCompletedDateKey === "string"
           ? parsed.lastCompletedDateKey
           : null,
-      lastCompletedFileNumber:
-        typeof parsed.lastCompletedFileNumber === "number"
-          ? parsed.lastCompletedFileNumber
+      lastCompletedHoleNumber:
+        typeof parsed.lastCompletedHoleNumber === "number"
+          ? parsed.lastCompletedHoleNumber
           : null,
     };
   } catch {
     return { ...DEFAULT_STATS };
   }
+}
+
+export function getAverageFeet(stats: PlayerStats): number {
+  if (stats.holesPlayed <= 0) return 0;
+  return Math.round(stats.totalFeetAccumulated / stats.holesPlayed);
 }
 
 export function savePlayerStats(stats: PlayerStats): void {
@@ -64,10 +72,9 @@ export function isPreviousDayKey(prevKey: string, currentKey: string): boolean {
   return currUTC - prevUTC === 86400000;
 }
 
-export function recordCompletedRound(result: DailyResult): PlayerStats {
+export function recordCompletedDailyHole(result: HoleRunResult): PlayerStats {
   const current = loadPlayerStats();
 
-  // Avoid double-counting if the same day's round is saved again
   if (current.lastCompletedDateKey === result.dateKey) {
     saveDailyResult(result);
     return current;
@@ -84,10 +91,11 @@ export function recordCompletedRound(result: DailyResult): PlayerStats {
   const updated: PlayerStats = {
     currentStreak: nextStreak,
     bestStreak: Math.max(current.bestStreak, nextStreak),
-    gamesPlayed: current.gamesPlayed + 1,
+    holesPlayed: current.holesPlayed + 1,
     deepestDigEver: Math.max(current.deepestDigEver, result.totalFeet),
+    totalFeetAccumulated: current.totalFeetAccumulated + result.totalFeet,
     lastCompletedDateKey: result.dateKey,
-    lastCompletedFileNumber: result.fileNumber,
+    lastCompletedHoleNumber: result.holeNumber,
   };
 
   savePlayerStats(updated);
@@ -95,12 +103,17 @@ export function recordCompletedRound(result: DailyResult): PlayerStats {
   return updated;
 }
 
-export function loadDailyResult(dateKey: string): DailyResult | null {
+export function loadDailyResult(dateKey: string): HoleRunResult | null {
   try {
     const raw = localStorage.getItem(TODAY_RESULT_KEY);
     if (!raw) return null;
-    const parsed = JSON.parse(raw) as DailyResult;
-    if (parsed && parsed.dateKey === dateKey && Array.isArray(parsed.results)) {
+    const parsed = JSON.parse(raw) as HoleRunResult;
+    if (
+      parsed &&
+      parsed.dateKey === dateKey &&
+      Array.isArray(parsed.results) &&
+      typeof parsed.holeId === "string"
+    ) {
       return parsed;
     }
     return null;
@@ -109,7 +122,7 @@ export function loadDailyResult(dateKey: string): DailyResult | null {
   }
 }
 
-export function saveDailyResult(result: DailyResult): void {
+export function saveDailyResult(result: HoleRunResult): void {
   try {
     localStorage.setItem(TODAY_RESULT_KEY, JSON.stringify(result));
   } catch {
@@ -117,12 +130,9 @@ export function saveDailyResult(result: DailyResult): void {
   }
 }
 
-/**
- * Unmatched inputs are saved to localStorage under `pendingSuggestions`
- * (prompt id + input text + date) for future review. No network calls.
- */
 export function savePendingSuggestion(
-  promptId: string,
+  holeId: string,
+  level: LevelName,
   inputText: string,
   date: string
 ): void {
@@ -136,13 +146,15 @@ export function savePendingSuggestion(
     const safeList = Array.isArray(list) ? list : [];
     const alreadyExists = safeList.some(
       (item) =>
-        item.promptId === promptId &&
+        item.holeId === holeId &&
+        item.level === level &&
         item.inputText.toLowerCase() === trimmed.toLowerCase() &&
         item.date === date
     );
     if (!alreadyExists) {
       safeList.push({
-        promptId,
+        holeId,
+        level,
         inputText: trimmed,
         date,
       });
@@ -153,21 +165,10 @@ export function savePendingSuggestion(
   }
 }
 
-export function loadPendingSuggestions(): PendingSuggestion[] {
-  try {
-    const raw = localStorage.getItem(PENDING_SUGGESTIONS_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
-  }
-}
-
 export function loadMutedPreference(): boolean {
   try {
     const raw = localStorage.getItem(MUTE_KEY);
-    if (raw === null) return true; // No sound by default
+    if (raw === null) return true;
     return raw === "true";
   } catch {
     return true;
@@ -181,38 +182,3 @@ export function saveMutedPreference(muted: boolean): void {
     // ignore
   }
 }
-
-export function recordAnswerTelemetry(event: {
-  promptId: string;
-  promptText: string;
-  category: string;
-  inputText: string;
-  matchedAnswerText: string | null;
-  tier: Tier | "miss";
-  feet: number;
-}): void {
-  try {
-    const raw = localStorage.getItem(TELEMETRY_LOG_KEY);
-    const list: AnswerTelemetryEvent[] = raw ? JSON.parse(raw) : [];
-    const safeList = Array.isArray(list) ? list : [];
-    safeList.push({
-      ...event,
-      timestamp: new Date().toISOString(),
-    });
-    localStorage.setItem(TELEMETRY_LOG_KEY, JSON.stringify(safeList));
-  } catch {
-    // ignore storage errors
-  }
-}
-
-export function loadAnswerTelemetry(): AnswerTelemetryEvent[] {
-  try {
-    const raw = localStorage.getItem(TELEMETRY_LOG_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
-  }
-}
-

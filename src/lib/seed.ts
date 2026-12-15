@@ -1,19 +1,5 @@
-import { LAUNCH_DATE, ROUND_SIZE } from "../config";
-import { Prompt } from "../types/content";
-
-/**
- * Deterministic PRNG: mulberry32
- */
-export function mulberry32(seed: number): () => number {
-  let a = seed >>> 0;
-  return function () {
-    a |= 0;
-    a = (a + 0x6d2b79f5) | 0;
-    let t = Math.imul(a ^ (a >>> 15), 1 | a);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
+import { LAUNCH_DATE } from "../config";
+import { HoleIndexEntry } from "../types/content";
 
 /**
  * Format a local Date as YYYY-MM-DD
@@ -25,19 +11,16 @@ export function getLocalDateKey(date: Date = new Date()): string {
   return `${year}-${month}-${day}`;
 }
 
-/**
- * Parse YYYY-MM-DD as local midnight timestamp
- */
 function parseLocalMidnightToUTC(dateStr: string): number {
   const [y, m, d] = dateStr.split("-").map(Number);
   return Date.UTC(y, m - 1, d);
 }
 
 /**
- * File number N = (whole days between LAUNCH_DATE and the player's local date) + 1.
- * A new file starts at local midnight.
+ * Hole number N = (whole days between LAUNCH_DATE and the player's local date) + 1.
+ * A new hole starts at local midnight.
  */
-export function getFileNumber(
+export function getHoleNumber(
   date: Date = new Date(),
   launchDateStr: string = LAUNCH_DATE
 ): number {
@@ -49,29 +32,38 @@ export function getFileNumber(
 }
 
 /**
- * Deterministic seeded shuffle using Fisher-Yates + mulberry32(fileNumber)
+ * Holes play in order from data/holes/index.json; after the last one, loop from hole 1.
  */
-export function getDailyPrompts(
-  bank: Prompt[],
-  fileNumber: number,
-  count: number = ROUND_SIZE
-): Prompt[] {
-  const copy = [...bank];
-  const rng = mulberry32(fileNumber);
-
-  for (let i = copy.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    const temp = copy[i];
-    copy[i] = copy[j];
-    copy[j] = temp;
-  }
-
-  return copy.slice(0, Math.min(count, copy.length));
+export function getHoleForNumber(
+  index: HoleIndexEntry[],
+  holeNumber: number
+): HoleIndexEntry | null {
+  if (index.length === 0) return null;
+  const zeroBased = ((Math.max(1, holeNumber) - 1) % index.length + index.length) % index.length;
+  return index[zeroBased];
 }
 
 /**
- * Milliseconds remaining until next local midnight
+ * Returns earlier holes (n < todayHoleNumber) in reverse chronological order
+ * so players can dig past holes as practice after finishing today's hole.
  */
+export function getPastHoles(
+  index: HoleIndexEntry[],
+  todayHoleNumber: number
+): { holeNumber: number; entry: HoleIndexEntry }[] {
+  if (index.length === 0 || todayHoleNumber <= 1) return [];
+  const count = Math.min(todayHoleNumber - 1, index.length);
+  const list: { holeNumber: number; entry: HoleIndexEntry }[] = [];
+  for (let offset = 1; offset <= count; offset++) {
+    const holeNumber = todayHoleNumber - offset;
+    const entry = getHoleForNumber(index, holeNumber);
+    if (entry) {
+      list.push({ holeNumber, entry });
+    }
+  }
+  return list;
+}
+
 export function getMsUntilNextLocalMidnight(now: Date = new Date()): number {
   const nextMidnight = new Date(
     now.getFullYear(),

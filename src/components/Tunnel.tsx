@@ -17,19 +17,14 @@ type ArtifactKind =
   | "map"
   | "coil";
 
-/**
- * Purely decorative 12x12 pixel SVG wall artifacts:
- * manila folder with black redaction bars, cassette tape,
- * rusty key, old light bulb, rolled map, coil.
- */
 const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
   switch (kind) {
     case "folder":
       return (
         <svg
           viewBox="0 0 12 12"
-          width={28}
-          height={28}
+          width={24}
+          height={24}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -43,8 +38,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={28}
-          height={28}
+          width={24}
+          height={24}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -58,8 +53,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={28}
-          height={28}
+          width={24}
+          height={24}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -74,8 +69,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={28}
-          height={28}
+          width={24}
+          height={24}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -90,8 +85,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={28}
-          height={28}
+          width={24}
+          height={24}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -105,8 +100,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={28}
-          height={28}
+          width={24}
+          height={24}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -124,23 +119,23 @@ interface WallArtifactDef {
   kind: ArtifactKind;
   side: "left" | "right";
   depthFt: number;
-  label: string;
 }
 
 const WALL_ARTIFACTS: WallArtifactDef[] = [
-  { kind: "folder", side: "left", depthFt: 20, label: "Redacted Folder" },
-  { kind: "bulb", side: "right", depthFt: 70, label: "Old Light Bulb" },
-  { kind: "key", side: "left", depthFt: 140, label: "Rusty Key" },
-  { kind: "cassette", side: "right", depthFt: 230, label: "Cassette Tape" },
-  { kind: "map", side: "left", depthFt: 340, label: "Rolled Map" },
-  { kind: "coil", side: "right", depthFt: 450, label: "Copper Coil" },
+  { kind: "folder", side: "left", depthFt: 25 },
+  { kind: "bulb", side: "right", depthFt: 85 },
+  { kind: "key", side: "left", depthFt: 170 },
+  { kind: "cassette", side: "right", depthFt: 270 },
+  { kind: "map", side: "left", depthFt: 380 },
+  { kind: "coil", side: "right", depthFt: 460 },
 ];
 
-const LAYER_STOPS = [0, 40, 100, 180, 280, 400, 520];
+// Matches the 5 depth layers: Topsoil (0), Roots (50), Burrow (125), Bedrock (225), The Vault (350..500)
+const LAYER_STOPS = [0, 50, 125, 225, 350, 500];
 
 function getLayerProgressFraction(totalFeet: number): number {
   if (totalFeet <= 0) return 0;
-  const segments = LAYER_STOPS.length - 1; // 6 equal columns
+  const segments = LAYER_STOPS.length - 1;
   for (let i = 0; i < segments; i++) {
     const start = LAYER_STOPS[i];
     const end = LAYER_STOPS[i + 1];
@@ -158,23 +153,15 @@ function getLayerTheme(totalFeet: number): {
   stoneAccent: string;
   isVault: boolean;
 } {
-  if (totalFeet >= 400) {
+  if (totalFeet >= 350) {
     return {
-      wallBg: "#111114",
-      shaftBg: "#0A0A0D",
-      stoneAccent: "#2A2B32",
-      isVault: true,
-    };
-  }
-  if (totalFeet >= 280) {
-    return {
-      wallBg: "#1D1E22",
-      shaftBg: "#131417",
+      wallBg: "#16171B",
+      shaftBg: "#0D0E12",
       stoneAccent: "#363840",
       isVault: true,
     };
   }
-  if (totalFeet >= 180) {
+  if (totalFeet >= 225) {
     return {
       wallBg: "#343438",
       shaftBg: "#232326",
@@ -182,7 +169,7 @@ function getLayerTheme(totalFeet: number): {
       isVault: false,
     };
   }
-  if (totalFeet >= 100) {
+  if (totalFeet >= 125) {
     return {
       wallBg: "#311F13",
       shaftBg: "#1E120A",
@@ -190,7 +177,7 @@ function getLayerTheme(totalFeet: number): {
       isVault: false,
     };
   }
-  if (totalFeet >= 40) {
+  if (totalFeet >= 50) {
     return {
       wallBg: "#442C1A",
       shaftBg: "#28190E",
@@ -215,59 +202,54 @@ export const Tunnel: React.FC<TunnelProps> = ({
   const layerName = getDepthLayer(totalFeet);
   const theme = getLayerTheme(totalFeet);
 
-  // Pick 2 nearby wall artifacts based on current depth so the walls scroll past artifacts as you dig
   const leftArtifact =
     WALL_ARTIFACTS.filter((a) => a.side === "left").find(
-      (a) => Math.abs(a.depthFt - totalFeet) <= 160
+      (a) => Math.abs(a.depthFt - totalFeet) <= 180
     ) ?? WALL_ARTIFACTS[0];
 
   const rightArtifact =
     WALL_ARTIFACTS.filter((a) => a.side === "right").find(
-      (a) => Math.abs(a.depthFt - totalFeet) <= 160
+      (a) => Math.abs(a.depthFt - totalFeet) <= 180
     ) ?? WALL_ARTIFACTS[1];
 
-  // Vertical scroll offset effect (compositor transform)
   const strataShift = (totalFeet * 0.6) % 24;
-
-  // Piecewise progress aligned with the 6-column layer ruler
   const progressFraction = getLayerProgressFraction(totalFeet);
 
   return (
     <div className="w-full space-y-2">
       <div
         className={`relative w-full overflow-hidden border-2 border-[#1A1612] ${
-          compact ? "h-32" : "h-40"
+          compact ? "h-24" : "h-28"
         } transition-colors duration-500`}
         style={{ backgroundColor: theme.wallBg }}
-        aria-label={`Tunnel depth: ${totalFeet} ft, Layer: ${layerName}`}
+        aria-label={`Tunnel depth: ${totalFeet} ft, Level: ${layerName}`}
       >
-        {/* Top surface grass/crust rim if in Topsoil */}
-        {totalFeet < 40 && (
+        {totalFeet < 50 && (
           <div
-            className="absolute inset-x-0 top-0 h-2.5 bg-[#4A5D23] border-b-2 border-[#2A1B10]"
+            className="absolute inset-x-0 top-0 h-2 bg-[#4A5D23] border-b-2 border-[#2A1B10]"
             aria-hidden="true"
           />
         )}
 
-        {/* Left Soil Wall with pixel strata & embedded artifact */}
+        {/* Left Soil Wall */}
         <div
-          className="absolute inset-y-0 left-0 w-1/4 border-r-2 border-[#1A1612] flex flex-col justify-between p-2"
+          className="absolute inset-y-0 left-0 w-1/4 border-r-2 border-[#1A1612] flex flex-col justify-between p-1.5"
           style={{ backgroundColor: theme.wallBg }}
           aria-hidden="true"
         >
           <div
-            className="w-full h-full relative transition-transform duration-500"
-            style={{ transform: `translateY(-${strataShift}px)` }}
+            className="w-full h-full relative transition-transform duration-500 flex flex-col justify-between"
+            style={{ transform: `translateY(-${strataShift * 0.4}px)` }}
           >
             <div
-              className="w-3 h-2 mb-3 opacity-60"
+              className="w-3 h-1.5 opacity-60"
               style={{ backgroundColor: theme.stoneAccent }}
             />
-            <div className="my-auto flex items-center justify-center opacity-85">
+            <div className="flex items-center justify-center opacity-85">
               <PixelArtifact kind={leftArtifact.kind} />
             </div>
             <div
-              className="w-4 h-2 mt-4 ml-auto opacity-60"
+              className="w-4 h-1.5 ml-auto opacity-60"
               style={{ backgroundColor: theme.stoneAccent }}
             />
           </div>
@@ -275,20 +257,19 @@ export const Tunnel: React.FC<TunnelProps> = ({
 
         {/* Center Tunnel Shaft */}
         <div
-          className="absolute inset-y-0 left-1/4 right-1/4 flex flex-col items-center justify-between py-2.5 px-2"
+          className="absolute inset-y-0 left-1/4 right-1/4 flex flex-col items-center justify-between py-2 px-2"
           style={{ backgroundColor: theme.shaftBg }}
         >
-          {/* Faint metal-door vault texture when in The Vault / Eyes Only */}
           {theme.isVault && (
             <div
-              className="pointer-events-none absolute inset-2 border border-[#363840] opacity-35 flex flex-col justify-between p-1.5"
+              className="pointer-events-none absolute inset-1.5 border border-[#363840] opacity-35 flex flex-col justify-between p-1"
               aria-hidden="true"
             >
               <div className="flex justify-between">
                 <span className="w-1.5 h-1.5 bg-[#7E8287]" />
                 <span className="w-1.5 h-1.5 bg-[#7E8287]" />
               </div>
-              <div className="mx-auto w-6 h-6 border-2 border-[#7E8287]" />
+              <div className="mx-auto w-5 h-5 border-2 border-[#7E8287]" />
               <div className="flex justify-between">
                 <span className="w-1.5 h-1.5 bg-[#7E8287]" />
                 <span className="w-1.5 h-1.5 bg-[#7E8287]" />
@@ -296,78 +277,75 @@ export const Tunnel: React.FC<TunnelProps> = ({
             </div>
           )}
 
-          {/* Top depth & layer readout */}
           <div className="z-10 flex items-center justify-center gap-1 text-[8px] sm:text-[10px] font-pixel tracking-tight text-[#F4EBD9] tabular-nums whitespace-nowrap">
             <span>{totalFeet} FT</span>
             <span aria-hidden="true">·</span>
             <span className="text-[#E6B85C]">{layerName.toUpperCase()}</span>
           </div>
 
-          {/* Pixel Rabbit in the shaft */}
           <div
             className={`z-10 transition-transform duration-500 ${
-              pose === "falling" ? "translate-y-2" : "translate-y-0"
+              pose === "falling" ? "translate-y-1.5" : "translate-y-0"
             }`}
           >
             <Rabbit
               pose={pose}
-              size={compact ? 52 : 60}
+              size={compact ? 42 : 48}
               showDirtBurst={showDirtBurst}
             />
           </div>
 
-          {/* Shaft floor ledge */}
           <div
-            className="z-10 w-4/5 h-1.5 border border-[#1A1612]"
+            className="z-10 w-4/5 h-1 border border-[#1A1612]"
             style={{ backgroundColor: theme.stoneAccent }}
             aria-hidden="true"
           />
         </div>
 
-        {/* Right Soil Wall with pixel strata & embedded artifact */}
+        {/* Right Soil Wall */}
         <div
-          className="absolute inset-y-0 right-0 w-1/4 border-l-2 border-[#1A1612] flex flex-col justify-between p-2"
+          className="absolute inset-y-0 right-0 w-1/4 border-l-2 border-[#1A1612] flex flex-col justify-between p-1.5"
           style={{ backgroundColor: theme.wallBg }}
           aria-hidden="true"
         >
           <div
-            className="w-full h-full relative transition-transform duration-500"
-            style={{ transform: `translateY(-${strataShift}px)` }}
+            className="w-full h-full relative transition-transform duration-500 flex flex-col justify-between"
+            style={{ transform: `translateY(-${strataShift * 0.4}px)` }}
           >
             <div
-              className="w-4 h-2 mb-4 ml-auto opacity-60"
+              className="w-4 h-1.5 ml-auto opacity-60"
               style={{ backgroundColor: theme.stoneAccent }}
             />
-            <div className="my-auto flex items-center justify-center opacity-85">
+            <div className="flex items-center justify-center opacity-85">
               <PixelArtifact kind={rightArtifact.kind} />
             </div>
             <div
-              className="w-3 h-2 mt-3 opacity-60"
+              className="w-3 h-1.5 opacity-60"
               style={{ backgroundColor: theme.stoneAccent }}
             />
           </div>
         </div>
       </div>
 
-      {/* Depth Strata Ruler Bar (fits cleanly at 375px with zero ellipsis) */}
+      {/* 5-Level Strata Bar */}
       <div
-        className="border-2 border-[#1A1612] bg-[#2B1C12] p-1.5 sm:p-2 text-[#D4C5A9]"
-        aria-label="Depth layer progression"
+        className="border-2 border-[#1A1612] bg-[#2B1C12] p-1.5 text-[#D4C5A9]"
+        aria-label="5-level depth progression"
       >
-        <div className="relative h-2.5 w-full border border-[#1A1612] bg-[#1A1612] overflow-hidden mb-1.5">
+        <div className="relative h-2 w-full border border-[#1A1612] bg-[#1A1612] overflow-hidden mb-1">
           <div
             className="h-full bg-[#E6B85C] transition-transform duration-500 origin-left"
             style={{ transform: `scaleX(${progressFraction})` }}
           />
         </div>
-        <div className="grid grid-cols-6 gap-0.5 text-center tabular-nums">
+        <div className="grid grid-cols-5 gap-0.5 text-center tabular-nums">
           {DEPTH_LAYERS.map((l) => {
             const isActive = l.name === layerName;
             const isReached = totalFeet >= l.minFeet;
             return (
               <div
                 key={l.name}
-                className={`flex flex-col items-center justify-between px-0.5 py-1 ${
+                className={`flex flex-col items-center justify-between px-0.5 py-0.5 ${
                   isActive
                     ? "bg-[#C0392B] text-[#F4EBD9] font-bold"
                     : isReached
@@ -375,12 +353,10 @@ export const Tunnel: React.FC<TunnelProps> = ({
                     : "text-[#8B6F4E]"
                 }`}
               >
-                <div className="text-[9px] sm:text-[10px] leading-[1.15] break-normal">
+                <div className="text-[9px] sm:text-[10px] leading-tight whitespace-nowrap">
                   {l.name}
                 </div>
-                <div className="text-[8px] sm:text-[9px] opacity-80 mt-0.5">
-                  {l.minFeet}ft
-                </div>
+                <div className="text-[8px] opacity-80">{l.minFeet}ft</div>
               </div>
             );
           })}

@@ -1,14 +1,17 @@
 import React from "react";
-import { PROMPT_TIMER_SECONDS, ROUND_SIZE } from "../config";
 import { DEPTH_LAYERS } from "../lib/scoring";
 
 interface HowToPlayModalProps {
   isOpen: boolean;
+  muted: boolean;
+  onToggleMute: () => void;
   onClose: () => void;
 }
 
 export const HowToPlayModal: React.FC<HowToPlayModalProps> = ({
   isOpen,
+  muted,
+  onToggleMute,
   onClose,
 }) => {
   if (!isOpen) return null;
@@ -38,93 +41,71 @@ export const HowToPlayModal: React.FC<HowToPlayModalProps> = ({
           </button>
         </div>
 
-        {/* 3 short steps */}
-        <ol className="space-y-2.5 text-sm leading-snug mb-5 list-decimal list-inside font-medium">
+        {/* 4 short lines explaining v2 rules */}
+        <ol className="space-y-2 text-sm leading-snug mb-4 list-decimal list-inside font-medium">
+          <li>One themed hole a day: 5 levels from broad to narrow.</li>
+          <li>3 tries per prompt, no timer. Your first real answer locks in.</li>
           <li>
-            <strong>Read the daily file:</strong> Each round has {ROUND_SIZE}{" "}
-            prompts asking you to &ldquo;Name a ___&rdquo; in{" "}
-            {PROMPT_TIMER_SECONDS} seconds each.
+            Rarer answers drop your rabbit deeper (Common +10 ft to Deep +100 ft).
           </li>
           <li>
-            <strong>Dig deeper with niche answers:</strong> Any right answer
-            counts, but rarer answers drop your rabbit much further down the
-            shaft.
-          </li>
-          <li>
-            <strong>Collect the receipts:</strong> Every answer comes with a
-            verified fact and source link. Reach the deepest layer you can.
+            Every answer comes from Wikipedia and Wikidata, ranked by how widely
+            it&apos;s covered.
           </li>
         </ol>
 
-        {/* Tier / Feet table */}
-        <div className="mb-5">
-          <h3 className="font-pixel text-[11px] text-[#5C3D24] mb-2 uppercase">
-            Answer Tiers &amp; Depth
-          </h3>
-          <table className="w-full border-2 border-[#1A1612] text-left text-xs tabular-nums">
-            <thead className="bg-[#D4C5A9] border-b-2 border-[#1A1612]">
-              <tr>
-                <th className="py-1.5 px-2.5 font-bold">Tier</th>
-                <th className="py-1.5 px-2.5 font-bold text-right">
-                  Feet Dropped
-                </th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-[#D4C5A9] bg-[#FFFDF9]">
-              <tr>
-                <td className="py-1.5 px-2.5 font-semibold">Common</td>
-                <td className="py-1.5 px-2.5 text-right font-pixel text-[10px]">
-                  +10 ft
-                </td>
-              </tr>
-              <tr>
-                <td className="py-1.5 px-2.5 font-semibold">Uncommon</td>
-                <td className="py-1.5 px-2.5 text-right font-pixel text-[10px]">
-                  +25 ft
-                </td>
-              </tr>
-              <tr>
-                <td className="py-1.5 px-2.5 font-semibold text-[#C0392B]">
-                  Rare
-                </td>
-                <td className="py-1.5 px-2.5 text-right font-pixel text-[10px]">
-                  +50 ft
-                </td>
-              </tr>
-              <tr>
-                <td className="py-1.5 px-2.5 font-bold">Deep</td>
-                <td className="py-1.5 px-2.5 text-right font-pixel text-[10px]">
-                  +100 ft
-                </td>
-              </tr>
-              <tr>
-                <td className="py-1.5 px-2.5 text-[#5C3D24]">Miss / Skip</td>
-                <td className="py-1.5 px-2.5 text-right font-pixel text-[10px]">
-                  0 ft
-                </td>
-              </tr>
-            </tbody>
-          </table>
+        {/* Sound toggle lives inside How to play modal */}
+        <div className="mb-4 flex items-center justify-between border-2 border-[#1A1612] bg-[#E8DCC4] px-3 py-2">
+          <span className="text-xs font-bold text-[#1A1612]">Sound</span>
+          <button
+            type="button"
+            onClick={onToggleMute}
+            aria-label={muted ? "Turn sound on" : "Turn sound off"}
+            aria-pressed={!muted}
+            className="min-h-[38px] border-2 border-[#1A1612] bg-[#362213] px-3 py-1 font-pixel text-[9px] text-[#F4EBD9] hover:bg-[#442C1A] cursor-pointer whitespace-nowrap"
+          >
+            {muted ? "SOUND: OFF" : "SOUND: ON"}
+          </button>
         </div>
 
-        {/* Depth Layer list */}
-        <div className="mb-5">
-          <h3 className="font-pixel text-[11px] text-[#5C3D24] mb-2 uppercase">
-            Depth Layers
+        {/* Tier / Feet table */}
+        <div className="mb-4">
+          <h3 className="font-pixel text-[10px] text-[#5C3D24] mb-1.5 uppercase">
+            Answer Tiers &amp; Depth
           </h3>
           <div className="grid grid-cols-2 gap-1.5 text-xs tabular-nums">
+            <div className="border border-[#1A1612] bg-[#FFFDF9] px-2.5 py-1.5 flex justify-between">
+              <span className="font-semibold">Common</span>
+              <span className="font-pixel text-[9px]">+10 ft</span>
+            </div>
+            <div className="border border-[#1A1612] bg-[#FFFDF9] px-2.5 py-1.5 flex justify-between">
+              <span className="font-semibold">Uncommon</span>
+              <span className="font-pixel text-[9px]">+25 ft</span>
+            </div>
+            <div className="border border-[#1A1612] bg-[#FFFDF9] px-2.5 py-1.5 flex justify-between">
+              <span className="font-semibold text-[#C0392B]">Rare</span>
+              <span className="font-pixel text-[9px]">+50 ft</span>
+            </div>
+            <div className="border border-[#1A1612] bg-[#FFFDF9] px-2.5 py-1.5 flex justify-between">
+              <span className="font-bold">Deep</span>
+              <span className="font-pixel text-[9px]">+100 ft</span>
+            </div>
+          </div>
+        </div>
+
+        {/* 5 Depth Levels */}
+        <div className="mb-5">
+          <h3 className="font-pixel text-[10px] text-[#5C3D24] mb-1.5 uppercase">
+            5 Levels
+          </h3>
+          <div className="flex flex-wrap gap-1.5 text-xs">
             {DEPTH_LAYERS.map((layer) => (
-              <div
+              <span
                 key={layer.name}
-                className="border border-[#1A1612] bg-[#E8DCC4] px-2.5 py-1.5 flex items-center justify-between"
+                className="border border-[#1A1612] bg-[#E8DCC4] px-2 py-1 font-bold"
               >
-                <span className="font-bold">{layer.name}</span>
-                <span className="text-[11px] text-[#5C3D24]">
-                  {layer.maxFeet !== null
-                    ? `${layer.minFeet}–${layer.maxFeet} ft`
-                    : `${layer.minFeet}+ ft`}
-                </span>
-              </div>
+                {layer.name}
+              </span>
             ))}
           </div>
         </div>

@@ -1,0 +1,1477 @@
+{
+  "id": "basketball",
+  "theme": "Basketball & NBA",
+  "levels": [
+    {
+      "level": "Topsoil",
+      "prompt": "Name an NBA team",
+      "answers": [
+        {
+          "name": "Los Angeles Lakers",
+          "aliases": [
+            "Lakers",
+            "Purple and Gold",
+            "L.A. Lakers",
+            "LA Lakers",
+            "Minneapolis Lakers",
+            "The Lake Show"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Chicago Bulls",
+          "aliases": [
+            "Bulls",
+            "The Bulls"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Bulls",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Boston Celtics",
+          "aliases": [
+            "Celts",
+            "C's",
+            "Celtics",
+            "Green and White"
+          ],
+          "desc": "NBA team based in Boston",
+          "url": "https://en.wikipedia.org/wiki/Boston_Celtics",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Toronto Raptors",
+          "aliases": [
+            "Raptors"
+          ],
+          "desc": "National Basketball Association team in Toronto, Ontario",
+          "url": "https://en.wikipedia.org/wiki/Toronto_Raptors",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Cleveland Cavaliers",
+          "aliases": [
+            "Cavaliers",
+            "Cavs",
+            "Cleveland Cavs"
+          ],
+          "desc": "National Basketball Association team in Cleveland, Ohio",
+          "url": "https://en.wikipedia.org/wiki/Cleveland_Cavaliers",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "New York Knicks",
+          "aliases": [
+            "New York Knickerbockers",
+            "NYK",
+            "Minutemen",
+            "Knicks"
+          ],
+          "desc": "National Basketball Association team in New York City",
+          "url": "https://en.wikipedia.org/wiki/New_York_Knicks",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "aliases": [
+            "Dallas Chaparrals",
+            "Texas Chaparrals"
+          ],
+          "desc": "National Basketball Association team in San Antonio",
+          "url": "https://en.wikipedia.org/wiki/San_Antonio_Spurs",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Atlanta Hawks",
+          "aliases": [
+            "Milwaukee Hawks",
+            "St. Louis Hawks",
+            "Tri-Cities Blackhawks"
+          ],
+          "desc": "American professional basketball team based in Atlanta, Georgia",
+          "url": "https://en.wikipedia.org/wiki/Atlanta_Hawks",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Brooklyn Nets",
+          "aliases": [
+            "New Jersey Nets",
+            "New York Nets"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Brooklyn_Nets",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Golden State Warriors",
+          "aliases": [
+            "Warriors",
+            "GSW",
+            "Dub Nation",
+            "Philadelphia Warriors",
+            "San Francisco Warriors"
+          ],
+          "desc": "National Basketball Association team in San Francisco, California",
+          "url": "https://en.wikipedia.org/wiki/Golden_State_Warriors",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sacramento Kings",
+          "aliases": [
+            "Cincinnati Royals",
+            "Kansas City Kings",
+            "Kansas City-Omaha Kings",
+            "Rochester Royals"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Sacramento_Kings",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Phoenix Suns",
+          "aliases": [
+            "PHX Suns"
+          ],
+          "desc": "Arizona-based American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Suns",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Charlotte Hornets",
+          "aliases": [
+            "Charlotte Bobcats"
+          ],
+          "desc": "American professional basketball team based in Charlotte, North Carolina",
+          "url": "https://en.wikipedia.org/wiki/Charlotte_Hornets",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Denver Nuggets",
+          "aliases": [
+            "Nugs"
+          ],
+          "desc": "American basketball team",
+          "url": "https://en.wikipedia.org/wiki/Denver_Nuggets",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Dallas Mavericks",
+          "aliases": [
+            "Mavs"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Dallas_Mavericks",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "aliases": [
+            "Portland Blazers"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Portland_Trail_Blazers",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "Indiana Pacers",
+          "aliases": [
+            "Pacers"
+          ],
+          "desc": "professional basketball team from Indianapolis, Indiana",
+          "url": "https://en.wikipedia.org/wiki/Indiana_Pacers",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "Miami Heat",
+          "aliases": [
+            "Heat"
+          ],
+          "desc": "American professional basketball team based in Miami",
+          "url": "https://en.wikipedia.org/wiki/Miami_Heat",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "Milwaukee Bucks",
+          "aliases": [],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Milwaukee_Bucks",
+          "rank": 19,
+          "tier": "rare"
+        },
+        {
+          "name": "Orlando Magic",
+          "aliases": [],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Orlando_Magic",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "aliases": [
+            "Sixers",
+            "76ers",
+            "Philly 76ers",
+            "Syracuse Nationals",
+            "The 76ers",
+            "The Sixers"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Philadelphia_76ers",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "Washington Wizards",
+          "aliases": [
+            "The Wiz",
+            "Baltimore Bullets",
+            "Capital Bullets",
+            "Chicago Packers",
+            "Chicago Zephyrs",
+            "Washington Bullets"
+          ],
+          "desc": "National Basketball Association team in Washington, D.C.",
+          "url": "https://en.wikipedia.org/wiki/Washington_Wizards",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "Detroit Pistons",
+          "aliases": [
+            "Fort Wayne Pistons",
+            "Fort Wayne Zollner Pistons"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Detroit_Pistons",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "Houston Rockets",
+          "aliases": [
+            "San Diego Rockets"
+          ],
+          "desc": "National Basketball Association team in Houston, Texas",
+          "url": "https://en.wikipedia.org/wiki/Houston_Rockets",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "Los Angeles Clippers",
+          "aliases": [
+            "L.A. Clippers",
+            "LA Chokers",
+            "Buffalo Braves",
+            "San Diego Clippers"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Clippers",
+          "rank": 25,
+          "tier": "deep"
+        },
+        {
+          "name": "Memphis Grizzlies",
+          "aliases": [
+            "The Grizz"
+          ],
+          "desc": "National Basketball Association team in Memphis, Tennessee",
+          "url": "https://en.wikipedia.org/wiki/Memphis_Grizzlies",
+          "rank": 26,
+          "tier": "deep"
+        },
+        {
+          "name": "Utah Jazz",
+          "aliases": [
+            "New Orleans Jazz"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Utah_Jazz",
+          "rank": 27,
+          "tier": "deep"
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "aliases": [
+            "Wolves",
+            "The Wolves",
+            "T-Wolves",
+            "Twolves"
+          ],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/Minnesota_Timberwolves",
+          "rank": 28,
+          "tier": "deep"
+        },
+        {
+          "name": "New Orleans Pelicans",
+          "aliases": [],
+          "desc": "American professional basketball team",
+          "url": "https://en.wikipedia.org/wiki/New_Orleans_Pelicans",
+          "rank": 29,
+          "tier": "deep"
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "aliases": [
+            "OKC Thunder"
+          ],
+          "desc": "American professional basketball team based in Oklahoma City, United States",
+          "url": "https://en.wikipedia.org/wiki/Oklahoma_City_Thunder",
+          "rank": 30,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Roots",
+      "prompt": "Name an NBA Rookie of the Year winner",
+      "answers": [
+        {
+          "name": "Michael Jordan",
+          "aliases": [],
+          "desc": "American basketball player and businessman (born 1963)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "LeBron James",
+          "aliases": [],
+          "desc": "American basketball player (born 1984)",
+          "url": "https://en.wikipedia.org/wiki/LeBron_James",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Wilt Chamberlain",
+          "aliases": [
+            "The Load",
+            "The Big Dipper",
+            "George Marcus",
+            "Big Musty",
+            "Dip",
+            "Dippy",
+            "Mr 100",
+            "The Record Book",
+            "Wilt the Stilt"
+          ],
+          "desc": "American basketball player (1936–1999)",
+          "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Luka Dončić",
+          "aliases": [],
+          "desc": "Slovenian basketball player (born 1999)",
+          "url": "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Derrick Rose",
+          "aliases": [
+            "Rose",
+            "Derrick Martell Rose"
+          ],
+          "desc": "American basketball player (born 1988)",
+          "url": "https://en.wikipedia.org/wiki/Derrick_Rose",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Kyrie Irving",
+          "aliases": [
+            "Uncle Drew",
+            "Kyrie Andrew Irving"
+          ],
+          "desc": "Australian-American basketball player (born 1992)",
+          "url": "https://en.wikipedia.org/wiki/Kyrie_Irving",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Patrick Ewing",
+          "aliases": [
+            "Big Pat",
+            "Hoya Destroya",
+            "Pat Ewing",
+            "Patrick Aloysius Ewing",
+            "Patrick Aloysius Ewing, Sr."
+          ],
+          "desc": "Jamaican-American basketball player",
+          "url": "https://en.wikipedia.org/wiki/Patrick_Ewing",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Vince Carter",
+          "aliases": [
+            "Vincent Lamar Carter",
+            "Vinsanity",
+            "Air Canada"
+          ],
+          "desc": "American basketball player (born 1977)",
+          "url": "https://en.wikipedia.org/wiki/Vince_Carter",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Elgin Baylor",
+          "aliases": [
+            "Rabbit",
+            "Motormouth",
+            "Elg",
+            "Mr. Inside",
+            "Elgin Gay Baylor"
+          ],
+          "desc": "American basketball player, coach, and executive (1934–2021)",
+          "url": "https://en.wikipedia.org/wiki/Elgin_Baylor",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Amar'e Stoudemire",
+          "aliases": [],
+          "desc": "American basketball player (born 1982)",
+          "url": "https://en.wikipedia.org/wiki/Amar%27e_Stoudemire",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Bob Pettit",
+          "aliases": [
+            "Robert Pettit",
+            "Robert E. Lee Pettit Jr.",
+            "Robert Pettit Jr."
+          ],
+          "desc": "American basketball player and coach (1932–2026)",
+          "url": "https://en.wikipedia.org/wiki/Bob_Pettit",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Jerry Lucas",
+          "aliases": [
+            "Luke",
+            "Mr. Memory"
+          ],
+          "desc": "American basketball player",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Lucas",
+          "rank": 12,
+          "tier": "common"
+        },
+        {
+          "name": "Rick Barry",
+          "aliases": [
+            "Richard Francis Dennis Barry III"
+          ],
+          "desc": "American basketball player (born 1944)",
+          "url": "https://en.wikipedia.org/wiki/Rick_Barry",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Grant Hill",
+          "aliases": [
+            "Mr. Nice",
+            "G-Money",
+            "Grant Henry Hill"
+          ],
+          "desc": "American basketball player (born 1972)",
+          "url": "https://en.wikipedia.org/wiki/Grant_Hill",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Chris Webber",
+          "aliases": [
+            "Mayce Edward Christopher Webber III"
+          ],
+          "desc": "American basketball player (born 1973)",
+          "url": "https://en.wikipedia.org/wiki/Chris_Webber",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Dave Cowens",
+          "aliases": [
+            "David William Cowens"
+          ],
+          "desc": "American basketball player and coach",
+          "url": "https://en.wikipedia.org/wiki/Dave_Cowens",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Elton Brand",
+          "aliases": [
+            "Elton Tyron Brand"
+          ],
+          "desc": "American basketball player (born 1979)",
+          "url": "https://en.wikipedia.org/wiki/Elton_Brand",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Emeka Okafor",
+          "aliases": [
+            "Chukwuemeka Ndubuisi Okafor"
+          ],
+          "desc": "American basketball player (born 1982)",
+          "url": "https://en.wikipedia.org/wiki/Emeka_Okafor",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Willis Reed",
+          "aliases": [
+            "Willis Reed Jr."
+          ],
+          "desc": "American basketball player (1942–2023)",
+          "url": "https://en.wikipedia.org/wiki/Willis_Reed",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Brandon Roy",
+          "aliases": [
+            "Brandon Dawayne Roy"
+          ],
+          "desc": "American basketball player and coach (born 1984)",
+          "url": "https://en.wikipedia.org/wiki/Brandon_Roy",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Dave Bing",
+          "aliases": [
+            "Duke",
+            "David Bing"
+          ],
+          "desc": "American basketball player and politician (born 1943)",
+          "url": "https://en.wikipedia.org/wiki/Dave_Bing",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bob McAdoo",
+          "aliases": [
+            "Robert Allen McAdoo"
+          ],
+          "desc": "American basketball player (born 1951)",
+          "url": "https://en.wikipedia.org/wiki/Bob_McAdoo",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mitch Richmond",
+          "aliases": [
+            "Mitchell James \"Mitch\" Richmond",
+            "Mitchell James Richmond III"
+          ],
+          "desc": "American basketball player (born 1965)",
+          "url": "https://en.wikipedia.org/wiki/Mitch_Richmond",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Wes Unseld",
+          "aliases": [
+            "Westley Sissel Unseld Sr."
+          ],
+          "desc": "American basketball player and coach (1946–2020)",
+          "url": "https://en.wikipedia.org/wiki/Wes_Unseld",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Michael Beasley",
+          "aliases": [
+            "Michael Beasley Jr",
+            "Michael Paul Beasley Jr."
+          ],
+          "desc": "American basketball player (born 1989)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Beasley",
+          "rank": 25,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mike Miller",
+          "aliases": [
+            "Skinny"
+          ],
+          "desc": "American basketball player (born 1980)",
+          "url": "https://en.wikipedia.org/wiki/Mike_Miller_(basketball,_born_1980)",
+          "rank": 26,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Larry Johnson",
+          "aliases": [
+            "Larry Demetric Johnson"
+          ],
+          "desc": "American basketball player (born 1969)",
+          "url": "https://en.wikipedia.org/wiki/Larry_Johnson_(basketball,_born_1969)",
+          "rank": 27,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Steve Francis",
+          "aliases": [
+            "The Franchise",
+            "Steve D'Shawn Francis",
+            "Steven D'Shawn Francis",
+            "Stevie Franchise"
+          ],
+          "desc": "American basketball player",
+          "url": "https://en.wikipedia.org/wiki/Steve_Francis",
+          "rank": 28,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Walt Bellamy",
+          "aliases": [
+            "Walter Jones Bellamy"
+          ],
+          "desc": "American basketball player (1939-2013)",
+          "url": "https://en.wikipedia.org/wiki/Walt_Bellamy",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "Earl Monroe",
+          "aliases": [
+            "Earl the Pearl",
+            "Vernon Earl Monroe"
+          ],
+          "desc": "American basketball player (born 1944)",
+          "url": "https://en.wikipedia.org/wiki/Earl_Monroe",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "Paolo Banchero",
+          "aliases": [],
+          "desc": "American basketball player (born 2002)",
+          "url": "https://en.wikipedia.org/wiki/Paolo_Banchero",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "Tyreke Evans",
+          "aliases": [
+            "Tyreke Jamir Evans"
+          ],
+          "desc": "American basketball player (born 1989)",
+          "url": "https://en.wikipedia.org/wiki/Tyreke_Evans",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Ralph Sampson",
+          "aliases": [
+            "The Stick",
+            "Ralph Lee Sampson, Jr."
+          ],
+          "desc": "American basketball player (born 1960)",
+          "url": "https://en.wikipedia.org/wiki/Ralph_Sampson",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Adrian Dantley",
+          "aliases": [
+            "The Teacher",
+            "Teach",
+            "A.D.",
+            "Adrian Delano Dantley"
+          ],
+          "desc": "American basketball player (born 1956)",
+          "url": "https://en.wikipedia.org/wiki/Adrian_Dantley",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Malcolm Brogdon",
+          "aliases": [
+            "Malcolm Moses Adams Brogdon",
+            "Malcolm Moses Brogdon"
+          ],
+          "desc": "American basketball player (born 1992)",
+          "url": "https://en.wikipedia.org/wiki/Malcolm_Brogdon",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "Michael Carter Williams",
+          "aliases": [],
+          "desc": "American basketball player (born 1991)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Carter-Williams",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Tom Heinsohn",
+          "aliases": [
+            "Tommy Heinsohn"
+          ],
+          "desc": "American basketball player and coach (1934–2020)",
+          "url": "https://en.wikipedia.org/wiki/Tom_Heinsohn",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "Jamaal Wilkes",
+          "aliases": [
+            "Silk",
+            "Keith Wilkes",
+            "Jackson Keith Wilkes",
+            "Jamaal Abdul-Lateef"
+          ],
+          "desc": "American basketball player (born 1953)",
+          "url": "https://en.wikipedia.org/wiki/Jamaal_Wilkes",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "Terry Dischinger",
+          "aliases": [
+            "Terry Gilbert Dischinger"
+          ],
+          "desc": "American basketball player and coach (1940–2023)",
+          "url": "https://en.wikipedia.org/wiki/Terry_Dischinger",
+          "rank": 39,
+          "tier": "rare"
+        },
+        {
+          "name": "Alvan Adams",
+          "aliases": [
+            "The Oklahoma Kid",
+            "Double A",
+            "Alvan Leigh Adams"
+          ],
+          "desc": "American basketball player",
+          "url": "https://en.wikipedia.org/wiki/Alvan_Adams",
+          "rank": 40,
+          "tier": "rare"
+        },
+        {
+          "name": "Damon Stoudamire",
+          "aliases": [
+            "Mighty Mouse",
+            "Damon Lamon Stoudamire",
+            "Little Flying Mouse"
+          ],
+          "desc": "American basketball player-coach",
+          "url": "https://en.wikipedia.org/wiki/Damon_Stoudamire",
+          "rank": 41,
+          "tier": "rare"
+        },
+        {
+          "name": "Derrick Coleman",
+          "aliases": [
+            "Derrick D. Coleman",
+            "Derrick Demetrius Coleman"
+          ],
+          "desc": "American basketball player (born 1967)",
+          "url": "https://en.wikipedia.org/wiki/Derrick_Coleman",
+          "rank": 42,
+          "tier": "rare"
+        },
+        {
+          "name": "Walter Davis",
+          "aliases": [
+            "Greyhound",
+            "Walt Davis",
+            "Sweet D",
+            "The Candyman",
+            "The Man with the Velvet Touch",
+            "Walter Paul Davis",
+            "Walter Pearl Davis"
+          ],
+          "desc": "American basketball player (1954–2023)",
+          "url": "https://en.wikipedia.org/wiki/Walter_Davis_(basketball)",
+          "rank": 43,
+          "tier": "rare"
+        },
+        {
+          "name": "Buck Williams",
+          "aliases": [
+            "Charles Williams",
+            "Charles Linwood Williams"
+          ],
+          "desc": "American basketball player and coach",
+          "url": "https://en.wikipedia.org/wiki/Buck_Williams",
+          "rank": 44,
+          "tier": "rare"
+        },
+        {
+          "name": "Mark Jackson",
+          "aliases": [
+            "Action Jackson",
+            "Mark Arrol Jackson"
+          ],
+          "desc": "American basketball player and coach",
+          "url": "https://en.wikipedia.org/wiki/Mark_Jackson",
+          "rank": 45,
+          "tier": "rare"
+        },
+        {
+          "name": "Maurice Stokes",
+          "aliases": [
+            "Big Mo",
+            "Maurie Stokes"
+          ],
+          "desc": "American basketball player (1933–1970)",
+          "url": "https://en.wikipedia.org/wiki/Maurice_Stokes",
+          "rank": 46,
+          "tier": "deep"
+        },
+        {
+          "name": "Phil Ford",
+          "aliases": [
+            "Phil Jackson Ford Jr."
+          ],
+          "desc": "American basketball player (born 1956)",
+          "url": "https://en.wikipedia.org/wiki/Phil_Ford_(basketball)",
+          "rank": 47,
+          "tier": "deep"
+        },
+        {
+          "name": "Darrell Griffith",
+          "aliases": [
+            "Darrell Steven Griffith",
+            "Dr. Dunkenstein"
+          ],
+          "desc": "American basketball player (born 1958)",
+          "url": "https://en.wikipedia.org/wiki/Darrell_Griffith",
+          "rank": 48,
+          "tier": "deep"
+        },
+        {
+          "name": "Don Meineke",
+          "aliases": [],
+          "desc": "American basketball player (1930–2013)",
+          "url": "https://en.wikipedia.org/wiki/Don_Meineke",
+          "rank": 49,
+          "tier": "deep"
+        },
+        {
+          "name": "Chuck Person",
+          "aliases": [
+            "The Rifleman",
+            "Chuck Connors Person"
+          ],
+          "desc": "American basketball player",
+          "url": "https://en.wikipedia.org/wiki/Chuck_Person",
+          "rank": 50,
+          "tier": "deep"
+        },
+        {
+          "name": "Geoff Petrie",
+          "aliases": [
+            "Geoffrey Michael Petrie"
+          ],
+          "desc": "American former basketball player (born 1948)",
+          "url": "https://en.wikipedia.org/wiki/Geoff_Petrie",
+          "rank": 51,
+          "tier": "deep"
+        },
+        {
+          "name": "Woody Sauldsberry",
+          "aliases": [],
+          "desc": "American basketball player (1934-2007)",
+          "url": "https://en.wikipedia.org/wiki/Woody_Sauldsberry",
+          "rank": 52,
+          "tier": "deep"
+        },
+        {
+          "name": "Ernie DiGregorio",
+          "aliases": [
+            "Ernest DiGregorio"
+          ],
+          "desc": "American basketball player (born 1951)",
+          "url": "https://en.wikipedia.org/wiki/Ernie_DiGregorio",
+          "rank": 53,
+          "tier": "deep"
+        },
+        {
+          "name": "Ray Felix",
+          "aliases": [
+            "The Count",
+            "Baby Ray",
+            "Raymond Darlington Felix"
+          ],
+          "desc": "American basketball player (1930–1991)",
+          "url": "https://en.wikipedia.org/wiki/Ray_Felix",
+          "rank": 54,
+          "tier": "deep"
+        },
+        {
+          "name": "Sidney Wicks",
+          "aliases": [],
+          "desc": "American basketball player",
+          "url": "https://en.wikipedia.org/wiki/Sidney_Wicks",
+          "rank": 55,
+          "tier": "deep"
+        },
+        {
+          "name": "Terry Cummings",
+          "aliases": [
+            "Robert Terrell \"Terry\" Cummings",
+            "Robert Terrell Cummings"
+          ],
+          "desc": "American basketball player (born 1961)",
+          "url": "https://en.wikipedia.org/wiki/Terry_Cummings",
+          "rank": 56,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Burrow",
+      "prompt": "Name an NBA MVP winner",
+      "answers": [
+        {
+          "name": "Michael Jordan",
+          "aliases": [],
+          "desc": "American basketball player and businessman (born 1963)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "LeBron James",
+          "aliases": [],
+          "desc": "American basketball player (born 1984)",
+          "url": "https://en.wikipedia.org/wiki/LeBron_James",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Magic Johnson",
+          "aliases": [
+            "Earvin \"Magic\" Johnson",
+            "Earvin Johnson Jr."
+          ],
+          "desc": "American basketball player and entrepreneur (born 1959)",
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Wilt Chamberlain",
+          "aliases": [
+            "The Load",
+            "The Big Dipper",
+            "George Marcus",
+            "Big Musty",
+            "Dip",
+            "Dippy",
+            "Mr 100",
+            "The Record Book",
+            "Wilt the Stilt"
+          ],
+          "desc": "American basketball player (1936–1999)",
+          "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+          "rank": 4,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bill Russell",
+          "aliases": [
+            "William Russell",
+            "William Felton \"Bill\" Russell"
+          ],
+          "desc": "American basketball player (1934–2022)",
+          "url": "https://en.wikipedia.org/wiki/Bill_Russell",
+          "rank": 5,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Derrick Rose",
+          "aliases": [
+            "Rose",
+            "Derrick Martell Rose"
+          ],
+          "desc": "American basketball player (born 1988)",
+          "url": "https://en.wikipedia.org/wiki/Derrick_Rose",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Nikola Jokić",
+          "aliases": [
+            "the Joker",
+            "The Serbian King"
+          ],
+          "desc": "Serbian basketball player (born 1995)",
+          "url": "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bob Cousy",
+          "aliases": [
+            "Robert Joseph Cousy"
+          ],
+          "desc": "American basketball player and coach (born 1928)",
+          "url": "https://en.wikipedia.org/wiki/Bob_Cousy",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bill Walton",
+          "aliases": [
+            "William Theodore Walton"
+          ],
+          "desc": "American basketball player and sportscaster (1952–2024)",
+          "url": "https://en.wikipedia.org/wiki/Bill_Walton",
+          "rank": 9,
+          "tier": "rare"
+        },
+        {
+          "name": "Bob Pettit",
+          "aliases": [
+            "Robert Pettit",
+            "Robert E. Lee Pettit Jr.",
+            "Robert Pettit Jr."
+          ],
+          "desc": "American basketball player and coach (1932–2026)",
+          "url": "https://en.wikipedia.org/wiki/Bob_Pettit",
+          "rank": 10,
+          "tier": "rare"
+        },
+        {
+          "name": "Joel Embiid",
+          "aliases": [
+            "Joel Hans Embiid"
+          ],
+          "desc": "Cameroonian and French basketball player (born 1994)",
+          "url": "https://en.wikipedia.org/wiki/Joel_Embiid",
+          "rank": 11,
+          "tier": "rare"
+        },
+        {
+          "name": "Dave Cowens",
+          "aliases": [
+            "David William Cowens"
+          ],
+          "desc": "American basketball player and coach",
+          "url": "https://en.wikipedia.org/wiki/Dave_Cowens",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "Willis Reed",
+          "aliases": [
+            "Willis Reed Jr."
+          ],
+          "desc": "American basketball player (1942–2023)",
+          "url": "https://en.wikipedia.org/wiki/Willis_Reed",
+          "rank": 13,
+          "tier": "deep"
+        },
+        {
+          "name": "Bob McAdoo",
+          "aliases": [
+            "Robert Allen McAdoo"
+          ],
+          "desc": "American basketball player (born 1951)",
+          "url": "https://en.wikipedia.org/wiki/Bob_McAdoo",
+          "rank": 14,
+          "tier": "deep"
+        },
+        {
+          "name": "Wes Unseld",
+          "aliases": [
+            "Westley Sissel Unseld Sr."
+          ],
+          "desc": "American basketball player and coach (1946–2020)",
+          "url": "https://en.wikipedia.org/wiki/Wes_Unseld",
+          "rank": 15,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Bedrock",
+      "prompt": "Name an NBA Finals MVP winner",
+      "answers": [
+        {
+          "name": "Michael Jordan",
+          "aliases": [],
+          "desc": "American basketball player and businessman (born 1963)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "LeBron James",
+          "aliases": [],
+          "desc": "American basketball player (born 1984)",
+          "url": "https://en.wikipedia.org/wiki/LeBron_James",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Magic Johnson",
+          "aliases": [
+            "Earvin \"Magic\" Johnson",
+            "Earvin Johnson Jr."
+          ],
+          "desc": "American basketball player and entrepreneur (born 1959)",
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Wilt Chamberlain",
+          "aliases": [
+            "The Load",
+            "The Big Dipper",
+            "George Marcus",
+            "Big Musty",
+            "Dip",
+            "Dippy",
+            "Mr 100",
+            "The Record Book",
+            "Wilt the Stilt"
+          ],
+          "desc": "American basketball player (1936–1999)",
+          "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Jerry West",
+          "aliases": [
+            "Mr. Outside",
+            "Jerome Alan West",
+            "Jerry Alan West",
+            "Mr. Clutch",
+            "The Logo",
+            "Zeke from Cabin Creek"
+          ],
+          "desc": "American basketball player and executive (1938-2024)",
+          "url": "https://en.wikipedia.org/wiki/Jerry_West",
+          "rank": 5,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Nikola Jokić",
+          "aliases": [
+            "the Joker",
+            "The Serbian King"
+          ],
+          "desc": "Serbian basketball player (born 1995)",
+          "url": "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Kawhi Leonard",
+          "aliases": [],
+          "desc": "American basketball player (born 1991)",
+          "url": "https://en.wikipedia.org/wiki/Kawhi_Leonard",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Isiah Thomas",
+          "aliases": [
+            "Isiah Lord Thomas III"
+          ],
+          "desc": "American basketball player, coach, executive",
+          "url": "https://en.wikipedia.org/wiki/Isiah_Thomas",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Chauncey Billups",
+          "aliases": [
+            "Mr. Big Shot",
+            "Chauncey Ray Billups"
+          ],
+          "desc": "American basketball player and coach",
+          "url": "https://en.wikipedia.org/wiki/Chauncey_Billups",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "John Havlicek",
+          "aliases": [
+            "Hondo",
+            "Hondo Havlicek",
+            "John J. Havlicek",
+            "John Joseph Havlicek"
+          ],
+          "desc": "American basketball player (1940–2019)",
+          "url": "https://en.wikipedia.org/wiki/John_Havlicek",
+          "rank": 10,
+          "tier": "rare"
+        },
+        {
+          "name": "Andre Iguodala",
+          "aliases": [
+            "Andre Tyler Iguodala"
+          ],
+          "desc": "American basketball player (born 1984)",
+          "url": "https://en.wikipedia.org/wiki/Andre_Iguodala",
+          "rank": 11,
+          "tier": "rare"
+        },
+        {
+          "name": "Rick Barry",
+          "aliases": [
+            "Richard Francis Dennis Barry III"
+          ],
+          "desc": "American basketball player (born 1944)",
+          "url": "https://en.wikipedia.org/wiki/Rick_Barry",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "James Worthy",
+          "aliases": [
+            "Clever",
+            "J-Dub",
+            "Big Game James",
+            "James Ager Worthy"
+          ],
+          "desc": "American basketball player (born 1961)",
+          "url": "https://en.wikipedia.org/wiki/James_Worthy",
+          "rank": 13,
+          "tier": "rare"
+        },
+        {
+          "name": "Willis Reed",
+          "aliases": [
+            "Willis Reed Jr."
+          ],
+          "desc": "American basketball player (1942–2023)",
+          "url": "https://en.wikipedia.org/wiki/Willis_Reed",
+          "rank": 14,
+          "tier": "rare"
+        },
+        {
+          "name": "Joe Dumars",
+          "aliases": [
+            "Joe Dumars III"
+          ],
+          "desc": "American basketball player and executive",
+          "url": "https://en.wikipedia.org/wiki/Joe_Dumars",
+          "rank": 15,
+          "tier": "deep"
+        },
+        {
+          "name": "Wes Unseld",
+          "aliases": [
+            "Westley Sissel Unseld Sr."
+          ],
+          "desc": "American basketball player and coach (1946–2020)",
+          "url": "https://en.wikipedia.org/wiki/Wes_Unseld",
+          "rank": 16,
+          "tier": "deep"
+        },
+        {
+          "name": "Jo Jo White",
+          "aliases": [
+            "Joseph Henry White"
+          ],
+          "desc": "American basketball player (1946-2018)",
+          "url": "https://en.wikipedia.org/wiki/Jo_Jo_White",
+          "rank": 17,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "The Vault",
+      "prompt": "Name an NBA Defensive Player of the Year",
+      "answers": [
+        {
+          "name": "Michael Jordan",
+          "aliases": [],
+          "desc": "American basketball player and businessman (born 1963)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Kawhi Leonard",
+          "aliases": [],
+          "desc": "American basketball player (born 1991)",
+          "url": "https://en.wikipedia.org/wiki/Kawhi_Leonard",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Dikembe Mutombo",
+          "aliases": [
+            "Dake",
+            "Deke",
+            "Dikembe Mutombo Mpolondo Mukamba Jean-Jacques Wamutombo",
+            "Mt. Mutombo"
+          ],
+          "desc": "Congolese-American basketball player (1966–2024)",
+          "url": "https://en.wikipedia.org/wiki/Dikembe_Mutombo",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Marc Gasol",
+          "aliases": [],
+          "desc": "Spanish basketball player (born 1985)",
+          "url": "https://en.wikipedia.org/wiki/Marc_Gasol",
+          "rank": 4,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Metta Sandiford-Artest",
+          "aliases": [],
+          "desc": "American basketball player (born 1979)",
+          "url": "https://en.wikipedia.org/wiki/Metta_Sandiford-Artest",
+          "rank": 5,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Joakim Noah",
+          "aliases": [
+            "Joakim simon Noah"
+          ],
+          "desc": "American–French basketball player",
+          "url": "https://en.wikipedia.org/wiki/Joakim_Noah",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Rudy Gobert",
+          "aliases": [
+            "Rudy Gobert-Bourgarel"
+          ],
+          "desc": "French basketball player (born 1992)",
+          "url": "https://en.wikipedia.org/wiki/Rudy_Gobert",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Alonzo Mourning",
+          "aliases": [
+            "Zo",
+            "Alonzo Harding Mourning, Jr."
+          ],
+          "desc": "American basketball player (born 1970)",
+          "url": "https://en.wikipedia.org/wiki/Alonzo_Mourning",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ben Wallace",
+          "aliases": [
+            "Big Ben",
+            "Ben Camey Wallace"
+          ],
+          "desc": "American basketball player (born 1974)",
+          "url": "https://en.wikipedia.org/wiki/Ben_Wallace_(basketball)",
+          "rank": 9,
+          "tier": "rare"
+        },
+        {
+          "name": "Tyson Chandler",
+          "aliases": [
+            "Tyson Cleotis Chandler"
+          ],
+          "desc": "American basketball player (born 1982)",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Chandler",
+          "rank": 10,
+          "tier": "rare"
+        },
+        {
+          "name": "Mark Eaton",
+          "aliases": [
+            "Mark E. Eaton",
+            "Mark Edward Eaton"
+          ],
+          "desc": "American basketball player (1957–2021)",
+          "url": "https://en.wikipedia.org/wiki/Mark_Eaton",
+          "rank": 11,
+          "tier": "rare"
+        },
+        {
+          "name": "Marcus Camby",
+          "aliases": [
+            "Marcus D. Camby",
+            "Marcus Dion Camby",
+            "The Camby Man"
+          ],
+          "desc": "American basketball player (born 1974)",
+          "url": "https://en.wikipedia.org/wiki/Marcus_Camby",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "Sidney Moncrief",
+          "aliases": [
+            "El Sid",
+            "Sid Moncrief",
+            "Sid the Squid",
+            "Sidney Alvin Moncrief",
+            "Sir Sid"
+          ],
+          "desc": "American basketball player-coach",
+          "url": "https://en.wikipedia.org/wiki/Sidney_Moncrief",
+          "rank": 13,
+          "tier": "deep"
+        },
+        {
+          "name": "Alvin Robertson",
+          "aliases": [
+            "Alvin Cyrrale Robertson"
+          ],
+          "desc": "American basketball player (born 1962)",
+          "url": "https://en.wikipedia.org/wiki/Alvin_Robertson",
+          "rank": 14,
+          "tier": "deep"
+        },
+        {
+          "name": "Michael Cooper",
+          "aliases": [
+            "Coop",
+            "Mike Cooper",
+            "Coop-a-Loop",
+            "Michael Jerome Cooper",
+            "Michael Jerome Cooper Sr."
+          ],
+          "desc": "American basketball coach and player",
+          "url": "https://en.wikipedia.org/wiki/Michael_Cooper",
+          "rank": 15,
+          "tier": "deep"
+        }
+      ]
+    }
+  ]
+}

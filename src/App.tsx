@@ -1,85 +1,127 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { AdSlot } from "./components/AdSlot";
+import { AnswerCard } from "./components/AnswerCard";
 import { EndScreen } from "./components/EndScreen";
 import { HowToPlayModal } from "./components/HowToPlayModal";
 import { PromptCard } from "./components/PromptCard";
 import { Rabbit, RabbitPose } from "./components/Rabbit";
-import { Reveal } from "./components/Reveal";
 import { Tunnel } from "./components/Tunnel";
 import { ROUND_SIZE } from "./config";
-import { getApprovedContent } from "./lib/content";
+import { loadHoleData, loadHoleIndex } from "./lib/holes";
 import { getDepthLayer, getFeetForTier } from "./lib/scoring";
-import { getDailyPrompts, getFileNumber, getLocalDateKey } from "./lib/seed";
+import {
+  getHoleForNumber,
+  getHoleNumber,
+  getLocalDateKey,
+  getPastHoles,
+} from "./lib/seed";
 import {
   loadDailyResult,
   loadMutedPreference,
   loadPlayerStats,
-  recordAnswerTelemetry,
-  recordCompletedRound,
+  recordCompletedDailyHole,
   saveMutedPreference,
   savePendingSuggestion,
 } from "./lib/storage";
-import { Answer, DailyResult, PromptResult } from "./types/content";
+import {
+  HoleAnswer,
+  HoleData,
+  HoleIndexEntry,
+  HoleRunResult,
+  LevelResult,
+} from "./types/content";
 
-type PlayStage = "home" | "prompt" | "reveal" | "end";
+type PlayStage = "loading" | "error" | "home" | "prompt" | "answer" | "end";
 
 export default function App() {
   const todayDateKey = useMemo(() => getLocalDateKey(new Date()), []);
-  const fileNumber = useMemo(() => getFileNumber(new Date()), []);
+  const todayHoleNumber = useMemo(() => getHoleNumber(new Date()), []);
 
-  const content = useMemo(() => getApprovedContent(), []);
-  const dailyPrompts = useMemo(
-    () => getDailyPrompts(content.prompts, fileNumber, ROUND_SIZE),
-    [content.prompts, fileNumber]
+  const [holeIndex, setHoleIndex] = useState<HoleIndexEntry[]>([]);
+  const [todayHoleEntry, setTodayHoleEntry] = useState<HoleIndexEntry | null>(
+    null
   );
+  const [todayHoleData, setTodayHoleData] = useState<HoleData | null>(null);
+
+  const [activeHoleNumber, setActiveHoleNumber] = useState(todayHoleNumber);
+  const [activeHoleData, setActiveHoleData] = useState<HoleData | null>(null);
 
   const [stats, setStats] = useState(() => loadPlayerStats());
-  const [completedToday, setCompletedToday] = useState<DailyResult | null>(() =>
-    loadDailyResult(todayDateKey)
+  const [completedToday, setCompletedToday] = useState<HoleRunResult | null>(
+    () => loadDailyResult(todayDateKey)
   );
-  const [practiceResult, setPracticeResult] = useState<DailyResult | null>(
+  const [practiceResult, setPracticeResult] = useState<HoleRunResult | null>(
     null
   );
   const [isPracticeMode, setIsPracticeMode] = useState(false);
+
   const [muted, setMuted] = useState(() => loadMutedPreference());
-
   const [howToPlayOpen, setHowToPlayOpen] = useState(false);
+  const [stage, setStage] = useState<PlayStage>("loading");
+  const [loadError, setLoadError] = useState<string | null>(null);
 
-  const [stage, setStage] = useState<PlayStage>(() => {
-    const existing = loadDailyResult(todayDateKey);
-    if (existing) return "end";
-    if (
-      typeof window !== "undefined" &&
-      new URLSearchParams(window.location.search).get("autostart") === "1"
-    ) {
-      return "prompt";
-    }
-    return "home";
-  });
-
-  const [currentPromptIndex, setCurrentPromptIndex] = useState(0);
-  const [roundResults, setRoundResults] = useState<PromptResult[]>([]);
+  const [currentLevelIndex, setCurrentLevelIndex] = useState(0);
+  const [roundResults, setRoundResults] = useState<LevelResult[]>([]);
   const [totalFeet, setTotalFeet] = useState(0);
   const [rabbitPose, setRabbitPose] = useState<RabbitPose>("idle");
   const [showDirtBurst, setShowDirtBurst] = useState(false);
 
+  // Load static hole index and today's hole JSON on mount
+  useEffect(() => {
+    let cancelled = false;
+    async function init() {
+      try {
+        const index = await loadHoleIndex();
+        const entry = getHoleForNumber(index, todayHoleNumber);
+        if (!entry) {
+          throw new Error("No holes found in data/holes/index.json");
+        }
+        const data = await loadHoleData(entry.id);
+        if (cancelled) return;
+
+        setHoleIndex(index);
+        setTodayHoleEntry(entry);
+        setTodayHoleData(data);
+        setActiveHoleNumber(todayHoleNumber);
+        setActiveHoleData(data);
+
+        const existing = loadDailyResult(todayDateKey);
+        if (existing) {
+          setCompletedToday(existing);
+          setStage("end");
+        } else if (
+          typeof window !== "undefined" &&
+          new URLSearchParams(window.location.search).get("autostart") === "1"
+        ) {
+          setStage("prompt");
+        } else {
+          setStage("home");
+        }
+      } catch (err) {
+        if (cancelled) return;
+        setLoadError(
+          err instanceof Error ? err.message : "Could not load today's hole."
+        );
+        setStage("error");
+      }
+    }
+    init();
+    return () => {
+      cancelled = true;
+    };
+  }, [todayDateKey, todayHoleNumber]);
+
   useEffect(() => {
     if (stage === "home") {
       document.body.dataset.state = "title";
-    } else if (stage === "prompt" || stage === "reveal") {
+    } else if (stage === "prompt" || stage === "answer") {
       document.body.dataset.state = "playing";
-    } else {
+    } else if (stage === "end") {
       document.body.dataset.state = "gameover";
+    } else {
+      document.body.dataset.state = stage;
     }
   }, [stage]);
-
-  const triggerSoundHook = useCallback(
-    (_event: "dig" | "land" | "stamp" | "miss") => {
-      if (muted) return;
-      // Intentionally left empty for v1
-    },
-    [muted]
-  );
 
   const handleToggleMute = () => {
     const next = !muted;
@@ -87,176 +129,243 @@ export default function App() {
     saveMutedPreference(next);
   };
 
+  const startRun = useCallback(
+    (holeNum: number, holeData: HoleData, practice: boolean) => {
+      setActiveHoleNumber(holeNum);
+      setActiveHoleData(holeData);
+      setIsPracticeMode(practice);
+      setPracticeResult(null);
+      setCurrentLevelIndex(0);
+      setRoundResults([]);
+      setTotalFeet(0);
+      setRabbitPose("idle");
+      setShowDirtBurst(false);
+      setStage("prompt");
+    },
+    []
+  );
+
   const handleStartDigging = useCallback(() => {
+    if (!todayHoleData) return;
     if (completedToday) {
+      setActiveHoleNumber(todayHoleNumber);
+      setActiveHoleData(todayHoleData);
+      setPracticeResult(null);
+      setIsPracticeMode(false);
       setStage("end");
       return;
     }
+    startRun(todayHoleNumber, todayHoleData, false);
+  }, [completedToday, startRun, todayHoleData, todayHoleNumber]);
+
+  const handleReplayActiveHole = useCallback(() => {
+    if (!activeHoleData) return;
+    startRun(activeHoleNumber, activeHoleData, true);
+  }, [activeHoleData, activeHoleNumber, startRun]);
+
+  const handlePlayPastHole = useCallback(
+    async (holeNum: number, entry: HoleIndexEntry) => {
+      try {
+        setStage("loading");
+        const data = await loadHoleData(entry.id);
+        startRun(holeNum, data, true);
+      } catch (err) {
+        setLoadError(
+          err instanceof Error ? err.message : "Could not load past hole."
+        );
+        setStage("error");
+      }
+    },
+    [startRun]
+  );
+
+  const handleBackToDaily = useCallback(() => {
+    if (!todayHoleData || !completedToday) return;
+    setActiveHoleNumber(todayHoleNumber);
+    setActiveHoleData(todayHoleData);
+    setPracticeResult(null);
     setIsPracticeMode(false);
-    setPracticeResult(null);
-    setCurrentPromptIndex(0);
-    setRoundResults([]);
-    setTotalFeet(0);
-    setRabbitPose("idle");
-    setShowDirtBurst(false);
-    setStage("prompt");
-    triggerSoundHook("dig");
-  }, [completedToday, triggerSoundHook]);
+    setStage("end");
+  }, [completedToday, todayHoleData, todayHoleNumber]);
 
-  const handleReplayPractice = useCallback(() => {
-    setIsPracticeMode(true);
-    setPracticeResult(null);
-    setCurrentPromptIndex(0);
-    setRoundResults([]);
-    setTotalFeet(0);
-    setRabbitPose("idle");
-    setShowDirtBurst(false);
-    setStage("prompt");
-    triggerSoundHook("dig");
-  }, [triggerSoundHook]);
-
-  const handlePromptResolved = useCallback(
+  const handleLevelResolved = useCallback(
     ({
       playerInput,
       matchedAnswer,
-      timedOut,
+      outOfGuesses,
     }: {
       playerInput: string;
-      matchedAnswer: Answer | null;
-      timedOut: boolean;
+      matchedAnswer: HoleAnswer | null;
+      outOfGuesses: boolean;
     }) => {
-      const currentPrompt = dailyPrompts[currentPromptIndex];
-      if (!currentPrompt) return;
+      if (!activeHoleData) return;
+      const currentLevel = activeHoleData.levels[currentLevelIndex];
+      if (!currentLevel) return;
 
       const tier = matchedAnswer ? matchedAnswer.tier : "miss";
       const feet = getFeetForTier(tier);
 
       if (!matchedAnswer && playerInput.trim().length > 0) {
-        savePendingSuggestion(currentPrompt.id, playerInput, todayDateKey);
+        savePendingSuggestion(
+          activeHoleData.id,
+          currentLevel.level,
+          playerInput,
+          todayDateKey
+        );
       }
 
-      recordAnswerTelemetry({
-        promptId: currentPrompt.id,
-        promptText: currentPrompt.prompt,
-        category: currentPrompt.category,
-        inputText: playerInput,
-        matchedAnswerText: matchedAnswer ? matchedAnswer.text : null,
-        tier,
-        feet,
-      });
-
-      const newResult: PromptResult = {
-        promptId: currentPrompt.id,
-        promptText: currentPrompt.prompt,
+      const newResult: LevelResult = {
+        level: currentLevel.level,
+        prompt: currentLevel.prompt,
         playerInput,
         matchedAnswer,
         tier,
         feet,
-        timedOut,
+        totalAnswers: currentLevel.answers.length,
+        outOfTries: outOfGuesses,
+        gaveUp: !matchedAnswer && !outOfGuesses,
       };
 
       const nextTotalFeet = totalFeet + feet;
       setRoundResults((prev) => [...prev, newResult]);
       setTotalFeet(nextTotalFeet);
-      setStage("reveal");
+      setStage("answer");
 
       if (feet > 0) {
         setRabbitPose("falling");
         setShowDirtBurst(false);
-        triggerSoundHook("land");
         window.setTimeout(() => {
           setRabbitPose("landed");
           if (tier === "deep") {
             setShowDirtBurst(true);
           }
-        }, 320);
+        }, 300);
       } else {
         setRabbitPose("idle");
         setShowDirtBurst(false);
-        triggerSoundHook("miss");
       }
     },
-    [currentPromptIndex, dailyPrompts, todayDateKey, totalFeet, triggerSoundHook]
+    [activeHoleData, currentLevelIndex, todayDateKey, totalFeet]
   );
 
-  const handleNextAfterReveal = () => {
-    const nextIdx = currentPromptIndex + 1;
-    if (nextIdx >= dailyPrompts.length) {
+  const handleNextAfterAnswer = () => {
+    if (!activeHoleData) return;
+    const nextIdx = currentLevelIndex + 1;
+    if (nextIdx >= activeHoleData.levels.length) {
       const finalLayer = getDepthLayer(totalFeet);
-      const dailyRes: DailyResult = {
-        fileNumber,
+      const runResult: HoleRunResult = {
+        holeNumber: activeHoleNumber,
+        holeId: activeHoleData.id,
+        theme: activeHoleData.theme,
         dateKey: todayDateKey,
         results: roundResults,
         totalFeet,
-        layer: finalLayer,
+        finalLevel: finalLayer,
       };
 
-      if (isPracticeMode && completedToday) {
-        setPracticeResult(dailyRes);
+      if (isPracticeMode) {
+        setPracticeResult(runResult);
       } else {
-        const updatedStats = recordCompletedRound(dailyRes);
+        const updatedStats = recordCompletedDailyHole(runResult);
         setStats(updatedStats);
-        setCompletedToday(dailyRes);
+        setCompletedToday(runResult);
+        setPracticeResult(null);
       }
 
       setRabbitPose("idle");
       setShowDirtBurst(false);
       setStage("end");
     } else {
-      setCurrentPromptIndex(nextIdx);
+      setCurrentLevelIndex(nextIdx);
       setRabbitPose("idle");
       setShowDirtBurst(false);
       setStage("prompt");
     }
   };
 
-  const currentPrompt = dailyPrompts[currentPromptIndex];
-  const latestPromptResult = roundResults[roundResults.length - 1];
+  const isInRound = stage === "prompt" || stage === "answer";
+  const currentLevel = activeHoleData?.levels[currentLevelIndex] ?? null;
+  const latestLevelResult = roundResults[roundResults.length - 1] ?? null;
   const displayedEndResult = practiceResult ?? completedToday;
+  const pastHoles = useMemo(
+    () => getPastHoles(holeIndex, todayHoleNumber),
+    [holeIndex, todayHoleNumber]
+  );
+
+  const headerTheme =
+    activeHoleData?.theme ?? todayHoleEntry?.theme ?? "";
 
   return (
-    <div className="min-h-screen bg-[#21150D] text-[#F4EBD9] flex flex-col items-center px-4 py-5">
-      {/* Centered mobile-first column of max 480px */}
+    <div
+      className={`min-h-screen bg-[#21150D] text-[#F4EBD9] flex flex-col items-center px-4 ${
+        isInRound ? "py-3" : "py-5"
+      }`}
+    >
       <div className="w-full max-w-[480px] flex-1 flex flex-col justify-between">
-        {/* Top Header Bar: Brand wordmark + File # + Mute/Unmute toggle */}
-        <header className="flex items-center justify-between gap-2 border-b-2 border-[#5C3D24] pb-3 mb-5">
-          <a
-            href="./"
-            className="text-left font-pixel text-xs sm:text-base tracking-tight text-[#F4EBD9] hover:text-[#E6B85C] whitespace-nowrap shrink-0"
-          >
-            RABBIT HOLE
-          </a>
-
-          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-            <span className="font-pixel text-[10px] sm:text-[11px] text-[#E6B85C] tabular-nums whitespace-nowrap">
-              File #{fileNumber}
+        {/* Header: RABBIT HOLE · Hole #N · Theme (non-interactive during a round) */}
+        <header
+          className={`flex items-center justify-between gap-2 border-b-2 border-[#5C3D24] ${
+            isInRound ? "pb-2 mb-3" : "pb-3 mb-5"
+          }`}
+        >
+          {isInRound ? (
+            <span className="font-pixel text-xs sm:text-sm tracking-tight text-[#F4EBD9] whitespace-nowrap shrink-0">
+              RABBIT HOLE
             </span>
-
-            <button
-              type="button"
-              onClick={handleToggleMute}
-              aria-label={muted ? "Unmute sound" : "Mute sound"}
-              aria-pressed={!muted}
-              className="min-h-[40px] border-2 border-[#1A1612] bg-[#362213] px-2.5 py-1 font-pixel text-[9px] text-[#F4EBD9] hover:bg-[#442C1A] cursor-pointer whitespace-nowrap"
+          ) : (
+            <a
+              href="./"
+              className="font-pixel text-xs sm:text-base tracking-tight text-[#F4EBD9] hover:text-[#E6B85C] whitespace-nowrap shrink-0"
             >
-              {muted ? "SOUND: OFF" : "SOUND: ON"}
-            </button>
+              RABBIT HOLE
+            </a>
+          )}
+
+          <div className="flex items-center gap-1.5 min-w-0 text-right">
+            <span className="font-pixel text-[9px] sm:text-[10px] text-[#E6B85C] tabular-nums whitespace-nowrap shrink-0">
+              Hole #{activeHoleNumber}
+            </span>
+            {headerTheme && (
+              <>
+                <span aria-hidden="true" className="text-[#8B6F4E] text-xs">
+                  ·
+                </span>
+                <span className="text-xs font-bold text-[#F4EBD9] truncate">
+                  {headerTheme}
+                </span>
+              </>
+            )}
           </div>
         </header>
 
-        {/* Main Content Area */}
+        {/* Main Content */}
         <main className="flex-1 flex flex-col">
+          {stage === "loading" && (
+            <div className="my-auto border-2 border-[#1A1612] bg-[#F4EBD9] p-6 text-center text-[#1A1612] shadow-[4px_4px_0px_#1A1612]">
+              <p className="font-pixel text-xs">Loading Hole #{activeHoleNumber}...</p>
+            </div>
+          )}
+
+          {stage === "error" && (
+            <div className="my-auto border-2 border-[#1A1612] bg-[#F4EBD9] p-6 text-center text-[#1A1612] shadow-[4px_4px_0px_#1A1612] space-y-3">
+              <p className="font-pixel text-xs text-[#C0392B]">
+                Could not open the files
+              </p>
+              <p className="text-sm">{loadError}</p>
+            </div>
+          )}
+
           {/* HOME SCREEN */}
-          {stage === "home" && !completedToday && (
-            <div className="space-y-5 my-auto">
+          {stage === "home" && !completedToday && todayHoleData && (
+            <div className="my-auto">
               <div className="border-2 border-[#1A1612] bg-[#F4EBD9] p-5 text-[#1A1612] shadow-[4px_4px_0px_#1A1612] text-center">
-                <div className="inline-block border-2 border-[#1A1612] bg-[#362213] px-3 py-1 font-pixel text-[11px] text-[#E6B85C] mb-4 tabular-nums">
-                  File #{fileNumber}
+                <div className="inline-block border-2 border-[#1A1612] bg-[#362213] px-3 py-1 font-pixel text-[10px] text-[#E6B85C] mb-3 tabular-nums">
+                  Hole #{todayHoleNumber} · {todayHoleData.theme}
                 </div>
 
                 <div className="flex justify-center mb-3">
                   <div className="border-2 border-[#1A1612] bg-[#362213] p-3">
-                    <Rabbit pose="idle" size={64} />
+                    <Rabbit pose="idle" size={60} />
                   </div>
                 </div>
 
@@ -264,14 +373,13 @@ export default function App() {
                   RABBIT HOLE
                 </h1>
 
-                <p className="text-base font-bold text-[#5C3D24] mb-5">
-                  How deep does your knowledge go?
+                <p className="text-base font-bold text-[#5C3D24] mb-3">
+                  One hole a day. Dig down {ROUND_SIZE} levels.
                 </p>
 
                 <p className="text-sm text-[#1A1612] leading-relaxed mb-5">
-                  8 declassified prompts. Any right answer counts—but rarer
-                  answers drop your rabbit deeper down the shaft. Every answer
-                  comes with a verified receipt.
+                  3 tries per prompt, no timer. Every real answer counts — rarer
+                  answers drop your rabbit deeper into the vault.
                 </p>
 
                 <button
@@ -298,36 +406,34 @@ export default function App() {
                 </div>
               </div>
 
-              {/* AdSlot on home screen below the button */}
+              {/* AdSlot under Start button, >= 150px away from any button */}
               <AdSlot id="home-below-button" />
             </div>
           )}
 
-          {/* ROUND SCREEN: Prompt or Reveal */}
-          {(stage === "prompt" || stage === "reveal") && currentPrompt && (
-            <div className="space-y-4">
-              {/* Rabbit and tunnel visible above the input */}
+          {/* ROUND SCREEN: Prompt or Answer Card (no scrolling at 390x844) */}
+          {isInRound && currentLevel && (
+            <div className="space-y-3">
               <Tunnel
                 totalFeet={totalFeet}
                 pose={rabbitPose}
                 showDirtBurst={showDirtBurst}
+                compact
               />
 
               {stage === "prompt" ? (
                 <PromptCard
-                  key={currentPrompt.id}
-                  prompt={currentPrompt}
-                  promptIndex={currentPromptIndex}
-                  todayDateKey={todayDateKey}
-                  onResolved={handlePromptResolved}
+                  key={`${activeHoleData?.id}-${currentLevelIndex}`}
+                  level={currentLevel}
+                  levelIndex={currentLevelIndex}
+                  onResolved={handleLevelResolved}
                 />
               ) : (
-                latestPromptResult && (
-                  <Reveal
-                    prompt={currentPrompt}
-                    promptIndex={currentPromptIndex}
-                    result={latestPromptResult}
-                    onNext={handleNextAfterReveal}
+                latestLevelResult && (
+                  <AnswerCard
+                    level={currentLevel}
+                    result={latestLevelResult}
+                    onNext={handleNextAfterAnswer}
                   />
                 )
               )}
@@ -335,52 +441,62 @@ export default function App() {
           )}
 
           {/* END SCREEN */}
-          {stage === "end" && displayedEndResult && (
+          {stage === "end" && displayedEndResult && activeHoleData && (
             <EndScreen
               result={displayedEndResult}
+              holeData={activeHoleData}
               stats={stats}
-              onReplayPractice={handleReplayPractice}
+              pastHoles={pastHoles}
               isPracticeRun={Boolean(practiceResult)}
+              onReplayHole={handleReplayActiveHole}
+              onPlayPastHole={handlePlayPastHole}
+              onBackToDaily={
+                practiceResult && completedToday ? handleBackToDaily : undefined
+              }
             />
           )}
         </main>
 
-        {/* Footer: About · Privacy · Contact · How to play */}
-        <footer className="mt-8 border-t-2 border-[#5C3D24] pt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs text-[#D4C5A9]">
-          <a
-            href="./about.html"
-            className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline whitespace-nowrap"
-          >
-            About
-          </a>
-          <span aria-hidden="true">·</span>
-          <a
-            href="./privacy.html"
-            className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline whitespace-nowrap"
-          >
-            Privacy
-          </a>
-          <span aria-hidden="true">·</span>
-          <a
-            href="./contact.html"
-            className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline whitespace-nowrap"
-          >
-            Contact
-          </a>
-          <span aria-hidden="true">·</span>
-          <button
-            type="button"
-            onClick={() => setHowToPlayOpen(true)}
-            className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline cursor-pointer whitespace-nowrap"
-          >
-            How to play
-          </button>
-        </footer>
+        {/* Footer: hidden during a round */}
+        {!isInRound && (
+          <footer className="mt-8 border-t-2 border-[#5C3D24] pt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs text-[#D4C5A9]">
+            <a
+              href="./about.html"
+              className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline whitespace-nowrap"
+            >
+              About
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="./privacy.html"
+              className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline whitespace-nowrap"
+            >
+              Privacy
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="./contact.html"
+              className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline whitespace-nowrap"
+            >
+              Contact
+            </a>
+            <span aria-hidden="true">·</span>
+            <button
+              type="button"
+              onClick={() => setHowToPlayOpen(true)}
+              className="min-h-[44px] inline-flex items-center px-1.5 hover:text-[#F4EBD9] hover:underline cursor-pointer whitespace-nowrap"
+            >
+              How to play
+            </button>
+          </footer>
+        )}
       </div>
 
-      {/* How to play modal */}
+      {/* How to play modal (includes sound toggle) */}
       <HowToPlayModal
         isOpen={howToPlayOpen}
+        muted={muted}
+        onToggleMute={handleToggleMute}
         onClose={() => setHowToPlayOpen(false)}
       />
     </div>

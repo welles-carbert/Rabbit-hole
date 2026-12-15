@@ -1,4 +1,4 @@
-import { Answer, Tier } from "../types/content";
+import { HoleAnswer, LevelName, Tier } from "../types/content";
 
 export const TIER_FEET: Record<Tier | "miss", number> = {
   common: 10,
@@ -16,151 +16,85 @@ export const TIER_LABELS: Record<Tier | "miss", string> = {
   miss: "Miss",
 };
 
-export type DepthLayerName =
-  | "Topsoil"
-  | "Roots"
-  | "Burrow"
-  | "Bedrock"
-  | "The Vault"
-  | "Eyes Only";
+export const LEVEL_NAMES: LevelName[] = [
+  "Topsoil",
+  "Roots",
+  "Burrow",
+  "Bedrock",
+  "The Vault",
+];
 
 export interface DepthLayerInfo {
-  name: DepthLayerName;
+  name: LevelName;
   minFeet: number;
   maxFeet: number | null;
 }
 
 export const DEPTH_LAYERS: DepthLayerInfo[] = [
-  { name: "Topsoil", minFeet: 0, maxFeet: 39 },
-  { name: "Roots", minFeet: 40, maxFeet: 99 },
-  { name: "Burrow", minFeet: 100, maxFeet: 179 },
-  { name: "Bedrock", minFeet: 180, maxFeet: 279 },
-  { name: "The Vault", minFeet: 280, maxFeet: 399 },
-  { name: "Eyes Only", minFeet: 400, maxFeet: null },
+  { name: "Topsoil", minFeet: 0, maxFeet: 49 },
+  { name: "Roots", minFeet: 50, maxFeet: 124 },
+  { name: "Burrow", minFeet: 125, maxFeet: 224 },
+  { name: "Bedrock", minFeet: 225, maxFeet: 349 },
+  { name: "The Vault", minFeet: 350, maxFeet: null },
 ];
 
 export function getFeetForTier(tier: Tier | "miss"): number {
   return TIER_FEET[tier] ?? 0;
 }
 
-export function getDepthLayer(totalFeet: number): DepthLayerName {
-  if (totalFeet >= 400) return "Eyes Only";
-  if (totalFeet >= 280) return "The Vault";
-  if (totalFeet >= 180) return "Bedrock";
-  if (totalFeet >= 100) return "Burrow";
-  if (totalFeet >= 40) return "Roots";
+export function getDepthLayer(totalFeet: number): LevelName {
+  if (totalFeet >= 350) return "The Vault";
+  if (totalFeet >= 225) return "Bedrock";
+  if (totalFeet >= 125) return "Burrow";
+  if (totalFeet >= 50) return "Roots";
   return "Topsoil";
 }
 
 /**
- * Returns up to 3 answers with "deep" or "rare" tier (not the player's own answer),
- * prioritizing "deep" first, then "rare".
+ * Masks the most common answer for the post-2nd-miss clue line:
+ * e.g. "Jupiter" -> "J _ _ _ _ _ _"
+ *      "United States" -> "U _ _ _ _ _  S _ _ _ _ _"
  */
-export function getDeepestAnswersForReveal(
-  allAnswers: Answer[],
-  matchedAnswer: Answer | null
-): Answer[] {
-  const excludedText = matchedAnswer?.text.toLowerCase();
-  const deepAnswers = allAnswers.filter(
-    (a) => a.tier === "deep" && a.text.toLowerCase() !== excludedText
-  );
-  const rareAnswers = allAnswers.filter(
-    (a) => a.tier === "rare" && a.text.toLowerCase() !== excludedText
-  );
-  return [...deepAnswers, ...rareAnswers].slice(0, 3);
-}
-
-/**
- * Returns one common answer from the prompt to display as a hint on a miss/no-match.
- */
-export function getCommonHintAnswer(allAnswers: Answer[]): Answer | null {
-  return (
-    allAnswers.find((a) => a.tier === "common") ?? allAnswers[0] ?? null
-  );
-}
-
-/**
- * Counts how many answers exist in each tier for a prompt.
- */
-export function getTierCounts(allAnswers: Answer[]): Record<Tier, number> {
-  const counts: Record<Tier, number> = {
-    common: 0,
-    uncommon: 0,
-    rare: 0,
-    deep: 0,
-  };
-  for (const ans of allAnswers) {
-    counts[ans.tier] = (counts[ans.tier] ?? 0) + 1;
-  }
-  return counts;
-}
-
-/**
- * Masks an answer text so only the first letter of each word (and digits) show,
- * e.g. "Operation Midnight Climax" -> "O________ M_______ C_____"
- */
-export function maskAnswerText(text: string): string {
-  return text
-    .split(" ")
+export function maskMostCommonClue(name: string): string {
+  return name
+    .trim()
+    .split(/\s+/)
     .map((word) => {
-      if (word.length <= 1) return word;
       let firstAlphaSeen = false;
-      return word
-        .split("")
-        .map((ch) => {
-          if (/[0-9]/.test(ch)) return ch;
-          if (/[a-zA-ZÀ-ÿ]/.test(ch)) {
-            if (!firstAlphaSeen) {
-              firstAlphaSeen = true;
-              return ch;
-            }
-            return "_";
+      const chars: string[] = [];
+      for (const ch of word) {
+        if (/[0-9]/.test(ch)) {
+          chars.push(ch);
+        } else if (/[a-zA-ZÀ-ÿ]/.test(ch)) {
+          if (!firstAlphaSeen) {
+            firstAlphaSeen = true;
+            chars.push(ch);
+          } else {
+            chars.push("_");
           }
-          return ch;
-        })
-        .join("");
+        } else {
+          chars.push(ch);
+        }
+      }
+      return chars.join(" ");
     })
-    .join(" ");
+    .join("  ");
 }
 
 /**
- * Generates progressive dossier clues for a prompt (1 Common/Uncommon lead + 1 Deep/Rare lead)
- * using only the verified answer facts and masked initials from the approved file.
+ * Returns the deepest (highest rank number / rarest) answer in a level's sorted list.
  */
-export function getPromptClues(allAnswers: Answer[]): {
-  tierLabel: string;
-  feet: number;
-  maskedName: string;
-  factHint: string;
-}[] {
-  const commonOrUncommon =
-    allAnswers.find((a) => a.tier === "uncommon") ??
-    allAnswers.find((a) => a.tier === "common");
-  const deepOrRare =
-    allAnswers.find((a) => a.tier === "deep") ??
-    allAnswers.find((a) => a.tier === "rare");
+export function getDeepestAnswer(answers: HoleAnswer[]): HoleAnswer | null {
+  if (answers.length === 0) return null;
+  return answers[answers.length - 1];
+}
 
-  const picks = [commonOrUncommon, deepOrRare].filter(
-    (a): a is Answer => Boolean(a)
-  );
-
-  return picks.map((ans) => {
-    // Redact any occurrence of the answer words inside the fact so the clue doesn't give away the exact spelling
-    let scrubbedFact = ans.fact;
-    const words = ans.text
-      .split(/\s+/)
-      .map((w) => w.replace(/[^a-zA-Z0-9]/g, ""))
-      .filter((w) => w.length >= 4);
-    for (const w of words) {
-      const regex = new RegExp(w, "gi");
-      scrubbedFact = scrubbedFact.replace(regex, "███");
-    }
-
-    return {
-      tierLabel: TIER_LABELS[ans.tier],
-      feet: TIER_FEET[ans.tier],
-      maskedName: maskAnswerText(ans.text),
-      factHint: scrubbedFact,
-    };
-  });
+/**
+ * Returns the top N (default 3) most common answers in a level's sorted list.
+ */
+export function getMostCommonAnswers(
+  answers: HoleAnswer[],
+  count: number = 3
+): HoleAnswer[] {
+  return answers.slice(0, count);
 }

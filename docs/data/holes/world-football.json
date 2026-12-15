@@ -1,0 +1,1892 @@
+{
+  "id": "world-football",
+  "theme": "World Football",
+  "levels": [
+    {
+      "level": "Topsoil",
+      "prompt": "Name an English Premier League club",
+      "answers": [
+        {
+          "name": "Manchester United F.C.",
+          "aliases": [
+            "Manchester United",
+            "Red Devils",
+            "MUFC",
+            "Man U",
+            "Man United",
+            "Man Utd",
+            "Manchester United FC",
+            "Manchester United Football Club"
+          ],
+          "desc": "association football club in Manchester, England",
+          "url": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Liverpool F.C.",
+          "aliases": [
+            "Liverpool",
+            "The Reds",
+            "The Kop",
+            "L.F.C.",
+            "LiverpoolF.C.",
+            "LiverpoolFC"
+          ],
+          "desc": "association football club in Liverpool, England",
+          "url": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Arsenal F.C.",
+          "aliases": [
+            "AFC",
+            "A.F.C.",
+            "The Arsenal",
+            "Arsenal Football Club",
+            "The Ars",
+            "The Arsenal F.C.",
+            "The Arsenal FC",
+            "Arsenal London"
+          ],
+          "desc": "association football club in London, England",
+          "url": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Manchester City F.C.",
+          "aliases": [
+            "City",
+            "The Blues",
+            "The Citizens",
+            "Citizens",
+            "Man City",
+            "Sky Blues",
+            "The Sky Blues",
+            "Manchester City",
+            "Manchester City F.C. Soccer",
+            "Manchester City FC"
+          ],
+          "desc": "association football club in Manchester, England",
+          "url": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Aston Villa F.C.",
+          "aliases": [
+            "Villa",
+            "The Villa",
+            "Aston Villa",
+            "Aston Villa FC",
+            "Aston Villa Football Club",
+            "AVFC",
+            "The Villans"
+          ],
+          "desc": "association football club in Birmingham, England",
+          "url": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+          "rank": 5,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Everton F.C.",
+          "aliases": [
+            "Everton",
+            "The Blues",
+            "EFC",
+            "Everton FC",
+            "Everton Football Club",
+            "The Toffees"
+          ],
+          "desc": "association football club in Liverpool, England",
+          "url": "https://en.wikipedia.org/wiki/Everton_F.C.",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tottenham Hotspur F.C.",
+          "aliases": [
+            "Hotspur",
+            "Tottenham",
+            "The Lilywhites",
+            "Tottenham Hotspur",
+            "THFC",
+            "Spurs",
+            "Tottenham Hotspur FC",
+            "Tottenham Hotspur Football Club"
+          ],
+          "desc": "association football club in London, England",
+          "url": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Newcastle United F.C.",
+          "aliases": [
+            "Newcastle",
+            "The Magpies",
+            "Newcastle United",
+            "Newcastle United FC",
+            "Newcastle United Football Club",
+            "NUFC"
+          ],
+          "desc": "association football club in Newcastle upon Tyne, England",
+          "url": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Leeds United F.C.",
+          "aliases": [
+            "Leeds",
+            "United",
+            "L.U.F.C.",
+            "Leeds United",
+            "Leeds United A.F.C.",
+            "Leeds United AFC",
+            "Leeds United Association Football Club",
+            "Leeds United FC",
+            "Leeds United Football Club",
+            "Leeds Utd"
+          ],
+          "desc": "association football club in Leeds, England",
+          "url": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Crystal Palace F.C.",
+          "aliases": [
+            "Palace",
+            "Crystal Palace",
+            "The Eagles",
+            "CPFC",
+            "Crystal Palace Football Club",
+            "Crystal Palace FC",
+            "The Glaziers"
+          ],
+          "desc": "association football club in London, England",
+          "url": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Fulham F.C.",
+          "aliases": [
+            "The Cottagers",
+            "Fulham",
+            "FFC",
+            "Fulham FC",
+            "Fulham Football Club"
+          ],
+          "desc": "association football club in London, England",
+          "url": "https://en.wikipedia.org/wiki/Fulham_F.C.",
+          "rank": 11,
+          "tier": "rare"
+        },
+        {
+          "name": "Sunderland A.F.C.",
+          "aliases": [
+            "Sunderland",
+            "SAFC",
+            "Sunderland AFC",
+            "Sunderland Association Football Club",
+            "The Black Cats"
+          ],
+          "desc": "association football club in Sunderland, England",
+          "url": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "Nottingham Forest F.C.",
+          "aliases": [
+            "Forest",
+            "The Reds",
+            "NFFC",
+            "Nottingham Forest",
+            "Nottingham Forest FC",
+            "Nottingham Forest Football Club",
+            "Nottm Forest",
+            "Tricky Trees"
+          ],
+          "desc": "association football club in West Bridgford, England",
+          "url": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
+          "rank": 13,
+          "tier": "rare"
+        },
+        {
+          "name": "AFC Bournemouth",
+          "aliases": [
+            "Bournemouth",
+            "Boscombe",
+            "The Cherries",
+            "A.F.C. Bournemouth",
+            "AFCB",
+            "Boscombe F.C.",
+            "Boscombe FC",
+            "Boscombe Football Club",
+            "Bournemouth and Boscombe Athletic",
+            "Bournemouth and Boscombe Athletic F.C."
+          ],
+          "desc": "association football club in Bournemouth, England",
+          "url": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+          "rank": 14,
+          "tier": "rare"
+        },
+        {
+          "name": "Brighton & Hove Albion F.C.",
+          "aliases": [
+            "BHA",
+            "Brighton",
+            "Albion",
+            "Brighton and Hove",
+            "BHAFC",
+            "Brighton & Hove",
+            "Brighton & Hove Albion",
+            "Brighton & Hove Albion FC",
+            "Brighton & Hove Albion Football Club",
+            "Brighton and Hove Albion"
+          ],
+          "desc": "football club in Brighton & Hove, England",
+          "url": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+          "rank": 15,
+          "tier": "rare"
+        },
+        {
+          "name": "Hull City A.F.C.",
+          "aliases": [
+            "City",
+            "Hull",
+            "The Tigers",
+            "HCAFC",
+            "Hull City",
+            "Hull City AFC",
+            "Hull City Association Football Club"
+          ],
+          "desc": "association football club in Hull, England",
+          "url": "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "Ipswich Town F.C.",
+          "aliases": [
+            "Ipswich",
+            "Town",
+            "The Blues",
+            "ITFC",
+            "Ipswich Town",
+            "Ipswich Town FC",
+            "Ipswich Town Football Club",
+            "The Tractor Boys"
+          ],
+          "desc": "association football club in Ipswich, England",
+          "url": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+          "rank": 17,
+          "tier": "deep"
+        },
+        {
+          "name": "Brentford F.C.",
+          "aliases": [
+            "Brentford",
+            "BFC",
+            "The Bees",
+            "Brentford FC",
+            "Brentford Football Club"
+          ],
+          "desc": "association football club in London, England",
+          "url": "https://en.wikipedia.org/wiki/Brentford_F.C.",
+          "rank": 18,
+          "tier": "deep"
+        },
+        {
+          "name": "Coventry City F.C.",
+          "aliases": [
+            "Coventry",
+            "City",
+            "CCFC",
+            "Sky Blues",
+            "Coventry City",
+            "Coventry City FC",
+            "Coventry City Football Club"
+          ],
+          "desc": "association football club in Coventry, England",
+          "url": "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
+          "rank": 19,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Roots",
+      "prompt": "Name a FIFA World Cup host country",
+      "answers": [
+        {
+          "name": "France",
+          "aliases": [
+            "French Republic"
+          ],
+          "desc": "country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "United States",
+          "aliases": [
+            "the States",
+            "the U.S.",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A.",
+            "the United States of America",
+            "the US",
+            "the US of A",
+            "the US of America",
+            "U. S."
+          ],
+          "desc": "country located primarily in North America",
+          "url": "https://en.wikipedia.org/wiki/United_States",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Russia",
+          "aliases": [
+            "Russian Federation"
+          ],
+          "desc": "country in Eastern Europe and Northern Asia, the largest in the world by area",
+          "url": "https://en.wikipedia.org/wiki/Russia",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Japan",
+          "aliases": [
+            "Iapan",
+            "Iapon",
+            "Land of Rising Sun",
+            "Nihon-koku",
+            "Nippon-koku",
+            "State of Japan",
+            "Land of the Rising Sun"
+          ],
+          "desc": "island country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Italy",
+          "aliases": [
+            "Italian Republic",
+            "Republic of Italy"
+          ],
+          "desc": "country in southern Europe",
+          "url": "https://en.wikipedia.org/wiki/Italy",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Germany",
+          "aliases": [
+            "Federal Republic of Germany",
+            "FRG",
+            "BRD",
+            "DE",
+            "DEU"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Germany",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mexico",
+          "aliases": [
+            "United States of Mexico",
+            "United Mexican States",
+            "mx",
+            "MXN",
+            "Mexican Republic",
+            "Mexican United States",
+            "US of M"
+          ],
+          "desc": "country in North America",
+          "url": "https://en.wikipedia.org/wiki/Mexico",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Canada",
+          "aliases": [
+            "CA",
+            "CAN"
+          ],
+          "desc": "country in North America",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "United Kingdom",
+          "aliases": [
+            "G B",
+            "Great Britain and Northern Ireland",
+            "U K",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "Great Britain",
+            "the United Kingdom of Great Britain and Northern Ireland",
+            "the UK",
+            "the United Kingdom"
+          ],
+          "desc": "island country in north-west Europe",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Spain",
+          "aliases": [
+            "Kingdom of Spain"
+          ],
+          "desc": "country in southwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Spain",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Brazil",
+          "aliases": [
+            "Federative Republic of Brazil"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Switzerland",
+          "aliases": [
+            "Swiss",
+            "Confoederatio Helvetica",
+            "Swiss Confederation"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "Chile",
+          "aliases": [
+            "CHI",
+            "Republic of Chile"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Chile",
+          "rank": 13,
+          "tier": "rare"
+        },
+        {
+          "name": "Argentina",
+          "aliases": [
+            "Argentine Republic",
+            "Republic of Argentina",
+            "Republica Argentina"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Argentina",
+          "rank": 14,
+          "tier": "rare"
+        },
+        {
+          "name": "Portugal",
+          "aliases": [
+            "POR",
+            "Portuguese Republic"
+          ],
+          "desc": "country in Southwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Portugal",
+          "rank": 15,
+          "tier": "rare"
+        },
+        {
+          "name": "Sweden",
+          "aliases": [
+            "Kingdom of Sweden",
+            "se",
+            "Swedish Kingdom"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Sweden",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "South Africa",
+          "aliases": [
+            "SA",
+            "RSA",
+            "R.S.A.",
+            "Republic of South Africa",
+            "zaf"
+          ],
+          "desc": "country in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/South_Africa",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "South Korea",
+          "aliases": [
+            "Republic of Korea",
+            "Silla",
+            "Choson",
+            "Korea (South)",
+            "Hanguk",
+            "Daehan Minguk",
+            "Daehanminguk",
+            "Korea Republic",
+            "Rep. Korea",
+            "S. Korea"
+          ],
+          "desc": "country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/South_Korea",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "Saudi Arabia",
+          "aliases": [
+            "Kingdom of Saudi Arabia",
+            "Saudi"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+          "rank": 19,
+          "tier": "deep"
+        },
+        {
+          "name": "Morocco",
+          "aliases": [
+            "al-Maġrib",
+            "Kingdom of Morocco",
+            "Lmaġrib",
+            "Maroc",
+            "Marocco"
+          ],
+          "desc": "sovereign state in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Morocco",
+          "rank": 20,
+          "tier": "deep"
+        },
+        {
+          "name": "Uruguay",
+          "aliases": [
+            "uy",
+            "URU",
+            "Eastern Republic of Uruguay",
+            "Oriental Republic of Uruguay"
+          ],
+          "desc": "sovereign state in South America",
+          "url": "https://en.wikipedia.org/wiki/Uruguay",
+          "rank": 21,
+          "tier": "deep"
+        },
+        {
+          "name": "Qatar",
+          "aliases": [
+            "qat",
+            "qa",
+            "State of Qatar"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Qatar",
+          "rank": 22,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Burrow",
+      "prompt": "Name a UEFA Champions League winning club",
+      "answers": [
+        {
+          "name": "FC Barcelona",
+          "aliases": [
+            "F.C. Barcelona",
+            "Fútbol Club Barcelona",
+            "F.C.B.",
+            "Barcelona FC",
+            "Barcelona Football Club",
+            "FC Barcelona Football",
+            "FCBarcelona",
+            "Football Club Barcelona",
+            "Football Club of Barcelona"
+          ],
+          "desc": "football club in Barcelona, Catalonia, Spain",
+          "url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Real Madrid Club de Fútbol",
+          "aliases": [
+            "RMCF",
+            "Real Madrid",
+            "Madrid FC",
+            "Real Madrid C.F.",
+            "Madrid Football Club",
+            "Real FC",
+            "Real Football Club",
+            "Real Madrid Club of Football",
+            "Real Madrid Football Club",
+            "Royal Madrid"
+          ],
+          "desc": "association football club in Madrid, Spain",
+          "url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Manchester United F.C.",
+          "aliases": [
+            "Manchester United",
+            "Red Devils",
+            "MUFC",
+            "Man U",
+            "Man United",
+            "Man Utd",
+            "Manchester United FC",
+            "Manchester United Football Club"
+          ],
+          "desc": "association football club in Manchester, England",
+          "url": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Liverpool F.C.",
+          "aliases": [
+            "Liverpool",
+            "The Reds",
+            "L.F.C.",
+            "LiverpoolF.C.",
+            "LiverpoolFC",
+            "The Kop"
+          ],
+          "desc": "association football club in Liverpool, England",
+          "url": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Juventus FC",
+          "aliases": [
+            "J.F.C.",
+            "Juventus F.C.",
+            "Juventus of Turin",
+            "Juventus Turin",
+            "JuventusF.C.",
+            "JuventusFC",
+            "JuventusFootballClub"
+          ],
+          "desc": "association football club in Turin, Italy",
+          "url": "https://en.wikipedia.org/wiki/Juventus_FC",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "AC Milan",
+          "aliases": [
+            "A.C.M.",
+            "A.C.Milan",
+            "ACMilan",
+            "Association Football Milan",
+            "Associazione Calcio Milan",
+            "Milan",
+            "ACM"
+          ],
+          "desc": "football club in Milan, Italy",
+          "url": "https://en.wikipedia.org/wiki/AC_Milan",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Chelsea F.C.",
+          "aliases": [
+            "Chelsea",
+            "CFC",
+            "The Blues",
+            "Chelsea FC",
+            "Chelsea Football Club",
+            "The Pensioners"
+          ],
+          "desc": "association football club in London, England",
+          "url": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "FC Bayern Munich",
+          "aliases": [
+            "Bavaria Munich",
+            "FC Bavaria Munich",
+            "Munich",
+            "Bayern",
+            "FCBM",
+            "FC Bayern München",
+            "Bayern Muenchen",
+            "Bayern Munchen",
+            "Bayern Munich",
+            "Bayern of Munich"
+          ],
+          "desc": "association football club in Munich, Germany",
+          "url": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Inter Milan",
+          "aliases": [
+            "Inter Club",
+            "Inter FC",
+            "Inter",
+            "IM",
+            "F.C.I.M.",
+            "FCIM",
+            "FC Inter",
+            "Internazionale",
+            "Inter Football Club",
+            "F.C. Inter"
+          ],
+          "desc": "association football club based in Milan, Lombardy, Italy",
+          "url": "https://en.wikipedia.org/wiki/Inter_Milan",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Manchester City F.C.",
+          "aliases": [
+            "City",
+            "The Blues",
+            "The Citizens",
+            "Citizens",
+            "Man City",
+            "Sky Blues",
+            "The Sky Blues",
+            "Manchester City",
+            "Manchester City F.C. Soccer",
+            "Manchester City FC"
+          ],
+          "desc": "association football club in Manchester, England",
+          "url": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "AFC Ajax",
+          "aliases": [
+            "Ajax",
+            "Ajax Amsterdam",
+            "Amsterdamsche Football Club Ajax"
+          ],
+          "desc": "Dutch association football team",
+          "url": "https://en.wikipedia.org/wiki/AFC_Ajax",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Paris Saint-Germain FC",
+          "aliases": [
+            "Paris",
+            "PSGFC"
+          ],
+          "desc": "association football club in Paris, France having two UCL",
+          "url": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Aston Villa F.C.",
+          "aliases": [
+            "Villa",
+            "The Villa",
+            "Aston Villa",
+            "Aston Villa FC",
+            "Aston Villa Football Club",
+            "AVFC",
+            "The Villans"
+          ],
+          "desc": "association football club in Birmingham, England",
+          "url": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Borussia Dortmund",
+          "aliases": [
+            "Ballspielverein Borussia 09 e.V. Dortmund",
+            "Die Borussen",
+            "Die Schwarzgelben",
+            "The Black and Yellows",
+            "Dortmund",
+            "BVB"
+          ],
+          "desc": "German professional sports club based in Dortmund",
+          "url": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+          "rank": 14,
+          "tier": "rare"
+        },
+        {
+          "name": "FC Porto",
+          "aliases": [
+            "FCP",
+            "Porto",
+            "F.C. Porto",
+            "Futebol Clube do Porto",
+            "F.C.P.",
+            "FCPorto"
+          ],
+          "desc": "professional association football club based in Porto, Portugal",
+          "url": "https://en.wikipedia.org/wiki/FC_Porto",
+          "rank": 15,
+          "tier": "rare"
+        },
+        {
+          "name": "S.L. Benfica",
+          "aliases": [
+            "Benfica",
+            "SLB",
+            "SL Benfica",
+            "Sport Lisboa e Benfica"
+          ],
+          "desc": "professional association football club based in Lisbon, Portugal",
+          "url": "https://en.wikipedia.org/wiki/S.L._Benfica",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "Feyenoord Rotterdam",
+          "aliases": [
+            "Feyenoord",
+            "FeyenoordRotterdam"
+          ],
+          "desc": "Dutch football club based in Rotterdam",
+          "url": "https://en.wikipedia.org/wiki/Feyenoord",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "Olympique de Marseille",
+          "aliases": [
+            "Marseille",
+            "OM",
+            "O Marseille",
+            "Olympic Marseille",
+            "Olympic of Marseille",
+            "Olympique Marseille"
+          ],
+          "desc": "association football club in Marseille, France",
+          "url": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+          "rank": 18,
+          "tier": "rare"
+        },
+        {
+          "name": "PSV Eindhoven",
+          "aliases": [
+            "Eindhoven Football Club",
+            "Philips Sport Vereniging"
+          ],
+          "desc": "sports club from Eindhoven, the Netherlands",
+          "url": "https://en.wikipedia.org/wiki/PSV_Eindhoven",
+          "rank": 19,
+          "tier": "rare"
+        },
+        {
+          "name": "Celtic F.C.",
+          "aliases": [
+            "Celtic",
+            "CFC",
+            "The Celts",
+            "The Hoops",
+            "Celtic Football Club",
+            "Celtic plc",
+            "The Bhoys",
+            "The Celtic Football Club"
+          ],
+          "desc": "association football club in Glasgow, Scotland",
+          "url": "https://en.wikipedia.org/wiki/Celtic_F.C.",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "Nottingham Forest F.C.",
+          "aliases": [
+            "Forest",
+            "The Reds",
+            "NFFC",
+            "Nottingham Forest",
+            "Nottingham Forest FC",
+            "Nottingham Forest Football Club",
+            "Nottm Forest",
+            "Tricky Trees"
+          ],
+          "desc": "association football club in West Bridgford, England",
+          "url": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
+          "rank": 21,
+          "tier": "deep"
+        },
+        {
+          "name": "Hamburger SV",
+          "aliases": [
+            "Hamburg",
+            "Hamburger",
+            "HSV",
+            "H.S.V.",
+            "Hamburg Sport Club",
+            "Hamburg SV",
+            "Hamburger S.V.",
+            "Hamburger Sport-Verein",
+            "HamburgerSV"
+          ],
+          "desc": "German sports club based in Hamburg, with its largest branch being its football department",
+          "url": "https://en.wikipedia.org/wiki/Hamburger_SV",
+          "rank": 22,
+          "tier": "deep"
+        },
+        {
+          "name": "FK Crvena zvezda",
+          "aliases": [
+            "Red Star Belgrade",
+            "Crvena zvezda",
+            "F.C. Red Star",
+            "F.K. Crvena zvezda",
+            "FC Red Star",
+            "FC Red Star Belgrade",
+            "Red Star of Belgrade"
+          ],
+          "desc": "Serbian football club based in Belgrade",
+          "url": "https://en.wikipedia.org/wiki/Red_Star_Belgrade",
+          "rank": 23,
+          "tier": "deep"
+        },
+        {
+          "name": "FCSB",
+          "aliases": [
+            "Steaua",
+            "Fotbal Club FCSB",
+            "Steaua Bucureşti"
+          ],
+          "desc": "association football club in Bucharest, Romania",
+          "url": "https://en.wikipedia.org/wiki/FCSB",
+          "rank": 24,
+          "tier": "deep"
+        },
+        {
+          "name": "Paris Saint-Germain Féminine",
+          "aliases": [
+            "Paris Saint-Germain Women's",
+            "PSG Women's"
+          ],
+          "desc": "French women's association football team",
+          "url": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC_(women)",
+          "rank": 25,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Bedrock",
+      "prompt": "Name a Ballon d'Or winner",
+      "answers": [
+        {
+          "name": "Cristiano Ronaldo",
+          "aliases": [
+            "CR7",
+            "Cristiano Ronaldo dos Santos Aveiro"
+          ],
+          "desc": "Portuguese association football player (born 1985)",
+          "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Zinedine Zidane",
+          "aliases": [
+            "Zinedine Yazid Zidane"
+          ],
+          "desc": "French association football player and coach (born 1972)",
+          "url": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Johan Cruyff",
+          "aliases": [
+            "Hendrik Johannes Cruijff"
+          ],
+          "desc": "Dutch footballer and manager (1947–2016)",
+          "url": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Ronaldo",
+          "aliases": [
+            "Ronaldinho",
+            "R9",
+            "Ronaldo Nazário"
+          ],
+          "desc": "Brazilian association football player (born 1976)",
+          "url": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Franz Beckenbauer",
+          "aliases": [
+            "Der Kaiser"
+          ],
+          "desc": "German sports official and association football player (1945–2024)",
+          "url": "https://en.wikipedia.org/wiki/Franz_Beckenbauer",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Ronaldinho",
+          "aliases": [
+            "Ronaldinho Gaucho",
+            "ronaldinho:Touch of Gold",
+            "Ronaldo de Assis Moreira"
+          ],
+          "desc": "Brazilian associaton fooball player (born 1980)",
+          "url": "https://en.wikipedia.org/wiki/Ronaldinho",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Luka Modrić",
+          "aliases": [],
+          "desc": "Croatian footballer (born 1985)",
+          "url": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Karim Benzema",
+          "aliases": [
+            "Karim Mostafa Benzema"
+          ],
+          "desc": "French footballer (born 1987)",
+          "url": "https://en.wikipedia.org/wiki/Karim_Benzema",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Michel Platini",
+          "aliases": [
+            "Michel Francois Platini"
+          ],
+          "desc": "French football player, manager and executive (born 1955)",
+          "url": "https://en.wikipedia.org/wiki/Michel_Platini",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Kaká",
+          "aliases": [
+            "Ricardo Kaká"
+          ],
+          "desc": "Brazilian association football player (born 1982)",
+          "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Harry Kane",
+          "aliases": [
+            "Harry Edward Kane"
+          ],
+          "desc": "English association football player (born 1993)",
+          "url": "https://en.wikipedia.org/wiki/Harry_Kane",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Eusébio",
+          "aliases": [
+            "Eusebueno",
+            "Euséddbio da Silva Ferreira"
+          ],
+          "desc": "Portuguese footballer (1942–2014)",
+          "url": "https://en.wikipedia.org/wiki/Eus%C3%A9bio",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "George Weah",
+          "aliases": [
+            "George Manneh Oppong Weah"
+          ],
+          "desc": "President of Liberia from 2018 to 2024 (born 1966)",
+          "url": "https://en.wikipedia.org/wiki/George_Weah",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Alfredo Di Stéfano",
+          "aliases": [
+            "Alfredo Stefano di Stefano Laulhe"
+          ],
+          "desc": "Argentine-Spanish association football player (1926–2014)",
+          "url": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Gerd Müller",
+          "aliases": [
+            "Gerd Mueller",
+            "Gerhard Mueller",
+            "Gerhard Müller"
+          ],
+          "desc": "German footballer (1945–2021)",
+          "url": "https://en.wikipedia.org/wiki/Gerd_M%C3%BCller",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Roberto Baggio",
+          "aliases": [],
+          "desc": "Italian association football player (born 1967)",
+          "url": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Marco van Basten",
+          "aliases": [
+            "Marcel van Basten"
+          ],
+          "desc": "Dutch association football player and manager",
+          "url": "https://en.wikipedia.org/wiki/Marco_van_Basten",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Andriy Shevchenko",
+          "aliases": [
+            "Andriy Mykolayovych Shevchenko"
+          ],
+          "desc": "Ukrainian association football player",
+          "url": "https://en.wikipedia.org/wiki/Andriy_Shevchenko",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "George Best",
+          "aliases": [
+            "Georgie Best"
+          ],
+          "desc": "Northern Irish footballer (1946–2005)",
+          "url": "https://en.wikipedia.org/wiki/George_Best",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lev Yashin",
+          "aliases": [
+            "Lev Ivanovich Yashin"
+          ],
+          "desc": "Player for U.S.S.R (1929–1990)",
+          "url": "https://en.wikipedia.org/wiki/Lev_Yashin",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ousmane Dembélé",
+          "aliases": [
+            "Masour Ousmane Dembele"
+          ],
+          "desc": "French footballer (born 1997)",
+          "url": "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lothar Matthäus",
+          "aliases": [],
+          "desc": "German association football player, manager, and pundit (born 1961)",
+          "url": "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Fabio Cannavaro",
+          "aliases": [
+            "Il muro de Berlino"
+          ],
+          "desc": "Italian association football player and manager",
+          "url": "https://en.wikipedia.org/wiki/Fabio_Cannavaro",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bobby Charlton",
+          "aliases": [
+            "Robert Charlton",
+            "Sir Bobby Charlton",
+            "Sir Robert Charlton"
+          ],
+          "desc": "English association football player and manager (1937–2023)",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Charlton",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Luís Figo",
+          "aliases": [],
+          "desc": "Portuguese football player and philatelist (born 1972)",
+          "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "Michael Owen",
+          "aliases": [
+            "Michael James Owen"
+          ],
+          "desc": "English association football player",
+          "url": "https://en.wikipedia.org/wiki/Michael_Owen",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Rivaldo",
+          "aliases": [
+            "Rivaldo Vítor Borba Ferreira"
+          ],
+          "desc": "Brazilian association football player",
+          "url": "https://en.wikipedia.org/wiki/Rivaldo",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "Rodri",
+          "aliases": [],
+          "desc": "Spanish association football player (born 1996)",
+          "url": "https://en.wikipedia.org/wiki/Rodri",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "Ruud Gullit",
+          "aliases": [
+            "Ridi Dil \"Ruud\" Gullit",
+            "Rudi Dil \"Ruud\" Gullit"
+          ],
+          "desc": "Dutch association football player and manager",
+          "url": "https://en.wikipedia.org/wiki/Ruud_Gullit",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "Kevin Keegan",
+          "aliases": [
+            "Joseph Kevin Keegan"
+          ],
+          "desc": "English footballer and manager (1951–2026)",
+          "url": "https://en.wikipedia.org/wiki/Kevin_Keegan",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "Hristo Stoichkov",
+          "aliases": [
+            "Christo Stoičkov",
+            "Hristo Stoitchkov",
+            "Xristo Stoiçkov",
+            "Hristo Stoichkov Stoichkov"
+          ],
+          "desc": "Bulgarian footballer and manager (born 1966)",
+          "url": "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "Paolo Rossi",
+          "aliases": [],
+          "desc": "Italian footballer (1956–2020)",
+          "url": "https://en.wikipedia.org/wiki/Paolo_Rossi",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Oleh Blokhin",
+          "aliases": [
+            "Oleg Blokhin"
+          ],
+          "desc": "Ukrainian footballer, coach, and politician",
+          "url": "https://en.wikipedia.org/wiki/Oleg_Blokhin",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Karl-Heinz Rummenigge",
+          "aliases": [],
+          "desc": "German football executive and former football player",
+          "url": "https://en.wikipedia.org/wiki/Karl-Heinz_Rummenigge",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Pavel Nedvěd",
+          "aliases": [],
+          "desc": "Czech association football player",
+          "url": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "Stanley Matthews",
+          "aliases": [
+            "Sir Stanley Matthews"
+          ],
+          "desc": "English association football player (1915-2000)",
+          "url": "https://en.wikipedia.org/wiki/Stanley_Matthews",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Jean-Pierre Papin",
+          "aliases": [
+            "Jean-Pierre Roger Guillaume Papin"
+          ],
+          "desc": "French football manager",
+          "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Papin",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "Omar Sívori",
+          "aliases": [
+            "Enrique Sivori"
+          ],
+          "desc": "Italian-Argentine footballer",
+          "url": "https://en.wikipedia.org/wiki/Omar_S%C3%ADvori",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "Raymond Kopa",
+          "aliases": [
+            "Raymond Kopaszewski"
+          ],
+          "desc": "French footballer (1931–2017)",
+          "url": "https://en.wikipedia.org/wiki/Raymond_Kopa",
+          "rank": 39,
+          "tier": "deep"
+        },
+        {
+          "name": "Aitana Bonmatí",
+          "aliases": [
+            "Aitana Bonmatí Conca",
+            "Aitana Bonmatí Guidonet"
+          ],
+          "desc": "Spanish football player",
+          "url": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+          "rank": 40,
+          "tier": "deep"
+        },
+        {
+          "name": "Denis Law",
+          "aliases": [],
+          "desc": "Scottish footballer (1940–2025)",
+          "url": "https://en.wikipedia.org/wiki/Denis_Law",
+          "rank": 41,
+          "tier": "deep"
+        },
+        {
+          "name": "Gianni Rivera",
+          "aliases": [
+            "Giovanni Rivera"
+          ],
+          "desc": "Italian footballer and politician",
+          "url": "https://en.wikipedia.org/wiki/Gianni_Rivera",
+          "rank": 42,
+          "tier": "deep"
+        },
+        {
+          "name": "Flórián Albert",
+          "aliases": [],
+          "desc": "Hungarian footballer (1941-2011)",
+          "url": "https://en.wikipedia.org/wiki/Fl%C3%B3ri%C3%A1n_Albert",
+          "rank": 43,
+          "tier": "deep"
+        },
+        {
+          "name": "Matthias Sammer",
+          "aliases": [],
+          "desc": "German association football player, coach and executive (born 1967)",
+          "url": "https://en.wikipedia.org/wiki/Matthias_Sammer",
+          "rank": 44,
+          "tier": "deep"
+        },
+        {
+          "name": "Allan Simonsen",
+          "aliases": [],
+          "desc": "Danish footballer",
+          "url": "https://en.wikipedia.org/wiki/Allan_Simonsen",
+          "rank": 45,
+          "tier": "deep"
+        },
+        {
+          "name": "Josef Masopust",
+          "aliases": [],
+          "desc": "Czech footballer (1931-2015)",
+          "url": "https://en.wikipedia.org/wiki/Josef_Masopust",
+          "rank": 46,
+          "tier": "deep"
+        },
+        {
+          "name": "Igor Belanov",
+          "aliases": [],
+          "desc": "Ukrainian footballer",
+          "url": "https://en.wikipedia.org/wiki/Igor_Belanov",
+          "rank": 47,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "The Vault",
+      "prompt": "Name a FIFA World Cup tournament",
+      "answers": [
+        {
+          "name": "2018 FIFA World Cup",
+          "aliases": [
+            "2018 World Cup",
+            "FIFA 2018",
+            "FIFA World Cup 2018",
+            "World Cup 2018",
+            "World Cup 2018 in Russia"
+          ],
+          "desc": "21st FIFA World Cup, held in Russia",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "2014 FIFA World Cup",
+          "aliases": [
+            "FIFA 2014",
+            "2014 FIFA World Cup Brazil",
+            "2014 FIFA World Cup Brasil",
+            "20th FIFA World Cup",
+            "FIFA World Cup 2014"
+          ],
+          "desc": "20th FIFA World Cup, held in Brazil",
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "2010 FIFA World Cup",
+          "aliases": [
+            "2010 FIFA World Cup South Africa",
+            "FIFA 2010",
+            "FIFA World Cup 2010"
+          ],
+          "desc": "19th FIFA World Cup, held in South Africa",
+          "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "2022 FIFA World Cup",
+          "aliases": [
+            "2022 World Cup",
+            "FIFA 2022",
+            "Qatar 2022",
+            "FIFA World Cup 2022",
+            "2022 FIFA Men’s World Cup"
+          ],
+          "desc": "22nd FIFA World Cup",
+          "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "2026 FIFA World Cup",
+          "aliases": [
+            "FIFA 2026",
+            "FIFA World Cup 26"
+          ],
+          "desc": "23rd edition of the FIFA World Cup, being held in the United States, Mexico and Canada in 2026",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "2006 FIFA World Cup",
+          "aliases": [
+            "FIFA 2006",
+            "2006 World Cup",
+            "FIFA World Cup 2006"
+          ],
+          "desc": "18th FIFA World Cup, held in Germany",
+          "url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "2002 FIFA World Cup",
+          "aliases": [
+            "FIFA 2002",
+            "2002 FIFA World Cup Korea/Japan",
+            "FIFA World Cup 2002"
+          ],
+          "desc": "17th FIFA World Cup, held in South Korea and Japan",
+          "url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "1930 FIFA World Cup",
+          "aliases": [
+            "FIFA World Cup 1930",
+            "1930 Jules Rimet Cup",
+            "Jules Rimet Cup 1930"
+          ],
+          "desc": "1st FIFA World Cup, held in Uruguay",
+          "url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "1998 FIFA World Cup",
+          "aliases": [
+            "FIFA 1998",
+            "France 98",
+            "FIFA World Cup 1998"
+          ],
+          "desc": "16th FIFA football World Cup finals, held in France",
+          "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1986 FIFA World Cup",
+          "aliases": [
+            "FIFA World Cup 1986"
+          ],
+          "desc": "13th FIFA World Cup, held in Mexico",
+          "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1934 FIFA World Cup",
+          "aliases": [
+            "1934 Jules Rimet Cup",
+            "FIFA World Cup 1934",
+            "Jules Rimet Cup 1934"
+          ],
+          "desc": "2nd FIFA World Cup, held in Italy",
+          "url": "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1950 FIFA World Cup",
+          "aliases": [
+            "FIFA World Cup 1950",
+            "1950 Jules Rimet Cup",
+            "Jules Rimet Cup 1950"
+          ],
+          "desc": "4th FIFA World Cup, held in Brazil",
+          "url": "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1990 FIFA World Cup",
+          "aliases": [
+            "FIFA World Cup 1990"
+          ],
+          "desc": "14th FIFA World Cup, held in Italy",
+          "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1938 FIFA World Cup",
+          "aliases": [
+            "1938 Jules Rimet Cup",
+            "FIFA World Cup 1938",
+            "Jules Rimet Cup 1938"
+          ],
+          "desc": "3rd FIFA World Cup, held in France",
+          "url": "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1966 FIFA World Cup",
+          "aliases": [
+            "1962 Jules Rimet Cup",
+            "Jules Rimet Cup 1966",
+            "FIFA World Cup 1966"
+          ],
+          "desc": "8th FIFA World Cup, held in England",
+          "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1978 FIFA World Cup",
+          "aliases": [
+            "FIFA World Cup 1978"
+          ],
+          "desc": "11th FIFA World Cup, held in Argentina",
+          "url": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1994 FIFA World Cup",
+          "aliases": [
+            "FIFA World Cup 1994",
+            "World Cup USA '94"
+          ],
+          "desc": "15th FIFA World Cup, held in United States",
+          "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1954 FIFA World Cup",
+          "aliases": [
+            "1954 FIFA World Cup Switzerland",
+            "1954 Jules Rimet Cup",
+            "FIFA World Cup 1954",
+            "Jules Rimet Cup 1954"
+          ],
+          "desc": "5th FIFA World Cup, held in Switzerland",
+          "url": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1962 FIFA World Cup",
+          "aliases": [
+            "1962 Jules Rimet Cup",
+            "FIFA World Cup 1962",
+            "Jules Rimet Cup 1962"
+          ],
+          "desc": "7th FIFA World Cup, held in Chile",
+          "url": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1982 FIFA World Cup",
+          "aliases": [
+            "1982 World Cup",
+            "Spain 1982",
+            "Spain 82",
+            "FIFA World Cup 1982"
+          ],
+          "desc": "12th FIFA World Cup, held in Spain",
+          "url": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "1958 FIFA World Cup",
+          "aliases": [
+            "1958 FIFA World Cup Sweden",
+            "1958 Jules Rimet Cup",
+            "FIFA World Cup 1958",
+            "Jules Rimet Cup 1958"
+          ],
+          "desc": "6th FIFA World Cup, held in Sweden",
+          "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "1974 FIFA World Cup",
+          "aliases": [
+            "FIFA World Cup 1974"
+          ],
+          "desc": "10th FIFA World Cup, held in West Germany",
+          "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "1970 FIFA World Cup",
+          "aliases": [
+            "1970 Jules Rimet Cup",
+            "FIFA World Cup 1970",
+            "Jules Rimet Cup 1970"
+          ],
+          "desc": "9th FIFA World Cup, held in Mexico",
+          "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "2030 FIFA World Cup",
+          "aliases": [
+            "FIFA 2030",
+            "FIFA World Cup 2030"
+          ],
+          "desc": "24th FIFA World Cup",
+          "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "FIFA World Cup Saudi Arabia 2034",
+          "aliases": [
+            "2034 World Cup",
+            "FIFA 2034",
+            "World Cup 2034",
+            "FIFA World Cup 2034"
+          ],
+          "desc": "25th FIFA World Cup",
+          "url": "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group A",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_A",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group C",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group E",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_E",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group B",
+          "aliases": [],
+          "desc": "football qualification",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_B",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group H",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group I",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_I",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group D",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group G",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_G",
+          "rank": 33,
+          "tier": "deep"
+        },
+        {
+          "name": "2014 FIFA World Cup qualification – UEFA Group A",
+          "aliases": [],
+          "desc": "football tournament qualification stage",
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_A",
+          "rank": 34,
+          "tier": "deep"
+        },
+        {
+          "name": "2014 FIFA World Cup qualification – UEFA Group B",
+          "aliases": [],
+          "desc": "football tournament qualification stage",
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_B",
+          "rank": 35,
+          "tier": "deep"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Group F",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_F",
+          "rank": 36,
+          "tier": "deep"
+        },
+        {
+          "name": "2014 FIFA World Cup qualification – UEFA Group C",
+          "aliases": [],
+          "desc": "football tournament qualifying stage",
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C",
+          "rank": 37,
+          "tier": "deep"
+        },
+        {
+          "name": "2014 FIFA World Cup qualification – UEFA Group D",
+          "aliases": [],
+          "desc": "football tournament qualification stage",
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D",
+          "rank": 38,
+          "tier": "deep"
+        },
+        {
+          "name": "2018 FIFA World Cup qualification – UEFA Second Round",
+          "aliases": [],
+          "desc": "",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_second_round",
+          "rank": 39,
+          "tier": "deep"
+        },
+        {
+          "name": "2014 FIFA World Cup qualification – UEFA Second Round",
+          "aliases": [],
+          "desc": "2014 World Cup qualification",
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_second_round",
+          "rank": 40,
+          "tier": "deep"
+        }
+      ]
+    }
+  ]
+}

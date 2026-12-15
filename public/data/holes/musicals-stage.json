@@ -1,0 +1,3484 @@
+{
+  "id": "musicals-stage",
+  "theme": "Theater & Musicals",
+  "levels": [
+    {
+      "level": "Topsoil",
+      "prompt": "Name a stage musical",
+      "answers": [
+        {
+          "name": "Wicked",
+          "aliases": [
+            "Wicked: The Untold Story of the Witches of Oz"
+          ],
+          "desc": "2003 musical based on the 1995 Gregory Maguire's novel",
+          "url": "https://en.wikipedia.org/wiki/Wicked_(musical)",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Anastasia",
+          "aliases": [
+            "Anastasia (2016 musical)"
+          ],
+          "desc": "2016 musical",
+          "url": "https://en.wikipedia.org/wiki/Anastasia_(musical)",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Beauty and the Beast",
+          "aliases": [],
+          "desc": "1994 musical composed by Alan Menken, lyrics by Howard Ashman and Tim Rice",
+          "url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(musical)",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Tick, Tick... Boom!",
+          "aliases": [],
+          "desc": "musical by Jonathan Larson",
+          "url": "https://en.wikipedia.org/wiki/Tick,_Tick..._Boom!",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Charlie and the Chocolate Factory",
+          "aliases": [],
+          "desc": "2013 musical",
+          "url": "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_(musical)",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Peter Pan",
+          "aliases": [],
+          "desc": "1954 musical adaptation",
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_(1954_musical)",
+          "rank": 6,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mean Girls",
+          "aliases": [
+            "Mean Girls on Broadway",
+            "Mean Girls The Musical"
+          ],
+          "desc": "musical based on the 2004 film ''Mean Girls''",
+          "url": "https://en.wikipedia.org/wiki/Mean_Girls_(musical)",
+          "rank": 7,
+          "tier": "uncommon"
+        },
+        {
+          "name": "I Love You, You're Perfect, Now Change",
+          "aliases": [],
+          "desc": "musical",
+          "url": "https://en.wikipedia.org/wiki/I_Love_You,_You%27re_Perfect,_Now_Change",
+          "rank": 8,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Carrie",
+          "aliases": [
+            "Carrie: The Musical"
+          ],
+          "desc": "Musical based on Stephen King's novel",
+          "url": "https://en.wikipedia.org/wiki/Carrie_(musical)",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bør Børson Jr.",
+          "aliases": [],
+          "desc": "Norwegian musical",
+          "url": "https://en.wikipedia.org/wiki/B%C3%B8r_B%C3%B8rson_Jr._(musical)",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Joyride the Musical",
+          "aliases": [],
+          "desc": "musical",
+          "url": "https://en.wikipedia.org/wiki/Joyride_the_Musical",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Burlesque",
+          "aliases": [
+            "Burlesque A Big New Musical",
+            "Burlesque The Musical"
+          ],
+          "desc": "stage musical based on the 2010 film ''Burlesque''",
+          "url": "https://en.wikipedia.org/wiki/Burlesque_(musical)",
+          "rank": 12,
+          "tier": "rare"
+        },
+        {
+          "name": "Clueless",
+          "aliases": [
+            "Clueless The Musical"
+          ],
+          "desc": "musical based on the 1995 film ''Clueless''",
+          "url": "https://en.wikipedia.org/wiki/Clueless_(musical)",
+          "rank": 13,
+          "tier": "rare"
+        },
+        {
+          "name": "La petite fonctionnaire",
+          "aliases": [],
+          "desc": "opera by André Messager",
+          "url": "https://en.wikipedia.org/wiki/La_petite_fonctionnaire",
+          "rank": 14,
+          "tier": "rare"
+        },
+        {
+          "name": "Noli Me Tángere",
+          "aliases": [],
+          "desc": "1995 Filipino-language musical",
+          "url": "https://en.wikipedia.org/wiki/Noli_Me_T%C3%A1ngere_(musical)",
+          "rank": 15,
+          "tier": "rare"
+        },
+        {
+          "name": "Oh, Please!",
+          "aliases": [],
+          "desc": "Musical in two acts with music by Vincent Youmans and a libretto co-authored by Anne Caldwell and Otto Harbach",
+          "url": "https://en.wikipedia.org/wiki/Oh,_Please!",
+          "rank": 16,
+          "tier": "rare"
+        },
+        {
+          "name": "Shady Lady",
+          "aliases": [],
+          "desc": "Musical in two acts with a book by Estelle Morando, music by Sam H. Stept and Jesse Greer and lyrics by Bud Green and Stanley A...",
+          "url": "https://en.wikipedia.org/wiki/Shady_Lady_(musical)",
+          "rank": 17,
+          "tier": "rare"
+        },
+        {
+          "name": "Tom, Dick and Harry",
+          "aliases": [],
+          "desc": "Musical two acts with music by Egbert Van Alstyne, and book and lyrics by Aaron Hoffman and Harry Williams.",
+          "url": "https://en.wikipedia.org/wiki/Tom,_Dick_and_Harry_(musical)",
+          "rank": 18,
+          "tier": "deep"
+        },
+        {
+          "name": "Two Strangers (Carry a Cake Across New York)",
+          "aliases": [
+            "The Season",
+            "Two Strangers"
+          ],
+          "desc": "stage musical",
+          "url": "https://en.wikipedia.org/wiki/Two_Strangers_(Carry_a_Cake_Across_New_York)",
+          "rank": 19,
+          "tier": "deep"
+        },
+        {
+          "name": "Wind in the Willows",
+          "aliases": [],
+          "desc": "1985 musical",
+          "url": "https://en.wikipedia.org/wiki/Wind_in_the_Willows_(1985_musical)",
+          "rank": 20,
+          "tier": "deep"
+        },
+        {
+          "name": "Zip Goes a Million",
+          "aliases": [],
+          "desc": "1951 musical with a book and lyrics by Eric Maschwitz and music by George Posford",
+          "url": "https://en.wikipedia.org/wiki/Zip_Goes_a_Million",
+          "rank": 21,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Roots",
+      "prompt": "Name a Tony Award for Best Musical winner",
+      "answers": [
+        {
+          "name": "Alexander Borodin",
+          "aliases": [
+            "Aleksandr Porfir'evič Borodin",
+            "Aleksandr Porfir'evich Borodin",
+            "Aleksandr Porfir'yevich Borodin",
+            "Alexander Porfiryevich Borodin",
+            "Alexandre Borodine",
+            "Alexandre Porfirievitch Borodine"
+          ],
+          "desc": "Russian composer, doctor and chemist (1833–1887)",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Borodin",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Leonard Bernstein",
+          "aliases": [],
+          "desc": "American conductor and composer (1918–1990)",
+          "url": "https://en.wikipedia.org/wiki/Leonard_Bernstein",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Jennifer Hudson",
+          "aliases": [
+            "J.Hud",
+            "Jennifer Kate Hudson"
+          ],
+          "desc": "American singer, actress, model and spokesperson",
+          "url": "https://en.wikipedia.org/wiki/Jennifer_Hudson",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Sidney Sheldon",
+          "aliases": [
+            "Sidney Schechtel"
+          ],
+          "desc": "American writer (1917–2007)",
+          "url": "https://en.wikipedia.org/wiki/Sidney_Sheldon",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Cole Porter",
+          "aliases": [
+            "Cole Albert Porter"
+          ],
+          "desc": "American composer and songwriter (1891–1964)",
+          "url": "https://en.wikipedia.org/wiki/Cole_Porter",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Richard Rodgers",
+          "aliases": [],
+          "desc": "American composer of songs and Broadway musicals (1902–1979)",
+          "url": "https://en.wikipedia.org/wiki/Richard_Rodgers",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Stephen Sondheim",
+          "aliases": [],
+          "desc": "American composer and lyricist (1930–2021)",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Sondheim",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Hamilton",
+          "aliases": [
+            "Hamilton: An American Musical"
+          ],
+          "desc": "2015 musical by Lin-Manuel Miranda about Alexander Hamilton",
+          "url": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Les Misérables",
+          "aliases": [
+            "Les Mis",
+            "Les Miz"
+          ],
+          "desc": "1980 musical composed by Claude-Michel Schönberg, libretto by Alain Boublil, lyrics by Alain Boublil and Jean-Marc Natel",
+          "url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Oscar Hammerstein II",
+          "aliases": [
+            "Hammerstien",
+            "Oc Hammerstein",
+            "Oscar Greeley Clendenning Hammerstein II",
+            "Oscar Greely Clendenning Hammerstein II"
+          ],
+          "desc": "American librettist, lyricist, theatrical producer, and director of musicals (1895–1960)",
+          "url": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Billy Porter",
+          "aliases": [
+            "William Ellis Porter II",
+            "William Porter"
+          ],
+          "desc": "American singer and actor",
+          "url": "https://en.wikipedia.org/wiki/Billy_Porter",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Joshua Logan",
+          "aliases": [
+            "Joshua Lockwood Logan III"
+          ],
+          "desc": "American stage and film director and writer (1908-1988)",
+          "url": "https://en.wikipedia.org/wiki/Joshua_Logan",
+          "rank": 12,
+          "tier": "common"
+        },
+        {
+          "name": "The Sound of Music",
+          "aliases": [],
+          "desc": "1959 musical",
+          "url": "https://en.wikipedia.org/wiki/The_Sound_of_Music",
+          "rank": 13,
+          "tier": "common"
+        },
+        {
+          "name": "George Abbott",
+          "aliases": [
+            "George Francis Abbott",
+            "George F. Abbott"
+          ],
+          "desc": "American writer and director (1887-1995)",
+          "url": "https://en.wikipedia.org/wiki/George_Abbott",
+          "rank": 14,
+          "tier": "common"
+        },
+        {
+          "name": "Rent",
+          "aliases": [],
+          "desc": "rock musical, loosely based on La Bohème, set in New York during the AIDS Crisis",
+          "url": "https://en.wikipedia.org/wiki/Rent_(musical)",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Alan Jay Lerner",
+          "aliases": [
+            "Al Lerner",
+            "Albert Lerner"
+          ],
+          "desc": "American lyricist and librettist (1918-1986)",
+          "url": "https://en.wikipedia.org/wiki/Alan_Jay_Lerner",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Book of Mormon",
+          "aliases": [
+            "Book of Mormon"
+          ],
+          "desc": "religious satire musical",
+          "url": "https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Frank Loesser",
+          "aliases": [
+            "Frank Henry Loesser"
+          ],
+          "desc": "American songwriter (1910–1969)",
+          "url": "https://en.wikipedia.org/wiki/Frank_Loesser",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jerry Herman",
+          "aliases": [],
+          "desc": "American composer and lyricist (1931-2019)",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Herman",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Frederick Loewe",
+          "aliases": [
+            "Friedrich Löwe"
+          ],
+          "desc": "Austrian-American composer (1901–1988)",
+          "url": "https://en.wikipedia.org/wiki/Frederick_Loewe",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Dear Evan Hansen",
+          "aliases": [],
+          "desc": "2015 American musical by Benj Pasek and Justin Paul",
+          "url": "https://en.wikipedia.org/wiki/Dear_Evan_Hansen",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Dorothy Fields",
+          "aliases": [],
+          "desc": "American librettist and lyricist (1905-1974)",
+          "url": "https://en.wikipedia.org/wiki/Dorothy_Fields",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jerry Bock",
+          "aliases": [],
+          "desc": "American theatre composer (1928-2010)",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Bock",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Meredith Willson",
+          "aliases": [
+            "Robert Meredith Reiniger Willson",
+            "Robert Meredith Willson",
+            "Robert Reiniger Meredith Willson"
+          ],
+          "desc": "American composer, conductor, musical arranger, flautist, bandleader and playwright (1902-1984)",
+          "url": "https://en.wikipedia.org/wiki/Meredith_Willson",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Adolph Green",
+          "aliases": [],
+          "desc": "American lyricist and playwright (1914-2002)",
+          "url": "https://en.wikipedia.org/wiki/Adolph_Green",
+          "rank": 25,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Charles Strouse",
+          "aliases": [],
+          "desc": "American composer and lyricist (1928–2025)",
+          "url": "https://en.wikipedia.org/wiki/Charles_Strouse",
+          "rank": 26,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Man of La Mancha",
+          "aliases": [],
+          "desc": "musical",
+          "url": "https://en.wikipedia.org/wiki/Man_of_La_Mancha",
+          "rank": 27,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Larry Gelbart",
+          "aliases": [
+            "Larry Simon Gelbart"
+          ],
+          "desc": "American comedy writer and playwright (1928-2009)",
+          "url": "https://en.wikipedia.org/wiki/Larry_Gelbart",
+          "rank": 28,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Betty Comden",
+          "aliases": [
+            "Elizabeth Cohen",
+            "Basya Cohen"
+          ],
+          "desc": "American librettist, songwriter, actress (1917–2006)",
+          "url": "https://en.wikipedia.org/wiki/Betty_Comden",
+          "rank": 29,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Howard Lindsay",
+          "aliases": [
+            "Herman Nelke"
+          ],
+          "desc": "American theatrical producer, director, playwright, librettist and actor (1889–1968)",
+          "url": "https://en.wikipedia.org/wiki/Howard_Lindsay",
+          "rank": 30,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Albert Hague",
+          "aliases": [],
+          "desc": "American songwriter (1920–2001)",
+          "url": "https://en.wikipedia.org/wiki/Albert_Hague",
+          "rank": 31,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Hadestown",
+          "aliases": [],
+          "desc": "2006 musical by Anaïs Mitchell",
+          "url": "https://en.wikipedia.org/wiki/Hadestown",
+          "rank": 32,
+          "tier": "uncommon"
+        },
+        {
+          "name": "LaChanze",
+          "aliases": [
+            "R Lachanze Sapp",
+            "Rhonda Sapp"
+          ],
+          "desc": "American actress, singer, and dancer",
+          "url": "https://en.wikipedia.org/wiki/LaChanze",
+          "rank": 33,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sheldon Harnick",
+          "aliases": [
+            "Sheldon M. Harnick"
+          ],
+          "desc": "American lyricist and songwriter (1924–2023)",
+          "url": "https://en.wikipedia.org/wiki/Sheldon_Harnick",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Aladdin",
+          "aliases": [
+            "Aladdin musical",
+            "Aladdin the musical"
+          ],
+          "desc": "Broadway musical based on the 1992 Disney animated film of the same name with a book by Chad Beguelin, music by Alan Menken and...",
+          "url": "https://en.wikipedia.org/wiki/Aladdin_(2011_musical)",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "Richard Adler",
+          "aliases": [],
+          "desc": "American lyricist, writer, composer and producer of several Broadway shows (1921-2012)",
+          "url": "https://en.wikipedia.org/wiki/Richard_Adler",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Charles Lederer",
+          "aliases": [
+            "Charles D. Lederer",
+            "Charles Davies Lederer"
+          ],
+          "desc": "American film director and screenwriter (1906–1976)",
+          "url": "https://en.wikipedia.org/wiki/Charles_Lederer",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "Russel Crouse",
+          "aliases": [],
+          "desc": "American playwright (1893-1966)",
+          "url": "https://en.wikipedia.org/wiki/Russel_Crouse",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "Abe Burrows",
+          "aliases": [],
+          "desc": "American dramatist and playwright (1910-1985)",
+          "url": "https://en.wikipedia.org/wiki/Abe_Burrows",
+          "rank": 39,
+          "tier": "rare"
+        },
+        {
+          "name": "Damn Yankees",
+          "aliases": [],
+          "desc": "Musical play",
+          "url": "https://en.wikipedia.org/wiki/Damn_Yankees",
+          "rank": 40,
+          "tier": "rare"
+        },
+        {
+          "name": "Jo Swerling",
+          "aliases": [],
+          "desc": "American screenwriter and lyricist (1897–1964)",
+          "url": "https://en.wikipedia.org/wiki/Jo_Swerling",
+          "rank": 41,
+          "tier": "rare"
+        },
+        {
+          "name": "Lee Adams",
+          "aliases": [
+            "Lee Richard Adams"
+          ],
+          "desc": "American lyricist",
+          "url": "https://en.wikipedia.org/wiki/Lee_Adams",
+          "rank": 42,
+          "tier": "rare"
+        },
+        {
+          "name": "George Forrest",
+          "aliases": [
+            "Chet Forrest",
+            "George Chet Forrest",
+            "George Forrest Chichester Jr.,"
+          ],
+          "desc": "American writer of music and lyrics for musical theatre (1915-1999)",
+          "url": "https://en.wikipedia.org/wiki/George_Forrest_(author)",
+          "rank": 43,
+          "tier": "rare"
+        },
+        {
+          "name": "Herbert Fields",
+          "aliases": [],
+          "desc": "American actor, director, and librettist (1897-1958)",
+          "url": "https://en.wikipedia.org/wiki/Herbert_Fields",
+          "rank": 44,
+          "tier": "rare"
+        },
+        {
+          "name": "Jerry Ross",
+          "aliases": [],
+          "desc": "American lyricist and composer (1926-1955)",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Ross_(composer)",
+          "rank": 45,
+          "tier": "rare"
+        },
+        {
+          "name": "Robert Wright",
+          "aliases": [
+            "Bob Wright",
+            "Robert Craig \"Bob\" Wright"
+          ],
+          "desc": "American composer and lyricist (1914-2005)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Wright_(musical_writer)",
+          "rank": 46,
+          "tier": "rare"
+        },
+        {
+          "name": "Samuel Spewack",
+          "aliases": [
+            "Sam Spewack"
+          ],
+          "desc": "American stage and screenwriter, novelist, and journalist (1899-1971)",
+          "url": "https://en.wikipedia.org/wiki/Sam_Spewack",
+          "rank": 47,
+          "tier": "rare"
+        },
+        {
+          "name": "Sherman Edwards",
+          "aliases": [],
+          "desc": "American songwriter",
+          "url": "https://en.wikipedia.org/wiki/Sherman_Edwards",
+          "rank": 48,
+          "tier": "rare"
+        },
+        {
+          "name": "Bella Spewack",
+          "aliases": [
+            "Bella Cohen",
+            "Bella Cohen Spewack"
+          ],
+          "desc": "American stage and screenwriter, publicist, and journalist (1899-1990)",
+          "url": "https://en.wikipedia.org/wiki/Bella_Spewack",
+          "rank": 49,
+          "tier": "rare"
+        },
+        {
+          "name": "Burt Shevelove",
+          "aliases": [],
+          "desc": "American dramatist (1915–1982)",
+          "url": "https://en.wikipedia.org/wiki/Burt_Shevelove",
+          "rank": 50,
+          "tier": "rare"
+        },
+        {
+          "name": "Joseph Fields",
+          "aliases": [
+            "Joseph A. Fields",
+            "Joseph Albert Fields"
+          ],
+          "desc": "American playwright, theatre director, screenwriter, and film producer (1895–1966)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Fields",
+          "rank": 51,
+          "tier": "rare"
+        },
+        {
+          "name": "Big River",
+          "aliases": [],
+          "desc": "musical",
+          "url": "https://en.wikipedia.org/wiki/Big_River_(musical)",
+          "rank": 52,
+          "tier": "rare"
+        },
+        {
+          "name": "Jerome Chodorov",
+          "aliases": [],
+          "desc": "American playwright and librettist (1911-2004)",
+          "url": "https://en.wikipedia.org/wiki/Jerome_Chodorov",
+          "rank": 53,
+          "tier": "rare"
+        },
+        {
+          "name": "Jerome Weidman",
+          "aliases": [],
+          "desc": "American writer (1913-1998)",
+          "url": "https://en.wikipedia.org/wiki/Jerome_Weidman",
+          "rank": 54,
+          "tier": "deep"
+        },
+        {
+          "name": "Robin de Levita",
+          "aliases": [],
+          "desc": "Dutch theatre- and television producer",
+          "url": "https://en.wikipedia.org/wiki/Robin_de_Levita",
+          "rank": 55,
+          "tier": "deep"
+        },
+        {
+          "name": "A Gentleman's Guide to Love and Murder",
+          "aliases": [],
+          "desc": "2012 American musical comedy",
+          "url": "https://en.wikipedia.org/wiki/A_Gentleman%27s_Guide_to_Love_and_Murder",
+          "rank": 56,
+          "tier": "deep"
+        },
+        {
+          "name": "Joe Darion",
+          "aliases": [],
+          "desc": "American lyricist (1917–2001)",
+          "url": "https://en.wikipedia.org/wiki/Joe_Darion",
+          "rank": 57,
+          "tier": "deep"
+        },
+        {
+          "name": "Luther Davis",
+          "aliases": [
+            "Luther Berryhill Davis"
+          ],
+          "desc": "American writer (1916-2008)",
+          "url": "https://en.wikipedia.org/wiki/Luther_Davis",
+          "rank": 58,
+          "tier": "deep"
+        },
+        {
+          "name": "Michael Stewart",
+          "aliases": [
+            "Mike Stewart"
+          ],
+          "desc": "American playwright (1924-1987)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Stewart_(playwright)",
+          "rank": 59,
+          "tier": "deep"
+        },
+        {
+          "name": "Willie Gilbert",
+          "aliases": [],
+          "desc": "American writer",
+          "url": "https://en.wikipedia.org/wiki/Willie_Gilbert",
+          "rank": 60,
+          "tier": "deep"
+        },
+        {
+          "name": "A Strange Loop",
+          "aliases": [],
+          "desc": "2019 musical by composer and lyricist Michael R. Jackson",
+          "url": "https://en.wikipedia.org/wiki/A_Strange_Loop",
+          "rank": 61,
+          "tier": "deep"
+        },
+        {
+          "name": "Douglass Wallop",
+          "aliases": [
+            "John Douglass Wallop",
+            "John Douglass Wallop III"
+          ],
+          "desc": "American writer (1920-1985)",
+          "url": "https://en.wikipedia.org/wiki/Douglass_Wallop",
+          "rank": 62,
+          "tier": "deep"
+        },
+        {
+          "name": "Franklin Lacey",
+          "aliases": [],
+          "desc": "American screenwriter",
+          "url": "https://en.wikipedia.org/wiki/Franklin_Lacey",
+          "rank": 63,
+          "tier": "deep"
+        },
+        {
+          "name": "Jack Weinstock",
+          "aliases": [],
+          "desc": "American screenwriter",
+          "url": "https://en.wikipedia.org/wiki/Jack_Weinstock",
+          "rank": 64,
+          "tier": "deep"
+        },
+        {
+          "name": "Michael J. Moritz Jr.",
+          "aliases": [
+            "Michael Moritz",
+            "Michael J Moritz"
+          ],
+          "desc": "American theatrical producer, record producer, music supervisor, music director, arranger, performer and pianist",
+          "url": "https://en.wikipedia.org/wiki/Michael_J._Moritz_Jr.",
+          "rank": 65,
+          "tier": "deep"
+        },
+        {
+          "name": "Richard Pike Bissell",
+          "aliases": [
+            "Richard Bissell"
+          ],
+          "desc": "American writer (1913–1977)",
+          "url": "https://en.wikipedia.org/wiki/Richard_Pike_Bissell",
+          "rank": 66,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Burrow",
+      "prompt": "Name a Broadway theatre",
+      "answers": [
+        {
+          "name": "Studio 54",
+          "aliases": [
+            "New Yorker Theatre",
+            "Casino de Paree",
+            "CBS Playhouse 4",
+            "CBS Playhouse No. 4",
+            "CBS Studio 52",
+            "Federal Music Theatre",
+            "Gallo Opera House",
+            "Studio 52",
+            "WPA Federal Music Theatre"
+          ],
+          "desc": "Broadway theater and former nightclub",
+          "url": "https://en.wikipedia.org/wiki/Studio_54",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Broadway Theatre",
+          "aliases": [
+            "1681 Broadway",
+            "B.S. Moss Colony Theatre",
+            "B.S. Moss' Broadway Theatre",
+            "Cine Roma",
+            "Colony Theatre",
+            "Earl Carroll's Broadway Theatre",
+            "The Broadway Theatre",
+            "Universal's Colony Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Broadway_Theatre_(53rd_Street)",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "New Amsterdam Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/New_Amsterdam_Theatre",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Gershwin Theatre",
+          "aliases": [
+            "Uris Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Gershwin_Theatre",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Minskoff Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Minskoff_Theatre",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Belasco Theatre",
+          "aliases": [
+            "Belasco's Stuyvesant Theater"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Belasco_Theatre",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Chicago The Musical Ambassador Theater",
+          "aliases": [
+            "Cine Roma",
+            "Ambassador Theater"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Ambassador_Theatre_(Broadway)",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Palace Theatre",
+          "aliases": [
+            "RKO Palace Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Palace_Theatre_(New_York_City)",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Bernard B. Jacobs Theatre",
+          "aliases": [
+            "Royale Theatre",
+            "John Golden Theatre",
+            "Bernard Jacobs Theatre",
+            "Jacobs Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Bernard_B._Jacobs_Theatre",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Majestic Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Majestic_Theatre_(Broadway)",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Shubert Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Shubert_Theatre_(Broadway)",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Winter Garden Theatre",
+          "aliases": [
+            "Cadillac Winter Garden Theatre",
+            "Warner Bros. Winter Garden Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Winter_Garden_Theatre",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Broadhurst Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Broadhurst_Theatre",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ethel Barrymore Theatre",
+          "aliases": [
+            "Barrymore Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Ethel_Barrymore_Theatre",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Eugene O'Neill Theatre",
+          "aliases": [
+            "O'Neill Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Eugene_O%27Neill_Theatre",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Imperial Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Imperial_Theatre",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lena Horne Theatre",
+          "aliases": [
+            "Mansfield Theater",
+            "Mansfield Theatre",
+            "Brooks Atkinson Theater",
+            "Brooks Atkinson Theatre",
+            "Lew Fields' Mansfield Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Lena_Horne_Theatre",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lunt-Fontanne Theatre",
+          "aliases": [
+            "Globe Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Lunt-Fontanne_Theatre",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lyceum Theatre",
+          "aliases": [
+            "New Lyceum Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Lyceum_Theatre_(Broadway)",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Neil Simon Theatre",
+          "aliases": [
+            "Alvin Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Neil_Simon_Theatre",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Richard Rodgers Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Richard_Rodgers_Theatre",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "St. James Theatre",
+          "aliases": [
+            "Erlanger's Theatre",
+            "Saint James Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/St._James_Theatre",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "Vivian Beaumont Theater",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Vivian_Beaumont_Theater",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "Circle in the Square Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Circle_in_the_Square_Theatre",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "James Earl Jones Theatre",
+          "aliases": [
+            "Cort Theatre",
+            "Cort Theater",
+            "James Earl Jones Theater"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/James_Earl_Jones_Theatre",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "Al Hirschfeld Theatre",
+          "aliases": [
+            "Martin Beck Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Al_Hirschfeld_Theatre",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Booth Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Booth_Theatre",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "Longacre Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Longacre_Theatre",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "Lyric Theatre",
+          "aliases": [
+            "Hilton Theatre",
+            "Ford Center for the Performing Arts",
+            "Foxwoods Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Lyric_Theatre_(New_York_City,_1998)",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "Marquis Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Marquis_Theatre",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "Music Box Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Music_Box_Theatre",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "Samuel J. Friedman Theater",
+          "aliases": [
+            "Biltmore Theatre",
+            "Chanin's Biltmore Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Samuel_J._Friedman_Theatre",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Stephen Sondheim Theatre",
+          "aliases": [
+            "Xenon",
+            "Kit Kat Klub",
+            "Avon-at-the-Hudson",
+            "Henry Miller's Theatre",
+            "Park-Miller Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Sondheim_Theatre",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Todd Haimes Theatre",
+          "aliases": [
+            "American Airlines Theatre",
+            "Haimes Theatre",
+            "Selwyn Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Todd_Haimes_Theatre",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Walter Kerr Theatre",
+          "aliases": [
+            "Ritz Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Walter_Kerr_Theatre",
+          "rank": 35,
+          "tier": "deep"
+        },
+        {
+          "name": "August Wilson Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/August_Wilson_Theatre",
+          "rank": 36,
+          "tier": "deep"
+        },
+        {
+          "name": "Gerald Schoenfeld Theatre",
+          "aliases": [
+            "Plymouth Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Gerald_Schoenfeld_Theatre",
+          "rank": 37,
+          "tier": "deep"
+        },
+        {
+          "name": "Hudson Theatre",
+          "aliases": [
+            "Avon-at-the-Hudson",
+            "Savoy"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Hudson_Theatre",
+          "rank": 38,
+          "tier": "deep"
+        },
+        {
+          "name": "John Golden Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/John_Golden_Theatre",
+          "rank": 39,
+          "tier": "deep"
+        },
+        {
+          "name": "Nederlander Theatre",
+          "aliases": [],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Nederlander_Theatre",
+          "rank": 40,
+          "tier": "deep"
+        },
+        {
+          "name": "Helen Hayes Theatre",
+          "aliases": [
+            "Little Theatre",
+            "Hayes Theatre",
+            "Hayes Theater",
+            "Ann Nichols' Little Theatre",
+            "Helen Hayes Theater",
+            "Times Hall Theatre",
+            "Winthrop Ames Theatre"
+          ],
+          "desc": "Broadway theater in Manhattan, New York",
+          "url": "https://en.wikipedia.org/wiki/Hayes_Theater",
+          "rank": 41,
+          "tier": "deep"
+        },
+        {
+          "name": "Bijou Theatre",
+          "aliases": [
+            "Brighton Theatre",
+            "Bijou Opera House",
+            "Wood's Theatre"
+          ],
+          "desc": "former theater in Midtown Manhattan, New York City (1878–1915)",
+          "url": "https://en.wikipedia.org/wiki/Bijou_Theatre_(Manhattan,_1878)",
+          "rank": 42,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Bedrock",
+      "prompt": "Name a Tony Award for Best Play winner",
+      "answers": [
+        {
+          "name": "T. S. Eliot",
+          "aliases": [
+            "Eliot",
+            "Thomas Eliot"
+          ],
+          "desc": "US-British poet (1888–1965)",
+          "url": "https://en.wikipedia.org/wiki/T._S._Eliot",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Arthur Miller",
+          "aliases": [
+            "Arthur Asher Miller"
+          ],
+          "desc": "American playwright and essayist (1915–2005)",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Miller",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Eugene O'Neill",
+          "aliases": [
+            "Eugene Gladstone O’Neill"
+          ],
+          "desc": "American playwright (1888–1953)",
+          "url": "https://en.wikipedia.org/wiki/Eugene_O%27Neill",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Tennessee Williams",
+          "aliases": [
+            "Thomas Williams"
+          ],
+          "desc": "American playwright (1911–1983)",
+          "url": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Jean Anouilh",
+          "aliases": [],
+          "desc": "French playwright and screenwriter (1910–1987)",
+          "url": "https://en.wikipedia.org/wiki/Jean_Anouilh",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Tom Stoppard",
+          "aliases": [
+            "Sir Tom Stoppard OM CBE",
+            "Tomáš Sträussler"
+          ],
+          "desc": "Czech–English playwright (1937–2025)",
+          "url": "https://en.wikipedia.org/wiki/Tom_Stoppard",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Edward Albee",
+          "aliases": [
+            "Edward Franklin Albee III"
+          ],
+          "desc": "American playwright (1928–2016)",
+          "url": "https://en.wikipedia.org/wiki/Edward_Albee",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "John Osborne",
+          "aliases": [],
+          "desc": "English playwright (1929-1994)",
+          "url": "https://en.wikipedia.org/wiki/John_Osborne",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Harry Potter and the Cursed Child",
+          "aliases": [],
+          "desc": "British play",
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Neil Simon",
+          "aliases": [
+            "Marvin Neil Simon"
+          ],
+          "desc": "American playwright, writer, and academic (1927–2018)",
+          "url": "https://en.wikipedia.org/wiki/Neil_Simon",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Yasmina Reza",
+          "aliases": [],
+          "desc": "French actor and writer",
+          "url": "https://en.wikipedia.org/wiki/Yasmina_Reza",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Archibald MacLeish",
+          "aliases": [],
+          "desc": "American poet and Librarian of Congress (1892-1982)",
+          "url": "https://en.wikipedia.org/wiki/Archibald_MacLeish",
+          "rank": 12,
+          "tier": "common"
+        },
+        {
+          "name": "Tony Kushner",
+          "aliases": [
+            "Anthony R. Kushner"
+          ],
+          "desc": "American playwright and screenwriter (born 1956)",
+          "url": "https://en.wikipedia.org/wiki/Tony_Kushner",
+          "rank": 13,
+          "tier": "common"
+        },
+        {
+          "name": "The Vagina Monologues",
+          "aliases": [
+            "The Monologues",
+            "Vagina Monologues"
+          ],
+          "desc": "play by Eve Ensler",
+          "url": "https://en.wikipedia.org/wiki/The_Vagina_Monologues",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Alan Bennett",
+          "aliases": [],
+          "desc": "British writer and actor (born 1934)",
+          "url": "https://en.wikipedia.org/wiki/Alan_Bennett",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Joshua Logan",
+          "aliases": [
+            "Joshua Lockwood Logan III"
+          ],
+          "desc": "American stage and film director and writer (1908-1988)",
+          "url": "https://en.wikipedia.org/wiki/Joshua_Logan",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Robert Bolt",
+          "aliases": [
+            "Robert Oxton Bolt"
+          ],
+          "desc": "English playwright (1924–1995)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Bolt",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tracy Letts",
+          "aliases": [
+            "Tracy S. Letts"
+          ],
+          "desc": "American actor and screenwriter",
+          "url": "https://en.wikipedia.org/wiki/Tracy_Letts",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "August Wilson",
+          "aliases": [],
+          "desc": "American playwright (1945-2005)",
+          "url": "https://en.wikipedia.org/wiki/August_Wilson",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Brian Friel",
+          "aliases": [
+            "Bernard Patrick Friel",
+            "Brian Patrick Friel"
+          ],
+          "desc": "Irish dramatist, author and theatre director (1929–2015)",
+          "url": "https://en.wikipedia.org/wiki/Brian_Friel",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "John Logan",
+          "aliases": [
+            "John David Logan"
+          ],
+          "desc": "American playwright and screenwriter (born 1961)",
+          "url": "https://en.wikipedia.org/wiki/John_Logan_(writer)",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "John Patrick Shanley",
+          "aliases": [],
+          "desc": "American writer",
+          "url": "https://en.wikipedia.org/wiki/John_Patrick_Shanley",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Michael Frayn",
+          "aliases": [],
+          "desc": "British journalist",
+          "url": "https://en.wikipedia.org/wiki/Michael_Frayn",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Rosencrantz and Guildenstern Are Dead",
+          "aliases": [],
+          "desc": "1966 play by Tom Stoppard",
+          "url": "https://en.wikipedia.org/wiki/Rosencrantz_and_Guildenstern_Are_Dead",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Terrence McNally",
+          "aliases": [],
+          "desc": "American playwright (1938–2020)",
+          "url": "https://en.wikipedia.org/wiki/Terrence_McNally",
+          "rank": 25,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Crucible",
+          "aliases": [],
+          "desc": "1953 play by Arthur Miller",
+          "url": "https://en.wikipedia.org/wiki/The_Crucible",
+          "rank": 26,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Wendy Wasserstein",
+          "aliases": [
+            "Wendy Joy Wasserstein"
+          ],
+          "desc": "American playwright (1950–2006)",
+          "url": "https://en.wikipedia.org/wiki/Wendy_Wasserstein",
+          "rank": 27,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Angels in America",
+          "aliases": [],
+          "desc": "1993 Pulitzer Prize-winning play by Tony Kushner",
+          "url": "https://en.wikipedia.org/wiki/Angels_in_America",
+          "rank": 28,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jan de Hartog",
+          "aliases": [
+            "F.R. Eckmar"
+          ],
+          "desc": "Dutch author (1914–2002)",
+          "url": "https://en.wikipedia.org/wiki/Jan_de_Hartog",
+          "rank": 29,
+          "tier": "uncommon"
+        },
+        {
+          "name": "William Gibson",
+          "aliases": [],
+          "desc": "American playwright and novelist (1914–2008)",
+          "url": "https://en.wikipedia.org/wiki/William_Gibson_(playwright)",
+          "rank": 30,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Albert Hackett",
+          "aliases": [
+            "Albert Maurice Hackett"
+          ],
+          "desc": "American screenwriter (1900-1995)",
+          "url": "https://en.wikipedia.org/wiki/Albert_Hackett",
+          "rank": 31,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Art",
+          "aliases": [],
+          "desc": "1994 play by Yasmina Reza",
+          "url": "https://en.wikipedia.org/wiki/Art_(play)",
+          "rank": 32,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jack Thorne",
+          "aliases": [],
+          "desc": "British screenwriter",
+          "url": "https://en.wikipedia.org/wiki/Jack_Thorne",
+          "rank": 33,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Copenhagen",
+          "aliases": [],
+          "desc": "play by Michael Frayn",
+          "url": "https://en.wikipedia.org/wiki/Copenhagen_(play)",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Frances Goodrich",
+          "aliases": [],
+          "desc": "American writer (1890-1984)",
+          "url": "https://en.wikipedia.org/wiki/Frances_Goodrich",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "John Patrick",
+          "aliases": [
+            "Jack Patrick",
+            "John Patrick Goggin"
+          ],
+          "desc": "American playwright and screenwriter (1905-1995)",
+          "url": "https://en.wikipedia.org/wiki/John_Patrick_(dramatist)",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Robert Schenkkan",
+          "aliases": [
+            "Robert Frederic Schenkkan, Jr."
+          ],
+          "desc": "American playwright, screenwriter, and actor",
+          "url": "https://en.wikipedia.org/wiki/Robert_Schenkkan",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "Christopher Durang",
+          "aliases": [],
+          "desc": "American playwright (1949–2024)",
+          "url": "https://en.wikipedia.org/wiki/Christopher_Durang",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "David Auburn",
+          "aliases": [],
+          "desc": "American playwright and director",
+          "url": "https://en.wikipedia.org/wiki/David_Auburn",
+          "rank": 39,
+          "tier": "rare"
+        },
+        {
+          "name": "Dore Schary",
+          "aliases": [],
+          "desc": "Screenwriter, playwright, film director, studio executive (1905-1980)",
+          "url": "https://en.wikipedia.org/wiki/Dore_Schary",
+          "rank": 40,
+          "tier": "rare"
+        },
+        {
+          "name": "Jez Butterworth",
+          "aliases": [
+            "Jeremy \"Jez\" Butterworth",
+            "Jeremy Butterworth"
+          ],
+          "desc": "English playwright, screenwriter and film director",
+          "url": "https://en.wikipedia.org/wiki/Jez_Butterworth",
+          "rank": 41,
+          "tier": "rare"
+        },
+        {
+          "name": "Alfred Uhry",
+          "aliases": [
+            "Alfred Fox Uhry"
+          ],
+          "desc": "American screenwriter (born 1936)",
+          "url": "https://en.wikipedia.org/wiki/Alfred_Uhry",
+          "rank": 42,
+          "tier": "rare"
+        },
+        {
+          "name": "David Rabe",
+          "aliases": [
+            "David William Rabe"
+          ],
+          "desc": "American playwright and screenwriter",
+          "url": "https://en.wikipedia.org/wiki/David_Rabe",
+          "rank": 43,
+          "tier": "rare"
+        },
+        {
+          "name": "Fred Coe",
+          "aliases": [
+            "Frederick H. Coe",
+            "Frederick Hayden Hughs Coe"
+          ],
+          "desc": "American director (1914–1979)",
+          "url": "https://en.wikipedia.org/wiki/Fred_Coe",
+          "rank": 44,
+          "tier": "rare"
+        },
+        {
+          "name": "Simon Stephens",
+          "aliases": [],
+          "desc": "British playwright",
+          "url": "https://en.wikipedia.org/wiki/Simon_Stephens",
+          "rank": 45,
+          "tier": "rare"
+        },
+        {
+          "name": "War Horse",
+          "aliases": [],
+          "desc": "play by Nick Stafford",
+          "url": "https://en.wikipedia.org/wiki/War_Horse_(play)",
+          "rank": 46,
+          "tier": "rare"
+        },
+        {
+          "name": "Doug Wright",
+          "aliases": [
+            "Douglas Glendenning Wright"
+          ],
+          "desc": "American playwright and screenwriter (born 1962)",
+          "url": "https://en.wikipedia.org/wiki/Doug_Wright",
+          "rank": 47,
+          "tier": "rare"
+        },
+        {
+          "name": "Lost in Yonkers",
+          "aliases": [],
+          "desc": "play by Neil Simon",
+          "url": "https://en.wikipedia.org/wiki/Lost_in_Yonkers",
+          "rank": 48,
+          "tier": "rare"
+        },
+        {
+          "name": "Richard Greenberg",
+          "aliases": [],
+          "desc": "American playwright and television writer (1958–2025)",
+          "url": "https://en.wikipedia.org/wiki/Richard_Greenberg",
+          "rank": 49,
+          "tier": "rare"
+        },
+        {
+          "name": "Frank Galati",
+          "aliases": [
+            "Frank Joseph Galati"
+          ],
+          "desc": "American actor, writer and director (1943–2023)",
+          "url": "https://en.wikipedia.org/wiki/Frank_Galati",
+          "rank": 50,
+          "tier": "rare"
+        },
+        {
+          "name": "Joseph Hayes",
+          "aliases": [
+            "Joseph Arnold Hayes"
+          ],
+          "desc": "American writer and playwright (1918-2006)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Hayes_(author)",
+          "rank": 51,
+          "tier": "rare"
+        },
+        {
+          "name": "M. Butterfly",
+          "aliases": [],
+          "desc": "play written by David Henry Hwang",
+          "url": "https://en.wikipedia.org/wiki/M._Butterfly",
+          "rank": 52,
+          "tier": "rare"
+        },
+        {
+          "name": "Bruce Norris",
+          "aliases": [],
+          "desc": "American playwright and actor",
+          "url": "https://en.wikipedia.org/wiki/Bruce_Norris_(playwright)",
+          "rank": 53,
+          "tier": "deep"
+        },
+        {
+          "name": "Matthew López",
+          "aliases": [],
+          "desc": "American playwright and director",
+          "url": "https://en.wikipedia.org/wiki/Matthew_L%C3%B3pez_(writer)",
+          "rank": 54,
+          "tier": "deep"
+        },
+        {
+          "name": "Branden Jacobs-Jenkins",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/Branden_Jacobs-Jenkins",
+          "rank": 55,
+          "tier": "deep"
+        },
+        {
+          "name": "David Edgar",
+          "aliases": [],
+          "desc": "English playwright",
+          "url": "https://en.wikipedia.org/wiki/David_Edgar_(playwright)",
+          "rank": 56,
+          "tier": "deep"
+        },
+        {
+          "name": "Oslo",
+          "aliases": [],
+          "desc": "2016 play by J. T. Rogers",
+          "url": "https://en.wikipedia.org/wiki/Oslo_(play)",
+          "rank": 57,
+          "tier": "deep"
+        },
+        {
+          "name": "Warren Leight",
+          "aliases": [],
+          "desc": "American playwright, screenwriter, film director",
+          "url": "https://en.wikipedia.org/wiki/Warren_Leight",
+          "rank": 58,
+          "tier": "deep"
+        },
+        {
+          "name": "Bernard Pomerance",
+          "aliases": [],
+          "desc": "American dramatist and playwright (1940–2017)",
+          "url": "https://en.wikipedia.org/wiki/Bernard_Pomerance",
+          "rank": 59,
+          "tier": "deep"
+        },
+        {
+          "name": "Stephen Karam",
+          "aliases": [],
+          "desc": "American Playwright",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Karam",
+          "rank": 60,
+          "tier": "deep"
+        },
+        {
+          "name": "Thomas Heggen",
+          "aliases": [
+            "Thomas Orlo Heggen"
+          ],
+          "desc": "American writer (1918–1949)",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Heggen",
+          "rank": 61,
+          "tier": "deep"
+        },
+        {
+          "name": "Frank McMahon",
+          "aliases": [],
+          "desc": "Irish playwright (1919-1984)",
+          "url": "https://en.wikipedia.org/wiki/Frank_McMahon_(author)",
+          "rank": 62,
+          "tier": "deep"
+        },
+        {
+          "name": "The Humans",
+          "aliases": [],
+          "desc": "play written by Stephen Karam",
+          "url": "https://en.wikipedia.org/wiki/The_Humans_(2015_play)",
+          "rank": 63,
+          "tier": "deep"
+        },
+        {
+          "name": "Nick Stafford",
+          "aliases": [],
+          "desc": "British writer (born 1959)",
+          "url": "https://en.wikipedia.org/wiki/Nick_Stafford",
+          "rank": 64,
+          "tier": "deep"
+        },
+        {
+          "name": "Stereophonic",
+          "aliases": [],
+          "desc": "stage play written by David Adjmi",
+          "url": "https://en.wikipedia.org/wiki/Stereophonic_(play)",
+          "rank": 65,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "The Vault",
+      "prompt": "Name a Pulitzer Prize for Drama winner",
+      "answers": [
+        {
+          "name": "Arthur Miller",
+          "aliases": [
+            "Arthur Asher Miller"
+          ],
+          "desc": "American playwright and essayist (1915–2005)",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Miller",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Eugene O'Neill",
+          "aliases": [
+            "Eugene Gladstone O’Neill"
+          ],
+          "desc": "American playwright (1888–1953)",
+          "url": "https://en.wikipedia.org/wiki/Eugene_O%27Neill",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Tennessee Williams",
+          "aliases": [
+            "Thomas Williams"
+          ],
+          "desc": "American playwright (1911–1983)",
+          "url": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "William Saroyan",
+          "aliases": [],
+          "desc": "Armenian-American novelist, playwright, and short story writer (1908-1981)",
+          "url": "https://en.wikipedia.org/wiki/William_Saroyan",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Thornton Wilder",
+          "aliases": [
+            "Thornton Niven Wilder"
+          ],
+          "desc": "American playwright and novelist (1897–1975)",
+          "url": "https://en.wikipedia.org/wiki/Thornton_Wilder",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Edward Albee",
+          "aliases": [
+            "Edward Franklin Albee III"
+          ],
+          "desc": "American playwright (1928–2016)",
+          "url": "https://en.wikipedia.org/wiki/Edward_Albee",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Sam Shepard",
+          "aliases": [
+            "Samuel \"Sam\" Shepard Rogers III",
+            "Samuel Shepard Rogers III",
+            "Samuel Shepard Rogers IV"
+          ],
+          "desc": "American playwright and actor (1943–2017)",
+          "url": "https://en.wikipedia.org/wiki/Sam_Shepard",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Neil Simon",
+          "aliases": [
+            "Marvin Neil Simon"
+          ],
+          "desc": "American playwright, writer, and academic (1927–2018)",
+          "url": "https://en.wikipedia.org/wiki/Neil_Simon",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Richard Rodgers",
+          "aliases": [],
+          "desc": "American composer of songs and Broadway musicals (1902–1979)",
+          "url": "https://en.wikipedia.org/wiki/Richard_Rodgers",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Stephen Sondheim",
+          "aliases": [],
+          "desc": "American composer and lyricist (1930–2021)",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Sondheim",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Death of a Salesman",
+          "aliases": [],
+          "desc": "1949 play by Arthur Miller",
+          "url": "https://en.wikipedia.org/wiki/Death_of_a_Salesman",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Lin-Manuel Miranda",
+          "aliases": [],
+          "desc": "American songwriter and composer (born 1980)",
+          "url": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+          "rank": 12,
+          "tier": "common"
+        },
+        {
+          "name": "David Mamet",
+          "aliases": [
+            "David Alen Mamet"
+          ],
+          "desc": "American playwright, filmmaker and author (born 1947)",
+          "url": "https://en.wikipedia.org/wiki/David_Mamet",
+          "rank": 13,
+          "tier": "common"
+        },
+        {
+          "name": "A Streetcar Named Desire",
+          "aliases": [],
+          "desc": "1947 US play by Tennessee Williams",
+          "url": "https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire",
+          "rank": 14,
+          "tier": "common"
+        },
+        {
+          "name": "Hamilton",
+          "aliases": [
+            "Hamilton: An American Musical"
+          ],
+          "desc": "2015 musical by Lin-Manuel Miranda about Alexander Hamilton",
+          "url": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+          "rank": 15,
+          "tier": "common"
+        },
+        {
+          "name": "Archibald MacLeish",
+          "aliases": [],
+          "desc": "American poet and Librarian of Congress (1892-1982)",
+          "url": "https://en.wikipedia.org/wiki/Archibald_MacLeish",
+          "rank": 16,
+          "tier": "common"
+        },
+        {
+          "name": "Cat on a Hot Tin Roof",
+          "aliases": [],
+          "desc": "stage play by Tennessee Williams",
+          "url": "https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof",
+          "rank": 17,
+          "tier": "common"
+        },
+        {
+          "name": "Tony Kushner",
+          "aliases": [
+            "Anthony R. Kushner"
+          ],
+          "desc": "American playwright and screenwriter (born 1956)",
+          "url": "https://en.wikipedia.org/wiki/Tony_Kushner",
+          "rank": 18,
+          "tier": "common"
+        },
+        {
+          "name": "Ira Gershwin",
+          "aliases": [],
+          "desc": "American lyricist (1896–1983)",
+          "url": "https://en.wikipedia.org/wiki/Ira_Gershwin",
+          "rank": 19,
+          "tier": "common"
+        },
+        {
+          "name": "Marvin Hamlisch",
+          "aliases": [],
+          "desc": "American composer and conductor (1944-2012)",
+          "url": "https://en.wikipedia.org/wiki/Marvin_Hamlisch",
+          "rank": 20,
+          "tier": "common"
+        },
+        {
+          "name": "Maxwell Anderson",
+          "aliases": [
+            "James Maxwell Anderson"
+          ],
+          "desc": "American playwright and writer (1888–1959)",
+          "url": "https://en.wikipedia.org/wiki/Maxwell_Anderson",
+          "rank": 21,
+          "tier": "common"
+        },
+        {
+          "name": "Oscar Hammerstein II",
+          "aliases": [
+            "Hammerstien",
+            "Oc Hammerstein",
+            "Oscar Greeley Clendenning Hammerstein II",
+            "Oscar Greely Clendenning Hammerstein II"
+          ],
+          "desc": "American librettist, lyricist, theatrical producer, and director of musicals (1895–1960)",
+          "url": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+          "rank": 22,
+          "tier": "common"
+        },
+        {
+          "name": "Joshua Logan",
+          "aliases": [
+            "Joshua Lockwood Logan III"
+          ],
+          "desc": "American stage and film director and writer (1908-1988)",
+          "url": "https://en.wikipedia.org/wiki/Joshua_Logan",
+          "rank": 23,
+          "tier": "common"
+        },
+        {
+          "name": "William Inge",
+          "aliases": [
+            "Walter Gage",
+            "William Motter Inge"
+          ],
+          "desc": "American playwright and novelist (1913–1973)",
+          "url": "https://en.wikipedia.org/wiki/William_Inge",
+          "rank": 24,
+          "tier": "common"
+        },
+        {
+          "name": "Tracy Letts",
+          "aliases": [
+            "Tracy S. Letts"
+          ],
+          "desc": "American actor and screenwriter",
+          "url": "https://en.wikipedia.org/wiki/Tracy_Letts",
+          "rank": 25,
+          "tier": "common"
+        },
+        {
+          "name": "Jonathan Larson",
+          "aliases": [
+            "Jonathan David Larson"
+          ],
+          "desc": "American composer and playwright (1960–1996)",
+          "url": "https://en.wikipedia.org/wiki/Jonathan_Larson",
+          "rank": 26,
+          "tier": "common"
+        },
+        {
+          "name": "George Abbott",
+          "aliases": [
+            "George Francis Abbott",
+            "George F. Abbott"
+          ],
+          "desc": "American writer and director (1887-1995)",
+          "url": "https://en.wikipedia.org/wiki/George_Abbott",
+          "rank": 27,
+          "tier": "common"
+        },
+        {
+          "name": "August Wilson",
+          "aliases": [],
+          "desc": "American playwright (1945-2005)",
+          "url": "https://en.wikipedia.org/wiki/August_Wilson",
+          "rank": 28,
+          "tier": "common"
+        },
+        {
+          "name": "Rent",
+          "aliases": [],
+          "desc": "rock musical, loosely based on La Bohème, set in New York during the AIDS Crisis",
+          "url": "https://en.wikipedia.org/wiki/Rent_(musical)",
+          "rank": 29,
+          "tier": "common"
+        },
+        {
+          "name": "Jason Miller",
+          "aliases": [
+            "John Anthony Miller"
+          ],
+          "desc": "American actor and playwright (1939-2001)",
+          "url": "https://en.wikipedia.org/wiki/Jason_Miller_(playwright)",
+          "rank": 30,
+          "tier": "common"
+        },
+        {
+          "name": "Long Day's Journey into Night",
+          "aliases": [],
+          "desc": "drama in four acts by Eugene O'Neill",
+          "url": "https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night",
+          "rank": 31,
+          "tier": "common"
+        },
+        {
+          "name": "Susan Glaspell",
+          "aliases": [],
+          "desc": "American writer (1876-1948)",
+          "url": "https://en.wikipedia.org/wiki/Susan_Glaspell",
+          "rank": 32,
+          "tier": "common"
+        },
+        {
+          "name": "Sidney Howard",
+          "aliases": [
+            "Sidney Coe Howard"
+          ],
+          "desc": "American playwright (1891–1939)",
+          "url": "https://en.wikipedia.org/wiki/Sidney_Howard",
+          "rank": 33,
+          "tier": "common"
+        },
+        {
+          "name": "Elmer Rice",
+          "aliases": [
+            "Elmer L. Reizenstein",
+            "Elmer L. Rice",
+            "Elmer Leopold Reizenstein"
+          ],
+          "desc": "American playwright (1892–1967)",
+          "url": "https://en.wikipedia.org/wiki/Elmer_Rice",
+          "rank": 34,
+          "tier": "common"
+        },
+        {
+          "name": "George S. Kaufman",
+          "aliases": [
+            "George Kaufman",
+            "George Simon Kaufman",
+            "Georges S. Kaufman"
+          ],
+          "desc": "American writer (1889-1961)",
+          "url": "https://en.wikipedia.org/wiki/George_S._Kaufman",
+          "rank": 35,
+          "tier": "common"
+        },
+        {
+          "name": "John Patrick Shanley",
+          "aliases": [],
+          "desc": "American writer",
+          "url": "https://en.wikipedia.org/wiki/John_Patrick_Shanley",
+          "rank": 36,
+          "tier": "common"
+        },
+        {
+          "name": "Marc Connelly",
+          "aliases": [
+            "Marcus Cook Connelly"
+          ],
+          "desc": "American playwright (1890-1980)",
+          "url": "https://en.wikipedia.org/wiki/Marc_Connelly",
+          "rank": 37,
+          "tier": "common"
+        },
+        {
+          "name": "Frank Loesser",
+          "aliases": [
+            "Frank Henry Loesser"
+          ],
+          "desc": "American songwriter (1910–1969)",
+          "url": "https://en.wikipedia.org/wiki/Frank_Loesser",
+          "rank": 38,
+          "tier": "common"
+        },
+        {
+          "name": "Michael Cristofer",
+          "aliases": [
+            "Michael Ivan Cristofer"
+          ],
+          "desc": "American actor and director",
+          "url": "https://en.wikipedia.org/wiki/Michael_Cristofer",
+          "rank": 39,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Robert E. Sherwood",
+          "aliases": [
+            "Robert Emmet Sherwood"
+          ],
+          "desc": "American writer (1896–1955)",
+          "url": "https://en.wikipedia.org/wiki/Robert_E._Sherwood",
+          "rank": 40,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Zoë Akins",
+          "aliases": [
+            "Zoe Byrd Akins"
+          ],
+          "desc": "Playwright, poet, author (1886–1958)",
+          "url": "https://en.wikipedia.org/wiki/Zoe_Akins",
+          "rank": 41,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Zona Gale",
+          "aliases": [
+            "Zona Gale Breese"
+          ],
+          "desc": "American author and playwright (1874-1938)",
+          "url": "https://en.wikipedia.org/wiki/Zona_Gale",
+          "rank": 42,
+          "tier": "uncommon"
+        },
+        {
+          "name": "A Chorus Line",
+          "aliases": [],
+          "desc": "musical by Marvin Hamlisch",
+          "url": "https://en.wikipedia.org/wiki/A_Chorus_Line",
+          "rank": 43,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Horton Foote",
+          "aliases": [
+            "Albert Horton Foote, Jr."
+          ],
+          "desc": "American playwright and screenwriter (1916–2009)",
+          "url": "https://en.wikipedia.org/wiki/Horton_Foote",
+          "rank": 44,
+          "tier": "uncommon"
+        },
+        {
+          "name": "South Pacific",
+          "aliases": [
+            "Tales of the South Pacific"
+          ],
+          "desc": "1949 musical by Richard Rodgers, Oscar Hammerstein II, and Joshua Logan",
+          "url": "https://en.wikipedia.org/wiki/South_Pacific_(musical)",
+          "rank": 45,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Wendy Wasserstein",
+          "aliases": [
+            "Wendy Joy Wasserstein"
+          ],
+          "desc": "American playwright (1950–2006)",
+          "url": "https://en.wikipedia.org/wiki/Wendy_Wasserstein",
+          "rank": 46,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Angels in America",
+          "aliases": [],
+          "desc": "1993 Pulitzer Prize-winning play by Tony Kushner",
+          "url": "https://en.wikipedia.org/wiki/Angels_in_America",
+          "rank": 47,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jerry Bock",
+          "aliases": [],
+          "desc": "American theatre composer (1928-2010)",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Bock",
+          "rank": 48,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Our Town",
+          "aliases": [],
+          "desc": "play written by Thornton Wilder",
+          "url": "https://en.wikipedia.org/wiki/Our_Town",
+          "rank": 49,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Albert Hackett",
+          "aliases": [
+            "Albert Maurice Hackett"
+          ],
+          "desc": "American screenwriter (1900-1995)",
+          "url": "https://en.wikipedia.org/wiki/Albert_Hackett",
+          "rank": 50,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Paula Vogel",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/Paula_Vogel",
+          "rank": 51,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Anna Christie",
+          "aliases": [],
+          "desc": "1921 play written by Eugene O'Neill",
+          "url": "https://en.wikipedia.org/wiki/Anna_Christie",
+          "rank": 52,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Crimes of the Heart",
+          "aliases": [],
+          "desc": "play by Beth Henley",
+          "url": "https://en.wikipedia.org/wiki/Crimes_of_the_Heart",
+          "rank": 53,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Owen Davis",
+          "aliases": [
+            "Owen Gould Davis"
+          ],
+          "desc": "American dramatist (1874–1956)",
+          "url": "https://en.wikipedia.org/wiki/Owen_Davis",
+          "rank": 54,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Paul Green",
+          "aliases": [
+            "Paul Eliot Green"
+          ],
+          "desc": "American playwright (1894–1981)",
+          "url": "https://en.wikipedia.org/wiki/Paul_Green_(playwright)",
+          "rank": 55,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Annie Baker",
+          "aliases": [],
+          "desc": "American author and playwright",
+          "url": "https://en.wikipedia.org/wiki/Annie_Baker",
+          "rank": 56,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ayad Akhtar",
+          "aliases": [],
+          "desc": "American actor, novelist and playwright",
+          "url": "https://en.wikipedia.org/wiki/Ayad_Akhtar",
+          "rank": 57,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lynn Nottage",
+          "aliases": [],
+          "desc": "American playwright (born 1964)",
+          "url": "https://en.wikipedia.org/wiki/Lynn_Nottage",
+          "rank": 58,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Moss Hart",
+          "aliases": [],
+          "desc": "American playwright, librettist, and theatre director (1904-1961)",
+          "url": "https://en.wikipedia.org/wiki/Moss_Hart",
+          "rank": 59,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sidney Kingsley",
+          "aliases": [
+            "Sidney Kirschner"
+          ],
+          "desc": "American writer (1906-1995)",
+          "url": "https://en.wikipedia.org/wiki/Sidney_Kingsley",
+          "rank": 60,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Suzan-Lori Parks",
+          "aliases": [],
+          "desc": "American playwright from Kentucky (born 1964)",
+          "url": "https://en.wikipedia.org/wiki/Suzan-Lori_Parks",
+          "rank": 61,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Frances Goodrich",
+          "aliases": [],
+          "desc": "American writer (1890-1984)",
+          "url": "https://en.wikipedia.org/wiki/Frances_Goodrich",
+          "rank": 62,
+          "tier": "uncommon"
+        },
+        {
+          "name": "George Kelly",
+          "aliases": [
+            "George Edward Kelly"
+          ],
+          "desc": "American playwright, screenwriter, director, and actor (1887-1974)",
+          "url": "https://en.wikipedia.org/wiki/George_Kelly_(playwright)",
+          "rank": 63,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Howard Lindsay",
+          "aliases": [
+            "Herman Nelke"
+          ],
+          "desc": "American theatrical producer, director, playwright, librettist and actor (1889–1968)",
+          "url": "https://en.wikipedia.org/wiki/Howard_Lindsay",
+          "rank": 64,
+          "tier": "uncommon"
+        },
+        {
+          "name": "John Patrick",
+          "aliases": [
+            "Jack Patrick",
+            "John Patrick Goggin"
+          ],
+          "desc": "American playwright and screenwriter (1905-1995)",
+          "url": "https://en.wikipedia.org/wiki/John_Patrick_(dramatist)",
+          "rank": 65,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Next to Normal",
+          "aliases": [],
+          "desc": "musical by composer Tom Kitt and librettist and lyricist Brian Yorkey",
+          "url": "https://en.wikipedia.org/wiki/Next_to_Normal",
+          "rank": 66,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Beyond the Horizon",
+          "aliases": [],
+          "desc": "play by Eugene O'Neill",
+          "url": "https://en.wikipedia.org/wiki/Beyond_the_Horizon_(play)",
+          "rank": 67,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Michael Bennett",
+          "aliases": [],
+          "desc": "American choreographer (1943-1987)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Bennett_(theater)",
+          "rank": 68,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Robert Schenkkan",
+          "aliases": [
+            "Robert Frederic Schenkkan, Jr."
+          ],
+          "desc": "American playwright, screenwriter, and actor",
+          "url": "https://en.wikipedia.org/wiki/Robert_Schenkkan",
+          "rank": 69,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sheldon Harnick",
+          "aliases": [
+            "Sheldon M. Harnick"
+          ],
+          "desc": "American lyricist and songwriter (1924–2023)",
+          "url": "https://en.wikipedia.org/wiki/Sheldon_Harnick",
+          "rank": 70,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Beth Henley",
+          "aliases": [
+            "Elizabeth Becker Henley"
+          ],
+          "desc": "American writer and actor b. 1952",
+          "url": "https://en.wikipedia.org/wiki/Beth_Henley",
+          "rank": 71,
+          "tier": "uncommon"
+        },
+        {
+          "name": "David Auburn",
+          "aliases": [],
+          "desc": "American playwright and director",
+          "url": "https://en.wikipedia.org/wiki/David_Auburn",
+          "rank": 72,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Frank D. Gilroy",
+          "aliases": [
+            "Frank Daniel Gilroy",
+            "Frank Gilroy"
+          ],
+          "desc": "American playwright, screenwriter, producer, and director (1925–2015)",
+          "url": "https://en.wikipedia.org/wiki/Frank_D._Gilroy",
+          "rank": 73,
+          "tier": "uncommon"
+        },
+        {
+          "name": "James Kirkwood, Jr.",
+          "aliases": [
+            "James Kirkwood"
+          ],
+          "desc": "American playwright, author and actor (1924-1989)",
+          "url": "https://en.wikipedia.org/wiki/James_Kirkwood_Jr.",
+          "rank": 74,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jesse Lynch Williams",
+          "aliases": [],
+          "desc": "American dramatist (1871–1929)",
+          "url": "https://en.wikipedia.org/wiki/Jesse_Lynch_Williams",
+          "rank": 75,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lanford Wilson",
+          "aliases": [],
+          "desc": "American playwright (1937-2011)",
+          "url": "https://en.wikipedia.org/wiki/Lanford_Wilson",
+          "rank": 76,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mary Chase",
+          "aliases": [
+            "Mary Agnes McDonough Coyle",
+            "Mary Coyle Chase"
+          ],
+          "desc": "American writer, playwright (1906–1981)",
+          "url": "https://en.wikipedia.org/wiki/Mary_Chase_(playwright)",
+          "rank": 77,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Morrie Ryskind",
+          "aliases": [
+            "Morris Ryskind"
+          ],
+          "desc": "American screenwriter and lyricist (1895-1985)",
+          "url": "https://en.wikipedia.org/wiki/Morrie_Ryskind",
+          "rank": 78,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sunday in the Park with George",
+          "aliases": [],
+          "desc": "1984 musical by Stephen Sondheim and James Lapine",
+          "url": "https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George",
+          "rank": 79,
+          "tier": "uncommon"
+        },
+        {
+          "name": "David Lindsay-Abaire",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/David_Lindsay-Abaire",
+          "rank": 80,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Donald Margulies",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/Donald_Margulies",
+          "rank": 81,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Hatcher Hughes",
+          "aliases": [
+            "Harvey Hatcher Hughes"
+          ],
+          "desc": "American playwright (1881–1945)",
+          "url": "https://en.wikipedia.org/wiki/Hatcher_Hughes",
+          "rank": 82,
+          "tier": "uncommon"
+        },
+        {
+          "name": "James Lapine",
+          "aliases": [
+            "James Elliot Lapine"
+          ],
+          "desc": "American stage director and librettist. (born 1949)",
+          "url": "https://en.wikipedia.org/wiki/James_Lapine",
+          "rank": 83,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Marsha Norman",
+          "aliases": [],
+          "desc": "American playwright, screenwriter and novelist (born 1947)",
+          "url": "https://en.wikipedia.org/wiki/Marsha_Norman",
+          "rank": 84,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Nilo Cruz",
+          "aliases": [],
+          "desc": "Cuban American playwright",
+          "url": "https://en.wikipedia.org/wiki/Nilo_Cruz",
+          "rank": 85,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Alfred Uhry",
+          "aliases": [
+            "Alfred Fox Uhry"
+          ],
+          "desc": "American screenwriter (born 1936)",
+          "url": "https://en.wikipedia.org/wiki/Alfred_Uhry",
+          "rank": 86,
+          "tier": "uncommon"
+        },
+        {
+          "name": "August: Osage County",
+          "aliases": [],
+          "desc": "darkly comedic play by Tracy Letts",
+          "url": "https://en.wikipedia.org/wiki/August:_Osage_County",
+          "rank": 87,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Charles Gordone",
+          "aliases": [
+            "Charles Edward Gordone"
+          ],
+          "desc": "American actor and dramatist (1925-1995)",
+          "url": "https://en.wikipedia.org/wiki/Charles_Gordone",
+          "rank": 88,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Donald L. Coburn",
+          "aliases": [],
+          "desc": "American dramatist",
+          "url": "https://en.wikipedia.org/wiki/D._L._Coburn",
+          "rank": 89,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ketti Frings",
+          "aliases": [],
+          "desc": "American dramatist and screenwriter (1909–1981)",
+          "url": "https://en.wikipedia.org/wiki/Ketti_Frings",
+          "rank": 90,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Paul Zindel",
+          "aliases": [],
+          "desc": "American dramatist and children's writer (1936-2003)",
+          "url": "https://en.wikipedia.org/wiki/Paul_Zindel",
+          "rank": 91,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Russel Crouse",
+          "aliases": [],
+          "desc": "American playwright (1893-1966)",
+          "url": "https://en.wikipedia.org/wiki/Russel_Crouse",
+          "rank": 92,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Stephen Adly Guirgis",
+          "aliases": [],
+          "desc": "American actor, writer and director",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Adly_Guirgis",
+          "rank": 93,
+          "tier": "uncommon"
+        },
+        {
+          "name": "The Diary of Anne Frank",
+          "aliases": [],
+          "desc": "1955 theater play",
+          "url": "https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_(play)",
+          "rank": 94,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Abe Burrows",
+          "aliases": [],
+          "desc": "American dramatist and playwright (1910-1985)",
+          "url": "https://en.wikipedia.org/wiki/Abe_Burrows",
+          "rank": 95,
+          "tier": "rare"
+        },
+        {
+          "name": "Glengarry Glen Ross",
+          "aliases": [],
+          "desc": "play by David Mamet",
+          "url": "https://en.wikipedia.org/wiki/Glengarry_Glen_Ross",
+          "rank": 96,
+          "tier": "rare"
+        },
+        {
+          "name": "Quiara Alegría Hudes",
+          "aliases": [],
+          "desc": "American playwright and composer",
+          "url": "https://en.wikipedia.org/wiki/Quiara_Alegr%C3%ADa_Hudes",
+          "rank": 97,
+          "tier": "rare"
+        },
+        {
+          "name": "Charles Fuller",
+          "aliases": [],
+          "desc": "American playwright (1939–2022)",
+          "url": "https://en.wikipedia.org/wiki/Charles_Fuller",
+          "rank": 98,
+          "tier": "rare"
+        },
+        {
+          "name": "Doug Wright",
+          "aliases": [
+            "Douglas Glendenning Wright"
+          ],
+          "desc": "American playwright and screenwriter (born 1962)",
+          "url": "https://en.wikipedia.org/wiki/Doug_Wright",
+          "rank": 99,
+          "tier": "rare"
+        },
+        {
+          "name": "Fences",
+          "aliases": [],
+          "desc": "1983 play by August Wilson",
+          "url": "https://en.wikipedia.org/wiki/Fences_(play)",
+          "rank": 100,
+          "tier": "rare"
+        },
+        {
+          "name": "Howard Sackler",
+          "aliases": [],
+          "desc": "American screenwriter (1929–1982)",
+          "url": "https://en.wikipedia.org/wiki/Howard_Sackler",
+          "rank": 101,
+          "tier": "rare"
+        },
+        {
+          "name": "Joseph Kramm",
+          "aliases": [
+            "Joe Kramm",
+            "Joseph A. Kramm"
+          ],
+          "desc": "playwright, actor, director (1907-1991)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Kramm",
+          "rank": 102,
+          "tier": "rare"
+        },
+        {
+          "name": "Lost in Yonkers",
+          "aliases": [],
+          "desc": "play by Neil Simon",
+          "url": "https://en.wikipedia.org/wiki/Lost_in_Yonkers",
+          "rank": 103,
+          "tier": "rare"
+        },
+        {
+          "name": "The Teahouse of the August Moon",
+          "aliases": [],
+          "desc": "1953 play written by John Patrick adapted from the 1951 novel by Vern Sneider",
+          "url": "https://en.wikipedia.org/wiki/The_Teahouse_of_the_August_Moon_(play)",
+          "rank": 104,
+          "tier": "rare"
+        },
+        {
+          "name": "Edward Kleban",
+          "aliases": [
+            "Ed Kleban"
+          ],
+          "desc": "American composer (1939-1987)",
+          "url": "https://en.wikipedia.org/wiki/Edward_Kleban",
+          "rank": 105,
+          "tier": "rare"
+        },
+        {
+          "name": "Harvey",
+          "aliases": [],
+          "desc": "1944 play by Mary Chase",
+          "url": "https://en.wikipedia.org/wiki/Harvey_(play)",
+          "rank": 106,
+          "tier": "rare"
+        },
+        {
+          "name": "Margaret Edson",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/Margaret_Edson",
+          "rank": 107,
+          "tier": "rare"
+        },
+        {
+          "name": "Martyna Majok",
+          "aliases": [],
+          "desc": "Polish-American playwright",
+          "url": "https://en.wikipedia.org/wiki/Martyna_Majok",
+          "rank": 108,
+          "tier": "rare"
+        },
+        {
+          "name": "Nicholas Dante",
+          "aliases": [],
+          "desc": "Dancer, writer (1941-1991)",
+          "url": "https://en.wikipedia.org/wiki/Nicholas_Dante",
+          "rank": 109,
+          "tier": "rare"
+        },
+        {
+          "name": "Proof",
+          "aliases": [],
+          "desc": "play written by David Auburn",
+          "url": "https://en.wikipedia.org/wiki/Proof_(play)",
+          "rank": 110,
+          "tier": "rare"
+        },
+        {
+          "name": "The Time of Your Life",
+          "aliases": [],
+          "desc": "1948 American film directed by H. C. Potter",
+          "url": "https://en.wikipedia.org/wiki/The_Time_of_Your_Life",
+          "rank": 111,
+          "tier": "rare"
+        },
+        {
+          "name": "Three Tall Women",
+          "aliases": [],
+          "desc": "play written by Edward Albee",
+          "url": "https://en.wikipedia.org/wiki/Three_Tall_Women",
+          "rank": 112,
+          "tier": "rare"
+        },
+        {
+          "name": "'night, Mother",
+          "aliases": [],
+          "desc": "1983 play by Marsha Norman",
+          "url": "https://en.wikipedia.org/wiki/%27night,_Mother",
+          "rank": 113,
+          "tier": "rare"
+        },
+        {
+          "name": "A Delicate Balance",
+          "aliases": [
+            "Delicate Balance"
+          ],
+          "desc": "play written by Edward Albee",
+          "url": "https://en.wikipedia.org/wiki/A_Delicate_Balance_(play)",
+          "rank": 114,
+          "tier": "rare"
+        },
+        {
+          "name": "Bruce Norris",
+          "aliases": [],
+          "desc": "American playwright and actor",
+          "url": "https://en.wikipedia.org/wiki/Bruce_Norris_(playwright)",
+          "rank": 115,
+          "tier": "rare"
+        },
+        {
+          "name": "Clybourne Park",
+          "aliases": [],
+          "desc": "play by Bruce Norris",
+          "url": "https://en.wikipedia.org/wiki/Clybourne_Park",
+          "rank": 116,
+          "tier": "rare"
+        },
+        {
+          "name": "Doubt: A Parable",
+          "aliases": [],
+          "desc": "2004 play written by John Patrick Shanley",
+          "url": "https://en.wikipedia.org/wiki/Doubt:_A_Parable",
+          "rank": 117,
+          "tier": "rare"
+        },
+        {
+          "name": "Katori Hall",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/Katori_Hall",
+          "rank": 118,
+          "tier": "rare"
+        },
+        {
+          "name": "Of Thee I Sing",
+          "aliases": [],
+          "desc": "1931 musical",
+          "url": "https://en.wikipedia.org/wiki/Of_Thee_I_Sing",
+          "rank": 119,
+          "tier": "rare"
+        },
+        {
+          "name": "Rabbit Hole",
+          "aliases": [],
+          "desc": "play written by David Lindsay-Abaire",
+          "url": "https://en.wikipedia.org/wiki/Rabbit_Hole_(play)",
+          "rank": 120,
+          "tier": "rare"
+        },
+        {
+          "name": "Strange Interlude",
+          "aliases": [],
+          "desc": "1920s play by Eugene O'Neill",
+          "url": "https://en.wikipedia.org/wiki/Strange_Interlude",
+          "rank": 121,
+          "tier": "rare"
+        },
+        {
+          "name": "Tad Mosel",
+          "aliases": [
+            "George A. Mosel, Jr.",
+            "George Ault Mosel, Jr.",
+            "George Mosel"
+          ],
+          "desc": "American playwright (1922–2008)",
+          "url": "https://en.wikipedia.org/wiki/Tad_Mosel",
+          "rank": 122,
+          "tier": "rare"
+        },
+        {
+          "name": "The Green Pastures",
+          "aliases": [
+            "Green Pastures"
+          ],
+          "desc": "play by Marc Connelly",
+          "url": "https://en.wikipedia.org/wiki/The_Green_Pastures_(play)",
+          "rank": 123,
+          "tier": "rare"
+        },
+        {
+          "name": "The Skin of Our Teeth",
+          "aliases": [],
+          "desc": "play by Thornton Wilder",
+          "url": "https://en.wikipedia.org/wiki/The_Skin_of_Our_Teeth",
+          "rank": 124,
+          "tier": "rare"
+        },
+        {
+          "name": "You Can't Take It with You",
+          "aliases": [],
+          "desc": "comedic play by George S. Kaufman and Moss Hart",
+          "url": "https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_(play)",
+          "rank": 125,
+          "tier": "rare"
+        },
+        {
+          "name": "Buried Child",
+          "aliases": [],
+          "desc": "play by Sam Shepard",
+          "url": "https://en.wikipedia.org/wiki/Buried_Child",
+          "rank": 126,
+          "tier": "rare"
+        },
+        {
+          "name": "Craig's Wife",
+          "aliases": [],
+          "desc": "play written by American playwright George Kelly",
+          "url": "https://en.wikipedia.org/wiki/Craig%27s_Wife",
+          "rank": 127,
+          "tier": "rare"
+        },
+        {
+          "name": "Driving Miss Daisy",
+          "aliases": [],
+          "desc": "1987 play by Alfred Uhry",
+          "url": "https://en.wikipedia.org/wiki/Driving_Miss_Daisy_(play)",
+          "rank": 128,
+          "tier": "rare"
+        },
+        {
+          "name": "J.B.",
+          "aliases": [],
+          "desc": "play by Archibald MacLeish",
+          "url": "https://en.wikipedia.org/wiki/J.B._(play)",
+          "rank": 129,
+          "tier": "rare"
+        },
+        {
+          "name": "Picnic",
+          "aliases": [],
+          "desc": "play written by William Inge",
+          "url": "https://en.wikipedia.org/wiki/Picnic_(play)",
+          "rank": 130,
+          "tier": "rare"
+        },
+        {
+          "name": "The Great White Hope",
+          "aliases": [],
+          "desc": "play written by Howard Sackler",
+          "url": "https://en.wikipedia.org/wiki/The_Great_White_Hope",
+          "rank": 131,
+          "tier": "rare"
+        },
+        {
+          "name": "The Subject Was Roses",
+          "aliases": [],
+          "desc": "play written by Frank D. Gilroy",
+          "url": "https://en.wikipedia.org/wiki/The_Subject_Was_Roses",
+          "rank": 132,
+          "tier": "rare"
+        },
+        {
+          "name": "Tom Kitt",
+          "aliases": [
+            "Thomas Robert Kitt"
+          ],
+          "desc": "American composer and musician",
+          "url": "https://en.wikipedia.org/wiki/Tom_Kitt_(musician)",
+          "rank": 133,
+          "tier": "rare"
+        },
+        {
+          "name": "A Soldier's Play",
+          "aliases": [],
+          "desc": "play written by Charles Fuller",
+          "url": "https://en.wikipedia.org/wiki/A_Soldier%27s_Play",
+          "rank": 134,
+          "tier": "rare"
+        },
+        {
+          "name": "Alison's House",
+          "aliases": [],
+          "desc": "play written by Susan Glaspell",
+          "url": "https://en.wikipedia.org/wiki/Alison%27s_House",
+          "rank": 135,
+          "tier": "rare"
+        },
+        {
+          "name": "Brian Yorkey",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/Brian_Yorkey",
+          "rank": 136,
+          "tier": "rare"
+        },
+        {
+          "name": "How I Learned to Drive",
+          "aliases": [],
+          "desc": "play written by Paula Vogel",
+          "url": "https://en.wikipedia.org/wiki/How_I_Learned_to_Drive",
+          "rank": 137,
+          "tier": "rare"
+        },
+        {
+          "name": "Idiot's Delight",
+          "aliases": [],
+          "desc": "play written by Robert E. Sherwood",
+          "url": "https://en.wikipedia.org/wiki/Idiot%27s_Delight_(play)",
+          "rank": 138,
+          "tier": "rare"
+        },
+        {
+          "name": "Jackie Sibblies Drury",
+          "aliases": [],
+          "desc": "American playwright",
+          "url": "https://en.wikipedia.org/wiki/Jackie_Sibblies_Drury",
+          "rank": 139,
+          "tier": "rare"
+        },
+        {
+          "name": "Jerome Weidman",
+          "aliases": [],
+          "desc": "American writer (1913-1998)",
+          "url": "https://en.wikipedia.org/wiki/Jerome_Weidman",
+          "rank": 140,
+          "tier": "rare"
+        },
+        {
+          "name": "Men in White",
+          "aliases": [],
+          "desc": "1933 play by Sidney Kingsley",
+          "url": "https://en.wikipedia.org/wiki/Men_in_White_(play)",
+          "rank": 141,
+          "tier": "rare"
+        },
+        {
+          "name": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+          "aliases": [],
+          "desc": "play written by Paul Zindel",
+          "url": "https://en.wikipedia.org/wiki/The_Effect_of_Gamma_Rays_on_Man-in-the-Moon_Marigolds",
+          "rank": 142,
+          "tier": "rare"
+        },
+        {
+          "name": "The Piano Lesson",
+          "aliases": [],
+          "desc": "1990 play by August Wilson",
+          "url": "https://en.wikipedia.org/wiki/The_Piano_Lesson",
+          "rank": 143,
+          "tier": "rare"
+        },
+        {
+          "name": "The Shadow Box",
+          "aliases": [
+            "Shadow Box"
+          ],
+          "desc": "play by Michael Cristofer",
+          "url": "https://en.wikipedia.org/wiki/The_Shadow_Box",
+          "rank": 144,
+          "tier": "rare"
+        },
+        {
+          "name": "Abe Lincoln in Illinois",
+          "aliases": [],
+          "desc": "theater play",
+          "url": "https://en.wikipedia.org/wiki/Abe_Lincoln_in_Illinois_(play)",
+          "rank": 145,
+          "tier": "rare"
+        },
+        {
+          "name": "Anna in the Tropics",
+          "aliases": [],
+          "desc": "play written by Nilo Cruz",
+          "url": "https://en.wikipedia.org/wiki/Anna_in_the_Tropics",
+          "rank": 146,
+          "tier": "rare"
+        },
+        {
+          "name": "Fiorello!",
+          "aliases": [],
+          "desc": "1959 American musical about Fiorello H. La Guardia",
+          "url": "https://en.wikipedia.org/wiki/Fiorello!",
+          "rank": 147,
+          "tier": "rare"
+        },
+        {
+          "name": "I Am My Own Wife",
+          "aliases": [],
+          "desc": "1995 play written by Doug Wright",
+          "url": "https://en.wikipedia.org/wiki/I_Am_My_Own_Wife",
+          "rank": 148,
+          "tier": "rare"
+        },
+        {
+          "name": "In Abraham's Bosom",
+          "aliases": [],
+          "desc": "1926 play by Paul Green",
+          "url": "https://en.wikipedia.org/wiki/In_Abraham%27s_Bosom",
+          "rank": 149,
+          "tier": "rare"
+        },
+        {
+          "name": "Michael R. Jackson",
+          "aliases": [
+            "Michael Jackson"
+          ],
+          "desc": "American playwright, lyricist and composer",
+          "url": "https://en.wikipedia.org/wiki/Michael_R._Jackson",
+          "rank": 150,
+          "tier": "rare"
+        },
+        {
+          "name": "Ruined",
+          "aliases": [],
+          "desc": "2008 play by Lynn Nottage",
+          "url": "https://en.wikipedia.org/wiki/Ruined_(play)",
+          "rank": 151,
+          "tier": "deep"
+        },
+        {
+          "name": "Sanaz Toossi",
+          "aliases": [],
+          "desc": "American playwright and screenwriter",
+          "url": "https://en.wikipedia.org/wiki/Sanaz_Toossi",
+          "rank": 152,
+          "tier": "deep"
+        },
+        {
+          "name": "Seascape",
+          "aliases": [],
+          "desc": "play written by Edward Albee",
+          "url": "https://en.wikipedia.org/wiki/Seascape_(play)",
+          "rank": 153,
+          "tier": "deep"
+        },
+        {
+          "name": "Street Scene",
+          "aliases": [],
+          "desc": "play written by Elmer Rice",
+          "url": "https://en.wikipedia.org/wiki/Street_Scene_(play)",
+          "rank": 154,
+          "tier": "deep"
+        },
+        {
+          "name": "That Championship Season",
+          "aliases": [],
+          "desc": "play written by Jason Miller",
+          "url": "https://en.wikipedia.org/wiki/That_Championship_Season",
+          "rank": 155,
+          "tier": "deep"
+        },
+        {
+          "name": "The Flick",
+          "aliases": [],
+          "desc": "play by Annie Baker",
+          "url": "https://en.wikipedia.org/wiki/The_Flick",
+          "rank": 156,
+          "tier": "deep"
+        },
+        {
+          "name": "The Heidi Chronicles",
+          "aliases": [],
+          "desc": "1988 play by Wendy Wasserstein",
+          "url": "https://en.wikipedia.org/wiki/The_Heidi_Chronicles",
+          "rank": 157,
+          "tier": "deep"
+        },
+        {
+          "name": "The Old Maid",
+          "aliases": [],
+          "desc": "1935 play adapted by Zoë Akins from Edith Wharton's 1924 novella",
+          "url": "https://en.wikipedia.org/wiki/The_Old_Maid_(play)",
+          "rank": 158,
+          "tier": "deep"
+        },
+        {
+          "name": "They Knew What They Wanted",
+          "aliases": [],
+          "desc": "play written by Sidney Howard",
+          "url": "https://en.wikipedia.org/wiki/They_Knew_What_They_Wanted_(play)",
+          "rank": 159,
+          "tier": "deep"
+        },
+        {
+          "name": "Topdog/Underdog",
+          "aliases": [],
+          "desc": "play written by Suzan-Lori Parks",
+          "url": "https://en.wikipedia.org/wiki/Topdog/Underdog",
+          "rank": 160,
+          "tier": "deep"
+        },
+        {
+          "name": "Why Marry?",
+          "aliases": [],
+          "desc": "play by Jesse Lynch Williams",
+          "url": "https://en.wikipedia.org/wiki/Why_Marry%3F",
+          "rank": 161,
+          "tier": "deep"
+        },
+        {
+          "name": "Wit",
+          "aliases": [
+            "W;t"
+          ],
+          "desc": "play written by Margaret Edson",
+          "url": "https://en.wikipedia.org/wiki/Wit_(play)",
+          "rank": 162,
+          "tier": "deep"
+        },
+        {
+          "name": "A Strange Loop",
+          "aliases": [],
+          "desc": "2019 musical by composer and lyricist Michael R. Jackson",
+          "url": "https://en.wikipedia.org/wiki/A_Strange_Loop",
+          "rank": 163,
+          "tier": "deep"
+        },
+        {
+          "name": "Disgraced",
+          "aliases": [],
+          "desc": "one-act play by Ayad Akhtar",
+          "url": "https://en.wikipedia.org/wiki/Disgraced",
+          "rank": 164,
+          "tier": "deep"
+        },
+        {
+          "name": "English",
+          "aliases": [],
+          "desc": "play by Sanaz Toossi",
+          "url": "https://en.wikipedia.org/wiki/English_(play)",
+          "rank": 165,
+          "tier": "deep"
+        },
+        {
+          "name": "Hell-Bent fer Heaven",
+          "aliases": [],
+          "desc": "play written by Hatcher Hughes",
+          "url": "https://en.wikipedia.org/wiki/Hell-Bent_Fer_Heaven",
+          "rank": 166,
+          "tier": "deep"
+        },
+        {
+          "name": "Icebound",
+          "aliases": [],
+          "desc": "play by Owen Davis",
+          "url": "https://en.wikipedia.org/wiki/Icebound_(play)",
+          "rank": 167,
+          "tier": "deep"
+        },
+        {
+          "name": "James Ijames",
+          "aliases": [],
+          "desc": "playwright",
+          "url": "https://en.wikipedia.org/wiki/James_Ijames",
+          "rank": 168,
+          "tier": "deep"
+        },
+        {
+          "name": "Look Homeward, Angel",
+          "aliases": [],
+          "desc": "play written by Ketti Frings",
+          "url": "https://en.wikipedia.org/wiki/Look_Homeward,_Angel_(play)",
+          "rank": 169,
+          "tier": "deep"
+        },
+        {
+          "name": "The Shrike",
+          "aliases": [],
+          "desc": "play written by Joseph Kramm",
+          "url": "https://en.wikipedia.org/wiki/The_Shrike_(play)",
+          "rank": 170,
+          "tier": "deep"
+        },
+        {
+          "name": "The Young Man from Atlanta",
+          "aliases": [],
+          "desc": "play written by Horton Foote",
+          "url": "https://en.wikipedia.org/wiki/The_Young_Man_from_Atlanta",
+          "rank": 171,
+          "tier": "deep"
+        },
+        {
+          "name": "There Shall Be No Night",
+          "aliases": [],
+          "desc": "play written by Robert E. Sherwood",
+          "url": "https://en.wikipedia.org/wiki/There_Shall_Be_No_Night",
+          "rank": 172,
+          "tier": "deep"
+        },
+        {
+          "name": "Water by the Spoonful",
+          "aliases": [],
+          "desc": "play written by Quiara Alegría Hudes",
+          "url": "https://en.wikipedia.org/wiki/Water_by_the_Spoonful",
+          "rank": 173,
+          "tier": "deep"
+        },
+        {
+          "name": "All the Way Home",
+          "aliases": [],
+          "desc": "play written by Tad Mosel",
+          "url": "https://en.wikipedia.org/wiki/All_the_Way_Home_(play)",
+          "rank": 174,
+          "tier": "deep"
+        },
+        {
+          "name": "Between Riverside and Crazy",
+          "aliases": [],
+          "desc": "2014 play written by Stephen Adly Guirgis",
+          "url": "https://en.wikipedia.org/wiki/Between_Riverside_and_Crazy",
+          "rank": 175,
+          "tier": "deep"
+        },
+        {
+          "name": "Both Your Houses",
+          "aliases": [],
+          "desc": "play by Maxwell Anderson",
+          "url": "https://en.wikipedia.org/wiki/Both_Your_Houses",
+          "rank": 176,
+          "tier": "deep"
+        },
+        {
+          "name": "Cost of Living",
+          "aliases": [],
+          "desc": "play by Martyna Majok",
+          "url": "https://en.wikipedia.org/wiki/Cost_of_Living_(play)",
+          "rank": 177,
+          "tier": "deep"
+        },
+        {
+          "name": "Dinner with Friends",
+          "aliases": [],
+          "desc": "2001 play written by Donald Margulies",
+          "url": "https://en.wikipedia.org/wiki/Dinner_with_Friends",
+          "rank": 178,
+          "tier": "deep"
+        },
+        {
+          "name": "Fat Ham",
+          "aliases": [],
+          "desc": "play by James Ijames",
+          "url": "https://en.wikipedia.org/wiki/Fat_Ham",
+          "rank": 179,
+          "tier": "deep"
+        },
+        {
+          "name": "Miss Lulu Bett",
+          "aliases": [],
+          "desc": "comedy play by Zona Gale",
+          "url": "https://en.wikipedia.org/wiki/Miss_Lulu_Bett_(play)",
+          "rank": 180,
+          "tier": "deep"
+        },
+        {
+          "name": "No Place to be Somebody",
+          "aliases": [],
+          "desc": "play by Charles Gordone",
+          "url": "https://en.wikipedia.org/wiki/No_Place_to_Be_Somebody",
+          "rank": 181,
+          "tier": "deep"
+        },
+        {
+          "name": "State of the Union",
+          "aliases": [],
+          "desc": "play written by Howard Lindsay",
+          "url": "https://en.wikipedia.org/wiki/State_of_the_Union_(play)",
+          "rank": 182,
+          "tier": "deep"
+        },
+        {
+          "name": "Sweat",
+          "aliases": [],
+          "desc": "2015 play by Lynn Nottage",
+          "url": "https://en.wikipedia.org/wiki/Sweat_(play)",
+          "rank": 183,
+          "tier": "deep"
+        },
+        {
+          "name": "Talley's Folly",
+          "aliases": [],
+          "desc": "play written by Lanford Wilson",
+          "url": "https://en.wikipedia.org/wiki/Talley%27s_Folly",
+          "rank": 184,
+          "tier": "deep"
+        },
+        {
+          "name": "The Gin Game",
+          "aliases": [],
+          "desc": "play written by Donald L. Coburn",
+          "url": "https://en.wikipedia.org/wiki/The_Gin_Game",
+          "rank": 185,
+          "tier": "deep"
+        },
+        {
+          "name": "The Hot Wing King",
+          "aliases": [],
+          "desc": "play by Katori Hall",
+          "url": "https://en.wikipedia.org/wiki/The_Hot_Wing_King",
+          "rank": 186,
+          "tier": "deep"
+        },
+        {
+          "name": "The Kentucky Cycle",
+          "aliases": [],
+          "desc": "play by Robert Schenkkan",
+          "url": "https://en.wikipedia.org/wiki/The_Kentucky_Cycle",
+          "rank": 187,
+          "tier": "deep"
+        }
+      ]
+    }
+  ]
+}

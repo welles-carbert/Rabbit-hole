@@ -1,0 +1,4915 @@
+{
+  "id": "world-geography",
+  "theme": "World Geography",
+  "levels": [
+    {
+      "level": "Topsoil",
+      "prompt": "Name a sovereign country",
+      "answers": [
+        {
+          "name": "Turkey",
+          "aliases": [
+            "Republic of Turkey",
+            "Republic of Türkiye"
+          ],
+          "desc": "country in West Asia and Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "France",
+          "aliases": [
+            "French Republic"
+          ],
+          "desc": "country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "United States",
+          "aliases": [
+            "'Murica",
+            "the United States",
+            "United States of America",
+            "the USA",
+            "Merica",
+            "the States",
+            "the U.S.",
+            "the U.S. of A",
+            "the U.S. of America",
+            "the U.S.A."
+          ],
+          "desc": "country located primarily in North America",
+          "url": "https://en.wikipedia.org/wiki/United_States",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Russia",
+          "aliases": [
+            "Russian Federation"
+          ],
+          "desc": "country in Eastern Europe and Northern Asia, the largest in the world by area",
+          "url": "https://en.wikipedia.org/wiki/Russia",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Japan",
+          "aliases": [
+            "Iapan",
+            "Iapon",
+            "Land of Rising Sun",
+            "Nihon-koku",
+            "Nippon-koku",
+            "State of Japan",
+            "Land of the Rising Sun"
+          ],
+          "desc": "island country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Italy",
+          "aliases": [
+            "Italian Republic",
+            "Republic of Italy"
+          ],
+          "desc": "country in southern Europe",
+          "url": "https://en.wikipedia.org/wiki/Italy",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Germany",
+          "aliases": [
+            "Federal Republic of Germany",
+            "FRG",
+            "BRD",
+            "DE",
+            "DEU"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Germany",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "India",
+          "aliases": [
+            "Bharatvarsh",
+            "Tenjiku",
+            "Bharat Ganarajya",
+            "Indostan",
+            "Republic of India",
+            "Hindustan",
+            "Bharata",
+            "Tianzhu",
+            "Hindoostan",
+            "Al Hind"
+          ],
+          "desc": "country in South Asia",
+          "url": "https://en.wikipedia.org/wiki/India",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Finland",
+          "aliases": [
+            "fi",
+            "Finnia",
+            "Land of Thousand Lakes",
+            "Republic of Finland",
+            "Republiken Finland",
+            "Suomen tasavalta"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Finland",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Mexico",
+          "aliases": [
+            "Mexican Republic",
+            "Mexican United States",
+            "US of M",
+            "United Mexican States",
+            "mx",
+            "MXN",
+            "United States of Mexico"
+          ],
+          "desc": "country in North America",
+          "url": "https://en.wikipedia.org/wiki/Mexico",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "People's Republic of China",
+          "aliases": [
+            "China",
+            "cn",
+            "Red China",
+            "Communist China",
+            "China PR",
+            "P.R.C.",
+            "PR China",
+            "The PRC",
+            "the People's Republic of China"
+          ],
+          "desc": "country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/China",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Australia",
+          "aliases": [
+            "'Straya",
+            "Down Under",
+            "Oz",
+            "Stria",
+            "Commonwealth of Australia",
+            "New Holland",
+            "Nova Hollandia",
+            "Aussieland",
+            "New Hollandia",
+            "Stralia"
+          ],
+          "desc": "country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "rank": 12,
+          "tier": "common"
+        },
+        {
+          "name": "Canada",
+          "aliases": [
+            "CA",
+            "CAN"
+          ],
+          "desc": "country in North America",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rank": 13,
+          "tier": "common"
+        },
+        {
+          "name": "United Kingdom",
+          "aliases": [
+            "Great Britain",
+            "the United Kingdom of Great Britain and Northern Ireland",
+            "the UK",
+            "the United Kingdom",
+            "G B",
+            "Great Britain and Northern Ireland",
+            "U K",
+            "United Kingdom of Great Britain and Northern Ireland"
+          ],
+          "desc": "island country in north-west Europe",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rank": 14,
+          "tier": "common"
+        },
+        {
+          "name": "Spain",
+          "aliases": [
+            "Kingdom of Spain"
+          ],
+          "desc": "country in southwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Spain",
+          "rank": 15,
+          "tier": "common"
+        },
+        {
+          "name": "Norway",
+          "aliases": [
+            "Kingdom of Norway"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Norway",
+          "rank": 16,
+          "tier": "common"
+        },
+        {
+          "name": "Egypt",
+          "aliases": [
+            "Misr",
+            "Republic of Egypt",
+            "Arab Rep. Egypt",
+            "Arab Republic of Egypt",
+            "Rep. Egypt"
+          ],
+          "desc": "country in Northeast Africa and Southwest Asia",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "rank": 17,
+          "tier": "common"
+        },
+        {
+          "name": "Poland",
+          "aliases": [
+            "Republic of Poland"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Poland",
+          "rank": 18,
+          "tier": "common"
+        },
+        {
+          "name": "Ukraine",
+          "aliases": [
+            "Ukrainia",
+            "Ukr.",
+            "Ukraïna"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Ukraine",
+          "rank": 19,
+          "tier": "common"
+        },
+        {
+          "name": "Albania",
+          "aliases": [
+            "Republic of Albania",
+            "People's Republic of Albania",
+            "People's Socialist Republic of Albania",
+            "Republika Popullore e Shqiperise",
+            "Republika Popullore Socialiste e Shqiperise",
+            "Shqipërisë"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Albania",
+          "rank": 20,
+          "tier": "common"
+        },
+        {
+          "name": "Brazil",
+          "aliases": [
+            "Federative Republic of Brazil"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rank": 21,
+          "tier": "common"
+        },
+        {
+          "name": "Switzerland",
+          "aliases": [
+            "Swiss",
+            "Confoederatio Helvetica",
+            "Swiss Confederation"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "rank": 22,
+          "tier": "common"
+        },
+        {
+          "name": "Belgium",
+          "aliases": [
+            "Kingdom of Belgium"
+          ],
+          "desc": "country in western Europe",
+          "url": "https://en.wikipedia.org/wiki/Belgium",
+          "rank": 23,
+          "tier": "common"
+        },
+        {
+          "name": "Chile",
+          "aliases": [
+            "CHI",
+            "Republic of Chile"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Chile",
+          "rank": 24,
+          "tier": "common"
+        },
+        {
+          "name": "Israel",
+          "aliases": [
+            "State of Israel",
+            "il",
+            "Yisrael"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Israel",
+          "rank": 25,
+          "tier": "common"
+        },
+        {
+          "name": "Iran",
+          "aliases": [
+            "IRI",
+            "ir",
+            "Islamic Rep. Iran",
+            "Islamic Republic of Iran"
+          ],
+          "desc": "country in Western Asia",
+          "url": "https://en.wikipedia.org/wiki/Iran",
+          "rank": 26,
+          "tier": "common"
+        },
+        {
+          "name": "Greece",
+          "aliases": [
+            "el",
+            "gr",
+            "Hellenic Republic",
+            "Greek Republic",
+            "Hellas, Greece"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Greece",
+          "rank": 27,
+          "tier": "common"
+        },
+        {
+          "name": "Algeria",
+          "aliases": [
+            "Djazaïr",
+            "Dzayer",
+            "People's Democratic Republic of Algeria"
+          ],
+          "desc": "country in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Algeria",
+          "rank": 28,
+          "tier": "common"
+        },
+        {
+          "name": "Argentina",
+          "aliases": [
+            "Argentine Republic",
+            "Republic of Argentina",
+            "Republica Argentina"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Argentina",
+          "rank": 29,
+          "tier": "common"
+        },
+        {
+          "name": "Austria",
+          "aliases": [
+            "Republic of Austria"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Austria",
+          "rank": 30,
+          "tier": "common"
+        },
+        {
+          "name": "Portugal",
+          "aliases": [
+            "POR",
+            "Portuguese Republic"
+          ],
+          "desc": "country in Southwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Portugal",
+          "rank": 31,
+          "tier": "common"
+        },
+        {
+          "name": "Vietnam",
+          "aliases": [
+            "VNM",
+            "SRV",
+            "VIE",
+            "Socialist Republic of Viet Nam"
+          ],
+          "desc": "country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Vietnam",
+          "rank": 32,
+          "tier": "common"
+        },
+        {
+          "name": "Sweden",
+          "aliases": [
+            "Kingdom of Sweden",
+            "se",
+            "Swedish Kingdom"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Sweden",
+          "rank": 33,
+          "tier": "common"
+        },
+        {
+          "name": "South Africa",
+          "aliases": [
+            "SA",
+            "RSA",
+            "R.S.A.",
+            "Republic of South Africa",
+            "zaf"
+          ],
+          "desc": "country in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/South_Africa",
+          "rank": 34,
+          "tier": "common"
+        },
+        {
+          "name": "Colombia",
+          "aliases": [
+            "Republic of Colombia",
+            "The Republic of Colombia"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Colombia",
+          "rank": 35,
+          "tier": "common"
+        },
+        {
+          "name": "Indonesia",
+          "aliases": [
+            "id",
+            "Republic of Indonesia"
+          ],
+          "desc": "island country in Southeast Asia and Oceania",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rank": 36,
+          "tier": "common"
+        },
+        {
+          "name": "Afghanistan",
+          "aliases": [
+            "Affghanistan",
+            "Affghanisthan",
+            "Affghaunistan",
+            "Afghania",
+            "Afghanisthan",
+            "Afghaunistan",
+            "Afghaunistaun"
+          ],
+          "desc": "country in Central and South Asia",
+          "url": "https://en.wikipedia.org/wiki/Afghanistan",
+          "rank": 37,
+          "tier": "common"
+        },
+        {
+          "name": "Azerbaijan",
+          "aliases": [
+            "Republic of Azerbaijan"
+          ],
+          "desc": "country in the Caucasus in Eastern Europe and Western Asia",
+          "url": "https://en.wikipedia.org/wiki/Azerbaijan",
+          "rank": 38,
+          "tier": "common"
+        },
+        {
+          "name": "Bulgaria",
+          "aliases": [
+            "Republic of Bulgaria",
+            "Bulgarian Republic"
+          ],
+          "desc": "country in southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Bulgaria",
+          "rank": 39,
+          "tier": "common"
+        },
+        {
+          "name": "Belarus",
+          "aliases": [
+            "Belorussia",
+            "Bielaruś",
+            "Bielorussia",
+            "Byeloruss",
+            "Byelorussia",
+            "Republic of Belarus",
+            "Respublika Belarus'",
+            "Respublika Bielaruś",
+            "White Ruthenia",
+            "by"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Belarus",
+          "rank": 40,
+          "tier": "common"
+        },
+        {
+          "name": "Croatia",
+          "aliases": [
+            "RH",
+            "Republic of Croatia"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Croatia",
+          "rank": 41,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Hungary",
+          "aliases": [],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Hungary",
+          "rank": 42,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Pakistan",
+          "aliases": [
+            "pk",
+            "Islamic Republic of Pakistan",
+            "Republic of Pakistan",
+            "Hồi Quốc",
+            "Tây Hồi"
+          ],
+          "desc": "sovereign state in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Pakistan",
+          "rank": 43,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Armenia",
+          "aliases": [
+            "Hayastani Hanrapetut’yun",
+            "Republic of Armenia"
+          ],
+          "desc": "sovereign state in the South Caucasus region of Eurasia",
+          "url": "https://en.wikipedia.org/wiki/Armenia",
+          "rank": 44,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Iceland",
+          "aliases": [
+            "Ysland",
+            "Icelandic republic",
+            "Isl.",
+            "Republic of Iceland"
+          ],
+          "desc": "Nordic island country in the North Atlantic Ocean",
+          "url": "https://en.wikipedia.org/wiki/Iceland",
+          "rank": 45,
+          "tier": "uncommon"
+        },
+        {
+          "name": "South Korea",
+          "aliases": [
+            "Republic of Korea",
+            "Silla",
+            "Choson",
+            "Korea (South)",
+            "Hanguk",
+            "Daehan Minguk",
+            "Daehanminguk",
+            "Korea Republic",
+            "Rep. Korea",
+            "S. Korea"
+          ],
+          "desc": "country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/South_Korea",
+          "rank": 46,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Thailand",
+          "aliases": [
+            "th",
+            "Thai",
+            "Kingdom of Siam",
+            "Kingdom of Thailand",
+            "The Kingdom of Siam",
+            "The Kingdom of Thailand",
+            "Prathet Thai",
+            "Ratcha-anachak Thai"
+          ],
+          "desc": "country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Thailand",
+          "rank": 47,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Czech Republic",
+          "aliases": [
+            "Czechia",
+            "the Czech Republic"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Czech_Republic",
+          "rank": 48,
+          "tier": "uncommon"
+        },
+        {
+          "name": "New Zealand",
+          "aliases": [
+            "NZL",
+            "NZ",
+            "Dominion of New Zealand",
+            "Aotearoa New Zealand"
+          ],
+          "desc": "island country in the southwest Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/New_Zealand",
+          "rank": 49,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Estonia",
+          "aliases": [
+            "ee",
+            "Estland",
+            "Eesti Vabariik",
+            "Republic of Estonia"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Estonia",
+          "rank": 50,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lithuania",
+          "aliases": [
+            "Republic of Lithuania"
+          ],
+          "desc": "country in northeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Lithuania",
+          "rank": 51,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Saudi Arabia",
+          "aliases": [
+            "Kingdom of Saudi Arabia",
+            "Saudi"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+          "rank": 52,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Serbia",
+          "aliases": [
+            "RS",
+            "Republic of Serbia"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Serbia",
+          "rank": 53,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Georgia",
+          "aliases": [
+            "Georgia (country)",
+            "Sakartvelo",
+            "Republic of Georgia",
+            "Georgia (Sakartvelo)"
+          ],
+          "desc": "country in the Caucasus region of Europe and Asia",
+          "url": "https://en.wikipedia.org/wiki/Georgia_(country)",
+          "rank": 54,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Iraq",
+          "aliases": [
+            "Republic of Iraq",
+            "iq"
+          ],
+          "desc": "sovereign state in Western Asia",
+          "url": "https://en.wikipedia.org/wiki/Iraq",
+          "rank": 55,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Kazakhstan",
+          "aliases": [
+            "kz",
+            "Republic of Kazakhstan",
+            "Republic of Qazaqstan"
+          ],
+          "desc": "sovereign state in Eastern Europe and Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Kazakhstan",
+          "rank": 56,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Nigeria",
+          "aliases": [
+            "Federal Republic of Nigeria",
+            "Naija"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Nigeria",
+          "rank": 57,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bangladesh",
+          "aliases": [
+            "bd",
+            "Bangla Desh",
+            "Country of Bengal",
+            "Land of Bengal",
+            "People's Republic of Bangladesh"
+          ],
+          "desc": "country in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Bangladesh",
+          "rank": 58,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ethiopia",
+          "aliases": [
+            "et",
+            "Federal Democratic Republic of Ethiopia"
+          ],
+          "desc": "country in the Horn of Africa",
+          "url": "https://en.wikipedia.org/wiki/Ethiopia",
+          "rank": 59,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Romania",
+          "aliases": [
+            "Roumania",
+            "Rumania"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Romania",
+          "rank": 60,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Venezuela",
+          "aliases": [
+            "Republic of Venezuela",
+            "Bolivarian Republic of Venezuela",
+            "BR Venezuela"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Venezuela",
+          "rank": 61,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Vatican City",
+          "aliases": [
+            "Vatican",
+            "The Vatican",
+            "Holy See",
+            "Papal State",
+            "Città del Vaticano",
+            "State of Vatican City",
+            "Stato della Città del Vaticano",
+            "Status Civitatis Vaticanae",
+            "Vatican City State"
+          ],
+          "desc": "Holy See's independent state, an enclave within Rome, Italy",
+          "url": "https://en.wikipedia.org/wiki/Vatican_City",
+          "rank": 62,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ireland",
+          "aliases": [
+            "Republic of Ireland",
+            "Southern Ireland",
+            "Irish Republic"
+          ],
+          "desc": "country in Northwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+          "rank": 63,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Malaysia",
+          "aliases": [
+            "Federation of Malaysia",
+            "Malaysia Federation"
+          ],
+          "desc": "country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Malaysia",
+          "rank": 64,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bosnia and Herzegovina",
+          "aliases": [
+            "ba",
+            "B&H",
+            "Bosnia & Herzegovina",
+            "Bosnia and Hercegovina"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+          "rank": 65,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Slovakia",
+          "aliases": [
+            "SVK",
+            "SK",
+            "Slovak Republic"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Slovakia",
+          "rank": 66,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Kenya",
+          "aliases": [
+            "ke",
+            "Republic of Kenya"
+          ],
+          "desc": "country in Eastern Africa",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "rank": 67,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Syria",
+          "aliases": [
+            "Sūriyā",
+            "Syrian Arab Republic"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Syria",
+          "rank": 68,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Democratic Republic of the Congo",
+          "aliases": [
+            "DRC",
+            "D.R.C.",
+            "COD",
+            "cd",
+            "Congo (Kinshasa)",
+            "Dem. Rep. Congo",
+            "Dem. Republic of Congo",
+            "Dem. Republic of the Congo",
+            "Democratic Republic of Congo",
+            "DR Congo"
+          ],
+          "desc": "country in Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+          "rank": 69,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Latvia",
+          "aliases": [
+            "lv",
+            "Latveja",
+            "Latvejas Republika",
+            "Latvian Republic",
+            "Latvija",
+            "Latvijas Republika",
+            "Leţmо̄",
+            "Leţmо̄ Vabāmо̄",
+            "Republic of Latvia"
+          ],
+          "desc": "sovereign state in northeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Latvia",
+          "rank": 70,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Morocco",
+          "aliases": [
+            "al-Maġrib",
+            "Kingdom of Morocco",
+            "Lmaġrib",
+            "Maroc",
+            "Marocco"
+          ],
+          "desc": "sovereign state in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Morocco",
+          "rank": 71,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Philippines",
+          "aliases": [
+            "RP",
+            "Republic of the Philippines",
+            "Philippine Islands",
+            "The Philippines"
+          ],
+          "desc": "archipelagic country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Philippines",
+          "rank": 72,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sudan",
+          "aliases": [
+            "al-Sudan",
+            "as-Sudan",
+            "North Sudan",
+            "Republic of Sudan",
+            "Republic of the Sudan",
+            "sd",
+            "Soudan",
+            "SUD",
+            "the Sudan"
+          ],
+          "desc": "country in Northeast Africa",
+          "url": "https://en.wikipedia.org/wiki/Sudan",
+          "rank": 73,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Libya",
+          "aliases": [
+            "ly",
+            "LBA",
+            "State of Libya"
+          ],
+          "desc": "sovereign state in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Libya",
+          "rank": 74,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Luxembourg",
+          "aliases": [
+            "Grand Duchy of Luxembourg"
+          ],
+          "desc": "country in Western Europe",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg",
+          "rank": 75,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Andorra",
+          "aliases": [
+            "Principality of Andorra",
+            "Principality of the Valleys of Andorra"
+          ],
+          "desc": "sovereign microstate between France and Spain, in Western Europe",
+          "url": "https://en.wikipedia.org/wiki/Andorra",
+          "rank": 76,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Cambodia",
+          "aliases": [
+            "Kamboja",
+            "Kingdom of Cambodia",
+            "kh",
+            "Camboya",
+            "Campuchia",
+            "Kambodzha",
+            "Kampuchea"
+          ],
+          "desc": "country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Cambodia",
+          "rank": 77,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Peru",
+          "aliases": [
+            "per",
+            "pe",
+            "Republic of Peru",
+            "Republica del Peru"
+          ],
+          "desc": "sovereign state in South America",
+          "url": "https://en.wikipedia.org/wiki/Peru",
+          "rank": 78,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Singapore",
+          "aliases": [
+            "Garden City",
+            "sg",
+            "Lion City",
+            "Singapore City",
+            "Republic of Singapore",
+            "S'pore"
+          ],
+          "desc": "sovereign island country and city-state in maritime Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rank": 79,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Slovenia",
+          "aliases": [
+            "si",
+            "svn",
+            "Slovenija",
+            "Republic of Slovenia",
+            "slo"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Slovenia",
+          "rank": 80,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lebanon",
+          "aliases": [
+            "lb",
+            "Lebanese Republic",
+            "Lubnan",
+            "Republic of Lebanon",
+            "State of Lebanon"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Lebanon",
+          "rank": 81,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Moldova",
+          "aliases": [
+            "Republic of Moldova"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Moldova",
+          "rank": 82,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tunisia",
+          "aliases": [
+            "tn",
+            "Republic of Tunisia",
+            "Tunisian Republic"
+          ],
+          "desc": "country in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Tunisia",
+          "rank": 83,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Cyprus",
+          "aliases": [
+            "Republic of Cyprus",
+            "Greek Administration of Southern Cyprus",
+            "Greek Cypriot State"
+          ],
+          "desc": "country in the Mediterranean Sea",
+          "url": "https://en.wikipedia.org/wiki/Cyprus",
+          "rank": 84,
+          "tier": "uncommon"
+        },
+        {
+          "name": "North Macedonia",
+          "aliases": [
+            "Macedonia",
+            "NM",
+            "MK",
+            "Makedonia",
+            "MKD",
+            "Former Yugoslav Republic of Macedonia",
+            "FYR Macedonia",
+            "Republic of Macedonia",
+            "Republic of North Macedonia"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/North_Macedonia",
+          "rank": 85,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Angola",
+          "aliases": [
+            "Ngola",
+            "ao",
+            "Republic of Angola"
+          ],
+          "desc": "country on the west coast of Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Angola",
+          "rank": 86,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ghana",
+          "aliases": [],
+          "desc": "country in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Ghana",
+          "rank": 87,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Malta",
+          "aliases": [
+            "Republic of Malta"
+          ],
+          "desc": "country in Southern Europe situated on an archipelago in the Mediterranean Sea",
+          "url": "https://en.wikipedia.org/wiki/Malta",
+          "rank": 88,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Somalia",
+          "aliases": [
+            "Federal Republic of Somalia"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Somalia",
+          "rank": 89,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Nepal",
+          "aliases": [
+            "Niepal",
+            "Nipal",
+            "Pa-eul-pou",
+            "Pa-le-pou",
+            "Pa-lo-pou",
+            "Pai-pou",
+            "Palpou",
+            "Palpa",
+            "Balbo",
+            "Nekbal"
+          ],
+          "desc": "country in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "rank": 90,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Uruguay",
+          "aliases": [
+            "uy",
+            "URU",
+            "Eastern Republic of Uruguay",
+            "Oriental Republic of Uruguay"
+          ],
+          "desc": "sovereign state in South America",
+          "url": "https://en.wikipedia.org/wiki/Uruguay",
+          "rank": 91,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mongolia",
+          "aliases": [
+            "Mongol State",
+            "State of Mongolia"
+          ],
+          "desc": "country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/Mongolia",
+          "rank": 92,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Montenegro",
+          "aliases": [
+            "Republic of Montenegro",
+            "Cernogoria"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Montenegro",
+          "rank": 93,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Kyrgyzstan",
+          "aliases": [
+            "kg",
+            "Kyrgyz Republic"
+          ],
+          "desc": "sovereign state in Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+          "rank": 94,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Madagascar",
+          "aliases": [
+            "Malagascar",
+            "Malagaskar",
+            "mg",
+            "Republic of Madagascar"
+          ],
+          "desc": "island sovereign state off the coast of Southeast Africa, in the Indian Ocean",
+          "url": "https://en.wikipedia.org/wiki/Madagascar",
+          "rank": 95,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Monaco",
+          "aliases": [
+            "mc",
+            "Fort-Hercule",
+            "Mùnegu",
+            "Principality and Diocese of Monaco",
+            "Principality of Monaco",
+            "Principato di Monaco",
+            "Principatu de Mu̍negu",
+            "Principauté de Monaco"
+          ],
+          "desc": "microstate in Western Europe",
+          "url": "https://en.wikipedia.org/wiki/Monaco",
+          "rank": 96,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tanzania",
+          "aliases": [
+            "tza",
+            "United Republic of Tanganyika and Zanzibar",
+            "United Republic of Tanzania",
+            "Tanzania, United Republic of",
+            "tz"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/Tanzania",
+          "rank": 97,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Zimbabwe",
+          "aliases": [
+            "Rhodesia",
+            "Southern Rhodesia",
+            "Zimbabwe Rhodesia",
+            "Republic of Zimbabwe"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Zimbabwe",
+          "rank": 98,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Chad",
+          "aliases": [
+            "GUM",
+            "CHA",
+            "td",
+            "Republic of Chad"
+          ],
+          "desc": "sovereign state in central Africa",
+          "url": "https://en.wikipedia.org/wiki/Chad",
+          "rank": 99,
+          "tier": "uncommon"
+        },
+        {
+          "name": "United Arab Emirates",
+          "aliases": [
+            "Emirates",
+            "ae",
+            "the United Arab Emirates",
+            "the Emirates",
+            "the U.A.E.",
+            "the UAE",
+            "U.A.E."
+          ],
+          "desc": "country in Western Asia",
+          "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+          "rank": 100,
+          "tier": "rare"
+        },
+        {
+          "name": "Yemen",
+          "aliases": [
+            "ye",
+            "Rep. Yemen",
+            "Republic of Yemen"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Yemen",
+          "rank": 101,
+          "tier": "rare"
+        },
+        {
+          "name": "Laos",
+          "aliases": [
+            "la",
+            "Lao PDR",
+            "Lao People's Democratic Republic"
+          ],
+          "desc": "country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Laos",
+          "rank": 102,
+          "tier": "rare"
+        },
+        {
+          "name": "Myanmar",
+          "aliases": [
+            "MMR",
+            "MM",
+            "Union of Burma",
+            "Birmania",
+            "Republic of the Union of Myanmar"
+          ],
+          "desc": "country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Myanmar",
+          "rank": 103,
+          "tier": "rare"
+        },
+        {
+          "name": "Ecuador",
+          "aliases": [
+            "Republic of Ecuador",
+            "Republic of the Equator",
+            "The Ecuadorian State",
+            "Republic of Equator"
+          ],
+          "desc": "sovereign state in South America",
+          "url": "https://en.wikipedia.org/wiki/Ecuador",
+          "rank": 104,
+          "tier": "rare"
+        },
+        {
+          "name": "Namibia",
+          "aliases": [
+            "na",
+            "Republic of Namibia"
+          ],
+          "desc": "country in Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Namibia",
+          "rank": 105,
+          "tier": "rare"
+        },
+        {
+          "name": "Taiwan",
+          "aliases": [
+            "Nationalist China",
+            "Free China",
+            "Taiwan ROC",
+            "Chunghwa Minkuo",
+            "Chunghwa Minkwo",
+            "The ROC",
+            "China, Republic of",
+            "Chinese Republic",
+            "ROC",
+            "Chinese Taipei"
+          ],
+          "desc": "country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/Taiwan",
+          "rank": 106,
+          "tier": "rare"
+        },
+        {
+          "name": "Jordan",
+          "aliases": [
+            "HKJ",
+            "Yarden",
+            "Giordania",
+            "Hashemite Kingdom of Jordan",
+            "ISO 3166-1:JO",
+            "Kingdom of Jordan",
+            "State of Jordan"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Jordan",
+          "rank": 107,
+          "tier": "rare"
+        },
+        {
+          "name": "Botswana",
+          "aliases": [
+            "bw",
+            "Lefatshe la Botswana",
+            "Republic of Botswana"
+          ],
+          "desc": "sovereign state in Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Botswana",
+          "rank": 108,
+          "tier": "rare"
+        },
+        {
+          "name": "Liechtenstein",
+          "aliases": [
+            "li",
+            "FL",
+            "Principality of Liechtenstein"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Liechtenstein",
+          "rank": 109,
+          "tier": "rare"
+        },
+        {
+          "name": "Bolivia",
+          "aliases": [
+            "Bolivia (Plurinational State of)",
+            "Plurinational State of Bolivia",
+            "Republic of Bolivia"
+          ],
+          "desc": "sovereign state in South America",
+          "url": "https://en.wikipedia.org/wiki/Bolivia",
+          "rank": 110,
+          "tier": "rare"
+        },
+        {
+          "name": "Cameroon",
+          "aliases": [
+            "Republic of Cameroon"
+          ],
+          "desc": "sovereign state in West-Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Cameroon",
+          "rank": 111,
+          "tier": "rare"
+        },
+        {
+          "name": "Ivory Coast",
+          "aliases": [
+            "ci",
+            "Cote d'Ivoire",
+            "Cote d'lvoire",
+            "Cote Ivoire",
+            "Republic of Cote d'Ivoire",
+            "Republic of Ivory Coast",
+            "Republic of the Ivory Coast",
+            "The Ivory Coast"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Ivory_Coast",
+          "rank": 112,
+          "tier": "rare"
+        },
+        {
+          "name": "North Korea",
+          "aliases": [
+            "DPR Korea",
+            "kp",
+            "Democratic People's Republic of Korea",
+            "DPRK",
+            "N. Korea"
+          ],
+          "desc": "sovereign state in East Asia",
+          "url": "https://en.wikipedia.org/wiki/North_Korea",
+          "rank": 113,
+          "tier": "rare"
+        },
+        {
+          "name": "San Marino",
+          "aliases": [
+            "sm",
+            "Most Serene Republic of San Marino"
+          ],
+          "desc": "sovereign state in southern Europe, enclaved within Italy",
+          "url": "https://en.wikipedia.org/wiki/San_Marino",
+          "rank": 114,
+          "tier": "rare"
+        },
+        {
+          "name": "Cuba",
+          "aliases": [
+            "Republic of Cuba",
+            "cu"
+          ],
+          "desc": "sovereign state situated on an island in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Cuba",
+          "rank": 115,
+          "tier": "rare"
+        },
+        {
+          "name": "Mali",
+          "aliases": [
+            "ml",
+            "Republic of Mali"
+          ],
+          "desc": "country in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Mali",
+          "rank": 116,
+          "tier": "rare"
+        },
+        {
+          "name": "Paraguay",
+          "aliases": [
+            "Heart of South America",
+            "Republic of Paraguay"
+          ],
+          "desc": "sovereign state in South America",
+          "url": "https://en.wikipedia.org/wiki/Paraguay",
+          "rank": 117,
+          "tier": "rare"
+        },
+        {
+          "name": "Uganda",
+          "aliases": [
+            "+256",
+            "Ouganda",
+            "Pearl of Africa",
+            "Republic of Uganda",
+            "The Republic of Uganda",
+            "ug",
+            "Ugandah"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/Uganda",
+          "rank": 118,
+          "tier": "rare"
+        },
+        {
+          "name": "Sri Lanka",
+          "aliases": [
+            "SRI",
+            "Ceylan",
+            "ce",
+            "Serendib",
+            "Taprobane",
+            "Srilanka",
+            "Democratic Socialist Republic of Sri Lanka",
+            "Lanka, Sri",
+            "lk",
+            "lke"
+          ],
+          "desc": "island country in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+          "rank": 119,
+          "tier": "rare"
+        },
+        {
+          "name": "Uzbekistan",
+          "aliases": [
+            "Republic of Uzbekistan"
+          ],
+          "desc": "sovereign state in Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Uzbekistan",
+          "rank": 120,
+          "tier": "rare"
+        },
+        {
+          "name": "Burkina Faso",
+          "aliases": [
+            "bf",
+            "Republic of Burkina Faso",
+            "Republic of Upper Volta (-1984)"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Burkina_Faso",
+          "rank": 121,
+          "tier": "rare"
+        },
+        {
+          "name": "Eritrea",
+          "aliases": [
+            "er",
+            "Ertrā",
+            "Iritriyā",
+            "State of Eritrea"
+          ],
+          "desc": "country in the Horn of Africa",
+          "url": "https://en.wikipedia.org/wiki/Eritrea",
+          "rank": 122,
+          "tier": "rare"
+        },
+        {
+          "name": "Senegal",
+          "aliases": [
+            "Republic of Senegal"
+          ],
+          "desc": "country on the coast of West Africa",
+          "url": "https://en.wikipedia.org/wiki/Senegal",
+          "rank": 123,
+          "tier": "rare"
+        },
+        {
+          "name": "Zambia",
+          "aliases": [
+            "Zed",
+            "Republic of Zambia"
+          ],
+          "desc": "country at the crossroads of Central and Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Zambia",
+          "rank": 124,
+          "tier": "rare"
+        },
+        {
+          "name": "Benin",
+          "aliases": [
+            "Republic of Benin"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Benin",
+          "rank": 125,
+          "tier": "rare"
+        },
+        {
+          "name": "Tajikistan",
+          "aliases": [
+            "Republic of Tajikistan",
+            "tj"
+          ],
+          "desc": "sovereign state in Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Tajikistan",
+          "rank": 126,
+          "tier": "rare"
+        },
+        {
+          "name": "Bahrain",
+          "aliases": [
+            "bh",
+            "Bahrein Islands",
+            "Dawlat al-Bahrain",
+            "ISO 3166-1:BH",
+            "Kingdom of Bahrain",
+            "Mamlakat al-Baḥrayn"
+          ],
+          "desc": "country in the Persian Gulf",
+          "url": "https://en.wikipedia.org/wiki/Bahrain",
+          "rank": 127,
+          "tier": "rare"
+        },
+        {
+          "name": "Mauritania",
+          "aliases": [
+            "Agawej",
+            "Gannaar",
+            "Islamic Republic of Mauritania",
+            "Mauretania",
+            "Moritani",
+            "mr",
+            "Muritanya",
+            "Murutaane"
+          ],
+          "desc": "sovereign state in West Africa and North Africa",
+          "url": "https://en.wikipedia.org/wiki/Mauritania",
+          "rank": 128,
+          "tier": "rare"
+        },
+        {
+          "name": "Bhutan",
+          "aliases": [
+            "BHU",
+            "Kingdom of Bhutan"
+          ],
+          "desc": "sovereign state in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Bhutan",
+          "rank": 129,
+          "tier": "rare"
+        },
+        {
+          "name": "Kuwait",
+          "aliases": [
+            "kw",
+            "State of Kuwait"
+          ],
+          "desc": "sovereign state in Western Asia",
+          "url": "https://en.wikipedia.org/wiki/Kuwait",
+          "rank": 130,
+          "tier": "rare"
+        },
+        {
+          "name": "Burundi",
+          "aliases": [
+            "bi",
+            "Gouvernement du Burundi",
+            "Republic of Burundi",
+            "Republika y'Uburundi"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Burundi",
+          "rank": 131,
+          "tier": "rare"
+        },
+        {
+          "name": "Mozambique",
+          "aliases": [
+            "Moçambique",
+            "mz",
+            "Republic of Mozambique",
+            "República de Moçambique"
+          ],
+          "desc": "country in Southeastern Africa; the current form of Mozambique since 1975",
+          "url": "https://en.wikipedia.org/wiki/Mozambique",
+          "rank": 132,
+          "tier": "rare"
+        },
+        {
+          "name": "Panama",
+          "aliases": [
+            "pa",
+            "Republic of Panama"
+          ],
+          "desc": "sovereign state in Central America",
+          "url": "https://en.wikipedia.org/wiki/Panama",
+          "rank": 133,
+          "tier": "rare"
+        },
+        {
+          "name": "Rwanda",
+          "aliases": [
+            "Republic of Rwanda",
+            "The Land of a Thousand Hills"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/Rwanda",
+          "rank": 134,
+          "tier": "rare"
+        },
+        {
+          "name": "Costa Rica",
+          "aliases": [
+            "cr",
+            "Republic of Costa Rica"
+          ],
+          "desc": "country in Central America",
+          "url": "https://en.wikipedia.org/wiki/Costa_Rica",
+          "rank": 135,
+          "tier": "rare"
+        },
+        {
+          "name": "Central African Republic",
+          "aliases": [
+            "Central Africa",
+            "cf"
+          ],
+          "desc": "country in Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Central_African_Republic",
+          "rank": 136,
+          "tier": "rare"
+        },
+        {
+          "name": "Guinea",
+          "aliases": [
+            "gn",
+            "GUI",
+            "Guinea-Conakry",
+            "Republic of Guinea"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Guinea",
+          "rank": 137,
+          "tier": "rare"
+        },
+        {
+          "name": "Guinea-Bissau",
+          "aliases": [
+            "GBS",
+            "gw",
+            "Republic of Guinea-Bissau"
+          ],
+          "desc": "sovereign state in Western Africa",
+          "url": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+          "rank": 138,
+          "tier": "rare"
+        },
+        {
+          "name": "Niger",
+          "aliases": [
+            "ne",
+            "Republic Niger",
+            "Republic of Niger",
+            "Republic of the Niger",
+            "The Niger"
+          ],
+          "desc": "sovereign state in western Africa",
+          "url": "https://en.wikipedia.org/wiki/Niger",
+          "rank": 139,
+          "tier": "rare"
+        },
+        {
+          "name": "Togo",
+          "aliases": [
+            "tg",
+            "Togolese Republic"
+          ],
+          "desc": "country in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Togo",
+          "rank": 140,
+          "tier": "rare"
+        },
+        {
+          "name": "Honduras",
+          "aliases": [
+            "HON",
+            "hn",
+            "Honduran Republic",
+            "Republic of Honduras"
+          ],
+          "desc": "sovereign state in Central America",
+          "url": "https://en.wikipedia.org/wiki/Honduras",
+          "rank": 141,
+          "tier": "rare"
+        },
+        {
+          "name": "The Gambia",
+          "aliases": [
+            "Gambia",
+            "Islamic Republic of the Gambia",
+            "Republic of the Gambia"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/The_Gambia",
+          "rank": 142,
+          "tier": "rare"
+        },
+        {
+          "name": "Djibouti",
+          "aliases": [
+            "dj",
+            "Jabuuti",
+            "Gabuuti",
+            "Jībūtī",
+            "Republic of Djibouti"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Djibouti",
+          "rank": 143,
+          "tier": "rare"
+        },
+        {
+          "name": "Republic of the Congo",
+          "aliases": [
+            "cg",
+            "Congo (Brazzaville)",
+            "Congo Republic",
+            "Rep. Congo",
+            "Republic of Congo",
+            "Republique du Congo"
+          ],
+          "desc": "country in Central Africa, capital Brazzaville",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+          "rank": 144,
+          "tier": "rare"
+        },
+        {
+          "name": "Turkmenistan",
+          "aliases": [
+            "tm",
+            "Turkmenia"
+          ],
+          "desc": "country in Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Turkmenistan",
+          "rank": 145,
+          "tier": "rare"
+        },
+        {
+          "name": "Brunei",
+          "aliases": [
+            "bn",
+            "Nation of Brunei, the Abode of Peace",
+            "Negara Brunei Darussalam"
+          ],
+          "desc": "sovereign country and sultanate on the island of Borneo in south-east Asia, member of the Commonwealth of Nations",
+          "url": "https://en.wikipedia.org/wiki/Brunei",
+          "rank": 146,
+          "tier": "rare"
+        },
+        {
+          "name": "Malawi",
+          "aliases": [
+            "mw",
+            "Republic of Malawi"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Malawi",
+          "rank": 147,
+          "tier": "rare"
+        },
+        {
+          "name": "Oman",
+          "aliases": [
+            "Uman",
+            "om",
+            "omn",
+            "Sultanate of Oman"
+          ],
+          "desc": "sovereign state in western Asia",
+          "url": "https://en.wikipedia.org/wiki/Oman",
+          "rank": 148,
+          "tier": "rare"
+        },
+        {
+          "name": "Gabon",
+          "aliases": [
+            "ga",
+            "GAB",
+            "Gabonese Republic",
+            "Republique Gabonaise"
+          ],
+          "desc": "country on the Atlantic coast of Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Gabon",
+          "rank": 149,
+          "tier": "rare"
+        },
+        {
+          "name": "Cape Verde",
+          "aliases": [
+            "Cape Verde Islands",
+            "Republic of Cabo Verde",
+            "Republic of Cape Verde"
+          ],
+          "desc": "sovereign state comprising ten islands off the Western coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Cape_Verde",
+          "rank": 150,
+          "tier": "rare"
+        },
+        {
+          "name": "Haiti",
+          "aliases": [
+            "Hayti",
+            "ht",
+            "HAI",
+            "Ayiti",
+            "Haitian Republic",
+            "Republic of Haiti"
+          ],
+          "desc": "country in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Haiti",
+          "rank": 151,
+          "tier": "rare"
+        },
+        {
+          "name": "Sierra Leone",
+          "aliases": [
+            "Republic of Sierra Leone",
+            "sl",
+            "SLE"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Sierra_Leone",
+          "rank": 152,
+          "tier": "rare"
+        },
+        {
+          "name": "Timor-Leste",
+          "aliases": [
+            "East Timor",
+            "Democratic Republic of Timor-Leste"
+          ],
+          "desc": "sovereign state situated on several islands in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Timor-Leste",
+          "rank": 153,
+          "tier": "rare"
+        },
+        {
+          "name": "Liberia",
+          "aliases": [
+            "Liber",
+            "lr",
+            "Republic of Liberia"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Liberia",
+          "rank": 154,
+          "tier": "rare"
+        },
+        {
+          "name": "Qatar",
+          "aliases": [
+            "qat",
+            "qa",
+            "State of Qatar"
+          ],
+          "desc": "country in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Qatar",
+          "rank": 155,
+          "tier": "rare"
+        },
+        {
+          "name": "Maldives",
+          "aliases": [
+            "MDV",
+            "mv",
+            "Republic of Maldives"
+          ],
+          "desc": "sovereign state in South Asia, situated on an archipelago in the Arabian Sea",
+          "url": "https://en.wikipedia.org/wiki/Maldives",
+          "rank": 156,
+          "tier": "rare"
+        },
+        {
+          "name": "El Salvador",
+          "aliases": [
+            "Salvador",
+            "ESA",
+            "sv",
+            "Republic of El Salvador"
+          ],
+          "desc": "sovereign state in Central America",
+          "url": "https://en.wikipedia.org/wiki/El_Salvador",
+          "rank": 157,
+          "tier": "rare"
+        },
+        {
+          "name": "Papua New Guinea",
+          "aliases": [
+            "Independent State of Papua New Guinea"
+          ],
+          "desc": "country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+          "rank": 158,
+          "tier": "rare"
+        },
+        {
+          "name": "Suriname",
+          "aliases": [
+            "sr",
+            "Surinam",
+            "Dutch Guiana",
+            "Republic of Surinam",
+            "Republic of Suriname",
+            "Surrinam"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Suriname",
+          "rank": 159,
+          "tier": "deep"
+        },
+        {
+          "name": "Eswatini",
+          "aliases": [
+            "Kingdom of Swaziland",
+            "sz",
+            "Umbuso weSwatini"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Eswatini",
+          "rank": 160,
+          "tier": "deep"
+        },
+        {
+          "name": "Guyana",
+          "aliases": [
+            "gy",
+            "Co-operative Republic of Guyana",
+            "Republic of Guyana"
+          ],
+          "desc": "country in South America",
+          "url": "https://en.wikipedia.org/wiki/Guyana",
+          "rank": 161,
+          "tier": "deep"
+        },
+        {
+          "name": "Equatorial Guinea",
+          "aliases": [
+            "gq",
+            "Republic of Equatorial Guinea",
+            "GEQ"
+          ],
+          "desc": "sovereign state in Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+          "rank": 162,
+          "tier": "deep"
+        },
+        {
+          "name": "Kosovo",
+          "aliases": [
+            "Republic of Kosovo",
+            "RKS"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Kosovo",
+          "rank": 163,
+          "tier": "deep"
+        },
+        {
+          "name": "Mauritius",
+          "aliases": [
+            "Maurice",
+            "MRI",
+            "MU",
+            "Moris",
+            "Republic of Mauritius"
+          ],
+          "desc": "island sovereign state off of East Africa in the Indian Ocean",
+          "url": "https://en.wikipedia.org/wiki/Mauritius",
+          "rank": 164,
+          "tier": "deep"
+        },
+        {
+          "name": "Comoros",
+          "aliases": [
+            "the Comoros",
+            "km",
+            "al-Ittiḥād al-Qumurī",
+            "Juzur al-Qamar",
+            "Juzur al-Qumur",
+            "Massiwa ya komori",
+            "ouvoimoja wakomori",
+            "Udzima wa Komori",
+            "Union des Comores",
+            "Union of the Comoros"
+          ],
+          "desc": "sovereign state situated on an archipelago in the Indian Ocean off the eastern coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Comoros",
+          "rank": 165,
+          "tier": "deep"
+        },
+        {
+          "name": "Nicaragua",
+          "aliases": [
+            "NCA",
+            "NI",
+            "NIC",
+            "Republic of Nicaragua"
+          ],
+          "desc": "sovereign state in Central America",
+          "url": "https://en.wikipedia.org/wiki/Nicaragua",
+          "rank": 166,
+          "tier": "deep"
+        },
+        {
+          "name": "Guatemala",
+          "aliases": [
+            "GT",
+            "GTM",
+            "Republic of Guatemala"
+          ],
+          "desc": "sovereign state in Central America",
+          "url": "https://en.wikipedia.org/wiki/Guatemala",
+          "rank": 167,
+          "tier": "deep"
+        },
+        {
+          "name": "Jamaica",
+          "aliases": [
+            "JA",
+            "Commonwealth of Jamaica"
+          ],
+          "desc": "island state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Jamaica",
+          "rank": 168,
+          "tier": "deep"
+        },
+        {
+          "name": "Lesotho",
+          "aliases": [
+            "ls",
+            "Kingdom of Lesotho",
+            "LES",
+            "The Mountain Kingdom"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Lesotho",
+          "rank": 169,
+          "tier": "deep"
+        },
+        {
+          "name": "South Sudan",
+          "aliases": [
+            "ss",
+            "Southern Sudan",
+            "Republic of South Sudan"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/South_Sudan",
+          "rank": 170,
+          "tier": "deep"
+        },
+        {
+          "name": "Belize",
+          "aliases": [
+            "bz"
+          ],
+          "desc": "sovereign state in Central America",
+          "url": "https://en.wikipedia.org/wiki/Belize",
+          "rank": 171,
+          "tier": "deep"
+        },
+        {
+          "name": "Dominican Republic",
+          "aliases": [
+            "RD",
+            "Dominicana",
+            "DomRep",
+            "Republica Dominicana"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Dominican_Republic",
+          "rank": 172,
+          "tier": "deep"
+        },
+        {
+          "name": "Fiji",
+          "aliases": [
+            "Viti",
+            "fj",
+            "Fijī Gaṇarājya",
+            "Matanitu Tugalala o Viti",
+            "Republic of Fiji",
+            "Republic of the Fiji Islands"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Fiji",
+          "rank": 173,
+          "tier": "deep"
+        },
+        {
+          "name": "The Bahamas",
+          "aliases": [
+            "Bahamas",
+            "bs",
+            "Bahama Islands",
+            "Commonwealth of the Bahamas",
+            "Bahamas, The"
+          ],
+          "desc": "island sovereign state in the West Indies",
+          "url": "https://en.wikipedia.org/wiki/The_Bahamas",
+          "rank": 174,
+          "tier": "deep"
+        },
+        {
+          "name": "Barbados",
+          "aliases": [
+            "BAR",
+            "Barbadoes",
+            "bb"
+          ],
+          "desc": "island nation in the Caribbean",
+          "url": "https://en.wikipedia.org/wiki/Barbados",
+          "rank": 175,
+          "tier": "deep"
+        },
+        {
+          "name": "Seychelles",
+          "aliases": [
+            "Republic of Seychelles",
+            "sc",
+            "SEY"
+          ],
+          "desc": "island sovereign state off the eastern coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Seychelles",
+          "rank": 176,
+          "tier": "deep"
+        },
+        {
+          "name": "São Tomé and Príncipe",
+          "aliases": [
+            "Democratic Republic of São Tomé and Príncipe",
+            "Sao Tome & Principe",
+            "São Tomé og Príncipe",
+            "st"
+          ],
+          "desc": "island sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+          "rank": 177,
+          "tier": "deep"
+        },
+        {
+          "name": "Dominica",
+          "aliases": [
+            "DOM",
+            "dm",
+            "Commonwealth of Dominica",
+            "Island of Dominica",
+            "The Commonwealth of Dominica",
+            "Wai'tu kubuli"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Dominica",
+          "rank": 178,
+          "tier": "deep"
+        },
+        {
+          "name": "Antigua and Barbuda",
+          "aliases": [
+            "Antigua-Barbuda"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+          "rank": 179,
+          "tier": "deep"
+        },
+        {
+          "name": "Nauru",
+          "aliases": [
+            "Pleasant Island",
+            "Naoero",
+            "Republic of Nauru",
+            "Republic of Naoero"
+          ],
+          "desc": "country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Nauru",
+          "rank": 180,
+          "tier": "deep"
+        },
+        {
+          "name": "Vanuatu",
+          "aliases": [
+            "van",
+            "vu",
+            "Republic of Vanuatu",
+            "vut"
+          ],
+          "desc": "island country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Vanuatu",
+          "rank": 181,
+          "tier": "deep"
+        },
+        {
+          "name": "Samoa",
+          "aliases": [
+            "ws",
+            "SAM",
+            "Western Samoa",
+            "Independent State of Samoa"
+          ],
+          "desc": "sovereign state made up of six islands in the Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/Samoa",
+          "rank": 182,
+          "tier": "deep"
+        },
+        {
+          "name": "Tonga",
+          "aliases": [
+            "to",
+            "Kingdom of Tonga",
+            "Tonga Islands",
+            "Friendly Islands"
+          ],
+          "desc": "sovereign state in Oceania, situated on an archipelago",
+          "url": "https://en.wikipedia.org/wiki/Tonga",
+          "rank": 183,
+          "tier": "deep"
+        },
+        {
+          "name": "Palau",
+          "aliases": [
+            "Belau",
+            "pw",
+            "Pellew",
+            "Peeloo",
+            "Pelew",
+            "Pelew islands",
+            "Republic of Belau",
+            "Republic of Palau"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Palau",
+          "rank": 184,
+          "tier": "deep"
+        },
+        {
+          "name": "Tuvalu",
+          "aliases": [
+            "tv",
+            "TUV",
+            "Ellice Islands"
+          ],
+          "desc": "country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Tuvalu",
+          "rank": 185,
+          "tier": "deep"
+        },
+        {
+          "name": "Grenada",
+          "aliases": [
+            "GRN",
+            "gd"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Grenada",
+          "rank": 186,
+          "tier": "deep"
+        },
+        {
+          "name": "Kiribati",
+          "aliases": [
+            "ki",
+            "Republic of Kiribati"
+          ],
+          "desc": "island sovereign state in the central Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/Kiribati",
+          "rank": 187,
+          "tier": "deep"
+        },
+        {
+          "name": "Trinidad and Tobago",
+          "aliases": [
+            "Republic of Trinidad and Tobago",
+            "tt",
+            "Trinidad & Tobago"
+          ],
+          "desc": "island sovereign state in the Caribbean",
+          "url": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+          "rank": 188,
+          "tier": "deep"
+        },
+        {
+          "name": "Solomon Islands",
+          "aliases": [
+            "the Solomon Islands",
+            "SOL",
+            "sb"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Solomon_Islands",
+          "rank": 189,
+          "tier": "deep"
+        },
+        {
+          "name": "Saint Kitts and Nevis",
+          "aliases": [
+            "Federation of Saint Christopher and Nevis",
+            "Federation of Saint Kitts and Nevis",
+            "Kitts & Nevis",
+            "Kitts and Nevis",
+            "Saint Christopher and Nevis",
+            "St Kitts & Nevis",
+            "St Kitts and Nevis"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+          "rank": 190,
+          "tier": "deep"
+        },
+        {
+          "name": "Marshall Islands",
+          "aliases": [
+            "mh",
+            "Republic of the Marshall Islands"
+          ],
+          "desc": "country near the equator in the Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Islands",
+          "rank": 191,
+          "tier": "deep"
+        },
+        {
+          "name": "Saint Vincent and the Grenadines",
+          "aliases": [
+            "St. Vincent",
+            "Saint Vincent",
+            "vc",
+            "St Vincent and the Grenadines",
+            "vct"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+          "rank": 192,
+          "tier": "deep"
+        },
+        {
+          "name": "Saint Lucia",
+          "aliases": [
+            "St Lucia",
+            "lca",
+            "Hewanorra",
+            "Iyonola",
+            "lc"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Saint_Lucia",
+          "rank": 193,
+          "tier": "deep"
+        },
+        {
+          "name": "Palestine",
+          "aliases": [
+            "State of Palestine",
+            "PSE"
+          ],
+          "desc": "political entity that enjoys incomplete recognition as a state, located in West Asia",
+          "url": "https://en.wikipedia.org/wiki/Palestine",
+          "rank": 194,
+          "tier": "deep"
+        },
+        {
+          "name": "Federated States of Micronesia",
+          "aliases": [
+            "Micronesia",
+            "FSM",
+            "fm",
+            "Fed. Sts. Micronesia",
+            "Fed. Sts. of Micronesia",
+            "Federated States of Micronesia, FSM"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+          "rank": 195,
+          "tier": "deep"
+        },
+        {
+          "name": "Kingdom of the Netherlands",
+          "aliases": [
+            "Netherlands",
+            "the Netherlands",
+            "Nederlanden",
+            "Kingdom of Netherlands"
+          ],
+          "desc": "transcontinental sovereign state and constitutional monarchy",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Netherlands",
+          "rank": 196,
+          "tier": "deep"
+        },
+        {
+          "name": "Kingdom of Denmark",
+          "aliases": [
+            "Denmark",
+            "Danish Realm",
+            "Danmarkar Ríki",
+            "Danmarkip Naalagaaffik",
+            "Danmarks Rige",
+            "Kongeriget Danmark",
+            "Kongsríki Danmarkar",
+            "Kunngeqarfik Danmarki",
+            "Realm of Denmark",
+            "Danish Commonwealth"
+          ],
+          "desc": "transcontinental sovereign state and constitutional monarchy",
+          "url": "https://en.wikipedia.org/wiki/Danish_Realm",
+          "rank": 197,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Roots",
+      "prompt": "Name a country in Europe",
+      "answers": [
+        {
+          "name": "Turkey",
+          "aliases": [
+            "Republic of Turkey",
+            "Republic of Türkiye"
+          ],
+          "desc": "country in West Asia and Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "France",
+          "aliases": [
+            "French Republic"
+          ],
+          "desc": "country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Russia",
+          "aliases": [
+            "Russian Federation"
+          ],
+          "desc": "country in Eastern Europe and Northern Asia, the largest in the world by area",
+          "url": "https://en.wikipedia.org/wiki/Russia",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Italy",
+          "aliases": [
+            "Italian Republic",
+            "Republic of Italy"
+          ],
+          "desc": "country in southern Europe",
+          "url": "https://en.wikipedia.org/wiki/Italy",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Germany",
+          "aliases": [
+            "Federal Republic of Germany",
+            "FRG",
+            "BRD",
+            "DE",
+            "DEU"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Germany",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Finland",
+          "aliases": [
+            "fi",
+            "Finnia",
+            "Land of Thousand Lakes",
+            "Republic of Finland",
+            "Republiken Finland",
+            "Suomen tasavalta"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Finland",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "United Kingdom",
+          "aliases": [
+            "Great Britain",
+            "the UK",
+            "the United Kingdom",
+            "the United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "Great Britain and Northern Ireland",
+            "U K",
+            "United Kingdom of Great Britain and Northern Ireland"
+          ],
+          "desc": "island country in north-west Europe",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Spain",
+          "aliases": [
+            "Kingdom of Spain"
+          ],
+          "desc": "country in southwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Spain",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Norway",
+          "aliases": [
+            "Kingdom of Norway"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Norway",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Poland",
+          "aliases": [
+            "Republic of Poland"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Poland",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Ukraine",
+          "aliases": [
+            "Ukrainia",
+            "Ukr.",
+            "Ukraïna"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Ukraine",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Albania",
+          "aliases": [
+            "Republic of Albania",
+            "People's Republic of Albania",
+            "People's Socialist Republic of Albania",
+            "Republika Popullore e Shqiperise",
+            "Republika Popullore Socialiste e Shqiperise",
+            "Shqipërisë"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Albania",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Switzerland",
+          "aliases": [
+            "Swiss",
+            "Confoederatio Helvetica",
+            "Swiss Confederation"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Belgium",
+          "aliases": [
+            "Kingdom of Belgium"
+          ],
+          "desc": "country in western Europe",
+          "url": "https://en.wikipedia.org/wiki/Belgium",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Greece",
+          "aliases": [
+            "el",
+            "gr",
+            "Hellenic Republic",
+            "Greek Republic",
+            "Hellas, Greece"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Greece",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Austria",
+          "aliases": [
+            "Republic of Austria"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Austria",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Portugal",
+          "aliases": [
+            "POR",
+            "Portuguese Republic"
+          ],
+          "desc": "country in Southwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Portugal",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sweden",
+          "aliases": [
+            "Kingdom of Sweden",
+            "se",
+            "Swedish Kingdom"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Sweden",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bulgaria",
+          "aliases": [
+            "Republic of Bulgaria",
+            "Bulgarian Republic"
+          ],
+          "desc": "country in southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Bulgaria",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Belarus",
+          "aliases": [
+            "by",
+            "White Russia",
+            "Belorussia",
+            "Bielaruś",
+            "Bielorussia",
+            "Byeloruss",
+            "Byelorussia",
+            "Republic of Belarus",
+            "Respublika Belarus'",
+            "Respublika Bielaruś"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Belarus",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Croatia",
+          "aliases": [
+            "Republic of Croatia",
+            "RH"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Croatia",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Hungary",
+          "aliases": [],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Hungary",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Iceland",
+          "aliases": [
+            "Ysland",
+            "Icelandic republic",
+            "Isl.",
+            "Republic of Iceland"
+          ],
+          "desc": "Nordic island country in the North Atlantic Ocean",
+          "url": "https://en.wikipedia.org/wiki/Iceland",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Czech Republic",
+          "aliases": [
+            "Czechia",
+            "the Czech Republic"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Czech_Republic",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Estonia",
+          "aliases": [
+            "ee",
+            "Estland",
+            "Eesti Vabariik",
+            "Republic of Estonia"
+          ],
+          "desc": "country in Northern Europe",
+          "url": "https://en.wikipedia.org/wiki/Estonia",
+          "rank": 25,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Lithuania",
+          "aliases": [
+            "Republic of Lithuania"
+          ],
+          "desc": "country in northeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Lithuania",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Serbia",
+          "aliases": [
+            "RS",
+            "Republic of Serbia"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Serbia",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "Georgia",
+          "aliases": [
+            "Georgia (country)",
+            "Sakartvelo",
+            "Republic of Georgia",
+            "Georgia (Sakartvelo)"
+          ],
+          "desc": "country in the Caucasus region of Europe and Asia",
+          "url": "https://en.wikipedia.org/wiki/Georgia_(country)",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "Kazakhstan",
+          "aliases": [
+            "Republic of Kazakhstan",
+            "Republic of Qazaqstan",
+            "kz"
+          ],
+          "desc": "sovereign state in Eastern Europe and Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Kazakhstan",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "Romania",
+          "aliases": [
+            "Roumania",
+            "Rumania"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Romania",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "Vatican City",
+          "aliases": [
+            "Vatican",
+            "The Vatican",
+            "Holy See",
+            "Papal State",
+            "Città del Vaticano",
+            "State of Vatican City",
+            "Stato della Città del Vaticano",
+            "Status Civitatis Vaticanae",
+            "Vatican City State"
+          ],
+          "desc": "Holy See's independent state, an enclave within Rome, Italy",
+          "url": "https://en.wikipedia.org/wiki/Vatican_City",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "Ireland",
+          "aliases": [
+            "Republic of Ireland",
+            "Southern Ireland",
+            "Irish Republic"
+          ],
+          "desc": "country in Northwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Bosnia and Herzegovina",
+          "aliases": [
+            "Bosnia & Herzegovina",
+            "Bosnia and Hercegovina",
+            "ba",
+            "B&H"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Slovakia",
+          "aliases": [
+            "SVK",
+            "SK",
+            "Slovak Republic"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Slovakia",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Latvia",
+          "aliases": [
+            "lv",
+            "Latveja",
+            "Latvejas Republika",
+            "Latvian Republic",
+            "Latvija",
+            "Latvijas Republika",
+            "Leţmо̄",
+            "Leţmо̄ Vabāmо̄",
+            "Republic of Latvia"
+          ],
+          "desc": "sovereign state in northeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Latvia",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "Luxembourg",
+          "aliases": [
+            "Grand Duchy of Luxembourg"
+          ],
+          "desc": "country in Western Europe",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Andorra",
+          "aliases": [
+            "Principality of Andorra",
+            "Principality of the Valleys of Andorra"
+          ],
+          "desc": "sovereign microstate between France and Spain, in Western Europe",
+          "url": "https://en.wikipedia.org/wiki/Andorra",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "Slovenia",
+          "aliases": [
+            "si",
+            "svn",
+            "Slovenija",
+            "Republic of Slovenia",
+            "slo"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Slovenia",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "Moldova",
+          "aliases": [
+            "Republic of Moldova"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Moldova",
+          "rank": 39,
+          "tier": "rare"
+        },
+        {
+          "name": "Cyprus",
+          "aliases": [
+            "Republic of Cyprus",
+            "Greek Administration of Southern Cyprus",
+            "Greek Cypriot State"
+          ],
+          "desc": "country in the Mediterranean Sea",
+          "url": "https://en.wikipedia.org/wiki/Cyprus",
+          "rank": 40,
+          "tier": "rare"
+        },
+        {
+          "name": "North Macedonia",
+          "aliases": [
+            "Macedonia",
+            "NM",
+            "MK",
+            "Makedonia",
+            "MKD",
+            "Former Yugoslav Republic of Macedonia",
+            "FYR Macedonia",
+            "Republic of Macedonia",
+            "Republic of North Macedonia"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/North_Macedonia",
+          "rank": 41,
+          "tier": "deep"
+        },
+        {
+          "name": "Malta",
+          "aliases": [
+            "Republic of Malta"
+          ],
+          "desc": "country in Southern Europe situated on an archipelago in the Mediterranean Sea",
+          "url": "https://en.wikipedia.org/wiki/Malta",
+          "rank": 42,
+          "tier": "deep"
+        },
+        {
+          "name": "Montenegro",
+          "aliases": [
+            "Republic of Montenegro",
+            "Cernogoria"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Montenegro",
+          "rank": 43,
+          "tier": "deep"
+        },
+        {
+          "name": "Monaco",
+          "aliases": [
+            "mc",
+            "Fort-Hercule",
+            "Mùnegu",
+            "Principality and Diocese of Monaco",
+            "Principality of Monaco",
+            "Principato di Monaco",
+            "Principatu de Mu̍negu",
+            "Principauté de Monaco"
+          ],
+          "desc": "microstate in Western Europe",
+          "url": "https://en.wikipedia.org/wiki/Monaco",
+          "rank": 44,
+          "tier": "deep"
+        },
+        {
+          "name": "Liechtenstein",
+          "aliases": [
+            "li",
+            "FL",
+            "Principality of Liechtenstein"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Liechtenstein",
+          "rank": 45,
+          "tier": "deep"
+        },
+        {
+          "name": "San Marino",
+          "aliases": [
+            "sm",
+            "Most Serene Republic of San Marino"
+          ],
+          "desc": "sovereign state in southern Europe, enclaved within Italy",
+          "url": "https://en.wikipedia.org/wiki/San_Marino",
+          "rank": 46,
+          "tier": "deep"
+        },
+        {
+          "name": "Kosovo",
+          "aliases": [
+            "Republic of Kosovo",
+            "RKS"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Kosovo",
+          "rank": 47,
+          "tier": "deep"
+        },
+        {
+          "name": "Kingdom of the Netherlands",
+          "aliases": [
+            "Netherlands",
+            "the Netherlands",
+            "Nederlanden",
+            "Kingdom of Netherlands"
+          ],
+          "desc": "transcontinental sovereign state and constitutional monarchy",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Netherlands",
+          "rank": 48,
+          "tier": "deep"
+        },
+        {
+          "name": "Kingdom of Denmark",
+          "aliases": [
+            "Denmark",
+            "Danish Realm",
+            "Danmarkar Ríki",
+            "Danmarkip Naalagaaffik",
+            "Danmarks Rige",
+            "Kongeriget Danmark",
+            "Kongsríki Danmarkar",
+            "Kunngeqarfik Danmarki",
+            "Realm of Denmark",
+            "Danish Commonwealth"
+          ],
+          "desc": "transcontinental sovereign state and constitutional monarchy",
+          "url": "https://en.wikipedia.org/wiki/Danish_Realm",
+          "rank": 49,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Burrow",
+      "prompt": "Name a country in Africa",
+      "answers": [
+        {
+          "name": "Egypt",
+          "aliases": [
+            "Misr",
+            "Republic of Egypt",
+            "Arab Rep. Egypt",
+            "Arab Republic of Egypt",
+            "Rep. Egypt"
+          ],
+          "desc": "country in Northeast Africa and Southwest Asia",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Algeria",
+          "aliases": [
+            "Djazaïr",
+            "Dzayer",
+            "People's Democratic Republic of Algeria"
+          ],
+          "desc": "country in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Algeria",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "South Africa",
+          "aliases": [
+            "R.S.A.",
+            "Republic of South Africa",
+            "zaf",
+            "SA",
+            "RSA"
+          ],
+          "desc": "country in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/South_Africa",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Nigeria",
+          "aliases": [
+            "Federal Republic of Nigeria",
+            "Naija"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Nigeria",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Ethiopia",
+          "aliases": [
+            "et",
+            "Federal Democratic Republic of Ethiopia"
+          ],
+          "desc": "country in the Horn of Africa",
+          "url": "https://en.wikipedia.org/wiki/Ethiopia",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Kenya",
+          "aliases": [
+            "ke",
+            "Republic of Kenya"
+          ],
+          "desc": "country in Eastern Africa",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Democratic Republic of the Congo",
+          "aliases": [
+            "DRC",
+            "D.R.C.",
+            "COD",
+            "cd",
+            "Congo (Kinshasa)",
+            "Dem. Rep. Congo",
+            "Dem. Republic of Congo",
+            "Dem. Republic of the Congo",
+            "Democratic Republic of Congo",
+            "DR Congo"
+          ],
+          "desc": "country in Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Morocco",
+          "aliases": [
+            "al-Maġrib",
+            "Kingdom of Morocco",
+            "Lmaġrib",
+            "Maroc",
+            "Marocco"
+          ],
+          "desc": "sovereign state in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Morocco",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Sudan",
+          "aliases": [
+            "al-Sudan",
+            "as-Sudan",
+            "North Sudan",
+            "Republic of Sudan",
+            "Republic of the Sudan",
+            "sd",
+            "Soudan",
+            "SUD",
+            "the Sudan"
+          ],
+          "desc": "country in Northeast Africa",
+          "url": "https://en.wikipedia.org/wiki/Sudan",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Libya",
+          "aliases": [
+            "ly",
+            "LBA",
+            "State of Libya"
+          ],
+          "desc": "sovereign state in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Libya",
+          "rank": 10,
+          "tier": "common"
+        },
+        {
+          "name": "Tunisia",
+          "aliases": [
+            "tn",
+            "Republic of Tunisia",
+            "Tunisian Republic"
+          ],
+          "desc": "country in North Africa",
+          "url": "https://en.wikipedia.org/wiki/Tunisia",
+          "rank": 11,
+          "tier": "common"
+        },
+        {
+          "name": "Angola",
+          "aliases": [
+            "Ngola",
+            "ao",
+            "Republic of Angola"
+          ],
+          "desc": "country on the west coast of Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Angola",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ghana",
+          "aliases": [],
+          "desc": "country in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Ghana",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Somalia",
+          "aliases": [
+            "Federal Republic of Somalia"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Somalia",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Madagascar",
+          "aliases": [
+            "Malagascar",
+            "Malagaskar",
+            "mg",
+            "Republic of Madagascar"
+          ],
+          "desc": "island sovereign state off the coast of Southeast Africa, in the Indian Ocean",
+          "url": "https://en.wikipedia.org/wiki/Madagascar",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Tanzania",
+          "aliases": [
+            "United Republic of Tanzania",
+            "Tanzania, United Republic of",
+            "tz",
+            "tza",
+            "United Republic of Tanganyika and Zanzibar"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/Tanzania",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Zimbabwe",
+          "aliases": [
+            "Rhodesia",
+            "Southern Rhodesia",
+            "Zimbabwe Rhodesia",
+            "Republic of Zimbabwe"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Zimbabwe",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Chad",
+          "aliases": [
+            "GUM",
+            "CHA",
+            "td",
+            "Republic of Chad"
+          ],
+          "desc": "sovereign state in central Africa",
+          "url": "https://en.wikipedia.org/wiki/Chad",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Namibia",
+          "aliases": [
+            "na",
+            "Republic of Namibia"
+          ],
+          "desc": "country in Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Namibia",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Botswana",
+          "aliases": [
+            "bw",
+            "Lefatshe la Botswana",
+            "Republic of Botswana"
+          ],
+          "desc": "sovereign state in Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Botswana",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Cameroon",
+          "aliases": [
+            "Republic of Cameroon"
+          ],
+          "desc": "sovereign state in West-Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Cameroon",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Ivory Coast",
+          "aliases": [
+            "ci",
+            "Cote d'Ivoire",
+            "Cote d'lvoire",
+            "Cote Ivoire",
+            "Republic of Cote d'Ivoire",
+            "Republic of Ivory Coast",
+            "Republic of the Ivory Coast",
+            "The Ivory Coast"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Ivory_Coast",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mali",
+          "aliases": [
+            "ml",
+            "Republic of Mali"
+          ],
+          "desc": "country in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Mali",
+          "rank": 23,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Uganda",
+          "aliases": [
+            "+256",
+            "Ouganda",
+            "Pearl of Africa",
+            "Republic of Uganda",
+            "The Republic of Uganda",
+            "ug",
+            "Ugandah"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/Uganda",
+          "rank": 24,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Burkina Faso",
+          "aliases": [
+            "bf",
+            "Republic of Burkina Faso",
+            "Republic of Upper Volta (-1984)"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Burkina_Faso",
+          "rank": 25,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Eritrea",
+          "aliases": [
+            "er",
+            "Ertrā",
+            "Iritriyā",
+            "State of Eritrea"
+          ],
+          "desc": "country in the Horn of Africa",
+          "url": "https://en.wikipedia.org/wiki/Eritrea",
+          "rank": 26,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Senegal",
+          "aliases": [
+            "Republic of Senegal"
+          ],
+          "desc": "country on the coast of West Africa",
+          "url": "https://en.wikipedia.org/wiki/Senegal",
+          "rank": 27,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Zambia",
+          "aliases": [
+            "Republic of Zambia",
+            "Zed"
+          ],
+          "desc": "country at the crossroads of Central and Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Zambia",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "Benin",
+          "aliases": [
+            "Republic of Benin"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Benin",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "Mauritania",
+          "aliases": [
+            "Agawej",
+            "Gannaar",
+            "Islamic Republic of Mauritania",
+            "Mauretania",
+            "Moritani",
+            "mr",
+            "Muritanya",
+            "Murutaane"
+          ],
+          "desc": "sovereign state in West Africa and North Africa",
+          "url": "https://en.wikipedia.org/wiki/Mauritania",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "Burundi",
+          "aliases": [
+            "bi",
+            "Gouvernement du Burundi",
+            "Republic of Burundi",
+            "Republika y'Uburundi"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Burundi",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "Mozambique",
+          "aliases": [
+            "Moçambique",
+            "mz",
+            "Republic of Mozambique",
+            "República de Moçambique"
+          ],
+          "desc": "country in Southeastern Africa; the current form of Mozambique since 1975",
+          "url": "https://en.wikipedia.org/wiki/Mozambique",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Rwanda",
+          "aliases": [
+            "Republic of Rwanda",
+            "The Land of a Thousand Hills"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/Rwanda",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Central African Republic",
+          "aliases": [
+            "Central Africa",
+            "cf"
+          ],
+          "desc": "country in Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Central_African_Republic",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Guinea",
+          "aliases": [
+            "gn",
+            "GUI",
+            "Guinea-Conakry",
+            "Republic of Guinea"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Guinea",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "Guinea-Bissau",
+          "aliases": [
+            "GBS",
+            "gw",
+            "Republic of Guinea-Bissau"
+          ],
+          "desc": "sovereign state in Western Africa",
+          "url": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+          "rank": 36,
+          "tier": "rare"
+        },
+        {
+          "name": "Niger",
+          "aliases": [
+            "ne",
+            "Republic Niger",
+            "Republic of Niger",
+            "Republic of the Niger",
+            "The Niger"
+          ],
+          "desc": "sovereign state in western Africa",
+          "url": "https://en.wikipedia.org/wiki/Niger",
+          "rank": 37,
+          "tier": "rare"
+        },
+        {
+          "name": "Togo",
+          "aliases": [
+            "tg",
+            "Togolese Republic"
+          ],
+          "desc": "country in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Togo",
+          "rank": 38,
+          "tier": "rare"
+        },
+        {
+          "name": "The Gambia",
+          "aliases": [
+            "Gambia",
+            "Islamic Republic of the Gambia",
+            "Republic of the Gambia"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/The_Gambia",
+          "rank": 39,
+          "tier": "rare"
+        },
+        {
+          "name": "Djibouti",
+          "aliases": [
+            "dj",
+            "Jabuuti",
+            "Gabuuti",
+            "Jībūtī",
+            "Republic of Djibouti"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Djibouti",
+          "rank": 40,
+          "tier": "rare"
+        },
+        {
+          "name": "Republic of the Congo",
+          "aliases": [
+            "cg",
+            "Congo (Brazzaville)",
+            "Congo Republic",
+            "Rep. Congo",
+            "Republic of Congo",
+            "Republique du Congo"
+          ],
+          "desc": "country in Central Africa, capital Brazzaville",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+          "rank": 41,
+          "tier": "rare"
+        },
+        {
+          "name": "Malawi",
+          "aliases": [
+            "mw",
+            "Republic of Malawi"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Malawi",
+          "rank": 42,
+          "tier": "rare"
+        },
+        {
+          "name": "Gabon",
+          "aliases": [
+            "ga",
+            "GAB",
+            "Gabonese Republic",
+            "Republique Gabonaise"
+          ],
+          "desc": "country on the Atlantic coast of Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Gabon",
+          "rank": 43,
+          "tier": "rare"
+        },
+        {
+          "name": "Cape Verde",
+          "aliases": [
+            "Cape Verde Islands",
+            "Republic of Cabo Verde",
+            "Republic of Cape Verde"
+          ],
+          "desc": "sovereign state comprising ten islands off the Western coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Cape_Verde",
+          "rank": 44,
+          "tier": "rare"
+        },
+        {
+          "name": "Sierra Leone",
+          "aliases": [
+            "Republic of Sierra Leone",
+            "sl",
+            "SLE"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Sierra_Leone",
+          "rank": 45,
+          "tier": "deep"
+        },
+        {
+          "name": "Liberia",
+          "aliases": [
+            "Liber",
+            "lr",
+            "Republic of Liberia"
+          ],
+          "desc": "sovereign state in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Liberia",
+          "rank": 46,
+          "tier": "deep"
+        },
+        {
+          "name": "Eswatini",
+          "aliases": [
+            "Kingdom of Swaziland",
+            "sz",
+            "Umbuso weSwatini"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Eswatini",
+          "rank": 47,
+          "tier": "deep"
+        },
+        {
+          "name": "Equatorial Guinea",
+          "aliases": [
+            "GEQ",
+            "gq",
+            "Republic of Equatorial Guinea"
+          ],
+          "desc": "sovereign state in Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+          "rank": 48,
+          "tier": "deep"
+        },
+        {
+          "name": "Mauritius",
+          "aliases": [
+            "Maurice",
+            "MRI",
+            "MU",
+            "Moris",
+            "Republic of Mauritius"
+          ],
+          "desc": "island sovereign state off of East Africa in the Indian Ocean",
+          "url": "https://en.wikipedia.org/wiki/Mauritius",
+          "rank": 49,
+          "tier": "deep"
+        },
+        {
+          "name": "Comoros",
+          "aliases": [
+            "the Comoros",
+            "km",
+            "al-Ittiḥād al-Qumurī",
+            "Juzur al-Qamar",
+            "Juzur al-Qumur",
+            "Massiwa ya komori",
+            "ouvoimoja wakomori",
+            "Udzima wa Komori",
+            "Union des Comores",
+            "Union of the Comoros"
+          ],
+          "desc": "sovereign state situated on an archipelago in the Indian Ocean off the eastern coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Comoros",
+          "rank": 50,
+          "tier": "deep"
+        },
+        {
+          "name": "Lesotho",
+          "aliases": [
+            "ls",
+            "Kingdom of Lesotho",
+            "LES",
+            "The Mountain Kingdom"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Lesotho",
+          "rank": 51,
+          "tier": "deep"
+        },
+        {
+          "name": "South Sudan",
+          "aliases": [
+            "ss",
+            "Southern Sudan",
+            "Republic of South Sudan"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/South_Sudan",
+          "rank": 52,
+          "tier": "deep"
+        },
+        {
+          "name": "Seychelles",
+          "aliases": [
+            "Republic of Seychelles",
+            "sc",
+            "SEY"
+          ],
+          "desc": "island sovereign state off the eastern coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Seychelles",
+          "rank": 53,
+          "tier": "deep"
+        },
+        {
+          "name": "São Tomé and Príncipe",
+          "aliases": [
+            "Democratic Republic of São Tomé and Príncipe",
+            "Sao Tome & Principe",
+            "São Tomé og Príncipe",
+            "st"
+          ],
+          "desc": "island sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+          "rank": 54,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "Bedrock",
+      "prompt": "Name a landlocked country",
+      "answers": [
+        {
+          "name": "Switzerland",
+          "aliases": [
+            "Swiss",
+            "Confoederatio Helvetica",
+            "Swiss Confederation"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "Austria",
+          "aliases": [
+            "Republic of Austria"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Austria",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Afghanistan",
+          "aliases": [
+            "Affghanistan",
+            "Affghanisthan",
+            "Affghaunistan",
+            "Afghania",
+            "Afghanisthan",
+            "Afghaunistan",
+            "Afghaunistaun"
+          ],
+          "desc": "country in Central and South Asia",
+          "url": "https://en.wikipedia.org/wiki/Afghanistan",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Belarus",
+          "aliases": [
+            "by",
+            "White Russia",
+            "Belorussia",
+            "Bielaruś",
+            "Bielorussia",
+            "Byeloruss",
+            "Byelorussia",
+            "Republic of Belarus",
+            "Respublika Belarus'",
+            "Respublika Bielaruś"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Belarus",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "Hungary",
+          "aliases": [],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Hungary",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Czech Republic",
+          "aliases": [
+            "the Czech Republic",
+            "Czechia"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Czech_Republic",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Serbia",
+          "aliases": [
+            "RS",
+            "Republic of Serbia"
+          ],
+          "desc": "country in Southeast Europe",
+          "url": "https://en.wikipedia.org/wiki/Serbia",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Kazakhstan",
+          "aliases": [
+            "kz",
+            "Republic of Kazakhstan",
+            "Republic of Qazaqstan"
+          ],
+          "desc": "sovereign state in Eastern Europe and Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Kazakhstan",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Ethiopia",
+          "aliases": [
+            "et",
+            "Federal Democratic Republic of Ethiopia"
+          ],
+          "desc": "country in the Horn of Africa",
+          "url": "https://en.wikipedia.org/wiki/Ethiopia",
+          "rank": 9,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Vatican City",
+          "aliases": [
+            "Vatican",
+            "The Vatican",
+            "Holy See",
+            "Papal State",
+            "Città del Vaticano",
+            "State of Vatican City",
+            "Stato della Città del Vaticano",
+            "Status Civitatis Vaticanae",
+            "Vatican City State"
+          ],
+          "desc": "Holy See's independent state, an enclave within Rome, Italy",
+          "url": "https://en.wikipedia.org/wiki/Vatican_City",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Slovakia",
+          "aliases": [
+            "SVK",
+            "SK",
+            "Slovak Republic"
+          ],
+          "desc": "country in Central Europe",
+          "url": "https://en.wikipedia.org/wiki/Slovakia",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Luxembourg",
+          "aliases": [
+            "Grand Duchy of Luxembourg"
+          ],
+          "desc": "country in Western Europe",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Moldova",
+          "aliases": [
+            "Republic of Moldova"
+          ],
+          "desc": "country in Eastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Moldova",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "North Macedonia",
+          "aliases": [
+            "Macedonia",
+            "NM",
+            "MK",
+            "Makedonia",
+            "MKD",
+            "Former Yugoslav Republic of Macedonia",
+            "FYR Macedonia",
+            "Republic of Macedonia",
+            "Republic of North Macedonia"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/North_Macedonia",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Nepal",
+          "aliases": [
+            "Palpa",
+            "Balbo",
+            "Nekbal",
+            "Bal-bo",
+            "Bal-po'i yul",
+            "Bal-yul",
+            "Balpo",
+            "Balpo-yul",
+            "Federal Democratic Republic of Nepal",
+            "Naipál"
+          ],
+          "desc": "country in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mongolia",
+          "aliases": [
+            "Mongol State",
+            "State of Mongolia"
+          ],
+          "desc": "country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/Mongolia",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Kyrgyzstan",
+          "aliases": [
+            "kg",
+            "Kyrgyz Republic"
+          ],
+          "desc": "sovereign state in Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Zimbabwe",
+          "aliases": [
+            "Rhodesia",
+            "Southern Rhodesia",
+            "Zimbabwe Rhodesia",
+            "Republic of Zimbabwe"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Zimbabwe",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Chad",
+          "aliases": [
+            "GUM",
+            "CHA",
+            "td",
+            "Republic of Chad"
+          ],
+          "desc": "sovereign state in central Africa",
+          "url": "https://en.wikipedia.org/wiki/Chad",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Laos",
+          "aliases": [
+            "la",
+            "Lao PDR",
+            "Lao People's Democratic Republic"
+          ],
+          "desc": "country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Laos",
+          "rank": 20,
+          "tier": "rare"
+        },
+        {
+          "name": "Botswana",
+          "aliases": [
+            "bw",
+            "Lefatshe la Botswana",
+            "Republic of Botswana"
+          ],
+          "desc": "sovereign state in Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Botswana",
+          "rank": 21,
+          "tier": "rare"
+        },
+        {
+          "name": "Bolivia",
+          "aliases": [
+            "Bolivia (Plurinational State of)",
+            "Plurinational State of Bolivia",
+            "Republic of Bolivia"
+          ],
+          "desc": "sovereign state in South America",
+          "url": "https://en.wikipedia.org/wiki/Bolivia",
+          "rank": 22,
+          "tier": "rare"
+        },
+        {
+          "name": "San Marino",
+          "aliases": [
+            "sm",
+            "Most Serene Republic of San Marino"
+          ],
+          "desc": "sovereign state in southern Europe, enclaved within Italy",
+          "url": "https://en.wikipedia.org/wiki/San_Marino",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "Mali",
+          "aliases": [
+            "ml",
+            "Republic of Mali"
+          ],
+          "desc": "country in West Africa",
+          "url": "https://en.wikipedia.org/wiki/Mali",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "Uganda",
+          "aliases": [
+            "+256",
+            "Ouganda",
+            "Pearl of Africa",
+            "Republic of Uganda",
+            "The Republic of Uganda",
+            "ug",
+            "Ugandah"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/Uganda",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "Burkina Faso",
+          "aliases": [
+            "bf",
+            "Republic of Burkina Faso",
+            "Republic of Upper Volta (-1984)"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Burkina_Faso",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Zambia",
+          "aliases": [
+            "Zed",
+            "Republic of Zambia"
+          ],
+          "desc": "country at the crossroads of Central and Southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Zambia",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "Tajikistan",
+          "aliases": [
+            "Republic of Tajikistan",
+            "tj"
+          ],
+          "desc": "sovereign state in Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Tajikistan",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "Bhutan",
+          "aliases": [
+            "BHU",
+            "Kingdom of Bhutan"
+          ],
+          "desc": "sovereign state in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Bhutan",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "Burundi",
+          "aliases": [
+            "bi",
+            "Gouvernement du Burundi",
+            "Republic of Burundi",
+            "Republika y'Uburundi"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Burundi",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "Central African Republic",
+          "aliases": [
+            "Central Africa",
+            "cf"
+          ],
+          "desc": "country in Central Africa",
+          "url": "https://en.wikipedia.org/wiki/Central_African_Republic",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "Niger",
+          "aliases": [
+            "ne",
+            "Republic Niger",
+            "Republic of Niger",
+            "Republic of the Niger",
+            "The Niger"
+          ],
+          "desc": "sovereign state in western Africa",
+          "url": "https://en.wikipedia.org/wiki/Niger",
+          "rank": 32,
+          "tier": "deep"
+        },
+        {
+          "name": "Turkmenistan",
+          "aliases": [
+            "tm",
+            "Turkmenia"
+          ],
+          "desc": "country in Central Asia",
+          "url": "https://en.wikipedia.org/wiki/Turkmenistan",
+          "rank": 33,
+          "tier": "deep"
+        },
+        {
+          "name": "Malawi",
+          "aliases": [
+            "mw",
+            "Republic of Malawi"
+          ],
+          "desc": "sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/Malawi",
+          "rank": 34,
+          "tier": "deep"
+        },
+        {
+          "name": "Eswatini",
+          "aliases": [
+            "Kingdom of Swaziland",
+            "sz",
+            "Umbuso weSwatini"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Eswatini",
+          "rank": 35,
+          "tier": "deep"
+        },
+        {
+          "name": "Kosovo",
+          "aliases": [
+            "Republic of Kosovo",
+            "RKS"
+          ],
+          "desc": "country in southeastern Europe",
+          "url": "https://en.wikipedia.org/wiki/Kosovo",
+          "rank": 36,
+          "tier": "deep"
+        },
+        {
+          "name": "Lesotho",
+          "aliases": [
+            "ls",
+            "Kingdom of Lesotho",
+            "LES",
+            "The Mountain Kingdom"
+          ],
+          "desc": "sovereign state in southern Africa",
+          "url": "https://en.wikipedia.org/wiki/Lesotho",
+          "rank": 37,
+          "tier": "deep"
+        },
+        {
+          "name": "South Sudan",
+          "aliases": [
+            "ss",
+            "Southern Sudan",
+            "Republic of South Sudan"
+          ],
+          "desc": "country in East Africa",
+          "url": "https://en.wikipedia.org/wiki/South_Sudan",
+          "rank": 38,
+          "tier": "deep"
+        }
+      ]
+    },
+    {
+      "level": "The Vault",
+      "prompt": "Name an island country",
+      "answers": [
+        {
+          "name": "Japan",
+          "aliases": [
+            "Land of the Rising Sun",
+            "Iapan",
+            "Iapon",
+            "Land of Rising Sun",
+            "Nihon-koku",
+            "Nippon-koku",
+            "State of Japan"
+          ],
+          "desc": "island country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rank": 1,
+          "tier": "common"
+        },
+        {
+          "name": "United Kingdom",
+          "aliases": [
+            "Great Britain",
+            "the United Kingdom of Great Britain and Northern Ireland",
+            "G B",
+            "Great Britain and Northern Ireland",
+            "U K",
+            "United Kingdom of Great Britain and Northern Ireland",
+            "the UK",
+            "the United Kingdom"
+          ],
+          "desc": "island country in north-west Europe",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rank": 2,
+          "tier": "common"
+        },
+        {
+          "name": "Indonesia",
+          "aliases": [
+            "Republic of Indonesia",
+            "id"
+          ],
+          "desc": "island country in Southeast Asia and Oceania",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rank": 3,
+          "tier": "common"
+        },
+        {
+          "name": "Iceland",
+          "aliases": [
+            "Ysland",
+            "Icelandic republic",
+            "Isl.",
+            "Republic of Iceland"
+          ],
+          "desc": "Nordic island country in the North Atlantic Ocean",
+          "url": "https://en.wikipedia.org/wiki/Iceland",
+          "rank": 4,
+          "tier": "common"
+        },
+        {
+          "name": "New Zealand",
+          "aliases": [
+            "NZL",
+            "NZ",
+            "Dominion of New Zealand",
+            "Aotearoa New Zealand"
+          ],
+          "desc": "island country in the southwest Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/New_Zealand",
+          "rank": 5,
+          "tier": "common"
+        },
+        {
+          "name": "Ireland",
+          "aliases": [
+            "Republic of Ireland",
+            "Southern Ireland",
+            "Irish Republic"
+          ],
+          "desc": "country in Northwestern Europe",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+          "rank": 6,
+          "tier": "common"
+        },
+        {
+          "name": "Philippines",
+          "aliases": [
+            "RP",
+            "Republic of the Philippines",
+            "Philippine Islands",
+            "The Philippines"
+          ],
+          "desc": "archipelagic country in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Philippines",
+          "rank": 7,
+          "tier": "common"
+        },
+        {
+          "name": "Singapore",
+          "aliases": [
+            "Garden City",
+            "sg",
+            "Lion City",
+            "Singapore City",
+            "Republic of Singapore",
+            "S'pore"
+          ],
+          "desc": "sovereign island country and city-state in maritime Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rank": 8,
+          "tier": "common"
+        },
+        {
+          "name": "Madagascar",
+          "aliases": [
+            "Malagascar",
+            "Malagaskar",
+            "mg",
+            "Republic of Madagascar"
+          ],
+          "desc": "island sovereign state off the coast of Southeast Africa, in the Indian Ocean",
+          "url": "https://en.wikipedia.org/wiki/Madagascar",
+          "rank": 9,
+          "tier": "common"
+        },
+        {
+          "name": "Taiwan",
+          "aliases": [
+            "Nationalist China",
+            "Free China",
+            "Taiwan ROC",
+            "Chunghwa Minkuo",
+            "Chunghwa Minkwo",
+            "The ROC",
+            "ROC",
+            "Chinese Taipei",
+            "TWN",
+            "Republic of China (Taiwan)"
+          ],
+          "desc": "country in East Asia",
+          "url": "https://en.wikipedia.org/wiki/Taiwan",
+          "rank": 10,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Cuba",
+          "aliases": [
+            "Republic of Cuba",
+            "cu"
+          ],
+          "desc": "sovereign state situated on an island in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Cuba",
+          "rank": 11,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Sri Lanka",
+          "aliases": [
+            "SRI",
+            "Ceylan",
+            "ce",
+            "Serendib",
+            "Taprobane",
+            "Srilanka",
+            "Democratic Socialist Republic of Sri Lanka",
+            "Lanka, Sri",
+            "lk",
+            "lke"
+          ],
+          "desc": "island country in South Asia",
+          "url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+          "rank": 12,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Bahrain",
+          "aliases": [
+            "bh",
+            "Bahrein Islands",
+            "Dawlat al-Bahrain",
+            "ISO 3166-1:BH",
+            "Kingdom of Bahrain",
+            "Mamlakat al-Baḥrayn"
+          ],
+          "desc": "country in the Persian Gulf",
+          "url": "https://en.wikipedia.org/wiki/Bahrain",
+          "rank": 13,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Cape Verde",
+          "aliases": [
+            "Cape Verde Islands",
+            "Republic of Cabo Verde",
+            "Republic of Cape Verde"
+          ],
+          "desc": "sovereign state comprising ten islands off the Western coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Cape_Verde",
+          "rank": 14,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Haiti",
+          "aliases": [
+            "Hayti",
+            "ht",
+            "HAI",
+            "Ayiti",
+            "Haitian Republic",
+            "Republic of Haiti"
+          ],
+          "desc": "country in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Haiti",
+          "rank": 15,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Timor-Leste",
+          "aliases": [
+            "East Timor",
+            "Democratic Republic of Timor-Leste"
+          ],
+          "desc": "sovereign state situated on several islands in Southeast Asia",
+          "url": "https://en.wikipedia.org/wiki/Timor-Leste",
+          "rank": 16,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Maldives",
+          "aliases": [
+            "MDV",
+            "mv",
+            "Republic of Maldives"
+          ],
+          "desc": "sovereign state in South Asia, situated on an archipelago in the Arabian Sea",
+          "url": "https://en.wikipedia.org/wiki/Maldives",
+          "rank": 17,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Papua New Guinea",
+          "aliases": [
+            "Independent State of Papua New Guinea"
+          ],
+          "desc": "country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+          "rank": 18,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Mauritius",
+          "aliases": [
+            "Maurice",
+            "MRI",
+            "MU",
+            "Moris",
+            "Republic of Mauritius"
+          ],
+          "desc": "island sovereign state off of East Africa in the Indian Ocean",
+          "url": "https://en.wikipedia.org/wiki/Mauritius",
+          "rank": 19,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Comoros",
+          "aliases": [
+            "the Comoros",
+            "km",
+            "al-Ittiḥād al-Qumurī",
+            "Juzur al-Qamar",
+            "Juzur al-Qumur",
+            "Massiwa ya komori",
+            "ouvoimoja wakomori",
+            "Udzima wa Komori",
+            "Union des Comores",
+            "Union of the Comoros"
+          ],
+          "desc": "sovereign state situated on an archipelago in the Indian Ocean off the eastern coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Comoros",
+          "rank": 20,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Jamaica",
+          "aliases": [
+            "JA",
+            "Commonwealth of Jamaica"
+          ],
+          "desc": "island state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Jamaica",
+          "rank": 21,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Dominican Republic",
+          "aliases": [
+            "RD",
+            "Dominicana",
+            "DomRep",
+            "Republica Dominicana"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Dominican_Republic",
+          "rank": 22,
+          "tier": "uncommon"
+        },
+        {
+          "name": "Fiji",
+          "aliases": [
+            "Viti",
+            "fj",
+            "Fijī Gaṇarājya",
+            "Matanitu Tugalala o Viti",
+            "Republic of Fiji",
+            "Republic of the Fiji Islands"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Fiji",
+          "rank": 23,
+          "tier": "rare"
+        },
+        {
+          "name": "Barbados",
+          "aliases": [
+            "BAR",
+            "Barbadoes",
+            "bb"
+          ],
+          "desc": "island nation in the Caribbean",
+          "url": "https://en.wikipedia.org/wiki/Barbados",
+          "rank": 24,
+          "tier": "rare"
+        },
+        {
+          "name": "Seychelles",
+          "aliases": [
+            "Republic of Seychelles",
+            "sc",
+            "SEY"
+          ],
+          "desc": "island sovereign state off the eastern coast of Africa",
+          "url": "https://en.wikipedia.org/wiki/Seychelles",
+          "rank": 25,
+          "tier": "rare"
+        },
+        {
+          "name": "São Tomé and Príncipe",
+          "aliases": [
+            "Democratic Republic of São Tomé and Príncipe",
+            "Sao Tome & Principe",
+            "São Tomé og Príncipe",
+            "st"
+          ],
+          "desc": "island sovereign state in Africa",
+          "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+          "rank": 26,
+          "tier": "rare"
+        },
+        {
+          "name": "Dominica",
+          "aliases": [
+            "DOM",
+            "dm",
+            "Commonwealth of Dominica",
+            "Island of Dominica",
+            "The Commonwealth of Dominica",
+            "Wai'tu kubuli"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Dominica",
+          "rank": 27,
+          "tier": "rare"
+        },
+        {
+          "name": "Antigua and Barbuda",
+          "aliases": [
+            "Antigua-Barbuda"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+          "rank": 28,
+          "tier": "rare"
+        },
+        {
+          "name": "Nauru",
+          "aliases": [
+            "Pleasant Island",
+            "Naoero",
+            "Republic of Nauru",
+            "Republic of Naoero"
+          ],
+          "desc": "country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Nauru",
+          "rank": 29,
+          "tier": "rare"
+        },
+        {
+          "name": "Vanuatu",
+          "aliases": [
+            "van",
+            "vu",
+            "Republic of Vanuatu",
+            "vut"
+          ],
+          "desc": "island country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Vanuatu",
+          "rank": 30,
+          "tier": "rare"
+        },
+        {
+          "name": "Samoa",
+          "aliases": [
+            "ws",
+            "SAM",
+            "Western Samoa",
+            "Independent State of Samoa"
+          ],
+          "desc": "sovereign state made up of six islands in the Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/Samoa",
+          "rank": 31,
+          "tier": "rare"
+        },
+        {
+          "name": "Tonga",
+          "aliases": [
+            "to",
+            "Kingdom of Tonga",
+            "Tonga Islands",
+            "Friendly Islands"
+          ],
+          "desc": "sovereign state in Oceania, situated on an archipelago",
+          "url": "https://en.wikipedia.org/wiki/Tonga",
+          "rank": 32,
+          "tier": "rare"
+        },
+        {
+          "name": "Palau",
+          "aliases": [
+            "Belau",
+            "pw",
+            "Pellew",
+            "Peeloo",
+            "Pelew",
+            "Pelew islands",
+            "Republic of Belau",
+            "Republic of Palau"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Palau",
+          "rank": 33,
+          "tier": "rare"
+        },
+        {
+          "name": "Tuvalu",
+          "aliases": [
+            "tv",
+            "TUV",
+            "Ellice Islands"
+          ],
+          "desc": "country in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Tuvalu",
+          "rank": 34,
+          "tier": "rare"
+        },
+        {
+          "name": "Grenada",
+          "aliases": [
+            "GRN",
+            "gd"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Grenada",
+          "rank": 35,
+          "tier": "rare"
+        },
+        {
+          "name": "Kiribati",
+          "aliases": [
+            "ki",
+            "Republic of Kiribati"
+          ],
+          "desc": "island sovereign state in the central Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/Kiribati",
+          "rank": 36,
+          "tier": "deep"
+        },
+        {
+          "name": "Trinidad and Tobago",
+          "aliases": [
+            "Republic of Trinidad and Tobago",
+            "tt",
+            "Trinidad & Tobago"
+          ],
+          "desc": "island sovereign state in the Caribbean",
+          "url": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+          "rank": 37,
+          "tier": "deep"
+        },
+        {
+          "name": "Solomon Islands",
+          "aliases": [
+            "the Solomon Islands",
+            "SOL",
+            "sb"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Solomon_Islands",
+          "rank": 38,
+          "tier": "deep"
+        },
+        {
+          "name": "Saint Kitts and Nevis",
+          "aliases": [
+            "Federation of Saint Christopher and Nevis",
+            "Federation of Saint Kitts and Nevis",
+            "Kitts & Nevis",
+            "Kitts and Nevis",
+            "Saint Christopher and Nevis",
+            "St Kitts & Nevis",
+            "St Kitts and Nevis"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+          "rank": 39,
+          "tier": "deep"
+        },
+        {
+          "name": "Marshall Islands",
+          "aliases": [
+            "mh",
+            "Republic of the Marshall Islands"
+          ],
+          "desc": "country near the equator in the Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Islands",
+          "rank": 40,
+          "tier": "deep"
+        },
+        {
+          "name": "Saint Vincent and the Grenadines",
+          "aliases": [
+            "St Vincent",
+            "Saint Vincent",
+            "vc",
+            "St Vincent and the Grenadines",
+            "vct"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+          "rank": 41,
+          "tier": "deep"
+        },
+        {
+          "name": "Saint Lucia",
+          "aliases": [
+            "St Lucia",
+            "lca",
+            "Hewanorra",
+            "Iyonola",
+            "lc"
+          ],
+          "desc": "island sovereign state in the Caribbean Sea",
+          "url": "https://en.wikipedia.org/wiki/Saint_Lucia",
+          "rank": 42,
+          "tier": "deep"
+        },
+        {
+          "name": "Federated States of Micronesia",
+          "aliases": [
+            "Micronesia",
+            "FSM",
+            "fm",
+            "Fed. Sts. Micronesia",
+            "Fed. Sts. of Micronesia",
+            "Federated States of Micronesia, FSM"
+          ],
+          "desc": "island sovereign state in Oceania",
+          "url": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+          "rank": 43,
+          "tier": "deep"
+        }
+      ]
+    }
+  ]
+}
