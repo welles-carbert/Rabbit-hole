@@ -1,0 +1,3208 @@
+{
+  "id": "volcanoes",
+  "prompt": "Name a volcano",
+  "topic": "Lost Places",
+  "answers": [
+    {
+      "name": "Mount Ararat",
+      "aliases": [],
+      "desc": "highest peak in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Mount_Ararat",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Teide",
+      "aliases": [],
+      "desc": "volcano on Tenerife in the Canary Islands",
+      "url": "https://en.wikipedia.org/wiki/Teide",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Mauna Kea",
+      "aliases": [],
+      "desc": "Hawaiian volcano",
+      "url": "https://en.wikipedia.org/wiki/Mauna_Kea",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Erebus",
+      "aliases": [],
+      "desc": "volcano on Ross Island, Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Mount_Erebus",
+      "rank": 4,
+      "tier": "gem",
+      "fact": "Antarctica's southernmost active volcano hosts a persistent lava lake and ice fumaroles."
+    },
+    {
+      "name": "Île Amsterdam",
+      "aliases": [],
+      "desc": "islands in the southern Indian Ocean",
+      "url": "https://en.wikipedia.org/wiki/%C3%8Ele_Amsterdam",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Hekla",
+      "aliases": [],
+      "desc": "stratovolcano in southern Iceland",
+      "url": "https://en.wikipedia.org/wiki/Hekla",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Klyuchevskaya Sopka",
+      "aliases": [],
+      "desc": "active volcano located on the peninsula of Kamchatka in Russia",
+      "url": "https://en.wikipedia.org/wiki/Klyuchevskaya_Sopka",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Cameroon",
+      "aliases": [],
+      "desc": "active volcano in Cameroon near the Gulf of Guinea",
+      "url": "https://en.wikipedia.org/wiki/Mount_Cameroon",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Nyiragongo",
+      "aliases": [],
+      "desc": "active volcano in Democratic Republic of the Congo",
+      "url": "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Île Saint-Paul",
+      "aliases": [],
+      "desc": "island in the southern Indian Ocean",
+      "url": "https://en.wikipedia.org/wiki/%C3%8Ele_Saint-Paul",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Parícutin",
+      "aliases": [],
+      "desc": "dormant scoria-cone volcano in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Llullaillaco",
+      "aliases": [],
+      "desc": "stratovolcano in Chile and Argentina",
+      "url": "https://en.wikipedia.org/wiki/Llullaillaco",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Nevado del Ruiz",
+      "aliases": [],
+      "desc": "volcanic mountain in Colombia",
+      "url": "https://en.wikipedia.org/wiki/Nevado_del_Ruiz",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Ruapehu",
+      "aliases": [],
+      "desc": "active stratovolcano in central North Island, New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Mount_Ruapehu",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Taal Volcano",
+      "aliases": [],
+      "desc": "active volcano in the Philippines",
+      "url": "https://en.wikipedia.org/wiki/Taal_Volcano",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Grímsvötn",
+      "aliases": [],
+      "desc": "volcano in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Gr%C3%ADmsv%C3%B6tn",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Erciyes",
+      "aliases": [],
+      "desc": "volcano in Kayseri, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Mount_Erciyes",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Volcán de Fuego",
+      "aliases": [],
+      "desc": "volcano in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_de_Fuego",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Katla",
+      "aliases": [],
+      "desc": "volcano in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Katla_(volcano)",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Avachinsky",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Avachinsky",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Galeras",
+      "aliases": [],
+      "desc": "volcanic mountain in Colombia",
+      "url": "https://en.wikipedia.org/wiki/Galeras",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Snæfellsjökull",
+      "aliases": [],
+      "desc": "mountain in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Sn%C3%A6fellsj%C3%B6kull",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Beerenberg",
+      "aliases": [],
+      "desc": "mountain on Jan Mayen island",
+      "url": "https://en.wikipedia.org/wiki/Beerenberg",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Copahue",
+      "aliases": [],
+      "desc": "stratovolcano nestled on the border between Argentina and Chile",
+      "url": "https://en.wikipedia.org/wiki/Copahue",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Koryaksky",
+      "aliases": [],
+      "desc": "Active volcano located on the peninsula of Kamchatka in Russia",
+      "url": "https://en.wikipedia.org/wiki/Koryaksky",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Parinacota",
+      "aliases": [],
+      "desc": "volcano on the border of Chile and Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Parinacota_(volcano)",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Ontake",
+      "aliases": [],
+      "desc": "mountain in Nagano and Gifu Prefectures, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Ontake",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Pico",
+      "aliases": [],
+      "desc": "stratovolcano in the Azores and the highest mountain of Portugal",
+      "url": "https://en.wikipedia.org/wiki/Mount_Pico",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Shiveluch",
+      "aliases": [],
+      "desc": "active volcano located on the peninsula of Kamchatka in Russia",
+      "url": "https://en.wikipedia.org/wiki/Shiveluch",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Askja",
+      "aliases": [],
+      "desc": "stratovolcano situated in a remote part of the central highlands of Iceland",
+      "url": "https://en.wikipedia.org/wiki/Askja",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Bárðarbunga",
+      "aliases": [],
+      "desc": "stratovolcano in Iceland",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A1r%C3%B0arbunga",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Novarupta",
+      "aliases": [],
+      "desc": "volcano in Katmai National Park, Alaska, USA",
+      "url": "https://en.wikipedia.org/wiki/Novarupta",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Kelut",
+      "aliases": [],
+      "desc": "crater lake in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Kelud",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Osorno",
+      "aliases": [],
+      "desc": "stratovolcano in Chile",
+      "url": "https://en.wikipedia.org/wiki/Osorno_(volcano)",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Atlasov Island",
+      "aliases": [],
+      "desc": "island in Russia",
+      "url": "https://en.wikipedia.org/wiki/Atlasov_Island",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Irazú Volcano",
+      "aliases": [],
+      "desc": "mountain in Costa Rica",
+      "url": "https://en.wikipedia.org/wiki/Iraz%C3%BA_Volcano",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Hasan",
+      "aliases": [],
+      "desc": "volcano in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Mount_Hasan",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Tongariro",
+      "aliases": [],
+      "desc": "Compound volcano on the North Island of New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Mount_Tongariro",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Öræfajökull",
+      "aliases": [],
+      "desc": "volcano in south-eastern Iceland",
+      "url": "https://en.wikipedia.org/wiki/%C3%96r%C3%A6faj%C3%B6kull",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Chaitén",
+      "aliases": [],
+      "desc": "mountain in Palena Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Chait%C3%A9n_(volcano)",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Hanish Islands",
+      "aliases": [],
+      "desc": "island group",
+      "url": "https://en.wikipedia.org/wiki/Hanish_Islands",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Pacaya",
+      "aliases": [],
+      "desc": "mountain and national park in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Pacaya",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Puyehue-Cordón Caulle",
+      "aliases": [],
+      "desc": "volcanic complex in Chile",
+      "url": "https://en.wikipedia.org/wiki/Puyehue-Cord%C3%B3n_Caulle",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "El Chichón",
+      "aliases": [],
+      "desc": "Mexican volcano",
+      "url": "https://en.wikipedia.org/wiki/El_Chich%C3%B3n",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Incahuasi",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Incahuasi",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Keli Mutubuurai",
+      "aliases": [],
+      "desc": "volcano on the island of Flores in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Kelimutu",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Mehetia",
+      "aliases": [],
+      "desc": "island in French Polynesia",
+      "url": "https://en.wikipedia.org/wiki/Meheti%CA%BBa",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Momotombo",
+      "aliases": [],
+      "desc": "active stratovolcano on the northwestern shore of Lake Xolotlán (Lake Managua), in La Paz Centro municipality, León Department,...",
+      "url": "https://en.wikipedia.org/wiki/Momotombo",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Krafla",
+      "aliases": [],
+      "desc": "mountain and volcano in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Krafla",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Redoubt",
+      "aliases": [],
+      "desc": "steep-sided volcanic cone about 10 km in diameter at its base",
+      "url": "https://en.wikipedia.org/wiki/Mount_Redoubt",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Ascraeus Mons",
+      "aliases": [],
+      "desc": "Martian shield volcano",
+      "url": "https://en.wikipedia.org/wiki/Ascraeus_Mons",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Floreana Island",
+      "aliases": [],
+      "desc": "Island in Ecuador's Galapagos Archipelago",
+      "url": "https://en.wikipedia.org/wiki/Floreana_Island",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Lassen Peak",
+      "aliases": [],
+      "desc": "lava dome in the Cascade Range",
+      "url": "https://en.wikipedia.org/wiki/Lassen_Peak",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Socorro Island",
+      "aliases": [],
+      "desc": "island in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Socorro_Island",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Tronador",
+      "aliases": [],
+      "desc": "mountain in Argentina and Chile",
+      "url": "https://en.wikipedia.org/wiki/Tronador",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Antsiferov Island",
+      "aliases": [],
+      "desc": "island in Russia",
+      "url": "https://en.wikipedia.org/wiki/Antsiferov_Island",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Haku",
+      "aliases": [],
+      "desc": "mountain in Ishikawa and Gifu Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Haku",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Scenery",
+      "aliases": [],
+      "desc": "potentially active volcano on Saba, the Caribbean Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Mount_Scenery",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Pinta Island",
+      "aliases": [],
+      "desc": "Island in the Galapagos Archipelago, Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Pinta_Island",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Santiago Island",
+      "aliases": [],
+      "desc": "Island in the Galápagos Archipelago, Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Island_(Gal%C3%A1pagos)",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Volcán Wolf",
+      "aliases": [],
+      "desc": "mountain in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Wolf",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Acatenango",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Acatenango",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Concepción",
+      "aliases": [],
+      "desc": "Volcano in Nicaragua, Ometepe Island",
+      "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n_(volcano)",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Lanín",
+      "aliases": [],
+      "desc": "volcano on the border of Argentina and Chile",
+      "url": "https://en.wikipedia.org/wiki/Lan%C3%ADn",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Batur",
+      "aliases": [],
+      "desc": "volcano in Bali, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Batur",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Cleveland",
+      "aliases": [],
+      "desc": "volcano in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Mount_Cleveland_(Alaska)",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Taftan",
+      "aliases": [],
+      "desc": "volcano mountain in Iran",
+      "url": "https://en.wikipedia.org/wiki/Taftan_(volcano)",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Syrtis Major Planum",
+      "aliases": [],
+      "desc": "planum on Mars",
+      "url": "https://en.wikipedia.org/wiki/Syrtis_Major_Planum",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Volcán Tacaná",
+      "aliases": [],
+      "desc": "volcano between Mexico and Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tacan%C3%A1",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Zavodovski Island",
+      "aliases": [],
+      "desc": "island in South Sandwich Islands",
+      "url": "https://en.wikipedia.org/wiki/Zavodovski_Island",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Antofalla",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Antofalla",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Guallatiri, Chile",
+      "aliases": [],
+      "desc": "mountain in Parinacota Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Guallatiri",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Shishaldin",
+      "aliases": [],
+      "desc": "volcano in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Mount_Shishaldin",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Süphan",
+      "aliases": [],
+      "desc": "volcano in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Mount_S%C3%BCphan",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Suribachi",
+      "aliases": [],
+      "desc": "a 169-metre (554 ft)-high mountain on the southwest end of Iwo Jima",
+      "url": "https://en.wikipedia.org/wiki/Mount_Suribachi",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Quilotoa",
+      "aliases": [],
+      "desc": "volcano in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Quilotoa",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Volcán de Agua",
+      "aliases": [],
+      "desc": "volcano in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_de_Agua",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Hengill",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Hengill",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Kronotsky",
+      "aliases": [],
+      "desc": "Active volcano located on the peninsula of Kamchatka in Russia",
+      "url": "https://en.wikipedia.org/wiki/Kronotsky",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Maderas",
+      "aliases": [],
+      "desc": "Extinct vulcano in Nicaragua on the Isla de Ometepe",
+      "url": "https://en.wikipedia.org/wiki/Maderas",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Hudson",
+      "aliases": [],
+      "desc": "mountain in Aysén Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Hudson_Volcano",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Yasur",
+      "aliases": [],
+      "desc": "mountain (volcano) in Vanuatu",
+      "url": "https://en.wikipedia.org/wiki/Mount_Yasur",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Yōtei",
+      "aliases": [],
+      "desc": "mountain in Hokkaido, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Y%C5%8Dtei",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Volcán Maipo",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Maipo_(volcano)",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Española Island",
+      "aliases": [],
+      "desc": "Island in the Galapagos Archipelago, Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Espa%C3%B1ola_Island",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fagradalsfjall",
+      "aliases": [],
+      "desc": "mountain on Southern Peninsula, Iceland",
+      "url": "https://en.wikipedia.org/wiki/Fagradalsfjall",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Krasheninnikov",
+      "aliases": [],
+      "desc": "volcano in Russia",
+      "url": "https://en.wikipedia.org/wiki/Krasheninnikov_(volcano)",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pomerape",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Pomerape",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tolbachik",
+      "aliases": [],
+      "desc": "volcano",
+      "url": "https://en.wikipedia.org/wiki/Tolbachik",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Volcán San Cristóbal",
+      "aliases": [],
+      "desc": "Highest volcano in Nicaragua at 1,745 m (5,725 ft).",
+      "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_Volcano",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ichinsky",
+      "aliases": [],
+      "desc": "mountain in Russia",
+      "url": "https://en.wikipedia.org/wiki/Ichinsky",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ofu-Olosega",
+      "aliases": [],
+      "desc": "volcanic doublet in Samoan Islands, American Samoa",
+      "url": "https://en.wikipedia.org/wiki/Ofu-Olosega",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rangitoto Island",
+      "aliases": [],
+      "desc": "island in New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Rangitoto_Island",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rano Raraku",
+      "aliases": [],
+      "desc": "volcanic crater on Easter Island",
+      "url": "https://en.wikipedia.org/wiki/Rano_Raraku",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarychev Peak",
+      "aliases": [],
+      "desc": "volcano",
+      "url": "https://en.wikipedia.org/wiki/Sarychev_Peak",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Socompa",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Socompa",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Acamarachi",
+      "aliases": [],
+      "desc": "mountain in El Loa Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Acamarachi",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Augustine Volcano",
+      "aliases": [],
+      "desc": "stratovolcano in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Augustine_Volcano",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Broutona",
+      "aliases": [],
+      "desc": "island in Kuril Islands, Russia",
+      "url": "https://en.wikipedia.org/wiki/Broutona",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Central Island",
+      "aliases": [],
+      "desc": "island in Lake Turkana, Kenya",
+      "url": "https://en.wikipedia.org/wiki/Central_Island",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Volcán Azufral",
+      "aliases": [],
+      "desc": "mountain in Colombia",
+      "url": "https://en.wikipedia.org/wiki/Azufral",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Akademia Nauk",
+      "aliases": [],
+      "desc": "Volcano in Russia",
+      "url": "https://en.wikipedia.org/wiki/Akademia_Nauk",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aracar",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Aracar",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Daisetsuzan Volcanic Group",
+      "aliases": [],
+      "desc": "mountain range in Hokkaido, Japan",
+      "url": "https://en.wikipedia.org/wiki/Daisetsuzan_Volcanic_Group",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kverkfjöll",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Kverkfj%C3%B6ll",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marchena Island",
+      "aliases": [],
+      "desc": "Island in the Galapagos Archipelago in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Marchena_Island",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Nantai",
+      "aliases": [],
+      "desc": "mountain in Tochigi Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Nantai",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Okmok",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Mount_Okmok",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Tokachi",
+      "aliases": [],
+      "desc": "mountain in Biei, Kamifurano and Shintoku, Hokkaido, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Tokachi_(Daisetsuzan)",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nea Kameni",
+      "aliases": [],
+      "desc": "island in the Santorini caldera",
+      "url": "https://en.wikipedia.org/wiki/Nea_Kameni",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Puracé",
+      "aliases": [],
+      "desc": "mountain in Colombia",
+      "url": "https://en.wikipedia.org/wiki/Purac%C3%A9",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Terevaka",
+      "aliases": [],
+      "desc": "mountain in Easter Island Commune, Chile",
+      "url": "https://en.wikipedia.org/wiki/Terevaka",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tindfjallajökull",
+      "aliases": [],
+      "desc": "glacier in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Tindfjallaj%C3%B6kull",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Torfajökull",
+      "aliases": [],
+      "desc": "volcano in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Torfaj%C3%B6kull",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Antuco",
+      "aliases": [],
+      "desc": "mountain in Bío Bío province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Antuco_(volcano)",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brennisteinsalda",
+      "aliases": [],
+      "desc": "mountain in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Brennisteinsalda",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cumbal",
+      "aliases": [],
+      "desc": "mountain in Colombia",
+      "url": "https://en.wikipedia.org/wiki/Cumbal_Volcano",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dukono",
+      "aliases": [],
+      "desc": "mountain in North Maluku, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Dukono",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Irruputuncu",
+      "aliases": [],
+      "desc": "mountain shared by Bolivia and Chile",
+      "url": "https://en.wikipedia.org/wiki/Irruputuncu",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Popomanaseu",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Mount_Popomanaseu",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Wrangell",
+      "aliases": [],
+      "desc": "volcano in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Mount_Wrangell",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "San Pedro",
+      "aliases": [],
+      "desc": "one of the tallest active volcanoes in the world",
+      "url": "https://en.wikipedia.org/wiki/San_Pedro_(Chile_volcano)",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aucanquilcha",
+      "aliases": [],
+      "desc": "mountain in Antofagasta Region, Chile",
+      "url": "https://en.wikipedia.org/wiki/Aucanquilcha",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cerro El Muerto",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Cerro_El_Muerto",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jabal al-Tair Island",
+      "aliases": [],
+      "desc": "volcano island in Red Sea",
+      "url": "https://en.wikipedia.org/wiki/Jabal_al-Tair_Island",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kaiserstuhl",
+      "aliases": [],
+      "desc": "low mountain range in Germany",
+      "url": "https://en.wikipedia.org/wiki/Kaiserstuhl_(Baden-W%C3%BCrttemberg)",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Malinche",
+      "aliases": [],
+      "desc": "volcano in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Malinche_(volcano)",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Menengai",
+      "aliases": [],
+      "desc": "shield volcano in Kenya",
+      "url": "https://en.wikipedia.org/wiki/Menengai",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Akagi",
+      "aliases": [],
+      "desc": "mountain in Gunma Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Akagi",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Bisoke",
+      "aliases": [],
+      "desc": "a volcano located on the border between the Democratic Republic of Congo and Rwanda",
+      "url": "https://en.wikipedia.org/wiki/Mount_Bisoke",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Iwate",
+      "aliases": [],
+      "desc": "mountain in Iwate Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Iwate",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Rishiri",
+      "aliases": [],
+      "desc": "mountain in Hokkaido, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Rishiri",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tacora",
+      "aliases": [],
+      "desc": "volcano in Parinacota Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Tacora",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alcedo Volcano",
+      "aliases": [],
+      "desc": "mountain in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Alcedo_Volcano",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cantal mountains",
+      "aliases": [],
+      "desc": "mountain range",
+      "url": "https://en.wikipedia.org/wiki/Mounts_of_Cantal",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Corcovado Volcano",
+      "aliases": [],
+      "desc": "volcano in Palena Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Corcovado_Volcano",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Domuyo",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Domuyo",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marmolejo",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Marmolejo",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Michinmahuida",
+      "aliases": [],
+      "desc": "stratovolcano in Los Lagos Region, Chile",
+      "url": "https://en.wikipedia.org/wiki/Michinmahuida",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Osore",
+      "aliases": [],
+      "desc": "mountain in Aomori Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Osore",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mutnovsky",
+      "aliases": [],
+      "desc": "volcano on Kamchatka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Mutnovsky",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pinzón Island",
+      "aliases": [],
+      "desc": "Island in the Galapagos Archipelago in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Pinz%C3%B3n_Island",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rábida Island",
+      "aliases": [],
+      "desc": "islet in the Galapagos Archipelago, Ecuador",
+      "url": "https://en.wikipedia.org/wiki/R%C3%A1bida_Island",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tipas",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Tipas",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tupungatito",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Tupungatito",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Volcán Tolimán",
+      "aliases": [],
+      "desc": "mountain in Sololá, Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Tolim%C3%A1n_(volcano)",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Azhdahak",
+      "aliases": [],
+      "desc": "volcano in Armenia",
+      "url": "https://en.wikipedia.org/wiki/Azhdahak_(volcano)",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bogoslof Island",
+      "aliases": [],
+      "desc": "island in the United States of America",
+      "url": "https://en.wikipedia.org/wiki/Bogoslof_Island",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Buckle Island",
+      "aliases": [],
+      "desc": "mountain in the Antarctic",
+      "url": "https://en.wikipedia.org/wiki/Buckle_Island",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chikurachki",
+      "aliases": [],
+      "desc": "volcano on Paramushir, Kuril Islands, Russia",
+      "url": "https://en.wikipedia.org/wiki/Chikurachki",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Helgafell",
+      "aliases": [],
+      "desc": "volcanic cone on Heimaey Island",
+      "url": "https://en.wikipedia.org/wiki/Helgafell_(Vestmannaeyjab%C3%A6r)",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Isluga",
+      "aliases": [],
+      "desc": "stratovolcano located in Colchane, near Chile/Bolivia border",
+      "url": "https://en.wikipedia.org/wiki/Isluga",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lastarria",
+      "aliases": [],
+      "desc": "volcano on the border between Chile and Argentina",
+      "url": "https://en.wikipedia.org/wiki/Lastarria",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Chōkai",
+      "aliases": [],
+      "desc": "volcano in Akita and Yamagata Prefectures, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Ch%C5%8Dkai",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Kanaga",
+      "aliases": [],
+      "desc": "mountain in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Kanaga_Volcano",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Kusatsu-Shirane",
+      "aliases": [],
+      "desc": "mountain in Gunma Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kusatsu-Shirane",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Taapaca",
+      "aliases": [],
+      "desc": "volcano in Chile",
+      "url": "https://en.wikipedia.org/wiki/Taapaca",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tyatya",
+      "aliases": [],
+      "desc": "volcano on Kunashir Island",
+      "url": "https://en.wikipedia.org/wiki/Tyatya",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bláhnjúkur",
+      "aliases": [],
+      "desc": "mountain in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Bl%C3%A1hnj%C3%BAkur",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Capelinhos",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Capelinhos",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Descabezado Grande",
+      "aliases": [],
+      "desc": "mountain in Curicó Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Descabezado_Grande",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Golovnin",
+      "aliases": [],
+      "desc": "volcano in the Kuril Islands",
+      "url": "https://en.wikipedia.org/wiki/Golovnin",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mont Ross",
+      "aliases": [],
+      "desc": "mountain in French Southern and Antarctic Lands, France",
+      "url": "https://en.wikipedia.org/wiki/Mont_Ross",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Garibaldi",
+      "aliases": [],
+      "desc": "mountain in British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Mount_Garibaldi",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Isarog",
+      "aliases": [],
+      "desc": "Stratovolcano located in the province of Camarines Sur, Philippines",
+      "url": "https://en.wikipedia.org/wiki/Mount_Isarog",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Kaimon",
+      "aliases": [],
+      "desc": "mountain in Kagoshima Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kaimon",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Mikeno",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Mount_Mikeno",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Tendürek",
+      "aliases": [],
+      "desc": "mountain in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Mount_Tend%C3%BCrek",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "San Félix Island",
+      "aliases": [],
+      "desc": "island of Chile",
+      "url": "https://en.wikipedia.org/wiki/San_F%C3%A9lix_Island",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tarso Toussidé",
+      "aliases": [],
+      "desc": "mountain in Chad",
+      "url": "https://en.wikipedia.org/wiki/Toussid%C3%A9",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Taupō Volcano",
+      "aliases": [],
+      "desc": "Caldera Volcano in New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Taup%C5%8D_Volcano",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Teneguía",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Tenegu%C3%ADa",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tinguiririca Volcano",
+      "aliases": [],
+      "desc": "volcano in Colchagua Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Tinguiririca_Volcano",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Volcán San Pedro",
+      "aliases": [],
+      "desc": "volcano in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_San_Pedro",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amak Volcano",
+      "aliases": [],
+      "desc": "mountain in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Amak_Volcano",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ankaratra",
+      "aliases": [],
+      "desc": "mountains in Madagascar",
+      "url": "https://en.wikipedia.org/wiki/Ankaratra",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bridgeman Island",
+      "aliases": [],
+      "desc": "one of the South Shetland Islands in Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Bridgeman_Island_(South_Shetland_Islands)",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cerro Bayo Complex",
+      "aliases": [],
+      "desc": "complex volcano located between the Argentine Catamarca Province, and Chile",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Bayo_Complex",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cerro Solo",
+      "aliases": [],
+      "desc": "volcano on the Argentine-Chilean border",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Solo",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Ara",
+      "aliases": [],
+      "desc": "mountain in Armenia",
+      "url": "https://en.wikipedia.org/wiki/Ara_(mountain)",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Tarumae",
+      "aliases": [],
+      "desc": "mountain in Hokkaido, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Tarumae",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Vsevidof",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Mount_Vsevidof",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pico viejo",
+      "aliases": [],
+      "desc": "mountain in Spain",
+      "url": "https://en.wikipedia.org/wiki/Pico_Viejo",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Santa Isabel",
+      "aliases": [],
+      "desc": "glaciated stratovolcano in Colombia",
+      "url": "https://en.wikipedia.org/wiki/Nevado_de_Santa_Isabel",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tanaga",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Tanaga_(volcano)",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tiger Island",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Tiger_Island",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tvashtar Paterae",
+      "aliases": [],
+      "desc": "paterae on Io",
+      "url": "https://en.wikipedia.org/wiki/Tvashtar_Paterae",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zhupanovsky",
+      "aliases": [],
+      "desc": "volcano on Kamchatka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Zhupanovsky",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alaid",
+      "aliases": [],
+      "desc": "volcano on Atlasov Island, Kuril Islands, Russia",
+      "url": "https://en.wikipedia.org/wiki/Alaid_volcano",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arintica",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Arintica",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Atsonupuri",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Atsonupuri",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baluan Island",
+      "aliases": [],
+      "desc": "island in Papua New Guinea",
+      "url": "https://en.wikipedia.org/wiki/Baluan_Island",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dzenzursky",
+      "aliases": [],
+      "desc": "volcano on Kamchatka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Dzenzursky",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fourpeaked Mountain",
+      "aliases": [],
+      "desc": "volcano in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Fourpeaked_Mountain",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gunung Muria",
+      "aliases": [],
+      "desc": "dormant volcano in Central Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Muria",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jabuka",
+      "aliases": [],
+      "desc": "island in Croatia",
+      "url": "https://en.wikipedia.org/wiki/Jabuka_(island)",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Loki Patera",
+      "aliases": [],
+      "desc": "202-km-wide volcanic depression on Jupiter's moon Io",
+      "url": "https://en.wikipedia.org/wiki/Loki_Patera",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lonquimay",
+      "aliases": [],
+      "desc": "mountain in Malleco Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Lonquimay_(volcano)",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Merelava",
+      "aliases": [],
+      "desc": "island",
+      "url": "https://en.wikipedia.org/wiki/Merelava",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Carlisle",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Mount_Carlisle",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Gahinga",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Mount_Gahinga",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Hakone",
+      "aliases": [],
+      "desc": "volcano in Honshu, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Hakone",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Mihara",
+      "aliases": [],
+      "desc": "mountain in Tokyo, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Mihara",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Norikura",
+      "aliases": [],
+      "desc": "mountain in Nagano and Gifu Prefectures, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Norikura",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Nevado San Francisco",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Nevado_San_Francisco",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Putana",
+      "aliases": [],
+      "desc": "South American volcano",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Putana",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "San José",
+      "aliases": [],
+      "desc": "volcano in the Andes mountains",
+      "url": "https://en.wikipedia.org/wiki/San_Jos%C3%A9_(volcano)",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Tromen",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Tromen",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Viedma",
+      "aliases": [],
+      "desc": "subglacial volcano",
+      "url": "https://en.wikipedia.org/wiki/Viedma_(volcano)",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Akita-Komagatake",
+      "aliases": [],
+      "desc": "volcano on the island Honshū, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Akita-Komagatake",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Antofagasta de la Sierra",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Antofagasta_de_la_Sierra",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Brennisteinsfjöll",
+      "aliases": [],
+      "desc": "volcanic system in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Brennisteinsfj%C3%B6ll",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Cerro Macá",
+      "aliases": [],
+      "desc": "volcano in Aysén Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Mac%C3%A1",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Cuicocha",
+      "aliases": [],
+      "desc": "lake in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Cuicocha",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Doña Juana",
+      "aliases": [],
+      "desc": "stratovolcano located within the Doña Juana-Cascabel Volcanic Complex National Natural Park",
+      "url": "https://en.wikipedia.org/wiki/Do%C3%B1a_Juana",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Fuss Peak",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Fuss_Peak",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Gorely",
+      "aliases": [],
+      "desc": "mountain in Russia",
+      "url": "https://en.wikipedia.org/wiki/Gorely",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Gunung Guntur",
+      "aliases": [],
+      "desc": "mountain in West Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Guntur",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Horns of Hattin",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Horns_of_Hattin",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Kambalny",
+      "aliases": [],
+      "desc": "volcano on Kamchatka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Kambalny",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Kerlingarfjöll",
+      "aliases": [],
+      "desc": "mountain in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Kerlingarfj%C3%B6ll",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Kuju Mountains",
+      "aliases": [],
+      "desc": "volcanic mountain range in Oita Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kuj%C5%AB",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Monte Burney",
+      "aliases": [],
+      "desc": "stratovolcano in southern Chile",
+      "url": "https://en.wikipedia.org/wiki/Monte_Burney",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Adagdak",
+      "aliases": [],
+      "desc": "stratovolcano on the northernmost extremity of Adak Island",
+      "url": "https://en.wikipedia.org/wiki/Mount_Adagdak",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Azuma-kofuji",
+      "aliases": [],
+      "desc": "mountain in Fukushima Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Azuma-kofuji",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Bosavi",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Mount_Bosavi",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Eniwa",
+      "aliases": [],
+      "desc": "mountain in Hokkaido, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Eniwa",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Kirishima",
+      "aliases": [],
+      "desc": "mountain in Kagoshima Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kirishima",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Manengouba",
+      "aliases": [],
+      "desc": "mountain in Cameroon",
+      "url": "https://en.wikipedia.org/wiki/Mount_Manengouba",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Talamau",
+      "aliases": [],
+      "desc": "mountain in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Talakmau",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Palea Kameni",
+      "aliases": [],
+      "desc": "island in the Santorini caldera",
+      "url": "https://en.wikipedia.org/wiki/Palea_Kameni",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Quetrupillán",
+      "aliases": [],
+      "desc": "mountain in Cautín Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Quetrupill%C3%A1n",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Sotará",
+      "aliases": [],
+      "desc": "volcano",
+      "url": "https://en.wikipedia.org/wiki/Sotar%C3%A1_(volcano)",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Tecuamburro",
+      "aliases": [],
+      "desc": "mountain in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Tecuamburro",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Yate",
+      "aliases": [],
+      "desc": "volcano in the southern Andes",
+      "url": "https://en.wikipedia.org/wiki/Yate_(volcano)",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Ambitle",
+      "aliases": [],
+      "desc": "island in Papua New Guinea",
+      "url": "https://en.wikipedia.org/wiki/Ambitle",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Ardoukoba",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Ardoukoba",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Cerro del Nacimiento",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Cerro_del_Nacimiento",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Herbert Island",
+      "aliases": [],
+      "desc": "Alaskan island in the Bering Sea",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Island",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Ilyinsky",
+      "aliases": [],
+      "desc": "stratovolcano on the southern part of the Kamchatka peninsula",
+      "url": "https://en.wikipedia.org/wiki/Ilyinsky_(volcano)",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Kasatochi Island",
+      "aliases": [],
+      "desc": "active stratovolcano and one of the Andreanof Islands subgroup of the Aleutian Islands of southwestern Alaska",
+      "url": "https://en.wikipedia.org/wiki/Kasatochi_Island",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Khodutka",
+      "aliases": [],
+      "desc": "volcano on Kamchatka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Khodutka",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Krýsuvík",
+      "aliases": [],
+      "desc": "geothermal area situated on Reykjanes peninsula in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Kr%C3%BDsuv%C3%ADk",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Kuwae",
+      "aliases": [],
+      "desc": "submarine caldera between the Epi and Tongoa islands in Vanuatu",
+      "url": "https://en.wikipedia.org/wiki/Kuwae",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Linzor",
+      "aliases": [],
+      "desc": "mountain shared by Bolivia and Chile",
+      "url": "https://en.wikipedia.org/wiki/Linzor",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Los Patos",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Los_Patos",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Makian",
+      "aliases": [],
+      "desc": "volcano in North Maluku, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Makian",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Mojanda",
+      "aliases": [],
+      "desc": "mountain in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Mojanda",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Belinda",
+      "aliases": [],
+      "desc": "mountain in the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Mount_Belinda",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Kupe",
+      "aliases": [],
+      "desc": "mountain in Cameroun",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kupe",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Spurr",
+      "aliases": [],
+      "desc": "volcano in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Mount_Spurr",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Pantelleria Island",
+      "aliases": [],
+      "desc": "Italian island",
+      "url": "https://en.wikipedia.org/wiki/Pantelleria_Island",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Sumaco",
+      "aliases": [],
+      "desc": "mountain in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Sumaco",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Tolhuaca",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Tolhuaca_(volcano)",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Volcán Darwin",
+      "aliases": [],
+      "desc": "mountain in Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Darwin",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Volcán Tenorio",
+      "aliases": [],
+      "desc": "volcano in Costa Rica",
+      "url": "https://en.wikipedia.org/wiki/Tenorio_Volcano",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Yunaska Island",
+      "aliases": [],
+      "desc": "volcanic island in Aleutians West Census Area, Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Yunaska_Island",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Abu",
+      "aliases": [],
+      "desc": "mountain in Yamaguchi Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Abu_(volcano)",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Ambang",
+      "aliases": [],
+      "desc": "mountain in North Sulawesi, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Ambang",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Babuyan Claro",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Babuyan_Claro_Volcano",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Bagabag",
+      "aliases": [],
+      "desc": "island in Papua New Guinea",
+      "url": "https://en.wikipedia.org/wiki/Bagabag_(Papua_New_Guinea)",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Cerro Bravo",
+      "aliases": [],
+      "desc": "volcano in Tolima Department, Colombia",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Bravo",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Chagulak Island",
+      "aliases": [],
+      "desc": "volcanic island in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Chagulak_Island",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Empedocles",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Empedocles_(volcano)",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Esjufjöll",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Esjufj%C3%B6ll",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Fonualei",
+      "aliases": [],
+      "desc": "island in Tonga",
+      "url": "https://en.wikipedia.org/wiki/Fonualei",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Khangar",
+      "aliases": [],
+      "desc": "mountain in Russia",
+      "url": "https://en.wikipedia.org/wiki/Khangar",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Korovin Volcano",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Korovin_Volcano",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Lopevi",
+      "aliases": [],
+      "desc": "island in Vanuatu",
+      "url": "https://en.wikipedia.org/wiki/Lopevi",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Mascarin Peak",
+      "aliases": [],
+      "desc": "mountain in Afrique du Sud",
+      "url": "https://en.wikipedia.org/wiki/Mascarin_Peak",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Morne Watt",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Morne_Watt",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Bental",
+      "aliases": [],
+      "desc": "volcano",
+      "url": "https://en.wikipedia.org/wiki/Mount_Bental/Tal_Al-Gharam",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Edgecumbe",
+      "aliases": [],
+      "desc": "mountain in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Mount_Edgecumbe_(Alaska)",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Epomeo",
+      "aliases": [],
+      "desc": "mountain in Italy",
+      "url": "https://en.wikipedia.org/wiki/Mount_Epomeo",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Gharat",
+      "aliases": [],
+      "desc": "mountain in Vanuatu",
+      "url": "https://en.wikipedia.org/wiki/Mount_Gharat",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Oku",
+      "aliases": [],
+      "desc": "mountain in Cameroon",
+      "url": "https://en.wikipedia.org/wiki/Mount_Oku",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Sirung",
+      "aliases": [],
+      "desc": "volcano in East Nusa Tenggara, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Sirung",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Tomuraushi",
+      "aliases": [],
+      "desc": "volcano in the Daisetsu Mountains, Hokkaido, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Tomuraushi_(Daisetsuzan)",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Mountain Telomoyo",
+      "aliases": [],
+      "desc": "mountain in Central Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Telomoyo",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Pele",
+      "aliases": [],
+      "desc": "volcano on Io",
+      "url": "https://en.wikipedia.org/wiki/Pele_(volcano)",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Pular",
+      "aliases": [],
+      "desc": "mountain in El Loa Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Pular_(volcano)",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Sapas Mons",
+      "aliases": [],
+      "desc": "mons on Venus",
+      "url": "https://en.wikipedia.org/wiki/Sapas_Mons",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Tunka valley",
+      "aliases": [],
+      "desc": "valley in Republic of Buryatia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Tunkin_Depression",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Zheltovsky",
+      "aliases": [],
+      "desc": "volcano on Kamchatka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Zheltovsky",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Aguas Calientes",
+      "aliases": [],
+      "desc": "volcano in Chile",
+      "url": "https://en.wikipedia.org/wiki/Aguas_Calientes_(volcano)",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Bratan",
+      "aliases": [],
+      "desc": "three caldera lakes at the north of Bali island",
+      "url": "https://en.wikipedia.org/wiki/Bratan_(volcano)",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Casablanca",
+      "aliases": [],
+      "desc": "volcano in Los Lagos Region, Chile",
+      "url": "https://en.wikipedia.org/wiki/Casablanca_(volcano)",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Hornopirén",
+      "aliases": [],
+      "desc": "volcano in Palena Province, Chile",
+      "url": "https://en.wikipedia.org/wiki/Hornopir%C3%A9n_(volcano)",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Juriques",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Juriques",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Late",
+      "aliases": [],
+      "desc": "island of Tonga",
+      "url": "https://en.wikipedia.org/wiki/Late_(Tonga)",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Medvezhya",
+      "aliases": [],
+      "desc": "mountain in Russia",
+      "url": "https://en.wikipedia.org/wiki/Medvezhya",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Amukta",
+      "aliases": [],
+      "desc": "volcano on Amutka Island in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Mount_Amukta",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Chiginagak",
+      "aliases": [],
+      "desc": "active volcano in the U.S. state of Alaska",
+      "url": "https://en.wikipedia.org/wiki/Mount_Chiginagak",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Hodson",
+      "aliases": [],
+      "desc": "mountain in South Sandwich Islands",
+      "url": "https://en.wikipedia.org/wiki/Mount_Hodson",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Yake",
+      "aliases": [],
+      "desc": "mountain in Gifu and Nagano Prefectures, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Yake",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Nevado de Longaví",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Nevado_de_Longav%C3%AD",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Nevados de Chillán",
+      "aliases": [],
+      "desc": "volcanic complex in Chile",
+      "url": "https://en.wikipedia.org/wiki/Nevados_de_Chill%C3%A1n",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Peak Pantojo",
+      "aliases": [],
+      "desc": "mountain in Argentina-Chile",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Pantoja",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Poike",
+      "aliases": [],
+      "desc": "extinct volcano on Easter Island",
+      "url": "https://en.wikipedia.org/wiki/Poike",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Prestahnúkur",
+      "aliases": [],
+      "desc": "mountain in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Prestahn%C3%BAkur",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Tunupa volcano",
+      "aliases": [],
+      "desc": "mountain in Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Tunupa",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Uratman",
+      "aliases": [],
+      "desc": "volcano in Russia",
+      "url": "https://en.wikipedia.org/wiki/Uratman",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Wayang-Windu",
+      "aliases": [],
+      "desc": "mountain in West Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Wayang-Windu",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Água de Pau",
+      "aliases": [],
+      "desc": "Stratovolcano in São Miguel Island",
+      "url": "https://en.wikipedia.org/wiki/%C3%81gua_de_Pau_Massif",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Chupiquiña",
+      "aliases": [],
+      "desc": "mountain in Chile and Peru",
+      "url": "https://en.wikipedia.org/wiki/Chupiqui%C3%B1a",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Ciomadul",
+      "aliases": [],
+      "desc": "volcano in Romania",
+      "url": "https://en.wikipedia.org/wiki/Ciomadul",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "El Totumo",
+      "aliases": [],
+      "desc": "mountain in Colombia",
+      "url": "https://en.wikipedia.org/wiki/El_Totumo",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Fremrinámar",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Fremrin%C3%A1mur",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Gula Mons",
+      "aliases": [],
+      "desc": "mons on Venus",
+      "url": "https://en.wikipedia.org/wiki/Gula_Mons",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Helgrindur",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Helgrindur",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Hohe Acht",
+      "aliases": [],
+      "desc": "mountain in the Eifel, Germany",
+      "url": "https://en.wikipedia.org/wiki/Hohe_Acht",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Iliwerung",
+      "aliases": [],
+      "desc": "mountain in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Iliwerung",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Iyang-Argapura",
+      "aliases": [],
+      "desc": "mountain in East Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Iyang-Argapura",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Karpinsky Group",
+      "aliases": [],
+      "desc": "volcanic group in the Kuril Islands, Russia",
+      "url": "https://en.wikipedia.org/wiki/Karpinsky_Group",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Kuntomintar",
+      "aliases": [],
+      "desc": "mountain in Severo-Kurilsky District, Russia",
+      "url": "https://en.wikipedia.org/wiki/Kuntomintar",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Mallahle",
+      "aliases": [],
+      "desc": "stratovolcano on the border between Ethiopia and Eritrea",
+      "url": "https://en.wikipedia.org/wiki/Mallahle",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Mendeleyeva",
+      "aliases": [],
+      "desc": "stratovolcano in the Kuril Islands, Russia",
+      "url": "https://en.wikipedia.org/wiki/Mendeleyeva",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Mocho-Choshuenco",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Mocho-Choshuenco",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Sempu",
+      "aliases": [],
+      "desc": "mountain in North Sulawesi, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Sempu",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Tateshina",
+      "aliases": [],
+      "desc": "mountain in Nagano Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Tateshina",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "Nuevo Mundo volcano",
+      "aliases": [],
+      "desc": "volcano in Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Nuevo_Mundo_volcano",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Poco Ranaka",
+      "aliases": [],
+      "desc": "mountain in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Ranakah",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Prometheus",
+      "aliases": [],
+      "desc": "volcano on Io",
+      "url": "https://en.wikipedia.org/wiki/Prometheus_(volcano)",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Qualibou",
+      "aliases": [],
+      "desc": "mountain in Saint Lucia",
+      "url": "https://en.wikipedia.org/wiki/Qualibou",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Sierra Nevada",
+      "aliases": [],
+      "desc": "volcano",
+      "url": "https://en.wikipedia.org/wiki/Sierra_Nevada_(stratovolcano)",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Sollipulli",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Sollipulli",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Tristan da Cunha",
+      "aliases": [],
+      "desc": "main island of the Tristan da Cunha island group",
+      "url": "https://en.wikipedia.org/wiki/Tristan_Da_Cunha_Island",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Uranius Mons",
+      "aliases": [],
+      "desc": "Martian volcano",
+      "url": "https://en.wikipedia.org/wiki/Uranius_Mons",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Volcán Santo Tomás",
+      "aliases": [],
+      "desc": "mountain in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Santo_Tom%C3%A1s",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Wolo Inelika",
+      "aliases": [],
+      "desc": "mountain in East Nusa Tenggara, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Inielika",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Antillanca Group",
+      "aliases": [],
+      "desc": "mountain range",
+      "url": "https://en.wikipedia.org/wiki/Antillanca_Group",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Cerro Colorado",
+      "aliases": [],
+      "desc": "Statrovolcan in Chile, Región de Antofagasta",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Colorado_(volcano)",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Chirip",
+      "aliases": [],
+      "desc": "volcano located in the central part of Iturup Island",
+      "url": "https://en.wikipedia.org/wiki/Chirip",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Grímsnes",
+      "aliases": [],
+      "desc": "volcanic system in southwestern Iceland",
+      "url": "https://en.wikipedia.org/wiki/Gr%C3%ADmsnes",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Gutanasar",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Gutanasar",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Isanotski Peaks",
+      "aliases": [],
+      "desc": "mountain in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Isanotski_Peaks",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Melimoyu",
+      "aliases": [],
+      "desc": "volcano in Chile",
+      "url": "https://en.wikipedia.org/wiki/Melimoyu",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Dutton",
+      "aliases": [],
+      "desc": "mountain in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Mount_Dutton",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Hiuchigatake",
+      "aliases": [],
+      "desc": "mountain in Fukushima Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Hiuchigatake",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Kaba",
+      "aliases": [],
+      "desc": "volcano in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kaba",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Khabarjina",
+      "aliases": [],
+      "desc": "mountain in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Khabarjina",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Kialagvik",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kialagvik",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Mageik",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Mount_Mageik",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Overlord",
+      "aliases": [],
+      "desc": "volcano in Victoria Land, Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Mount_Overlord",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Pulosari",
+      "aliases": [],
+      "desc": "Mountain in Pandeglang Regency, Banten, in West Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Pulosari_(volcano)",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Recheshnoi",
+      "aliases": [],
+      "desc": "mountain in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Mount_Recheshnoi",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Seguam",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Pyre_Peak",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Westdahl",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Westdahl_Volcano",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Patomskiy crater",
+      "aliases": [],
+      "desc": "geologic feature in Patom Highland Russia",
+      "url": "https://en.wikipedia.org/wiki/Patomskiy_crater",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Quetena Volcano",
+      "aliases": [],
+      "desc": "mountain in Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Quetena",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Ra Patera",
+      "aliases": [],
+      "desc": "patera on Io",
+      "url": "https://en.wikipedia.org/wiki/Ra_Patera",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Reclus",
+      "aliases": [],
+      "desc": "volcano located in the Southern Patagonian Ice Field, Chile",
+      "url": "https://en.wikipedia.org/wiki/Reclus_(volcano)",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Sangeang Api",
+      "aliases": [],
+      "desc": "volcano in Sangeang Island",
+      "url": "https://en.wikipedia.org/wiki/Sangeang_Api",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Sete Cidades Massif",
+      "aliases": [],
+      "desc": "mountain and crater lake in Portugal",
+      "url": "https://en.wikipedia.org/wiki/Sete_Cidades_Massif",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Taburete",
+      "aliases": [],
+      "desc": "mountain in El Salvador",
+      "url": "https://en.wikipedia.org/wiki/Taburete",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Tahual",
+      "aliases": [],
+      "desc": "mountain in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Tahual",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Taunshits",
+      "aliases": [],
+      "desc": "volcano located southwest of Lake Kronotskoe, on the Kamchatka Peninsula, Russia",
+      "url": "https://en.wikipedia.org/wiki/Taunshits",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Tavkvetili",
+      "aliases": [],
+      "desc": "mountain in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Tavkvetili",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Ugashik-Peulik",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Ugashik-Peulik",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Ushas Mons",
+      "aliases": [],
+      "desc": "mons on Venus",
+      "url": "https://en.wikipedia.org/wiki/Ushas_Mons",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Volcán Huequi",
+      "aliases": [],
+      "desc": "volcano in Chile",
+      "url": "https://en.wikipedia.org/wiki/Huequi",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Vulcano",
+      "aliases": [],
+      "desc": "volcano on a small volcanic island by the same name in the Tyrrhenian Sea",
+      "url": "https://en.wikipedia.org/wiki/Vulcano_(Sicily)",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Zavaritski Caldera",
+      "aliases": [],
+      "desc": "volcanic crater in the Kuril Islands, Russia",
+      "url": "https://en.wikipedia.org/wiki/Zavaritski_Caldera",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Biu Plateau",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Biu_Plateau",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Bolshoy Semyachik",
+      "aliases": [],
+      "desc": "volcano on Kamchatka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Bolshoy_Semyachik",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Buldir Volcano",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Buldir_Volcano",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Búrfell",
+      "aliases": [],
+      "desc": "mountain in Iceland",
+      "url": "https://en.wikipedia.org/wiki/B%C3%BArfell_(%C3%9Ej%C3%B3rs%C3%A1rdal)",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Ccarhuarazo",
+      "aliases": [],
+      "desc": "vulcano in Peru",
+      "url": "https://en.wikipedia.org/wiki/Ccarhuarazo_(Ayacucho)",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Gareloi Volcano",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Mount_Gareloi",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Gish Bar Patera",
+      "aliases": [],
+      "desc": "patera on Io",
+      "url": "https://en.wikipedia.org/wiki/Gish_Bar_Patera",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Hayes Volcano",
+      "aliases": [],
+      "desc": "mountain in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Hayes_Volcano",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Hoher Hagen",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Hoher_Hagen_(Dransfeld)",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Hrómundartindur",
+      "aliases": [],
+      "desc": "mountain in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Hr%C3%B3mundartindur",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Mentolat",
+      "aliases": [],
+      "desc": "ice-filled caldera on a stratovolcano in Chilean Patagonia",
+      "url": "https://en.wikipedia.org/wiki/Mentolat",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Miño Volcano",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Mi%C3%B1o_Volcano",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Barbaro",
+      "aliases": [],
+      "desc": "mountain in Italy",
+      "url": "https://en.wikipedia.org/wiki/Mount_Barbaro",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Gilbert",
+      "aliases": [],
+      "desc": "mountain in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Mount_Gilbert_(Alaska)",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Kamojang",
+      "aliases": [],
+      "desc": "mountain in West Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kamojang",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Kukak",
+      "aliases": [],
+      "desc": "mountain in Alaska, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kukak",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Lurus",
+      "aliases": [],
+      "desc": "mountain in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Lurus",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Masaraga",
+      "aliases": [],
+      "desc": "mountain in the Philippines",
+      "url": "https://en.wikipedia.org/wiki/Mount_Masaraga",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Parker",
+      "aliases": [],
+      "desc": "stratovolcano on Mindanao island in the Philippines",
+      "url": "https://en.wikipedia.org/wiki/Mount_Melibengoy",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Palpana",
+      "aliases": [],
+      "desc": "mountain in Antofagasta Region, Chile",
+      "url": "https://en.wikipedia.org/wiki/Palpana",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Pico do Cabugi",
+      "aliases": [],
+      "desc": "brazil's extinct volcano",
+      "url": "https://en.wikipedia.org/wiki/Pico_do_Cabugi",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Robledo",
+      "aliases": [],
+      "desc": "mountain in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Blanco_(volcano)",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "San Pablo",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/San_Pablo_(volcano)",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Smirnov",
+      "aliases": [],
+      "desc": "mountain in Russia",
+      "url": "https://en.wikipedia.org/wiki/Smirnov_(volcano)",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Snæfell",
+      "aliases": [],
+      "desc": "mountain in Iceland, Austurland",
+      "url": "https://en.wikipedia.org/wiki/Sn%C3%A6fell_(M%C3%BAla%C3%BEing)",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Suchitan",
+      "aliases": [],
+      "desc": "mountain in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Suchitan",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Uliaga Island",
+      "aliases": [],
+      "desc": "island in Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Uliaga_Island",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Amaterasu Patera",
+      "aliases": [],
+      "desc": "patera on Io",
+      "url": "https://en.wikipedia.org/wiki/Amaterasu_Patera",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Bam",
+      "aliases": [],
+      "desc": "island in Papua New Guinea",
+      "url": "https://en.wikipedia.org/wiki/Bam_Island_(Papua_New_Guinea)",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Brothers Seamount",
+      "aliases": [],
+      "desc": "seamount located off New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Brothers_Seamount",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Carrán-Los Venados",
+      "aliases": [],
+      "desc": "mountain in Chile",
+      "url": "https://en.wikipedia.org/wiki/Carr%C3%A1n-Los_Venados",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Cerro Prieto",
+      "aliases": [],
+      "desc": "volcano in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Prieto",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Dazhbog Patera",
+      "aliases": [],
+      "desc": "patera on Io",
+      "url": "https://en.wikipedia.org/wiki/Dazhbog_Patera",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Emperor of China",
+      "aliases": [],
+      "desc": "volcano in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Emperor_of_China_(volcano)",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Fueguino",
+      "aliases": [],
+      "desc": "Volcanic field in Cook island, Chile",
+      "url": "https://en.wikipedia.org/wiki/Fueguino",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "Hermonit Mountain",
+      "aliases": [],
+      "desc": "mountain in Israel",
+      "url": "https://en.wikipedia.org/wiki/Mount_Hermonit",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "Hoher List",
+      "aliases": [],
+      "desc": "hill in Germany",
+      "url": "https://en.wikipedia.org/wiki/Hoher_List",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

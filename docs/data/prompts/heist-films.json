@@ -1,0 +1,3168 @@
+{
+  "id": "heist-films",
+  "prompt": "Name a heist film",
+  "topic": "Crime & Capers",
+  "answers": [
+    {
+      "name": "Inception",
+      "aliases": [],
+      "desc": "2010 film directed by Christopher Nolan",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "The Usual Suspects",
+      "aliases": [],
+      "desc": "1995 film directed by Bryan Singer",
+      "url": "https://en.wikipedia.org/wiki/The_Usual_Suspects",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Fast Five",
+      "aliases": [],
+      "desc": "2011 film directed by Justin Lin",
+      "url": "https://en.wikipedia.org/wiki/Fast_Five",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Furious 7",
+      "aliases": [],
+      "desc": "2015 film directed by James Wan",
+      "url": "https://en.wikipedia.org/wiki/Furious_7",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Mission: Impossible",
+      "aliases": [],
+      "desc": "1996 film directed by Brian De Palma",
+      "url": "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Dog Day Afternoon",
+      "aliases": [],
+      "desc": "1975 film directed by Sidney Lumet",
+      "url": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Public Enemies",
+      "aliases": [],
+      "desc": "2009 film directed by Michael Mann",
+      "url": "https://en.wikipedia.org/wiki/Public_Enemies_(2009_film)",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "The Wild Bunch",
+      "aliases": [],
+      "desc": "1969 film by Sam Peckinpah",
+      "url": "https://en.wikipedia.org/wiki/The_Wild_Bunch",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Jackie Brown",
+      "aliases": [],
+      "desc": "1997 film directed by Quentin Tarantino",
+      "url": "https://en.wikipedia.org/wiki/Jackie_Brown",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "A Fish Called Wanda",
+      "aliases": [],
+      "desc": "1988 British-American heist comedy film",
+      "url": "https://en.wikipedia.org/wiki/A_Fish_Called_Wanda",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "The Pink Panther",
+      "aliases": [],
+      "desc": "1963 film by Blake Edwards",
+      "url": "https://en.wikipedia.org/wiki/The_Pink_Panther_(1963_film)",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Bad Boys",
+      "aliases": [],
+      "desc": "1995 film directed by Michael Bay",
+      "url": "https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "The Asphalt Jungle",
+      "aliases": [],
+      "desc": "1950 film by John Huston",
+      "url": "https://en.wikipedia.org/wiki/The_Asphalt_Jungle",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "The Man from U.N.C.L.E.",
+      "aliases": [],
+      "desc": "2015 film directed by Guy Ritchie",
+      "url": "https://en.wikipedia.org/wiki/The_Man_from_U.N.C.L.E._(film)",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Ocean's 8",
+      "aliases": [],
+      "desc": "2018 film by Gary Ross",
+      "url": "https://en.wikipedia.org/wiki/Ocean%27s_8",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Ronin",
+      "aliases": [],
+      "desc": "1998 film directed by John Frankenheimer",
+      "url": "https://en.wikipedia.org/wiki/Ronin_(film)",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "The Killing",
+      "aliases": [],
+      "desc": "1956 film by Stanley Kubrick",
+      "url": "https://en.wikipedia.org/wiki/The_Killing_(film)",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "The Town",
+      "aliases": [],
+      "desc": "2010 film directed by Ben Affleck",
+      "url": "https://en.wikipedia.org/wiki/The_Town_(2010_film)",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Hell or High Water",
+      "aliases": [],
+      "desc": "2016 film directed by David Mackenzie",
+      "url": "https://en.wikipedia.org/wiki/Hell_or_High_Water_(film)",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Parker",
+      "aliases": [],
+      "desc": "2013 film directed by Taylor Hackford",
+      "url": "https://en.wikipedia.org/wiki/Parker_(2013_film)",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Swordfish",
+      "aliases": [],
+      "desc": "2001 film directed by Dominic Sena",
+      "url": "https://en.wikipedia.org/wiki/Swordfish_(film)",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Entrapment",
+      "aliases": [],
+      "desc": "1999 film by Jon Amiel",
+      "url": "https://en.wikipedia.org/wiki/Entrapment_(film)",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "It's a Mad, Mad, Mad, Mad World",
+      "aliases": [],
+      "desc": "1963 film by Stanley Kramer",
+      "url": "https://en.wikipedia.org/wiki/It%27s_a_Mad,_Mad,_Mad,_Mad_World",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Point Break",
+      "aliases": [],
+      "desc": "1991 film by Kathryn Bigelow",
+      "url": "https://en.wikipedia.org/wiki/Point_Break",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "The A-Team",
+      "aliases": [],
+      "desc": "2010 film directed by Joe Carnahan",
+      "url": "https://en.wikipedia.org/wiki/The_A-Team_(film)",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "The Getaway",
+      "aliases": [],
+      "desc": "1972 film by Sam Peckinpah",
+      "url": "https://en.wikipedia.org/wiki/The_Getaway_(1972_film)",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "The Score",
+      "aliases": [],
+      "desc": "2001 film by Frank Oz",
+      "url": "https://en.wikipedia.org/wiki/The_Score_(2001_film)",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "2 Guns",
+      "aliases": [],
+      "desc": "2013 film by Baltasar Kormákur",
+      "url": "https://en.wikipedia.org/wiki/2_Guns",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Take the Money and Run",
+      "aliases": [],
+      "desc": "1969 film by Woody Allen",
+      "url": "https://en.wikipedia.org/wiki/Take_the_Money_and_Run_(film)",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "How to Steal a Million",
+      "aliases": [],
+      "desc": "1966 film by William Wyler",
+      "url": "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Topkapi",
+      "aliases": [],
+      "desc": "1964 film directed by Jules Dassin",
+      "url": "https://en.wikipedia.org/wiki/Topkapi_(film)",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Bound",
+      "aliases": [],
+      "desc": "1996 film directed by The Wachowskis",
+      "url": "https://en.wikipedia.org/wiki/Bound_(1996_film)",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Dhoom 2",
+      "aliases": [],
+      "desc": "2006 film directed by Sanjay Gadhvi",
+      "url": "https://en.wikipedia.org/wiki/Dhoom_2",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Dhoom 3",
+      "aliases": [],
+      "desc": "2013 Hindi film directed by Vijay Krishna Acharya",
+      "url": "https://en.wikipedia.org/wiki/Dhoom_3",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Bandidas",
+      "aliases": [],
+      "desc": "2006 film by Joachim Rønning, Espen Sandberg",
+      "url": "https://en.wikipedia.org/wiki/Bandidas",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Going in Style",
+      "aliases": [],
+      "desc": "2017 film by Zach Braff",
+      "url": "https://en.wikipedia.org/wiki/Going_in_Style_(2017_film)",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Man on a Ledge",
+      "aliases": [],
+      "desc": "2012 film directed by Asger Leth",
+      "url": "https://en.wikipedia.org/wiki/Man_on_a_Ledge",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Matchstick Men",
+      "aliases": [],
+      "desc": "2003 film directed by Ridley Scott",
+      "url": "https://en.wikipedia.org/wiki/Matchstick_Men",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Big Deal on Madonna Street",
+      "aliases": [],
+      "desc": "1958 film by Mario Monicelli",
+      "url": "https://en.wikipedia.org/wiki/Big_Deal_on_Madonna_Street",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Fun with Dick and Jane",
+      "aliases": [],
+      "desc": "2005 film by Dean Parisot",
+      "url": "https://en.wikipedia.org/wiki/Fun_with_Dick_and_Jane_(2005_film)",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Hudson Hawk",
+      "aliases": [],
+      "desc": "1991 film by Michael Lehmann",
+      "url": "https://en.wikipedia.org/wiki/Hudson_Hawk",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Out of Sight",
+      "aliases": [],
+      "desc": "1998 film by Steven Soderbergh",
+      "url": "https://en.wikipedia.org/wiki/Out_of_Sight",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "The Return of the Pink Panther",
+      "aliases": [],
+      "desc": "1975 film by Blake Edwards",
+      "url": "https://en.wikipedia.org/wiki/The_Return_of_the_Pink_Panther",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Dhoom",
+      "aliases": [],
+      "desc": "2004 Hindi film directed by Sanjay Gadhvi",
+      "url": "https://en.wikipedia.org/wiki/Dhoom",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Le Cercle rouge",
+      "aliases": [],
+      "desc": "1970 film by Jean-Pierre Melville",
+      "url": "https://en.wikipedia.org/wiki/Le_Cercle_Rouge",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Logan Lucky",
+      "aliases": [],
+      "desc": "2017 film directed by Steven Soderbergh",
+      "url": "https://en.wikipedia.org/wiki/Logan_Lucky",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Ocean's 11",
+      "aliases": [],
+      "desc": "1960 heist film directed by Lewis Milestone",
+      "url": "https://en.wikipedia.org/wiki/Ocean%27s_11",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "The Nut Job",
+      "aliases": [],
+      "desc": "2014 computer-animated comedy film by Peter Lepeniotis",
+      "url": "https://en.wikipedia.org/wiki/The_Nut_Job",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Before the Devil Knows You're Dead",
+      "aliases": [],
+      "desc": "2007 US film directed by Sidney Lumet",
+      "url": "https://en.wikipedia.org/wiki/Before_the_Devil_Knows_You%27re_Dead",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Sneakers",
+      "aliases": [],
+      "desc": "1992 film directed by Phil Alden Robinson",
+      "url": "https://en.wikipedia.org/wiki/Sneakers_(1992_film)",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Widows",
+      "aliases": [],
+      "desc": "2018 film directed by Steve McQueen",
+      "url": "https://en.wikipedia.org/wiki/Widows_(2018_film)",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Den of Thieves",
+      "aliases": [],
+      "desc": "2018 film by Christian Gudegast",
+      "url": "https://en.wikipedia.org/wiki/Den_of_Thieves_(film)",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Happy New Year",
+      "aliases": [],
+      "desc": "2014 film directed by Farah Khan",
+      "url": "https://en.wikipedia.org/wiki/Happy_New_Year_(2014_film)",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "High Sierra",
+      "aliases": [],
+      "desc": "1941 film by Raoul Walsh",
+      "url": "https://en.wikipedia.org/wiki/High_Sierra_(film)",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Paul Blart: Mall Cop",
+      "aliases": [],
+      "desc": "2009 film directed by Steve Carr",
+      "url": "https://en.wikipedia.org/wiki/Paul_Blart:_Mall_Cop",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "The Bank Job",
+      "aliases": [],
+      "desc": "2008 film directed by Roger Donaldson",
+      "url": "https://en.wikipedia.org/wiki/The_Bank_Job",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Bandits",
+      "aliases": [],
+      "desc": "2001 film by Barry Levinson",
+      "url": "https://en.wikipedia.org/wiki/Bandits_(2001_film)",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Getaway",
+      "aliases": [],
+      "desc": "2013 film by Courtney Solomon",
+      "url": "https://en.wikipedia.org/wiki/Getaway_(2013_film)",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Sexy Beast",
+      "aliases": [],
+      "desc": "2000 film directed by Jonathan Glazer",
+      "url": "https://en.wikipedia.org/wiki/Sexy_Beast",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "The Taking of Pelham One Two Three",
+      "aliases": [],
+      "desc": "1974 film by Joseph Sargent",
+      "url": "https://en.wikipedia.org/wiki/The_Taking_of_Pelham_One_Two_Three_(1974_film)",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Ambulance",
+      "aliases": [],
+      "desc": "2022 film directed by Michael Bay",
+      "url": "https://en.wikipedia.org/wiki/Ambulance_(2022_film)",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Blue Streak",
+      "aliases": [],
+      "desc": "1999 film by Les Mayfield",
+      "url": "https://en.wikipedia.org/wiki/Blue_Streak_(film)",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Layer Cake",
+      "aliases": [],
+      "desc": "2004 film by Matthew Vaughn",
+      "url": "https://en.wikipedia.org/wiki/Layer_Cake_(film)",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Rififi",
+      "aliases": [],
+      "desc": "1955 film by Jules Dassin",
+      "url": "https://en.wikipedia.org/wiki/Rififi",
+      "rank": 64,
+      "tier": "gem",
+      "fact": "Its 1955 32-minute silent safe-cracking scene was copied by real burglars across Europe."
+    },
+    {
+      "name": "The Grifters",
+      "aliases": [],
+      "desc": "1990 film directed by Stephen Frears",
+      "url": "https://en.wikipedia.org/wiki/The_Grifters_(film)",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "The Ladykillers",
+      "aliases": [],
+      "desc": "1955 crime comedy film directed by Alexander Mackendrick",
+      "url": "https://en.wikipedia.org/wiki/The_Ladykillers_(1955_film)",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "The Pink Panther Strikes Again",
+      "aliases": [],
+      "desc": "1976 film by Blake Edwards",
+      "url": "https://en.wikipedia.org/wiki/The_Pink_Panther_Strikes_Again",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Thunderbolt and Lightfoot",
+      "aliases": [],
+      "desc": "1974 film by Michael Cimino",
+      "url": "https://en.wikipedia.org/wiki/Thunderbolt_and_Lightfoot",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Un flic",
+      "aliases": [],
+      "desc": "1972 film by Jean-Pierre Melville",
+      "url": "https://en.wikipedia.org/wiki/Un_flic",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Army of the Dead",
+      "aliases": [],
+      "desc": "2021 film directed by Zack Snyder",
+      "url": "https://en.wikipedia.org/wiki/Army_of_the_Dead",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Bande à part",
+      "aliases": [],
+      "desc": "1964 film by Jean-Luc Godard",
+      "url": "https://en.wikipedia.org/wiki/Bande_%C3%A0_part_(film)",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Bottle Rocket",
+      "aliases": [],
+      "desc": "1996 film by Wes Anderson",
+      "url": "https://en.wikipedia.org/wiki/Bottle_Rocket",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Le clan des siciliens",
+      "aliases": [],
+      "desc": "1969 French-Italien film by Henri Verneuil",
+      "url": "https://en.wikipedia.org/wiki/The_Sicilian_Clan",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Small Time Crooks",
+      "aliases": [],
+      "desc": "2000 film directed by Woody Allen",
+      "url": "https://en.wikipedia.org/wiki/Small_Time_Crooks",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "The Driver",
+      "aliases": [],
+      "desc": "1978 film directed by Walter Hill",
+      "url": "https://en.wikipedia.org/wiki/The_Driver",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "3000 Miles to Graceland",
+      "aliases": [],
+      "desc": "2001 film by Demian Lichtenstein",
+      "url": "https://en.wikipedia.org/wiki/3000_Miles_to_Graceland",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Cradle 2 the Grave",
+      "aliases": [],
+      "desc": "2003 film by Andrzej Bartkowiak",
+      "url": "https://en.wikipedia.org/wiki/Cradle_2_the_Grave",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Death Race 2",
+      "aliases": [],
+      "desc": "2010 film directed by Roel Reiné",
+      "url": "https://en.wikipedia.org/wiki/Death_Race_2",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Don't Say a Word",
+      "aliases": [],
+      "desc": "2001 film directed by Gary Fleder",
+      "url": "https://en.wikipedia.org/wiki/Don%27t_Say_a_Word",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Grisbi",
+      "aliases": [],
+      "desc": "1954 film by Jacques Becker",
+      "url": "https://en.wikipedia.org/wiki/Touchez_pas_au_grisbi",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nine Queens",
+      "aliases": [],
+      "desc": "2000 film by Fabián Bielinsky",
+      "url": "https://en.wikipedia.org/wiki/Nine_Queens",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Point Blank",
+      "aliases": [],
+      "desc": "1967 American crime film directed by John Boorman",
+      "url": "https://en.wikipedia.org/wiki/Point_Blank_(1967_film)",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Reindeer Games",
+      "aliases": [],
+      "desc": "2000 film by John Frankenheimer",
+      "url": "https://en.wikipedia.org/wiki/Reindeer_Games",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Heist",
+      "aliases": [],
+      "desc": "2001 film by David Mamet",
+      "url": "https://en.wikipedia.org/wiki/Heist_(2001_film)",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The 51st State",
+      "aliases": [],
+      "desc": "2001 film directed by Ronny Yu",
+      "url": "https://en.wikipedia.org/wiki/The_51st_State",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Angels' Share",
+      "aliases": [],
+      "desc": "2012 film by Ken Loach",
+      "url": "https://en.wikipedia.org/wiki/The_Angels%27_Share",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Army of Thieves",
+      "aliases": [],
+      "desc": "2021 film directed by Matthias Schweighöfer",
+      "url": "https://en.wikipedia.org/wiki/Army_of_Thieves",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chaos",
+      "aliases": [],
+      "desc": "2005 film by Tony Giglio",
+      "url": "https://en.wikipedia.org/wiki/Chaos_(2005_action_film)",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "JCVD",
+      "aliases": [],
+      "desc": "2008 film by Mabrouk El Mechri",
+      "url": "https://en.wikipedia.org/wiki/JCVD_(film)",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The First Great Train Robbery",
+      "aliases": [],
+      "desc": "1978 film by Michael Crichton",
+      "url": "https://en.wikipedia.org/wiki/The_First_Great_Train_Robbery",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The People Under the Stairs",
+      "aliases": [],
+      "desc": "1991 film directed by Wes Craven",
+      "url": "https://en.wikipedia.org/wiki/The_People_Under_the_Stairs",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thunderbirds",
+      "aliases": [],
+      "desc": "2004 film directed by Jonathan Frakes",
+      "url": "https://en.wikipedia.org/wiki/Thunderbirds_(2004_film)",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "After the Fox",
+      "aliases": [],
+      "desc": "1966 British-Italian English language film directed by Vittorio De Sica",
+      "url": "https://en.wikipedia.org/wiki/After_the_Fox",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Catch That Kid",
+      "aliases": [],
+      "desc": "2004 film by Bart Freundlich",
+      "url": "https://en.wikipedia.org/wiki/Catch_That_Kid",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Family Business",
+      "aliases": [],
+      "desc": "1989 film by Sidney Lumet",
+      "url": "https://en.wikipedia.org/wiki/Family_Business_(1989_film)",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mad Money",
+      "aliases": [],
+      "desc": "2008 film directed by Callie Khouri",
+      "url": "https://en.wikipedia.org/wiki/Mad_Money_(film)",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Muppets Most Wanted",
+      "aliases": [],
+      "desc": "2014 film directed by James Bobin",
+      "url": "https://en.wikipedia.org/wiki/Muppets_Most_Wanted",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Quick Change",
+      "aliases": [],
+      "desc": "1990 film by Bill Murray, Howard Franklin",
+      "url": "https://en.wikipedia.org/wiki/Quick_Change",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Anderson Tapes",
+      "aliases": [],
+      "desc": "1971 film by Sidney Lumet",
+      "url": "https://en.wikipedia.org/wiki/The_Anderson_Tapes",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The War Wagon",
+      "aliases": [],
+      "desc": "1967 film directed by Burt Kennedy",
+      "url": "https://en.wikipedia.org/wiki/The_War_Wagon",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Way of the Gun",
+      "aliases": [],
+      "desc": "2000 film by Christopher McQuarrie",
+      "url": "https://en.wikipedia.org/wiki/The_Way_of_the_Gun",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Any Number Can Win",
+      "aliases": [],
+      "desc": "1963 film by Henri Verneuil",
+      "url": "https://en.wikipedia.org/wiki/Any_Number_Can_Win_(film)",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Blood and Wine",
+      "aliases": [],
+      "desc": "1996 film by Bob Rafelson",
+      "url": "https://en.wikipedia.org/wiki/Blood_and_Wine",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charley Varrick",
+      "aliases": [],
+      "desc": "1973 film by Don Siegel",
+      "url": "https://en.wikipedia.org/wiki/Charley_Varrick",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Criss Cross",
+      "aliases": [],
+      "desc": "1950 film by Robert Siodmak",
+      "url": "https://en.wikipedia.org/wiki/Criss_Cross_(film)",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gun Crazy",
+      "aliases": [],
+      "desc": "1950 film directed by Joseph H. Lewis",
+      "url": "https://en.wikipedia.org/wiki/Gun_Crazy",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hard Rain",
+      "aliases": [],
+      "desc": "1998 film by Mikael Salomon",
+      "url": "https://en.wikipedia.org/wiki/Hard_Rain_(film)",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Harlem Nights",
+      "aliases": [],
+      "desc": "1989 film directed by Eddie Murphy",
+      "url": "https://en.wikipedia.org/wiki/Harlem_Nights",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Johnny Handsome",
+      "aliases": [],
+      "desc": "1989 film by Walter Hill",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Handsome",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Locked Down",
+      "aliases": [],
+      "desc": "2021 film directed by Doug Liman",
+      "url": "https://en.wikipedia.org/wiki/Locked_Down_(film)",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "No Sudden Move",
+      "aliases": [],
+      "desc": "2021 film by Steven Soderbergh",
+      "url": "https://en.wikipedia.org/wiki/No_Sudden_Move",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pickup on South Street",
+      "aliases": [],
+      "desc": "1953 film by Samuel Fuller",
+      "url": "https://en.wikipedia.org/wiki/Pickup_on_South_Street",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Setup",
+      "aliases": [],
+      "desc": "2011 film by Mike Gunther",
+      "url": "https://en.wikipedia.org/wiki/Setup_(2011_film)",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Takers",
+      "aliases": [],
+      "desc": "2010 film by John Luessenhop",
+      "url": "https://en.wikipedia.org/wiki/Takers",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Perfect Score",
+      "aliases": [],
+      "desc": "2004 film directed by Brian Robbins",
+      "url": "https://en.wikipedia.org/wiki/The_Perfect_Score",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thief",
+      "aliases": [],
+      "desc": "1981 film by Michael Mann",
+      "url": "https://en.wikipedia.org/wiki/Thief_(film)",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trance",
+      "aliases": [],
+      "desc": "2013 film directed by Danny Boyle",
+      "url": "https://en.wikipedia.org/wiki/Trance_(2013_film)",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Empire State",
+      "aliases": [],
+      "desc": "2013 film directed by Dito Montiel",
+      "url": "https://en.wikipedia.org/wiki/Empire_State_(2013_film)",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Metro",
+      "aliases": [],
+      "desc": "1997 American film directed by Thomas Carter",
+      "url": "https://en.wikipedia.org/wiki/Metro_(1997_film)",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sugar & Spice",
+      "aliases": [],
+      "desc": "2001 film by Francine McDougall",
+      "url": "https://en.wikipedia.org/wiki/Sugar_%26_Spice",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Hurricane Heist",
+      "aliases": [],
+      "desc": "2018 film by Rob Cohen",
+      "url": "https://en.wikipedia.org/wiki/The_Hurricane_Heist",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Pope of Greenwich Village",
+      "aliases": [],
+      "desc": "1984 film by Michael Cimino, Stuart Rosenberg",
+      "url": "https://en.wikipedia.org/wiki/The_Pope_of_Greenwich_Village",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Thief of Paris",
+      "aliases": [],
+      "desc": "1967 film by Louis Malle",
+      "url": "https://en.wikipedia.org/wiki/The_Thief_of_Paris",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Vault",
+      "aliases": [],
+      "desc": "2021 film directed by Jaume Balagueró",
+      "url": "https://en.wikipedia.org/wiki/The_Vault_(2021_film)",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treasure of San Gennaro",
+      "aliases": [],
+      "desc": "1966 film by Dino Risi",
+      "url": "https://en.wikipedia.org/wiki/Treasure_of_San_Gennaro",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bad Genius",
+      "aliases": [],
+      "desc": "2017 Thai film by Nattawut Poonpiriya",
+      "url": "https://en.wikipedia.org/wiki/Bad_Genius_(2017_film)",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Flawless",
+      "aliases": [],
+      "desc": "2007 film directed by Michael Radford",
+      "url": "https://en.wikipedia.org/wiki/Flawless_(2007_film)",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Overdrive",
+      "aliases": [],
+      "desc": "2017 film directed by Antonio Negret",
+      "url": "https://en.wikipedia.org/wiki/Overdrive_(2017_film)",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St Trinian's",
+      "aliases": [],
+      "desc": "2007 film directed by Oliver Parker",
+      "url": "https://en.wikipedia.org/wiki/St_Trinian%27s_(film)",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Brain",
+      "aliases": [],
+      "desc": "1969 film by Gérard Oury",
+      "url": "https://en.wikipedia.org/wiki/The_Brain_(1969_film)",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Great Muppet Caper",
+      "aliases": [],
+      "desc": "1981 film directed by Jim Henson",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Muppet_Caper",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Maiden Heist",
+      "aliases": [],
+      "desc": "2009 film by Peter Hewitt",
+      "url": "https://en.wikipedia.org/wiki/The_Maiden_Heist",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Mastermind",
+      "aliases": [],
+      "desc": "2025 film directed by Kelly Reichardt",
+      "url": "https://en.wikipedia.org/wiki/The_Mastermind_(film)",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adieu l'ami",
+      "aliases": [],
+      "desc": "1968 film by Jean Herman",
+      "url": "https://en.wikipedia.org/wiki/Adieu_l%27ami",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Armed and Dangerous",
+      "aliases": [],
+      "desc": "1986 film by Mark L. Lester",
+      "url": "https://en.wikipedia.org/wiki/Armed_and_Dangerous_(1986_film)",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Armored",
+      "aliases": [],
+      "desc": "2009 film directed by Nimród Antal",
+      "url": "https://en.wikipedia.org/wiki/Armored_(film)",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Le deuxième souffle",
+      "aliases": [],
+      "desc": "1966 film by Jean-Pierre Melville",
+      "url": "https://en.wikipedia.org/wiki/Le_Deuxi%C3%A8me_souffle_(1966_film)",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Let's Rob the Bank",
+      "aliases": [],
+      "desc": "1964 film by Jean Girault",
+      "url": "https://en.wikipedia.org/wiki/Let%27s_Rob_the_Bank",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Masterminds",
+      "aliases": [],
+      "desc": "2016 film by Jared Hess",
+      "url": "https://en.wikipedia.org/wiki/Masterminds_(2016_film)",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "No Good Deed",
+      "aliases": [],
+      "desc": "2002 film by Bob Rafelson",
+      "url": "https://en.wikipedia.org/wiki/No_Good_Deed_(2002_film)",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shade",
+      "aliases": [],
+      "desc": "2003 film directed by Damian Nieman",
+      "url": "https://en.wikipedia.org/wiki/Shade_(film)",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Burglars",
+      "aliases": [],
+      "desc": "1971 film by Henri Verneuil",
+      "url": "https://en.wikipedia.org/wiki/The_Burglars",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Real McCoy",
+      "aliases": [],
+      "desc": "1993 film by Russell Mulcahy",
+      "url": "https://en.wikipedia.org/wiki/The_Real_McCoy_(film)",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "American Heist",
+      "aliases": [],
+      "desc": "2014 film directed by Sarik Andreasyan",
+      "url": "https://en.wikipedia.org/wiki/American_Heist",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Killing Zoe",
+      "aliases": [],
+      "desc": "1994 film by Roger Avary",
+      "url": "https://en.wikipedia.org/wiki/Killing_Zoe",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lift",
+      "aliases": [],
+      "desc": "2024 film directed by F. Gary Gray",
+      "url": "https://en.wikipedia.org/wiki/Lift_(2024_film)",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robot & Frank",
+      "aliases": [],
+      "desc": "2012 film directed by Jake Schreier",
+      "url": "https://en.wikipedia.org/wiki/Robot_%26_Frank",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Short Circuit 2",
+      "aliases": [],
+      "desc": "1988 film by Kenneth Johnson",
+      "url": "https://en.wikipedia.org/wiki/Short_Circuit_2",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "So Close",
+      "aliases": [],
+      "desc": "2002 film by Corey Yuen",
+      "url": "https://en.wikipedia.org/wiki/So_Close_(film)",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Big Hit",
+      "aliases": [],
+      "desc": "1998 film by Kirk Wong",
+      "url": "https://en.wikipedia.org/wiki/The_Big_Hit",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Facts of Murder",
+      "aliases": [],
+      "desc": "1959 Italian film",
+      "url": "https://en.wikipedia.org/wiki/The_Facts_of_Murder",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Hot Rock",
+      "aliases": [],
+      "desc": "1972 film by Peter Yates",
+      "url": "https://en.wikipedia.org/wiki/The_Hot_Rock_(film)",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Lookout",
+      "aliases": [],
+      "desc": "2007 film directed by Scott Frank",
+      "url": "https://en.wikipedia.org/wiki/The_Lookout_(2007_film)",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Big Trouble",
+      "aliases": [],
+      "desc": "2002 American comedy film directed by Barry Sonnenfeld",
+      "url": "https://en.wikipedia.org/wiki/Big_Trouble_(2002_film)",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bob le flambeur",
+      "aliases": [],
+      "desc": "1956 film directed by Jean-Pierre Melville",
+      "url": "https://en.wikipedia.org/wiki/Bob_le_flambeur",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gambit",
+      "aliases": [],
+      "desc": "1966 film by Ronald Neame",
+      "url": "https://en.wikipedia.org/wiki/Gambit_(1966_film)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "House of Games",
+      "aliases": [],
+      "desc": "1987 film directed by David Mamet",
+      "url": "https://en.wikipedia.org/wiki/House_of_Games_(film)",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Miami Blues",
+      "aliases": [],
+      "desc": "1990 film by George Armitage",
+      "url": "https://en.wikipedia.org/wiki/Miami_Blues",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The General",
+      "aliases": [],
+      "desc": "1998 film by John Boorman",
+      "url": "https://en.wikipedia.org/wiki/The_General_(1998_film)",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Instigators",
+      "aliases": [],
+      "desc": "2024 film directed by Doug Liman",
+      "url": "https://en.wikipedia.org/wiki/The_Instigators",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thick as Thieves",
+      "aliases": [],
+      "desc": "2009 film by Mimi Leder",
+      "url": "https://en.wikipedia.org/wiki/Thick_as_Thieves_(2009_film)",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wanda",
+      "aliases": [],
+      "desc": "1971 film by Barbara Loden",
+      "url": "https://en.wikipedia.org/wiki/Wanda_(film)",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fountain of Youth",
+      "aliases": [],
+      "desc": "2025 film directed by Guy Ritchie",
+      "url": "https://en.wikipedia.org/wiki/Fountain_of_Youth_(film)",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Retribution",
+      "aliases": [],
+      "desc": "2023 film directed by Nimród Antal",
+      "url": "https://en.wikipedia.org/wiki/Retribution_(2023_film)",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robin and the 7 Hoods",
+      "aliases": [],
+      "desc": "1964 film by Gordon Douglas",
+      "url": "https://en.wikipedia.org/wiki/Robin_and_the_7_Hoods",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Superfast!",
+      "aliases": [],
+      "desc": "2015 film by Jason Friedberg and Aaron Seltzer",
+      "url": "https://en.wikipedia.org/wiki/Superfast!",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Misfits",
+      "aliases": [],
+      "desc": "2021 film directed by Renny Harlin",
+      "url": "https://en.wikipedia.org/wiki/The_Misfits_(2021_film)",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Thieves",
+      "aliases": [],
+      "desc": "2012 film by Choi Dong-hun",
+      "url": "https://en.wikipedia.org/wiki/The_Thieves",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vabank",
+      "aliases": [],
+      "desc": "1981 Polish film by Juliusz Machulski",
+      "url": "https://en.wikipedia.org/wiki/Vabank",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "A Gang Story",
+      "aliases": [],
+      "desc": "2011 film by Olivier Marchal",
+      "url": "https://en.wikipedia.org/wiki/A_Gang_Story",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Confidence",
+      "aliases": [],
+      "desc": "2003 film by James Foley",
+      "url": "https://en.wikipedia.org/wiki/Confidence_(2003_film)",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Danger: Diabolik",
+      "aliases": [],
+      "desc": "1968 film directed by Mario Bava",
+      "url": "https://en.wikipedia.org/wiki/Danger:_Diabolik",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dillinger",
+      "aliases": [],
+      "desc": "1973 film by John Milius",
+      "url": "https://en.wikipedia.org/wiki/Dillinger_(1973_film)",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "How to Rob a Bank",
+      "aliases": [],
+      "desc": "2026 film directed by David Leitch",
+      "url": "https://en.wikipedia.org/wiki/How_to_Rob_a_Bank_(2026_film)",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "La bonne année",
+      "aliases": [],
+      "desc": "1973 film by Claude Lelouch",
+      "url": "https://en.wikipedia.org/wiki/Happy_New_Year_(1973_film)",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marauders",
+      "aliases": [],
+      "desc": "2016 film by Steven C. Miller",
+      "url": "https://en.wikipedia.org/wiki/Marauders_(2016_film)",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Odds Against Tomorrow",
+      "aliases": [],
+      "desc": "1959 film by Robert Wise",
+      "url": "https://en.wikipedia.org/wiki/Odds_Against_Tomorrow",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Players",
+      "aliases": [],
+      "desc": "2012 film directed by Abbas and Mustan Burmawalla",
+      "url": "https://en.wikipedia.org/wiki/Players_(2012_film)",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Son of a Gun",
+      "aliases": [],
+      "desc": "2014 film by Julius Avery",
+      "url": "https://en.wikipedia.org/wiki/Son_of_a_Gun_(film)",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Princess and the Warrior",
+      "aliases": [],
+      "desc": "2000 film by Tom Tykwer",
+      "url": "https://en.wikipedia.org/wiki/The_Princess_and_the_Warrior",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Spanish Prisoner",
+      "aliases": [],
+      "desc": "1997 film by David Mamet",
+      "url": "https://en.wikipedia.org/wiki/The_Spanish_Prisoner",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Who Is Cletis Tout?",
+      "aliases": [],
+      "desc": "2001 film",
+      "url": "https://en.wikipedia.org/wiki/Who_Is_Cletis_Tout%3F",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fuze",
+      "aliases": [],
+      "desc": "2025 film directed by David Mackenzie",
+      "url": "https://en.wikipedia.org/wiki/Fuze_(film)",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gone in 60 Seconds",
+      "aliases": [],
+      "desc": "1974 film by H. B. Halicki",
+      "url": "https://en.wikipedia.org/wiki/Gone_in_60_Seconds_(1974_film)",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hold-Up",
+      "aliases": [],
+      "desc": "1985 film by Alexandre Arcady",
+      "url": "https://en.wikipedia.org/wiki/Hold-Up_(1985_film)",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Incorrigible",
+      "aliases": [],
+      "desc": "1975 film by Philippe de Broca",
+      "url": "https://en.wikipedia.org/wiki/Incorrigible_(1975_film)",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Set It Off",
+      "aliases": [],
+      "desc": "1996 film directed by F. Gary Gray",
+      "url": "https://en.wikipedia.org/wiki/Set_It_Off_(film)",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tees Maar Khan",
+      "aliases": [],
+      "desc": "2010 film by Farah Khan",
+      "url": "https://en.wikipedia.org/wiki/Tees_Maar_Khan_(2010_film)",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Brink's Job",
+      "aliases": [],
+      "desc": "1978 film by William Friedkin",
+      "url": "https://en.wikipedia.org/wiki/The_Brink%27s_Job",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Con Artists",
+      "aliases": [],
+      "desc": "1976 film directed by Sergio Corbucci",
+      "url": "https://en.wikipedia.org/wiki/The_Con_Artists_(1976_film)",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Con Is On",
+      "aliases": [],
+      "desc": "2017 film by James Oakley",
+      "url": "https://en.wikipedia.org/wiki/The_Con_Is_On",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "A Day to Die",
+      "aliases": [],
+      "desc": "2022 film directed by Wes Miller",
+      "url": "https://en.wikipedia.org/wiki/A_Day_to_Die",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "And Hope to Die",
+      "aliases": [],
+      "desc": "1972 film directed by René Clément",
+      "url": "https://en.wikipedia.org/wiki/And_Hope_to_Die",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Best Laid Plans",
+      "aliases": [],
+      "desc": "1999 film directed by Mike Barker",
+      "url": "https://en.wikipedia.org/wiki/Best_Laid_Plans_(1999_film)",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Candleshoe",
+      "aliases": [],
+      "desc": "1977 film directed by Norman Tokar",
+      "url": "https://en.wikipedia.org/wiki/Candleshoe",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cash",
+      "aliases": [],
+      "desc": "2008 film by Éric Besnard",
+      "url": "https://en.wikipedia.org/wiki/Cash_(2008_film)",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cat Chaser",
+      "aliases": [],
+      "desc": "1989 film by Abel Ferrara",
+      "url": "https://en.wikipedia.org/wiki/Cat_Chaser",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crackers",
+      "aliases": [],
+      "desc": "1984 film by Louis Malle",
+      "url": "https://en.wikipedia.org/wiki/Crackers_(1984_film)",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Four Ways Out",
+      "aliases": [],
+      "desc": "1951 film by Pietro Germi",
+      "url": "https://en.wikipedia.org/wiki/Four_Ways_Out",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "Harry and Walter Go to New York",
+      "aliases": [],
+      "desc": "1976 film by Mark Rydell",
+      "url": "https://en.wikipedia.org/wiki/Harry_and_Walter_Go_to_New_York",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "Kansas City Confidential",
+      "aliases": [],
+      "desc": "1952 film directed by Phil Karlson",
+      "url": "https://en.wikipedia.org/wiki/Kansas_City_Confidential",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Killer Fish",
+      "aliases": [],
+      "desc": "1979 film by Antonio Margheriti",
+      "url": "https://en.wikipedia.org/wiki/Killer_Fish",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "The Pickup",
+      "aliases": [],
+      "desc": "2025 film directed by Tim Story",
+      "url": "https://en.wikipedia.org/wiki/The_Pickup_(film)",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Twilight's Last Gleaming",
+      "aliases": [],
+      "desc": "1977 film by Robert Aldrich",
+      "url": "https://en.wikipedia.org/wiki/Twilight%27s_Last_Gleaming",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Welcome to Collinwood",
+      "aliases": [],
+      "desc": "2002 film by Anthony Russo, Joe Russo",
+      "url": "https://en.wikipedia.org/wiki/Welcome_to_Collinwood",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "What Doesn't Kill You",
+      "aliases": [],
+      "desc": "2008 film by Brian Goodman",
+      "url": "https://en.wikipedia.org/wiki/What_Doesn%27t_Kill_You_(film)",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Where the Money Is",
+      "aliases": [],
+      "desc": "1999 film by Marek Kanievska",
+      "url": "https://en.wikipedia.org/wiki/Where_the_Money_Is",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "11.6",
+      "aliases": [],
+      "desc": "2013 film by Philippe Godeau",
+      "url": "https://en.wikipedia.org/wiki/11.6",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "A Prize of Gold",
+      "aliases": [],
+      "desc": "1955 film by Mark Robson, Max Catto",
+      "url": "https://en.wikipedia.org/wiki/A_Prize_of_Gold",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Dead Presidents",
+      "aliases": [],
+      "desc": "1995 film directed by Albert Hughes and Allen Hughes",
+      "url": "https://en.wikipedia.org/wiki/Dead_Presidents",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Dirty Mary, Crazy Larry",
+      "aliases": [],
+      "desc": "1974 film by John Hough",
+      "url": "https://en.wikipedia.org/wiki/Dirty_Mary,_Crazy_Larry",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "First Sunday",
+      "aliases": [],
+      "desc": "2008 film directed by David E. Talbert",
+      "url": "https://en.wikipedia.org/wiki/First_Sunday",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Kaante",
+      "aliases": [],
+      "desc": "2002 film by Sanjay Gupta",
+      "url": "https://en.wikipedia.org/wiki/Kaante",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Once a Thief",
+      "aliases": [],
+      "desc": "1991 film by John Woo",
+      "url": "https://en.wikipedia.org/wiki/Once_a_Thief_(1991_film)",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Raffles",
+      "aliases": [],
+      "desc": "1930 film by George Fitzmaurice",
+      "url": "https://en.wikipedia.org/wiki/Raffles_(1930_film)",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Rough Cut",
+      "aliases": [],
+      "desc": "1980 film by Don Siegel",
+      "url": "https://en.wikipedia.org/wiki/Rough_Cut_(1980_film)",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Stander",
+      "aliases": [],
+      "desc": "2003 film by Bronwen Hughes",
+      "url": "https://en.wikipedia.org/wiki/Stander_(film)",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "The Badlanders",
+      "aliases": [],
+      "desc": "1958 film by Delmer Daves",
+      "url": "https://en.wikipedia.org/wiki/The_Badlanders",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "The Forger",
+      "aliases": [],
+      "desc": "2014 film by Philip Martin",
+      "url": "https://en.wikipedia.org/wiki/The_Forger_(2014_film)",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "The Last Exploits of the Olsen Gang",
+      "aliases": [],
+      "desc": "1974 film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Exploits_of_the_Olsen_Gang",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "The League of Gentlemen",
+      "aliases": [],
+      "desc": "1960 film by Basil Dearden",
+      "url": "https://en.wikipedia.org/wiki/The_League_of_Gentlemen_(film)",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "The Olsen Gang Sees Red",
+      "aliases": [],
+      "desc": "1976 film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Olsen_Gang_Sees_Red",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "The Second Wind",
+      "aliases": [],
+      "desc": "2007 film by Alain Corneau",
+      "url": "https://en.wikipedia.org/wiki/The_Second_Wind",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "The Take",
+      "aliases": [],
+      "desc": "upcoming film directed by Fernando Meirelles",
+      "url": "https://en.wikipedia.org/wiki/The_Take_(2027_film)",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "The Window",
+      "aliases": [],
+      "desc": "1949 film by Ted Tetzlaff",
+      "url": "https://en.wikipedia.org/wiki/The_Window_(1949_film)",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Trespass Against Us",
+      "aliases": [],
+      "desc": "2015 film by Adam Smith",
+      "url": "https://en.wikipedia.org/wiki/Trespass_Against_Us",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "5 Against the House",
+      "aliases": [],
+      "desc": "1955 American heist film",
+      "url": "https://en.wikipedia.org/wiki/5_Against_the_House",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "A Man Called Sledge",
+      "aliases": [],
+      "desc": "1970 film by Vic Morrow, Giorgio Gentili",
+      "url": "https://en.wikipedia.org/wiki/A_Man_Called_Sledge",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "A Scandal in Paris",
+      "aliases": [],
+      "desc": "1946 film by Douglas Sirk",
+      "url": "https://en.wikipedia.org/wiki/A_Scandal_in_Paris",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Aankhen",
+      "aliases": [],
+      "desc": "2002 film by Vipul Amrutlal Shah",
+      "url": "https://en.wikipedia.org/wiki/Aankhen_(2002_film)",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Aces Go Places 2",
+      "aliases": [],
+      "desc": "1983 film by Eric Tsang",
+      "url": "https://en.wikipedia.org/wiki/Aces_Go_Places_2",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Butch and Sundance: The Early Days",
+      "aliases": [],
+      "desc": "1979 Western film directed by Richard Lester",
+      "url": "https://en.wikipedia.org/wiki/Butch_and_Sundance:_The_Early_Days",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Charleston",
+      "aliases": [],
+      "desc": "1977 film by Marcello Fondato",
+      "url": "https://en.wikipedia.org/wiki/Charleston_(1977_film)",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Criminal",
+      "aliases": [],
+      "desc": "2004 film directed by Gregory Jacobs",
+      "url": "https://en.wikipedia.org/wiki/Criminal_(2004_film)",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Fiasco in Milan",
+      "aliases": [],
+      "desc": "1959 film by Nanni Loy",
+      "url": "https://en.wikipedia.org/wiki/Audace_colpo_dei_soliti_ignoti",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Foolproof",
+      "aliases": [],
+      "desc": "2003 film by William Phillips",
+      "url": "https://en.wikipedia.org/wiki/Foolproof_(film)",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Le Voyou",
+      "aliases": [],
+      "desc": "1970 film by Claude Lelouch",
+      "url": "https://en.wikipedia.org/wiki/Le_Voyou",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Mes trésors",
+      "aliases": [],
+      "desc": "2017 film by Pascal Bourdiaux",
+      "url": "https://en.wikipedia.org/wiki/Mes_tr%C3%A9sors",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Stone of Destiny",
+      "aliases": [],
+      "desc": "2008 film by Charles Martin Smith",
+      "url": "https://en.wikipedia.org/wiki/Stone_of_Destiny_(2008_film)",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "The Underneath",
+      "aliases": [],
+      "desc": "1995 film by Steven Soderbergh",
+      "url": "https://en.wikipedia.org/wiki/The_Underneath_(film)",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "They Met in Bombay",
+      "aliases": [],
+      "desc": "1941 film by Clarence Brown",
+      "url": "https://en.wikipedia.org/wiki/They_Met_in_Bombay",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Why Me?",
+      "aliases": [],
+      "desc": "1990 film by Gene Quintano",
+      "url": "https://en.wikipedia.org/wiki/Why_Me%3F_(1990_film)",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Atraco a las tres",
+      "aliases": [],
+      "desc": "1962 film by José María Forqué",
+      "url": "https://en.wikipedia.org/wiki/Atraco_a_las_tres",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Best Men",
+      "aliases": [],
+      "desc": "1997 film by Tamra Davis",
+      "url": "https://en.wikipedia.org/wiki/Best_Men",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Caprice",
+      "aliases": [],
+      "desc": "1967 film by Frank Tashlin",
+      "url": "https://en.wikipedia.org/wiki/Caprice_(1967_film)",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Chain of Fools",
+      "aliases": [],
+      "desc": "2000 film directed by Pontus Löwenhielm and Patrick von Krusenstjerna",
+      "url": "https://en.wikipedia.org/wiki/Chain_of_Fools_(film)",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Don't Take God's Children for Wild Geese",
+      "aliases": [],
+      "desc": "1968 film by Michel Audiard",
+      "url": "https://en.wikipedia.org/wiki/Leontine_(film)",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Eenie Meanie",
+      "aliases": [],
+      "desc": "2025 film directed by Shawn Simmons",
+      "url": "https://en.wikipedia.org/wiki/Eenie_Meanie_(film)",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Fitzwilly",
+      "aliases": [],
+      "desc": "1967 film by Delbert Mann",
+      "url": "https://en.wikipedia.org/wiki/Fitzwilly",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Heist of the Century",
+      "aliases": [],
+      "desc": "2020 film directed by Ariel Winograd",
+      "url": "https://en.wikipedia.org/wiki/The_Heist_of_the_Century_(film)",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Kaleidoscope",
+      "aliases": [],
+      "desc": "1966 film by Jack Smight",
+      "url": "https://en.wikipedia.org/wiki/Kaleidoscope_(1966_film)",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Lassiter",
+      "aliases": [],
+      "desc": "1984 film by Roger Young",
+      "url": "https://en.wikipedia.org/wiki/Lassiter_(film)",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Roy",
+      "aliases": [],
+      "desc": "2015 film directed by Vikramjit Singh",
+      "url": "https://en.wikipedia.org/wiki/Roy_(2015_film)",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Sam Whiskey",
+      "aliases": [],
+      "desc": "1969 film by Arnold Laven",
+      "url": "https://en.wikipedia.org/wiki/Sam_Whiskey",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Seven Times Seven",
+      "aliases": [],
+      "desc": "1969 film by Michele Lupo",
+      "url": "https://en.wikipedia.org/wiki/Seven_Times_Seven",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Special 26",
+      "aliases": [],
+      "desc": "2013 Indian heist film by Neeraj Pandey",
+      "url": "https://en.wikipedia.org/wiki/Special_26",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "The Art of the Steal",
+      "aliases": [],
+      "desc": "2013 film directed by Jonathan Sobol",
+      "url": "https://en.wikipedia.org/wiki/The_Art_of_the_Steal_(2013_film)",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "The Criminal",
+      "aliases": [],
+      "desc": "1960 film directed by Joseph Losey",
+      "url": "https://en.wikipedia.org/wiki/The_Criminal_(1960_film)",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "The Delinquents",
+      "aliases": [],
+      "desc": "2023 film directed by Rodrigo Moreno",
+      "url": "https://en.wikipedia.org/wiki/The_Delinquents_(2023_film)",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "The Good Thief",
+      "aliases": [],
+      "desc": "2002 film by Neil Jordan",
+      "url": "https://en.wikipedia.org/wiki/The_Good_Thief_(film)",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "The Happy Thieves",
+      "aliases": [],
+      "desc": "1961 film directed by George Marshall",
+      "url": "https://en.wikipedia.org/wiki/The_Happy_Thieves",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "The Olsen Gang",
+      "aliases": [],
+      "desc": "1968 Danish film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Olsen_Gang_(film)",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "The Split",
+      "aliases": [],
+      "desc": "1968 film by Gordon Flemyng",
+      "url": "https://en.wikipedia.org/wiki/The_Split_(film)",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Armored Car Robbery",
+      "aliases": [],
+      "desc": "1950 film by Richard Fleischer",
+      "url": "https://en.wikipedia.org/wiki/Armored_Car_Robbery",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Catch that girl",
+      "aliases": [],
+      "desc": "2002 film by Hans Fabian Wullenweber",
+      "url": "https://en.wikipedia.org/wiki/Klatret%C3%B8sen",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Crime Spree",
+      "aliases": [],
+      "desc": "2003 film by Brad Mirman",
+      "url": "https://en.wikipedia.org/wiki/Crime_Spree",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Cut Throat City",
+      "aliases": [],
+      "desc": "2020 film directed by RZA",
+      "url": "https://en.wikipedia.org/wiki/Cut_Throat_City",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Dead Heat on a Merry-Go-Round",
+      "aliases": [],
+      "desc": "1966 crime film directed by Bernard Girard",
+      "url": "https://en.wikipedia.org/wiki/Dead_Heat_on_a_Merry-Go-Round",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Der Raub der Mona Lisa",
+      "aliases": [],
+      "desc": "1931 film",
+      "url": "https://en.wikipedia.org/wiki/The_Theft_of_the_Mona_Lisa",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Diamonds",
+      "aliases": [],
+      "desc": "1975 film directed by Menahem Golan",
+      "url": "https://en.wikipedia.org/wiki/Diamonds_(1975_film)",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Grand Slam",
+      "aliases": [],
+      "desc": "1967 film by Giuliano Montaldo",
+      "url": "https://en.wikipedia.org/wiki/Grand_Slam_(1967_film)",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Hard Cash",
+      "aliases": [],
+      "desc": "2002 film directed by Predrag Antonijević",
+      "url": "https://en.wikipedia.org/wiki/Hard_Cash_(2002_film)",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "I Died a Thousand Times",
+      "aliases": [],
+      "desc": "1955 film by Stuart Heisler",
+      "url": "https://en.wikipedia.org/wiki/I_Died_a_Thousand_Times",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Julai",
+      "aliases": [],
+      "desc": "2012 Telugu film directed by Trivikram Srinivas",
+      "url": "https://en.wikipedia.org/wiki/Julayi",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Killer Force",
+      "aliases": [],
+      "desc": "1976 film by Val Guest",
+      "url": "https://en.wikipedia.org/wiki/Killer_Force",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Plastic",
+      "aliases": [],
+      "desc": "2014 film directed by Julian Gilbey",
+      "url": "https://en.wikipedia.org/wiki/Plastic_(2014_film)",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Seven Thieves",
+      "aliases": [],
+      "desc": "1960 film by Henry Hathaway",
+      "url": "https://en.wikipedia.org/wiki/Seven_Thieves",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "The Biggest Bundle of Them All",
+      "aliases": [],
+      "desc": "1968 film by Ken Annakin",
+      "url": "https://en.wikipedia.org/wiki/The_Biggest_Bundle_of_Them_All",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "The Day They Robbed the Bank of England",
+      "aliases": [],
+      "desc": "1960 film by John Guillermin",
+      "url": "https://en.wikipedia.org/wiki/The_Day_They_Robbed_the_Bank_of_England",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "The Doberman Gang",
+      "aliases": [],
+      "desc": "1972 film by Byron Chudnow",
+      "url": "https://en.wikipedia.org/wiki/The_Doberman_Gang",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "The Great St. Louis Bank Robbery",
+      "aliases": [],
+      "desc": "1959 film by Charles Guggenheim",
+      "url": "https://en.wikipedia.org/wiki/The_Great_St._Louis_Bank_Robbery",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "The Light Touch",
+      "aliases": [],
+      "desc": "1951 film by Richard Brooks",
+      "url": "https://en.wikipedia.org/wiki/The_Light_Touch",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "The Olsen Gang on the Track",
+      "aliases": [],
+      "desc": "1975 film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Olsen_Gang_on_the_Track",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "The Silent Partner",
+      "aliases": [],
+      "desc": "1978 film by Daryl Duke",
+      "url": "https://en.wikipedia.org/wiki/The_Silent_Partner_(1978_film)",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "The Thief Who Came to Dinner",
+      "aliases": [],
+      "desc": "1973 film by Bud Yorkin",
+      "url": "https://en.wikipedia.org/wiki/The_Thief_Who_Came_to_Dinner",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Villain",
+      "aliases": [],
+      "desc": "1971 film by Michael Tuchner",
+      "url": "https://en.wikipedia.org/wiki/Villain_(1971_film)",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Wingwomen",
+      "aliases": [],
+      "desc": "2023 film directed by Mélanie Laurent",
+      "url": "https://en.wikipedia.org/wiki/Wingwomen",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Appointment with Danger",
+      "aliases": [],
+      "desc": "1951 film by Lewis Allen",
+      "url": "https://en.wikipedia.org/wiki/Appointment_with_Danger",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Assault on a Queen",
+      "aliases": [],
+      "desc": "1966 film by Jack Donohue",
+      "url": "https://en.wikipedia.org/wiki/Assault_on_a_Queen",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Deadfall",
+      "aliases": [],
+      "desc": "1968 film by Bryan Forbes",
+      "url": "https://en.wikipedia.org/wiki/Deadfall_(1968_film)",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Disorganized Crime",
+      "aliases": [],
+      "desc": "1989 film by Jim Kouf",
+      "url": "https://en.wikipedia.org/wiki/Disorganized_Crime",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Employee of the Month",
+      "aliases": [],
+      "desc": "2004 American film by Mitch Rouse",
+      "url": "https://en.wikipedia.org/wiki/Employee_of_the_Month_(2004_film)",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Face",
+      "aliases": [],
+      "desc": "1997 film directed by Antonia Bird",
+      "url": "https://en.wikipedia.org/wiki/Face_(1997_film)",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Five Minutes to Live",
+      "aliases": [],
+      "desc": "1961 film by Bill Karn",
+      "url": "https://en.wikipedia.org/wiki/Five_Minutes_to_Live",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Full Contact",
+      "aliases": [],
+      "desc": "1992 Hong Kong action film directed by Ringo Lam",
+      "url": "https://en.wikipedia.org/wiki/Full_Contact_(1992_film)",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Mankatha",
+      "aliases": [],
+      "desc": "2011 Tamil film directed by Venkat Prabhu",
+      "url": "https://en.wikipedia.org/wiki/Mankatha",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Marmalade",
+      "aliases": [],
+      "desc": "2024 film directed by Keir O'Donnell",
+      "url": "https://en.wikipedia.org/wiki/Marmalade_(film)",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "No Blood No Tears",
+      "aliases": [],
+      "desc": "2002 film by Ryu Seung-wan",
+      "url": "https://en.wikipedia.org/wiki/No_Blood_No_Tears",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Once Upon a Time",
+      "aliases": [],
+      "desc": "2008 film by Jeong Yong-gi",
+      "url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_(2008_film)",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Popsy Pop",
+      "aliases": [],
+      "desc": "1971 film by Jean Vautrin",
+      "url": "https://en.wikipedia.org/wiki/Popsy_Pop",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "The Linguini Incident",
+      "aliases": [],
+      "desc": "1991 film directed by Richard Shepard",
+      "url": "https://en.wikipedia.org/wiki/The_Linguini_Incident",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "The Master Touch",
+      "aliases": [],
+      "desc": "1972 film by Michele Lupo",
+      "url": "https://en.wikipedia.org/wiki/A_Man_to_Respect",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "The Nurse in the Military Madhouse",
+      "aliases": [],
+      "desc": "1979 film by Mariano Laurenti",
+      "url": "https://en.wikipedia.org/wiki/The_Nurse_in_the_Military_Madhouse",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "The Olsen Gang in a Fix",
+      "aliases": [],
+      "desc": "1969 film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Olsen_Gang_in_a_Fix",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "The Olsen Gang in Jutland",
+      "aliases": [],
+      "desc": "1971 film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Olsen_Gang_in_Jutland",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "They Came to Rob Las Vegas",
+      "aliases": [],
+      "desc": "1968 film by Antonio Isasi-Isasmendi",
+      "url": "https://en.wikipedia.org/wiki/They_Came_to_Rob_Las_Vegas",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "70 Big Ones",
+      "aliases": [],
+      "desc": "2019 film directed by Koldo Serra",
+      "url": "https://en.wikipedia.org/wiki/70_Big_Ones",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "A Cheerful Gang Turns the Earth",
+      "aliases": [],
+      "desc": "2006 film by Tetsu Maeda",
+      "url": "https://en.wikipedia.org/wiki/A_Cheerful_Gang_Turns_the_Earth",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "A Fine Pair",
+      "aliases": [],
+      "desc": "1968 film by Francesco Maselli",
+      "url": "https://en.wikipedia.org/wiki/A_Fine_Pair",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Cash on Demand",
+      "aliases": [],
+      "desc": "1961 film by Quentin Lawrence",
+      "url": "https://en.wikipedia.org/wiki/Cash_on_Demand",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Cent briques et des tuiles",
+      "aliases": [],
+      "desc": "1965 film by Pierre Grimblat",
+      "url": "https://en.wikipedia.org/wiki/Cent_briques_et_des_tuiles",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Cops and Robbers",
+      "aliases": [],
+      "desc": "1973 film by Aram Avakian",
+      "url": "https://en.wikipedia.org/wiki/Cops_and_Robbers_(1973_film)",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Du rififi chez les femmes",
+      "aliases": [],
+      "desc": "1959 film by Alex Joffé",
+      "url": "https://en.wikipedia.org/wiki/Du_rififi_chez_les_femmes",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "High Risk",
+      "aliases": [],
+      "desc": "1981 film by Stewart Raffill",
+      "url": "https://en.wikipedia.org/wiki/High_Risk_(1981_film)",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Jump for Glory",
+      "aliases": [],
+      "desc": "1937 film by Raoul Walsh",
+      "url": "https://en.wikipedia.org/wiki/Jump_for_Glory",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Larceny, Inc.",
+      "aliases": [],
+      "desc": "1942 film by Lloyd Bacon",
+      "url": "https://en.wikipedia.org/wiki/Larceny,_Inc.",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Les Spécialistes",
+      "aliases": [],
+      "desc": "1985 film by Patrice Leconte",
+      "url": "https://en.wikipedia.org/wiki/Les_Sp%C3%A9cialistes",
+      "rank": 317,
+      "tier": "deep"
+    },
+    {
+      "name": "Living & Dying",
+      "aliases": [],
+      "desc": "2007 film by Jon Keeyes",
+      "url": "https://en.wikipedia.org/wiki/Living_%26_Dying",
+      "rank": 318,
+      "tier": "deep"
+    },
+    {
+      "name": "Never a Dull Moment",
+      "aliases": [],
+      "desc": "1968 film directed by Jerry Paris",
+      "url": "https://en.wikipedia.org/wiki/Never_a_Dull_Moment_(1968_film)",
+      "rank": 319,
+      "tier": "deep"
+    },
+    {
+      "name": "Normal Life",
+      "aliases": [],
+      "desc": "1996 film by John McNaughton",
+      "url": "https://en.wikipedia.org/wiki/Normal_Life",
+      "rank": 320,
+      "tier": "deep"
+    },
+    {
+      "name": "Perfect Friday",
+      "aliases": [],
+      "desc": "1970 film by Peter Hall",
+      "url": "https://en.wikipedia.org/wiki/Perfect_Friday",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Pour cent briques",
+      "aliases": [],
+      "desc": "1982 film by Édouard Molinaro",
+      "url": "https://en.wikipedia.org/wiki/Pour_cent_briques,_t%27as_plus_rien...",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Sette uomini d'oro",
+      "aliases": [],
+      "desc": "1965 film by Marco Vicario",
+      "url": "https://en.wikipedia.org/wiki/Seven_Golden_Men",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Seven Golden Men Strike Again",
+      "aliases": [],
+      "desc": "1966 film by Marco Vicario",
+      "url": "https://en.wikipedia.org/wiki/Seven_Golden_Men_Strike_Again",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Six Bridges to Cross",
+      "aliases": [],
+      "desc": "1955 American crime caper film directed by Joseph Pevney",
+      "url": "https://en.wikipedia.org/wiki/Six_Bridges_to_Cross",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Surprise Package",
+      "aliases": [],
+      "desc": "1960 film by Stanley Donen",
+      "url": "https://en.wikipedia.org/wiki/Surprise_Package_(film)",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "The Hard Easy",
+      "aliases": [],
+      "desc": "2005 film by Ari Ryan",
+      "url": "https://en.wikipedia.org/wiki/The_Hard_Easy_(film)",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "The Hard Word",
+      "aliases": [],
+      "desc": "2002 film by Scott Roberts",
+      "url": "https://en.wikipedia.org/wiki/The_Hard_Word",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "The Olsen Gang Goes Crazy",
+      "aliases": [],
+      "desc": "1973 film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Olsen_Gang_Goes_Crazy",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "The Olsen Gang's Big Score",
+      "aliases": [],
+      "desc": "1972 film by Erik Balling",
+      "url": "https://en.wikipedia.org/wiki/The_Olsen_Gang%27s_Big_Score",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "The Trygon Factor",
+      "aliases": [],
+      "desc": "1966 film by Cyril Frankel",
+      "url": "https://en.wikipedia.org/wiki/The_Trygon_Factor",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "The Unholy Garden",
+      "aliases": [],
+      "desc": "1931 film by George Fitzmaurice",
+      "url": "https://en.wikipedia.org/wiki/The_Unholy_Garden",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Traitor's Gate",
+      "aliases": [],
+      "desc": "1964 film by Freddie Francis",
+      "url": "https://en.wikipedia.org/wiki/Traitor%27s_Gate_(film)",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Two Thumbs Up",
+      "aliases": [],
+      "desc": "2015 film",
+      "url": "https://en.wikipedia.org/wiki/Two_Thumbs_Up_(film)",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Un milliard dans un billard",
+      "aliases": [],
+      "desc": "1965 film by Nicolas Gessner",
+      "url": "https://en.wikipedia.org/wiki/Diamonds_Are_Brittle",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "World in My Pocket",
+      "aliases": [],
+      "desc": "1961 film directed by Alvin Rakoff",
+      "url": "https://en.wikipedia.org/wiki/World_in_My_Pocket",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "11 Harrowhouse",
+      "aliases": [],
+      "desc": "1974 film by Aram Avakian",
+      "url": "https://en.wikipedia.org/wiki/11_Harrowhouse",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "A Nightingale Sang in Berkeley Square",
+      "aliases": [],
+      "desc": "1979 British heist film",
+      "url": "https://en.wikipedia.org/wiki/A_Nightingale_Sang_in_Berkeley_Square_(film)",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "A Piece of the Action",
+      "aliases": [],
+      "desc": "1977 film by Sidney Poitier",
+      "url": "https://en.wikipedia.org/wiki/A_Piece_of_the_Action_(film)",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Assigned to Danger",
+      "aliases": [],
+      "desc": "1948 film by Budd Boetticher",
+      "url": "https://en.wikipedia.org/wiki/Assigned_to_Danger",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Bank Shot",
+      "aliases": [],
+      "desc": "1974 film by Gower Champion",
+      "url": "https://en.wikipedia.org/wiki/Bank_Shot",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Car-napping",
+      "aliases": [],
+      "desc": "1980 film by Wigbert Wicker",
+      "url": "https://en.wikipedia.org/wiki/Car-napping",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Collectors",
+      "aliases": [],
+      "desc": "2020 film directed by Park Jung-bae",
+      "url": "https://en.wikipedia.org/wiki/Collectors_(film)",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Crackerjack",
+      "aliases": [],
+      "desc": "1994 film by Michael Mazo",
+      "url": "https://en.wikipedia.org/wiki/Crackerjack_(1994_film)",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Diamonds for Breakfast",
+      "aliases": [],
+      "desc": "1968 film by Christopher Morahan",
+      "url": "https://en.wikipedia.org/wiki/Diamonds_for_Breakfast_(film)",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Firepower",
+      "aliases": [],
+      "desc": "1979 film by Michael Winner",
+      "url": "https://en.wikipedia.org/wiki/Firepower_(1979_film)",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Gonin",
+      "aliases": [],
+      "desc": "1995 film by Takashi Ishii",
+      "url": "https://en.wikipedia.org/wiki/Gonin",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "How to Beat the High Co$t of Living",
+      "aliases": [],
+      "desc": "1980 film by Robert Scheerer",
+      "url": "https://en.wikipedia.org/wiki/How_to_Beat_the_High_Cost_of_Living",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "How to Blow Up a Pipeline",
+      "aliases": [],
+      "desc": "2022 film directed by Daniel Goldhaber",
+      "url": "https://en.wikipedia.org/wiki/How_to_Blow_Up_a_Pipeline_(film)",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Insadong Scandal",
+      "aliases": [],
+      "desc": "2009 film by Park Hee-gon",
+      "url": "https://en.wikipedia.org/wiki/Insadong_Scandal",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Inside Out",
+      "aliases": [],
+      "desc": "1975 film directed by Peter Duffell",
+      "url": "https://en.wikipedia.org/wiki/Inside_Out_(1975_film)",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Lady Ice",
+      "aliases": [],
+      "desc": "1973 film by Tom Gries",
+      "url": "https://en.wikipedia.org/wiki/Lady_Ice",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Les Égouts du paradis",
+      "aliases": [],
+      "desc": "1979 film by José Giovanni",
+      "url": "https://en.wikipedia.org/wiki/Les_%C3%89gouts_du_paradis",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Midas Run",
+      "aliases": [],
+      "desc": "1969 film by Alf Kjellin",
+      "url": "https://en.wikipedia.org/wiki/Midas_Run",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Not for, or Against (Quite the Contrary)",
+      "aliases": [],
+      "desc": "2002 film by Cédric Klapisch",
+      "url": "https://en.wikipedia.org/wiki/Not_For,_or_Against",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Once in the Life",
+      "aliases": [],
+      "desc": "2000 film by Laurence Fishburne",
+      "url": "https://en.wikipedia.org/wiki/Once_in_the_Life",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Operation St. Peter's",
+      "aliases": [],
+      "desc": "1967 film directed by Lucio Fulci",
+      "url": "https://en.wikipedia.org/wiki/Operation_St._Peter%27s",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Palookaville",
+      "aliases": [],
+      "desc": "1995 film by Alan Taylor",
+      "url": "https://en.wikipedia.org/wiki/Palookaville_(film)",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Plunder Road",
+      "aliases": [],
+      "desc": "1957 film by Hubert Cornfield",
+      "url": "https://en.wikipedia.org/wiki/Plunder_Road",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Robbery",
+      "aliases": [],
+      "desc": "1967 film by Peter Yates",
+      "url": "https://en.wikipedia.org/wiki/Robbery_(1967_film)",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Running Out of Time 2",
+      "aliases": [],
+      "desc": "2001 film by Law Wing-cheung, Johnnie To",
+      "url": "https://en.wikipedia.org/wiki/Running_Out_of_Time_2",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Tempo",
+      "aliases": [],
+      "desc": "2003 film directed by Eric Styles",
+      "url": "https://en.wikipedia.org/wiki/Tempo_(film)",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "The Big Swindle",
+      "aliases": [],
+      "desc": "2004 film by Choi Dong-hun",
+      "url": "https://en.wikipedia.org/wiki/The_Big_Swindle",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "The Biggest Robbery Never Told",
+      "aliases": [],
+      "desc": "2002 film by Daniel Monzón",
+      "url": "https://en.wikipedia.org/wiki/The_Biggest_Robbery_Never_Told",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "The Blue-Eyed Bandit",
+      "aliases": [],
+      "desc": "1980 film by Alfredo Giannetti",
+      "url": "https://en.wikipedia.org/wiki/The_Blue-Eyed_Bandit",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "The Boatniks",
+      "aliases": [],
+      "desc": "1970 film by Norman Tokar",
+      "url": "https://en.wikipedia.org/wiki/The_Boatniks",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "The Grand Heist",
+      "aliases": [],
+      "desc": "2012 film",
+      "url": "https://en.wikipedia.org/wiki/The_Grand_Heist",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "The Jokers",
+      "aliases": [],
+      "desc": "1967 film directed by Michael Winner",
+      "url": "https://en.wikipedia.org/wiki/The_Jokers",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "The Magnificent Tony Carrera",
+      "aliases": [],
+      "desc": "1968 film by José Antonio de la Loma",
+      "url": "https://en.wikipedia.org/wiki/The_Magnificent_Tony_Carrera",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "The Spy",
+      "aliases": [],
+      "desc": "2012 film by Woo Min-ho",
+      "url": "https://en.wikipedia.org/wiki/The_Spies_(2012_film)",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "The Vatican Affair",
+      "aliases": [],
+      "desc": "1968 film by Emilio Miraglia",
+      "url": "https://en.wikipedia.org/wiki/The_Vatican_Affair",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Violent Saturday",
+      "aliases": [],
+      "desc": "1955 film by Richard Fleischer",
+      "url": "https://en.wikipedia.org/wiki/Violent_Saturday",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "A Man, a Woman, and a Bank",
+      "aliases": [],
+      "desc": "1979 film by Noel Black",
+      "url": "https://en.wikipedia.org/wiki/A_Man,_a_Woman,_and_a_Bank",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Bankomatt",
+      "aliases": [],
+      "desc": "1989 film",
+      "url": "https://en.wikipedia.org/wiki/Bankomatt",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Bankraub in der Rue Latour",
+      "aliases": [],
+      "desc": "1961 film by Curd Jürgens",
+      "url": "https://en.wikipedia.org/wiki/Bankraub_in_der_Rue_Latour",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Bellman and True",
+      "aliases": [],
+      "desc": "1987 film by Richard Loncraine",
+      "url": "https://en.wikipedia.org/wiki/Bellman_and_True",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Drive a Crooked Road",
+      "aliases": [],
+      "desc": "1954 film by Richard Quine",
+      "url": "https://en.wikipedia.org/wiki/Drive_a_Crooked_Road",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Govinda Govinda",
+      "aliases": [],
+      "desc": "1993 Telugu film directed by Ram Gopal Varma",
+      "url": "https://en.wikipedia.org/wiki/Govinda_Govinda_(1994_film)",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "How We Robbed the Bank of Italy",
+      "aliases": [],
+      "desc": "1966 film directed by Lucio Fulci",
+      "url": "https://en.wikipedia.org/wiki/How_to_Rob_the_Bank_of_Italy",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Jack of Diamonds",
+      "aliases": [],
+      "desc": "1967 film by Don Taylor",
+      "url": "https://en.wikipedia.org/wiki/Jack_of_Diamonds_(1967_film)",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Le Cap de l'espérance",
+      "aliases": [],
+      "desc": "1951 film by Raymond Bernard",
+      "url": "https://en.wikipedia.org/wiki/The_Cape_of_Hope",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Le mataf",
+      "aliases": [],
+      "desc": "1973 film by Serge Leroy",
+      "url": "https://en.wikipedia.org/wiki/Le_mataf",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Man-Trap",
+      "aliases": [],
+      "desc": "1961 film by Edmond O'Brien",
+      "url": "https://en.wikipedia.org/wiki/Man-Trap",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "No Deposit, No Return",
+      "aliases": [],
+      "desc": "1976 film by Norman Tokar",
+      "url": "https://en.wikipedia.org/wiki/No_Deposit,_No_Return",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Spanish Judges",
+      "aliases": [],
+      "desc": "1999 film by Oz Scott",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Judges",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "St George's Day",
+      "aliases": [],
+      "desc": "2012 British gangster film by Frank Harper",
+      "url": "https://en.wikipedia.org/wiki/St_George%27s_Day_(film)",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Stanza 17-17 palazzo delle tasse",
+      "aliases": [],
+      "desc": "1971 film by Michele Lupo",
+      "url": "https://en.wikipedia.org/wiki/Stanza_17-17_palazzo_delle_tasse,_ufficio_imposte",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "The Blue Iguana",
+      "aliases": [],
+      "desc": "1988 film directed by John Lafia",
+      "url": "https://en.wikipedia.org/wiki/The_Blue_Iguana",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "The Caper of the Golden Bulls",
+      "aliases": [],
+      "desc": "1967 film by Russell Rouse",
+      "url": "https://en.wikipedia.org/wiki/The_Caper_of_the_Golden_Bulls",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "The Heist",
+      "aliases": [],
+      "desc": "2000 film by Kurt Voss",
+      "url": "https://en.wikipedia.org/wiki/The_Heist_(2001_film)",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "The Junkman",
+      "aliases": [],
+      "desc": "1982 film by H. B. Halicki",
+      "url": "https://en.wikipedia.org/wiki/The_Junkman",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "The Mystery of Mr. X",
+      "aliases": [],
+      "desc": "1934 film by Edgar Selwyn",
+      "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Mr._X",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "The Rebel Set",
+      "aliases": [],
+      "desc": "1959 film by Gene Fowler Jr.",
+      "url": "https://en.wikipedia.org/wiki/The_Rebel_Set",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "They Came to Rob Hong Kong",
+      "aliases": [],
+      "desc": "1989 film by Clarence Fok",
+      "url": "https://en.wikipedia.org/wiki/They_Came_to_Rob_Hong_Kong",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Victim",
+      "aliases": [],
+      "desc": "1999 film by Ringo Lam",
+      "url": "https://en.wikipedia.org/wiki/Victim_(1999_film)",
+      "rank": 395,
+      "tier": "deep"
+    }
+  ]
+}

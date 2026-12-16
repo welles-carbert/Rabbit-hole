@@ -6,7 +6,7 @@
     <title>Contact — Rabbit Hole</title>
     <meta
       name="description"
-      content="Contact Rabbit Hole with fact corrections, source updates, or answer suggestions."
+      content="Contact the Rabbit Hole team to suggest a missing answer, report a broken source, or share feedback."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,18 +15,13 @@
       rel="stylesheet"
     />
     <style>
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
+      *, *::before, *::after { box-sizing: border-box; }
       body {
         margin: 0;
         min-height: 100vh;
         background-color: #21150d;
         color: #f4ebd9;
-        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-          "Segoe UI", Roboto, sans-serif;
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -56,9 +51,7 @@
         text-decoration: none;
         letter-spacing: -0.02em;
       }
-      .brand:hover {
-        color: #e6b85c;
-      }
+      .brand:hover { color: #e6b85c; }
       .card {
         border: 2px solid #1a1612;
         background-color: #f4ebd9;
@@ -73,28 +66,9 @@
         text-transform: uppercase;
         line-height: 1.5;
       }
-      p {
-        font-size: 14px;
-        line-height: 1.65;
-        margin: 0 0 14px;
-      }
-      .email-box {
-        border: 2px solid #1a1612;
-        background-color: #e8dcc4;
-        padding: 12px 14px;
-        margin: 16px 0;
-        font-weight: 700;
-        font-size: 14px;
-      }
-      a.inline-link {
-        color: #96281b;
-        font-weight: 700;
-        text-decoration: underline;
-        word-break: break-all;
-      }
-      a.inline-link:hover {
-        color: #1a1612;
-      }
+      p { font-size: 14px; line-height: 1.65; margin: 0 0 14px; }
+      a.inline-link { color: #96281b; font-weight: 700; text-decoration: underline; }
+      a.inline-link:hover { color: #1a1612; }
       .btn {
         display: inline-block;
         margin-top: 8px;
@@ -108,9 +82,7 @@
         text-decoration: none;
         box-shadow: 3px 3px 0 #1a1612;
       }
-      .btn:hover {
-        background-color: #a52f23;
-      }
+      .btn:hover { background-color: #a52f23; }
       footer {
         margin-top: 32px;
         border-top: 2px solid #5c3d24;
@@ -123,15 +95,8 @@
         font-size: 12px;
         color: #d4c5a9;
       }
-      footer a {
-        color: #d4c5a9;
-        text-decoration: none;
-        padding: 6px;
-      }
-      footer a:hover {
-        color: #f4ebd9;
-        text-decoration: underline;
-      }
+      footer a { color: #d4c5a9; text-decoration: none; padding: 6px; }
+      footer a:hover { color: #f4ebd9; text-decoration: underline; }
     </style>
   </head>
   <body>
@@ -144,20 +109,16 @@
         <main class="card">
           <h1>Contact</h1>
           <p>
-            Spotted a broken source link, a fact that needs a second look, or a
-            great answer we should add to the files? Send us a note.
+            Missing a real answer? Found a broken Wikipedia receipt or a Gem
+            that deserves to be in the files?
           </p>
-          <div class="email-box">
-            Email:
+          <p>
+            Send us a note at
             <a
-              href="mailto:{{CONTACT_EMAIL}}?subject=Rabbit%20Hole"
+              href="mailto:{{CONTACT_EMAIL}}?subject=Rabbit%20Hole%20Feedback"
               class="inline-link"
               >{{CONTACT_EMAIL}}</a
-            >
-          </div>
-          <p>
-            Please include the prompt title and a reliable source link when
-            suggesting a new answer or correction.
+            >.
           </p>
           <a href="./" class="btn">Back to Game</a>
         </main>

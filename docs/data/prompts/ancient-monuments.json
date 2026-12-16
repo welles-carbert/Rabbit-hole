@@ -1,0 +1,279 @@
+{
+  "id": "ancient-monuments",
+  "prompt": "Name a megalithic monument",
+  "topic": "Mysteries",
+  "answers": [
+    {
+      "name": "Plain of Jars",
+      "aliases": [],
+      "desc": "megalithic archaeological landscape in Laos, consisting of thousands of stone jars scattered around the upland valleys and the...",
+      "url": "https://en.wikipedia.org/wiki/Plain_of_Jars",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Ħaġar Qim",
+      "aliases": [],
+      "desc": "megalithic temple complex",
+      "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Bulls of Guisando",
+      "aliases": [],
+      "desc": "set of celtiberian sculptures located on the hill of Guisando in Spain",
+      "url": "https://en.wikipedia.org/wiki/Bulls_of_Guisando",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Rujm el-Hiri",
+      "aliases": [],
+      "desc": "monument in the Golan Heights",
+      "url": "https://en.wikipedia.org/wiki/Rujm_el-Hiri",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Stonehenge, Avebury and Associated Sites",
+      "aliases": [],
+      "desc": "World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Stonehenge,_Avebury_and_Associated_Sites",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Monte d'Accoddi",
+      "aliases": [],
+      "desc": "archaeological site in Sardinia, Italy",
+      "url": "https://en.wikipedia.org/wiki/Monte_d%27Accoddi",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Beglik Tash",
+      "aliases": [],
+      "desc": "Thracian sanctuary in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Beglik_Tash",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Belintash",
+      "aliases": [],
+      "desc": "a rock in the shape of a small plateau in the Rhodopes, bearing traces of human activity",
+      "url": "https://en.wikipedia.org/wiki/Belintash",
+      "rank": 8,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dolmen de Soto",
+      "aliases": [],
+      "desc": "dolmen in Trigueros, Spain",
+      "url": "https://en.wikipedia.org/wiki/Dolmen_de_Soto",
+      "rank": 9,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ishi-no-Hōden",
+      "aliases": [],
+      "desc": "archaeological site in Takasago, Japan",
+      "url": "https://en.wikipedia.org/wiki/Ishi_no_H%C5%8Dden",
+      "rank": 10,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Megalithic Monuments of Alcalar",
+      "aliases": [],
+      "desc": "group of burial tombs in Mexilhoeira Grande, Portugal",
+      "url": "https://en.wikipedia.org/wiki/Megalithic_Monuments_of_Alcalar",
+      "rank": 11,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Coffin Stone",
+      "aliases": [],
+      "desc": "archaeological artifact in Kent, England",
+      "url": "https://en.wikipedia.org/wiki/Coffin_Stone",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anakalang",
+      "aliases": [],
+      "desc": "megalithic site on the island of Sumba, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Anakalang",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tombeau de Merlin",
+      "aliases": [],
+      "desc": "grave in Paimpont, France",
+      "url": "https://en.wikipedia.org/wiki/Tombeau_de_Merlin",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Callanish VIII",
+      "aliases": [],
+      "desc": "megalith in Outer Hebrides, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Callanish_VIII",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maen Llia",
+      "aliases": [],
+      "desc": "standing stone in the Brecon Beacons in Wales",
+      "url": "https://en.wikipedia.org/wiki/Maen_Llia",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Drumtroddan Standing Stones",
+      "aliases": [],
+      "desc": "prehistoric megaliths in Scotland",
+      "url": "https://en.wikipedia.org/wiki/Drumtroddan_standing_stones",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Orlovi Skali",
+      "aliases": [],
+      "desc": "Thracian sanktuary",
+      "url": "https://en.wikipedia.org/wiki/Orlovi_Skali",
+      "rank": 18,
+      "tier": "rare"
+    },
+    {
+      "name": "Tholos do Barro",
+      "aliases": [],
+      "desc": "megalithic site near Sintra, Portugal",
+      "url": "https://en.wikipedia.org/wiki/Tholos_do_Barro",
+      "rank": 19,
+      "tier": "rare"
+    },
+    {
+      "name": "Bedd Arthur",
+      "aliases": [],
+      "desc": "standing stones",
+      "url": "https://en.wikipedia.org/wiki/Bedd_Arthur",
+      "rank": 20,
+      "tier": "rare"
+    },
+    {
+      "name": "Callanish X",
+      "aliases": [],
+      "desc": "megalith in Outer Hebrides, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Callanish_X",
+      "rank": 21,
+      "tier": "rare"
+    },
+    {
+      "name": "Castletimon Ogham Stone",
+      "aliases": [],
+      "desc": "ogham stone in County Wicklow, Ireland",
+      "url": "https://en.wikipedia.org/wiki/Castletimon_Ogham_Stone",
+      "rank": 22,
+      "tier": "rare"
+    },
+    {
+      "name": "Embanked stone circle known as Wet Withens, and adjacent cairn",
+      "aliases": [],
+      "desc": "Stone circle in Derbyshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Wet_Withens",
+      "rank": 23,
+      "tier": "rare"
+    },
+    {
+      "name": "Glencullen Standing Stone",
+      "aliases": [],
+      "desc": "high cross in Dún Laoghaire–Rathdown, Ireland",
+      "url": "https://en.wikipedia.org/wiki/Glencullen_Standing_Stone",
+      "rank": 24,
+      "tier": "rare"
+    },
+    {
+      "name": "Hartashen Megalithic Avenue",
+      "aliases": [],
+      "desc": "prehistoric megalithic monument in Armenia",
+      "url": "https://en.wikipedia.org/wiki/Hartashen_Megalithic_Avenue",
+      "rank": 25,
+      "tier": "rare"
+    },
+    {
+      "name": "Octopus stone",
+      "aliases": [],
+      "desc": "geologic formation in Japan",
+      "url": "https://en.wikipedia.org/wiki/Octopus_stone",
+      "rank": 26,
+      "tier": "rare"
+    },
+    {
+      "name": "Altar Stone",
+      "aliases": [],
+      "desc": "recumbent central megalith at Stonehenge in England",
+      "url": "https://en.wikipedia.org/wiki/Altar_Stone_(Stonehenge)",
+      "rank": 27,
+      "tier": "rare"
+    },
+    {
+      "name": "Cat Stane",
+      "aliases": [],
+      "desc": "archaeological site in City of Edinburgh, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Cat_Stane",
+      "rank": 28,
+      "tier": "rare"
+    },
+    {
+      "name": "Megaliths in the Urals",
+      "aliases": [],
+      "desc": "megaliths in Russia",
+      "url": "https://en.wikipedia.org/wiki/Megaliths_in_the_Urals",
+      "rank": 29,
+      "tier": "deep"
+    },
+    {
+      "name": "Mount Venus",
+      "aliases": [],
+      "desc": "megalithic site in Edmondstown, County Dublin, Ireland",
+      "url": "https://en.wikipedia.org/wiki/Mount_Venus",
+      "rank": 30,
+      "tier": "deep"
+    },
+    {
+      "name": "Pokekea Megalithic Site",
+      "aliases": [],
+      "desc": "archaeological site in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Pokekea_Megalithic_Site",
+      "rank": 31,
+      "tier": "deep"
+    },
+    {
+      "name": "Riesenstein",
+      "aliases": [],
+      "desc": "megalith or menhir near Wolfershausen in Hesse, Germany",
+      "url": "https://en.wikipedia.org/wiki/Riesenstein_(Wolfershausen)",
+      "rank": 32,
+      "tier": "deep"
+    },
+    {
+      "name": "The Longstones",
+      "aliases": [],
+      "desc": "two standing stones in Avebury, Wiltshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/The_Longstones",
+      "rank": 33,
+      "tier": "deep"
+    },
+    {
+      "name": "Yumruk Kaya",
+      "aliases": [],
+      "desc": "Sanctuary in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Yumruk_Kaya",
+      "rank": 34,
+      "tier": "deep"
+    }
+  ]
+}

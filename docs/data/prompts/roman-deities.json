@@ -1,0 +1,1632 @@
+{
+  "id": "roman-deities",
+  "prompt": "Name a Roman god or goddess",
+  "topic": "Myths & Lore",
+  "answers": [
+    {
+      "name": "Apollo",
+      "aliases": [],
+      "desc": "god in Greek and later Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Apollo",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Venus",
+      "aliases": [],
+      "desc": "Roman goddess of love, sexuality, procreation and pleasure",
+      "url": "https://en.wikipedia.org/wiki/Venus_(mythology)",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Jupiter",
+      "aliases": [],
+      "desc": "chief deity of Roman state religion",
+      "url": "https://en.wikipedia.org/wiki/Jupiter_(god)",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Neptune",
+      "aliases": [],
+      "desc": "Roman god of water, particularly the sea, considered equivalent to the Greek Poseidon",
+      "url": "https://en.wikipedia.org/wiki/Neptune_(mythology)",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Mars",
+      "aliases": [],
+      "desc": "Roman god of war, guardian of agriculture",
+      "url": "https://en.wikipedia.org/wiki/Mars_(mythology)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Juno",
+      "aliases": [],
+      "desc": "ancient Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Juno_(mythology)",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Mercury",
+      "aliases": [],
+      "desc": "Roman god of trade, merchants, thieves and travel",
+      "url": "https://en.wikipedia.org/wiki/Mercury_(mythology)",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Saturn",
+      "aliases": [],
+      "desc": "god in ancient Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Saturn_(mythology)",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Gaia",
+      "aliases": [],
+      "desc": "Greek primordial deity, the personification of the Earth",
+      "url": "https://en.wikipedia.org/wiki/Gaia",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Diana",
+      "aliases": [],
+      "desc": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+      "url": "https://en.wikipedia.org/wiki/Diana_(mythology)",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Minerva",
+      "aliases": [],
+      "desc": "Roman goddess of wisdom and sponsor of arts, trade, and defense",
+      "url": "https://en.wikipedia.org/wiki/Minerva",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Lucifer",
+      "aliases": [],
+      "desc": "name for the \"Morning star\" (the planet Venus, or other stars) in Latin, sometimes used as a name for the devil or Satan",
+      "url": "https://en.wikipedia.org/wiki/Lucifer",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Vulcan",
+      "aliases": [],
+      "desc": "god of both beneficial and hindering fire",
+      "url": "https://en.wikipedia.org/wiki/Vulcan_(mythology)",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Cupid",
+      "aliases": [],
+      "desc": "Roman deity, counterpart of Eros",
+      "url": "https://en.wikipedia.org/wiki/Cupid",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Pluto",
+      "aliases": [],
+      "desc": "god in Roman religion, Plouton in Greek",
+      "url": "https://en.wikipedia.org/wiki/Pluto_(god)",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Ceres",
+      "aliases": [],
+      "desc": "Roman goddess of agriculture",
+      "url": "https://en.wikipedia.org/wiki/Ceres_(mythology)",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Janus",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Janus",
+      "rank": 17,
+      "tier": "gem",
+      "fact": "The two-faced Roman god of doorways and transitions gave January its name."
+    },
+    {
+      "name": "Vesta",
+      "aliases": [],
+      "desc": "goddess of the hearth, home, and family in Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Vesta_(goddess)",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Fortuna",
+      "aliases": [],
+      "desc": "Roman goddess of fortune",
+      "url": "https://en.wikipedia.org/wiki/Fortuna",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Hercules",
+      "aliases": [],
+      "desc": "Roman adaptation of the Greek divine hero Heracles",
+      "url": "https://en.wikipedia.org/wiki/Hercules",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Aurora",
+      "aliases": [],
+      "desc": "goddess of dawn in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Aurora_(mythology)",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Cybele",
+      "aliases": [],
+      "desc": "Anatolian mother goddess",
+      "url": "https://en.wikipedia.org/wiki/Cybele",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Proserpina",
+      "aliases": [],
+      "desc": "ancient Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Proserpina",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Sol Invictus",
+      "aliases": [],
+      "desc": "Solar deity of the later Roman Empire",
+      "url": "https://en.wikipedia.org/wiki/Sol_Invictus",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Bellona",
+      "aliases": [],
+      "desc": "ancient Roman goddess of war, similar to the ancient Greek Enyo",
+      "url": "https://en.wikipedia.org/wiki/Bellona_(goddess)",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Flora",
+      "aliases": [],
+      "desc": "goddess of prosperity in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Flora_(mythology)",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Lady Justice",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Lady_Justice",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Victoria",
+      "aliases": [],
+      "desc": "Roman goddess of victory",
+      "url": "https://en.wikipedia.org/wiki/Victoria_(mythology)",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Quirinus",
+      "aliases": [],
+      "desc": "deified Romulus",
+      "url": "https://en.wikipedia.org/wiki/Quirinus",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Terra",
+      "aliases": [],
+      "desc": "personification of the Earth in ancient Roman religion and mythology",
+      "url": "https://en.wikipedia.org/wiki/Terra_(mythology)",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Bacchus",
+      "aliases": [],
+      "desc": "ancient Roman deity of wine",
+      "url": "https://en.wikipedia.org/wiki/Bacchus",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Concordia",
+      "aliases": [],
+      "desc": "goddess in ancient Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Concordia_(mythology)",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Orcus",
+      "aliases": [],
+      "desc": "Roman death deity",
+      "url": "https://en.wikipedia.org/wiki/Orcus",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Abundantia",
+      "aliases": [],
+      "desc": "Roman personification of abundance",
+      "url": "https://en.wikipedia.org/wiki/Abundantia",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Luna",
+      "aliases": [],
+      "desc": "Roman goddess of the Moon",
+      "url": "https://en.wikipedia.org/wiki/Luna_(goddess)",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Roma",
+      "aliases": [],
+      "desc": "female deity in ancient Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Roma_(personification)",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Egeria",
+      "aliases": [],
+      "desc": "legendary wife of Roman king Numa and minor goddess",
+      "url": "https://en.wikipedia.org/wiki/Egeria_(mythology)",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Silvanus",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Silvanus_(mythology)",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Acca Larentia",
+      "aliases": [],
+      "desc": "foster mother of Romulus and Remus",
+      "url": "https://en.wikipedia.org/wiki/Acca_Larentia",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Liber",
+      "aliases": [],
+      "desc": "Roman god of wine and fertility",
+      "url": "https://en.wikipedia.org/wiki/Liber",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Ops",
+      "aliases": [],
+      "desc": "Roman goddess of earth and fertility",
+      "url": "https://en.wikipedia.org/wiki/Ops",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Pax",
+      "aliases": [],
+      "desc": "Roman goddess of peace",
+      "url": "https://en.wikipedia.org/wiki/Pax_(goddess)",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Carmenta",
+      "aliases": [],
+      "desc": "Roman goddess of childbirth and prophecy",
+      "url": "https://en.wikipedia.org/wiki/Carmenta",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Libertas",
+      "aliases": [],
+      "desc": "Roman Goddess of Liberty",
+      "url": "https://en.wikipedia.org/wiki/Libertas",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Terminus",
+      "aliases": [],
+      "desc": "Roman god, protector of boundary markers",
+      "url": "https://en.wikipedia.org/wiki/Terminus_(god)",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Faunus",
+      "aliases": [],
+      "desc": "Roman horned god of the forest, plains and fields",
+      "url": "https://en.wikipedia.org/wiki/Faunus",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Juturna",
+      "aliases": [],
+      "desc": "goddess of fountains, wells and springs, and the mother of Fontus by Janus",
+      "url": "https://en.wikipedia.org/wiki/Juturna",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Caelus",
+      "aliases": [],
+      "desc": "Roman god of the sky",
+      "url": "https://en.wikipedia.org/wiki/Caelus",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Veritas",
+      "aliases": [],
+      "desc": "goddess of truth in Roman mythology and personification of truth",
+      "url": "https://en.wikipedia.org/wiki/Veritas",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vertumnus",
+      "aliases": [],
+      "desc": "In Roman mythology, is the god of seasons, change and plant growth, as well as gardens and fruit trees",
+      "url": "https://en.wikipedia.org/wiki/Vertumnus",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dis Pater",
+      "aliases": [],
+      "desc": "Roman god of the underworld",
+      "url": "https://en.wikipedia.org/wiki/Dis_Pater",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pales",
+      "aliases": [],
+      "desc": "Roman divinity",
+      "url": "https://en.wikipedia.org/wiki/Pales",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Picus",
+      "aliases": [],
+      "desc": "Greek and Roman mythological figure",
+      "url": "https://en.wikipedia.org/wiki/Picus",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sol",
+      "aliases": [],
+      "desc": "Roman god of the Sun",
+      "url": "https://en.wikipedia.org/wiki/Sol_(Roman_mythology)",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Spes",
+      "aliases": [],
+      "desc": "goddess/personification of hope in ancient Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Spes",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Angerona",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Angerona",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iuventas",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Juventas",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anna Perenna",
+      "aliases": [],
+      "desc": "deity of the circle of the year in Ancient Rome, legendary sister of queen Dido",
+      "url": "https://en.wikipedia.org/wiki/Anna_Perenna",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salacia",
+      "aliases": [],
+      "desc": "Roman goddess of salt water",
+      "url": "https://en.wikipedia.org/wiki/Salacia",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dea Dia",
+      "aliases": [],
+      "desc": "goddess of fertility and growth in ancient Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Dea_Dia",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fides",
+      "aliases": [],
+      "desc": "Roman goddess of trust",
+      "url": "https://en.wikipedia.org/wiki/Fides_(deity)",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mater Matuta",
+      "aliases": [],
+      "desc": "Latin goddess of the sunrise",
+      "url": "https://en.wikipedia.org/wiki/Mater_Matuta",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "pietas",
+      "aliases": [],
+      "desc": "ancient Roman virtue personified",
+      "url": "https://en.wikipedia.org/wiki/Pietas",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Portunes",
+      "aliases": [],
+      "desc": "Roman god",
+      "url": "https://en.wikipedia.org/wiki/Portunus_(mythology)",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Camena",
+      "aliases": [],
+      "desc": "water deity",
+      "url": "https://en.wikipedia.org/wiki/Camenae",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Consus",
+      "aliases": [],
+      "desc": "Roman god of grains",
+      "url": "https://en.wikipedia.org/wiki/Consus",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salus",
+      "aliases": [],
+      "desc": "Roman goddess of wellbeing",
+      "url": "https://en.wikipedia.org/wiki/Salus",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vejovis",
+      "aliases": [],
+      "desc": "Etruscan and Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Vejovis",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fauna",
+      "aliases": [],
+      "desc": "Roman goddess; either the wife, sister, or daughter of Faunus",
+      "url": "https://en.wikipedia.org/wiki/Fauna_(deity)",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Feronia",
+      "aliases": [],
+      "desc": "italic goddess of wilderness and liberty",
+      "url": "https://en.wikipedia.org/wiki/Feronia_(mythology)",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Laverna",
+      "aliases": [],
+      "desc": "Roman goddess of thiefs, cheats and the underworld",
+      "url": "https://en.wikipedia.org/wiki/Laverna",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Libitina",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Libitina",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lucina",
+      "aliases": [],
+      "desc": "Roman goddess of childbirth",
+      "url": "https://en.wikipedia.org/wiki/Lucina_(mythology)",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Summanus",
+      "aliases": [],
+      "desc": "Roman nocturnal storm deity",
+      "url": "https://en.wikipedia.org/wiki/Summanus",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Virtus",
+      "aliases": [],
+      "desc": "Roman deity and personification of bravery and military strength",
+      "url": "https://en.wikipedia.org/wiki/Virtus_(deity)",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cloacina",
+      "aliases": [],
+      "desc": "Roman goddess or attribute of Venus, whose image was found in the Cloaca Maxima",
+      "url": "https://en.wikipedia.org/wiki/Cloacina",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Februus",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Februus",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fontus",
+      "aliases": [],
+      "desc": "water deity",
+      "url": "https://en.wikipedia.org/wiki/Fontus",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Securitas",
+      "aliases": [],
+      "desc": "goddess of security and stability",
+      "url": "https://en.wikipedia.org/wiki/Securitas",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aeternitas",
+      "aliases": [],
+      "desc": "personification of eternity in Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Aeternitas",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aius Locutius",
+      "aliases": [],
+      "desc": "Ancient Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Aius_Locutius",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Angitia",
+      "aliases": [],
+      "desc": "goddess among the Marsi, the Paeligni and other Oscan-Umbrian peoples of central Italy",
+      "url": "https://en.wikipedia.org/wiki/Angitia",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Caca",
+      "aliases": [],
+      "desc": "Roman mythical character",
+      "url": "https://en.wikipedia.org/wiki/Caca_(mythology)",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cardea",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Cardea",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Honos",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Honos",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mors",
+      "aliases": [],
+      "desc": "personification of death in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Mors_(mythology)",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mutunus Tutunus",
+      "aliases": [],
+      "desc": "Roman phallic marriage deity",
+      "url": "https://en.wikipedia.org/wiki/Mutunus_Tutunus",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Febris",
+      "aliases": [],
+      "desc": "Roman goddess of fever and malaria",
+      "url": "https://en.wikipedia.org/wiki/Febris",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mania",
+      "aliases": [],
+      "desc": "Etruscan goddess of the dead",
+      "url": "https://en.wikipedia.org/wiki/Mania_(deity)",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moneta",
+      "aliases": [],
+      "desc": "epithet of Juno and Mnemosyne",
+      "url": "https://en.wikipedia.org/wiki/Moneta",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sancus",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Sancus",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vagitanus",
+      "aliases": [],
+      "desc": "childbirth deity in ancient Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Vagitanus",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Volturnus",
+      "aliases": [],
+      "desc": "Roman god of the Tiber",
+      "url": "https://en.wikipedia.org/wiki/Volturnus",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fornax",
+      "aliases": [],
+      "desc": "ancient Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Fornax_(mythology)",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Libera",
+      "aliases": [],
+      "desc": "goddess of Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Libera_(mythology)",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tages",
+      "aliases": [],
+      "desc": "Etruscan deity",
+      "url": "https://en.wikipedia.org/wiki/Tages",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aequitas",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Aequitas",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Canens",
+      "aliases": [],
+      "desc": "Roman personification of song",
+      "url": "https://en.wikipedia.org/wiki/Canens_(mythology)",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fascinus",
+      "aliases": [],
+      "desc": "personification of the phallus in Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Fascinus",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Furrina",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Furrina",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lupercus",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Lupercus_(mythology)",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pudicitia",
+      "aliases": [],
+      "desc": "Roman divinity of modesty",
+      "url": "https://en.wikipedia.org/wiki/Pudicitia",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Annona",
+      "aliases": [],
+      "desc": "Roman divinity of grain supply to the city of Rome",
+      "url": "https://en.wikipedia.org/wiki/Annona_(mythology)",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Camulus",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Camulus",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Manth",
+      "aliases": [],
+      "desc": "Etruscan deity",
+      "url": "https://en.wikipedia.org/wiki/Manth",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Mefitis",
+      "aliases": [],
+      "desc": "Samnite goddess of the foul-smelling gases of the earth",
+      "url": "https://en.wikipedia.org/wiki/Mefitis",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Morta",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Morta_(mythology)",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "Trivia",
+      "aliases": [],
+      "desc": "Roman goddess of sorcery and witchcraft",
+      "url": "https://en.wikipedia.org/wiki/Trivia_(mythology)",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "Voluptas",
+      "aliases": [],
+      "desc": "Roman deity, personification of pleasure",
+      "url": "https://en.wikipedia.org/wiki/Voluptas",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "Antevorta",
+      "aliases": [],
+      "desc": "Roman goddess of the future",
+      "url": "https://en.wikipedia.org/wiki/Antevorta",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "Clementia",
+      "aliases": [],
+      "desc": "Roman goddess of forgiveness and mercy",
+      "url": "https://en.wikipedia.org/wiki/Clementia",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "Dea Africa",
+      "aliases": [],
+      "desc": "goddess of Roman Africa and personification of the continent Africa",
+      "url": "https://en.wikipedia.org/wiki/Africa_(goddess)",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "Decima",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Decima_(mythology)",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "Felicitas",
+      "aliases": [],
+      "desc": "divinity in ancient Roman culture",
+      "url": "https://en.wikipedia.org/wiki/Felicitas",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "Jupiter Dolichenus",
+      "aliases": [],
+      "desc": "roman deity",
+      "url": "https://en.wikipedia.org/wiki/Jupiter_Dolichenus",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "Levana",
+      "aliases": [],
+      "desc": "Roman childbirth goddess",
+      "url": "https://en.wikipedia.org/wiki/Levana",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "Lua",
+      "aliases": [],
+      "desc": "goddess in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Lua_(goddess)",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "Bonus Eventus",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Bonus_Eventus",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "Nerio",
+      "aliases": [],
+      "desc": "Roman war goddess and the personification of valor",
+      "url": "https://en.wikipedia.org/wiki/Nerio",
+      "rank": 119,
+      "tier": "rare"
+    },
+    {
+      "name": "Pilumnus",
+      "aliases": [],
+      "desc": "Roman nature deity",
+      "url": "https://en.wikipedia.org/wiki/Pilumnus",
+      "rank": 120,
+      "tier": "rare"
+    },
+    {
+      "name": "Providentia",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Providentia",
+      "rank": 121,
+      "tier": "rare"
+    },
+    {
+      "name": "Rumina",
+      "aliases": [],
+      "desc": "Roman goddess of breastfeeding",
+      "url": "https://en.wikipedia.org/wiki/Rumina",
+      "rank": 122,
+      "tier": "rare"
+    },
+    {
+      "name": "Śuri",
+      "aliases": [],
+      "desc": "Etruscan deity associated with the underworld, fire and Mount Soracte",
+      "url": "https://en.wikipedia.org/wiki/%C5%9Auri",
+      "rank": 123,
+      "tier": "rare"
+    },
+    {
+      "name": "Deverra",
+      "aliases": [],
+      "desc": "Roman childbirth goddess",
+      "url": "https://en.wikipedia.org/wiki/Deverra",
+      "rank": 124,
+      "tier": "rare"
+    },
+    {
+      "name": "Nona",
+      "aliases": [],
+      "desc": "Roman goddess of pregnancy",
+      "url": "https://en.wikipedia.org/wiki/Nona_(mythology)",
+      "rank": 125,
+      "tier": "rare"
+    },
+    {
+      "name": "Vica Pota",
+      "aliases": [],
+      "desc": "goddess of conquering and gaining mastery",
+      "url": "https://en.wikipedia.org/wiki/Vica_Pota",
+      "rank": 126,
+      "tier": "rare"
+    },
+    {
+      "name": "Alemona",
+      "aliases": [],
+      "desc": "Roman goddess nourishing unborn children in the womb",
+      "url": "https://en.wikipedia.org/wiki/Alemonia",
+      "rank": 127,
+      "tier": "rare"
+    },
+    {
+      "name": "Bubona",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Bubona",
+      "rank": 128,
+      "tier": "rare"
+    },
+    {
+      "name": "Fecunditas",
+      "aliases": [],
+      "desc": "Roman goddess; personifcation of fertility",
+      "url": "https://en.wikipedia.org/wiki/Fecunditas",
+      "rank": 129,
+      "tier": "rare"
+    },
+    {
+      "name": "Liberalitas",
+      "aliases": [],
+      "desc": "personification of giving freely",
+      "url": "https://en.wikipedia.org/wiki/Liberalitas",
+      "rank": 130,
+      "tier": "rare"
+    },
+    {
+      "name": "Nenia Dea",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Nenia_Dea",
+      "rank": 131,
+      "tier": "rare"
+    },
+    {
+      "name": "Postverta",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Postverta",
+      "rank": 132,
+      "tier": "rare"
+    },
+    {
+      "name": "Smertrios",
+      "aliases": [],
+      "desc": "God in Gaul and Noricum equated with Mars",
+      "url": "https://en.wikipedia.org/wiki/Smertrios",
+      "rank": 133,
+      "tier": "rare"
+    },
+    {
+      "name": "Somnus",
+      "aliases": [],
+      "desc": "Roman deity, god of sleep",
+      "url": "https://en.wikipedia.org/wiki/Somnus",
+      "rank": 134,
+      "tier": "rare"
+    },
+    {
+      "name": "Strenua",
+      "aliases": [],
+      "desc": "Sabine and Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Strenua",
+      "rank": 135,
+      "tier": "rare"
+    },
+    {
+      "name": "Adeona",
+      "aliases": [],
+      "desc": "Roman god",
+      "url": "https://en.wikipedia.org/wiki/Adeona_(goddess)",
+      "rank": 136,
+      "tier": "rare"
+    },
+    {
+      "name": "Almo",
+      "aliases": [],
+      "desc": "Ancient Roman river god",
+      "url": "https://en.wikipedia.org/wiki/Almo_(god)",
+      "rank": 137,
+      "tier": "rare"
+    },
+    {
+      "name": "Averruncus",
+      "aliases": [],
+      "desc": "Roman god of averting harm",
+      "url": "https://en.wikipedia.org/wiki/Averruncus",
+      "rank": 138,
+      "tier": "rare"
+    },
+    {
+      "name": "Cura",
+      "aliases": [],
+      "desc": "personification of care in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Cura_(mythology)",
+      "rank": 139,
+      "tier": "rare"
+    },
+    {
+      "name": "Dea Tacita",
+      "aliases": [],
+      "desc": "Roman goddess of the dead",
+      "url": "https://en.wikipedia.org/wiki/Dea_Tacita",
+      "rank": 140,
+      "tier": "rare"
+    },
+    {
+      "name": "Fabulinus",
+      "aliases": [],
+      "desc": "Roman god who taught children to speak",
+      "url": "https://en.wikipedia.org/wiki/Fabulinus",
+      "rank": 141,
+      "tier": "rare"
+    },
+    {
+      "name": "Fortuna Redux",
+      "aliases": [],
+      "desc": "Roman goddess, Fortune the \"leader back\"",
+      "url": "https://en.wikipedia.org/wiki/Fortuna_Redux",
+      "rank": 142,
+      "tier": "rare"
+    },
+    {
+      "name": "Mens",
+      "aliases": [],
+      "desc": "Roman divinity, personification of thought, consciousness and the mind",
+      "url": "https://en.wikipedia.org/wiki/Mens",
+      "rank": 143,
+      "tier": "rare"
+    },
+    {
+      "name": "Picumnus",
+      "aliases": [],
+      "desc": "Roman nature god",
+      "url": "https://en.wikipedia.org/wiki/Picumnus_(mythology)",
+      "rank": 144,
+      "tier": "rare"
+    },
+    {
+      "name": "Sterquilinus",
+      "aliases": [],
+      "desc": "Roman god of manure",
+      "url": "https://en.wikipedia.org/wiki/Sterquilinus",
+      "rank": 145,
+      "tier": "rare"
+    },
+    {
+      "name": "Tutela",
+      "aliases": [],
+      "desc": "Roman goddess of \"guardianship\"",
+      "url": "https://en.wikipedia.org/wiki/Tutela",
+      "rank": 146,
+      "tier": "rare"
+    },
+    {
+      "name": "Agenoria",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Agenoria_(mythology)",
+      "rank": 147,
+      "tier": "rare"
+    },
+    {
+      "name": "Dies",
+      "aliases": [],
+      "desc": "personification of day, and the Roman counterpart of the Greek goddess Hemera",
+      "url": "https://en.wikipedia.org/wiki/Dies_(mythology)",
+      "rank": 148,
+      "tier": "rare"
+    },
+    {
+      "name": "Discordia",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Discordia",
+      "rank": 149,
+      "tier": "rare"
+    },
+    {
+      "name": "Dius Fidius",
+      "aliases": [],
+      "desc": "god of oaths associated with Jupiter",
+      "url": "https://en.wikipedia.org/wiki/Dius_Fidius",
+      "rank": 150,
+      "tier": "rare"
+    },
+    {
+      "name": "Falacer",
+      "aliases": [],
+      "desc": "ancient Italic god",
+      "url": "https://en.wikipedia.org/wiki/Falacer",
+      "rank": 151,
+      "tier": "rare"
+    },
+    {
+      "name": "Laetitia",
+      "aliases": [],
+      "desc": "Minor Roman goddess of gaiety",
+      "url": "https://en.wikipedia.org/wiki/Laetitia_(goddess)",
+      "rank": 152,
+      "tier": "rare"
+    },
+    {
+      "name": "Murcia",
+      "aliases": [],
+      "desc": "goddess in ancient Rome",
+      "url": "https://en.wikipedia.org/wiki/Murcia_(deity)",
+      "rank": 153,
+      "tier": "rare"
+    },
+    {
+      "name": "Talasius",
+      "aliases": [],
+      "desc": "Roman deity associated with matrimony",
+      "url": "https://en.wikipedia.org/wiki/Talasius",
+      "rank": 154,
+      "tier": "rare"
+    },
+    {
+      "name": "Clitumnus",
+      "aliases": [],
+      "desc": "Roman river deity",
+      "url": "https://en.wikipedia.org/wiki/Clitumnus",
+      "rank": 155,
+      "tier": "rare"
+    },
+    {
+      "name": "Disciplina",
+      "aliases": [],
+      "desc": "minor deity in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Disciplina",
+      "rank": 156,
+      "tier": "rare"
+    },
+    {
+      "name": "Fames",
+      "aliases": [],
+      "desc": "Roman personification/deity of hunger",
+      "url": "https://en.wikipedia.org/wiki/Fames",
+      "rank": 157,
+      "tier": "rare"
+    },
+    {
+      "name": "Fraus",
+      "aliases": [],
+      "desc": "Roman goddess and personification of treachery and fraud",
+      "url": "https://en.wikipedia.org/wiki/Fraus",
+      "rank": 158,
+      "tier": "rare"
+    },
+    {
+      "name": "Invidia",
+      "aliases": [],
+      "desc": "personification of envy",
+      "url": "https://en.wikipedia.org/wiki/Invidia",
+      "rank": 159,
+      "tier": "rare"
+    },
+    {
+      "name": "Lympha",
+      "aliases": [],
+      "desc": "spirit overseeing fresh water in ancient Roman belief",
+      "url": "https://en.wikipedia.org/wiki/Lympha",
+      "rank": 160,
+      "tier": "rare"
+    },
+    {
+      "name": "Mellona",
+      "aliases": [],
+      "desc": "ancient Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Mellona",
+      "rank": 161,
+      "tier": "rare"
+    },
+    {
+      "name": "Orbona",
+      "aliases": [],
+      "desc": "Roman goddess who granted new children to parents who had become childless",
+      "url": "https://en.wikipedia.org/wiki/Orbona",
+      "rank": 162,
+      "tier": "rare"
+    },
+    {
+      "name": "Suadela",
+      "aliases": [],
+      "desc": "goddess of persuasion, particularly in romance, seduction and love",
+      "url": "https://en.wikipedia.org/wiki/Suadela",
+      "rank": 163,
+      "tier": "rare"
+    },
+    {
+      "name": "Diana Nemorensis",
+      "aliases": [],
+      "desc": "mythical goddess version from Diana in the Ancient Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Diana_Nemorensis",
+      "rank": 164,
+      "tier": "deep"
+    },
+    {
+      "name": "Ferentina",
+      "aliases": [],
+      "desc": "Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Ferentina",
+      "rank": 165,
+      "tier": "deep"
+    },
+    {
+      "name": "Inuus",
+      "aliases": [],
+      "desc": "Roman god of animalistic mating",
+      "url": "https://en.wikipedia.org/wiki/Inuus",
+      "rank": 166,
+      "tier": "deep"
+    },
+    {
+      "name": "Palatua",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Palatua",
+      "rank": 167,
+      "tier": "deep"
+    },
+    {
+      "name": "Puta",
+      "aliases": [],
+      "desc": "figure in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Puta_(mythology)",
+      "rank": 168,
+      "tier": "deep"
+    },
+    {
+      "name": "Rediculus",
+      "aliases": [],
+      "desc": "ancient Roman divinity",
+      "url": "https://en.wikipedia.org/wiki/Rediculus",
+      "rank": 169,
+      "tier": "deep"
+    },
+    {
+      "name": "Stata Mater",
+      "aliases": [],
+      "desc": "ancient Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Stata_Mater",
+      "rank": 170,
+      "tier": "deep"
+    },
+    {
+      "name": "Tranquillitas",
+      "aliases": [],
+      "desc": "Roman Personification of Tranquility",
+      "url": "https://en.wikipedia.org/wiki/Tranquillitas",
+      "rank": 171,
+      "tier": "deep"
+    },
+    {
+      "name": "Vervactor",
+      "aliases": [],
+      "desc": "god of the first ploughing, assistant to Ceres in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Vervactor",
+      "rank": 172,
+      "tier": "deep"
+    },
+    {
+      "name": "Faustitas",
+      "aliases": [],
+      "desc": "Roman goddess of livestock",
+      "url": "https://en.wikipedia.org/wiki/Faustitas",
+      "rank": 173,
+      "tier": "deep"
+    },
+    {
+      "name": "Fulgora",
+      "aliases": [],
+      "desc": "Personification of lightning in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Fulgora_(mythology)",
+      "rank": 174,
+      "tier": "deep"
+    },
+    {
+      "name": "Mana Genita",
+      "aliases": [],
+      "desc": "Roman Goddess",
+      "url": "https://en.wikipedia.org/wiki/Mana_Genita",
+      "rank": 175,
+      "tier": "deep"
+    },
+    {
+      "name": "Tempestas",
+      "aliases": [],
+      "desc": "ancient Roman goddess of weather",
+      "url": "https://en.wikipedia.org/wiki/Tempestas",
+      "rank": 176,
+      "tier": "deep"
+    },
+    {
+      "name": "Verminus",
+      "aliases": [],
+      "desc": "Roman god",
+      "url": "https://en.wikipedia.org/wiki/Verminus",
+      "rank": 177,
+      "tier": "deep"
+    },
+    {
+      "name": "Viduus",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Viduus",
+      "rank": 178,
+      "tier": "deep"
+    },
+    {
+      "name": "Viriplaca",
+      "aliases": [],
+      "desc": "Ancient Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Viriplaca",
+      "rank": 179,
+      "tier": "deep"
+    },
+    {
+      "name": "Agonius",
+      "aliases": [],
+      "desc": "ancient Greek divine epithet",
+      "url": "https://en.wikipedia.org/wiki/Agonius",
+      "rank": 180,
+      "tier": "deep"
+    },
+    {
+      "name": "Arimanius",
+      "aliases": [],
+      "desc": "deity of darkness in Greek and Latin texts",
+      "url": "https://en.wikipedia.org/wiki/Arimanius",
+      "rank": 181,
+      "tier": "deep"
+    },
+    {
+      "name": "Crepitus",
+      "aliases": [],
+      "desc": "Alleged Roman god of flatulence",
+      "url": "https://en.wikipedia.org/wiki/Crepitus_(mythology)",
+      "rank": 182,
+      "tier": "deep"
+    },
+    {
+      "name": "Edusa",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Edesia",
+      "rank": 183,
+      "tier": "deep"
+    },
+    {
+      "name": "Empanda",
+      "aliases": [],
+      "desc": "Roman goddess of bread",
+      "url": "https://en.wikipedia.org/wiki/Empanda",
+      "rank": 184,
+      "tier": "deep"
+    },
+    {
+      "name": "Helernus",
+      "aliases": [],
+      "desc": "Archaic Roman deity",
+      "url": "https://en.wikipedia.org/wiki/Helernus",
+      "rank": 185,
+      "tier": "deep"
+    },
+    {
+      "name": "Lateranus",
+      "aliases": [],
+      "desc": "satirical ancient Roman god of hearths",
+      "url": "https://en.wikipedia.org/wiki/Lateranus",
+      "rank": 186,
+      "tier": "deep"
+    },
+    {
+      "name": "Nascio",
+      "aliases": [],
+      "desc": "Roman goddess of childbirth",
+      "url": "https://en.wikipedia.org/wiki/Nascio",
+      "rank": 187,
+      "tier": "deep"
+    },
+    {
+      "name": "Rederator",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Reparator",
+      "rank": 188,
+      "tier": "deep"
+    },
+    {
+      "name": "Spiniensis",
+      "aliases": [],
+      "desc": "Roman god of thorns",
+      "url": "https://en.wikipedia.org/wiki/Spiniensis",
+      "rank": 189,
+      "tier": "deep"
+    },
+    {
+      "name": "Dea Nutrix",
+      "aliases": [],
+      "desc": "Gallo-Roman and British goddess",
+      "url": "https://en.wikipedia.org/wiki/Dea_nutrix",
+      "rank": 190,
+      "tier": "deep"
+    },
+    {
+      "name": "Domiduca",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Domiduca",
+      "rank": 191,
+      "tier": "deep"
+    },
+    {
+      "name": "Fortuna Huiusce Diei",
+      "aliases": [],
+      "desc": "Roman divinity, the Fortune of this Day",
+      "url": "https://en.wikipedia.org/wiki/Fortuna_Huiusce_Diei",
+      "rank": 192,
+      "tier": "deep"
+    },
+    {
+      "name": "Insitor",
+      "aliases": [],
+      "desc": "god of the sowing of crops, assistant to Ceres in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Insitor",
+      "rank": 193,
+      "tier": "deep"
+    },
+    {
+      "name": "Maia",
+      "aliases": [],
+      "desc": "deities of Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Maia_(Roman_goddess)",
+      "rank": 194,
+      "tier": "deep"
+    },
+    {
+      "name": "Olloudius",
+      "aliases": [],
+      "desc": "Celtic god",
+      "url": "https://en.wikipedia.org/wiki/Olloudius",
+      "rank": 195,
+      "tier": "deep"
+    },
+    {
+      "name": "Sors",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Sors",
+      "rank": 196,
+      "tier": "deep"
+    },
+    {
+      "name": "Tibertus",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Tibertus",
+      "rank": 197,
+      "tier": "deep"
+    },
+    {
+      "name": "Vallonia",
+      "aliases": [],
+      "desc": "Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Vallonia_(mythology)",
+      "rank": 198,
+      "tier": "deep"
+    },
+    {
+      "name": "Dea Viriplaca",
+      "aliases": [],
+      "desc": "Goddess in Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Dea_Viriplaca",
+      "rank": 199,
+      "tier": "deep"
+    },
+    {
+      "name": "Gallia",
+      "aliases": [],
+      "desc": "Romano-Gallic goddess",
+      "url": "https://en.wikipedia.org/wiki/Gallia_(goddess)",
+      "rank": 200,
+      "tier": "deep"
+    },
+    {
+      "name": "Imporcitor",
+      "aliases": [],
+      "desc": "god of the third ploughing, assistant to Ceres in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Imporcitor",
+      "rank": 201,
+      "tier": "deep"
+    },
+    {
+      "name": "Semonia",
+      "aliases": [],
+      "desc": "goddess of sowing in Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Semonia",
+      "rank": 202,
+      "tier": "deep"
+    },
+    {
+      "name": "Tutelina",
+      "aliases": [],
+      "desc": "Ancient Roman goddess",
+      "url": "https://en.wikipedia.org/wiki/Tutilina",
+      "rank": 203,
+      "tier": "deep"
+    }
+  ]
+}

@@ -310,3 +310,51 @@ describe("share text & 7-day history chart", () => {
     assert.equal(chart[0].played, false);
   });
 });
+
+// Rule book R3 worked examples, checked against the real answer lists.
+// (content/prompts/rabbit-hole-rules.md — the rule book wins over the code.)
+import { readFileSync } from "node:fs";
+const realList = (id: string): PromptAnswer[] =>
+  JSON.parse(readFileSync(`public/data/prompts/${id}.json`, "utf8")).answers;
+const nameFor = (guess: string, id: string): string | null => {
+  const r = matchAnswer(guess, realList(id));
+  return r.status === "none" ? null : r.answer.name;
+};
+
+describe("rule book R3 on real lists", () => {
+  it("E16 one right word finds the full name", () => {
+    assert.equal(nameFor("krakatoa", "volcanic-eruptions"), "1883 eruption of Krakatoa");
+    assert.equal(nameFor("gobi", "deserts"), "Gobi Desert");
+    assert.equal(nameFor("sealand", "micronations"), "Principality of Sealand");
+  });
+  it("E17 right-spelled words beat a typo of another answer", () => {
+    assert.equal(nameFor("watergate", "political-scandals"), "Watergate scandal");
+  });
+  it("E18 initials", () => {
+    assert.equal(nameFor("cia", "intelligence-agencies"), "Central Intelligence Agency");
+  });
+  it("E19 typos, plurals, spaces and describing words", () => {
+    assert.equal(nameFor("houdni", "stage-illusionists"), "Harry Houdini");
+    assert.equal(nameFor("marcus aurelis", "roman-emperors"), "Marcus Aurelius");
+    assert.equal(nameFor("titanik", "shipwrecks"), "Titanic");
+    assert.equal(nameFor("the titanic ship", "shipwrecks"), "Titanic");
+    assert.equal(nameFor("yetis", "cryptids"), "Yeti");
+    assert.equal(nameFor("black beard", "pirates"), "Blackbeard");
+    assert.equal(nameFor("watergate scandal", "political-scandals"), "Watergate scandal");
+  });
+  it("E20 describing words alone are not an answer", () => {
+    assert.equal(nameFor("ship", "shipwrecks"), null);
+    assert.equal(nameFor("famous shipwreck", "shipwrecks"), null);
+    assert.equal(nameFor("scandal", "political-scandals"), null);
+  });
+  it("E21 typos never change the first letter, wrong answers stay wrong", () => {
+    assert.notEqual(nameFor("python", "programming-languages"), "Cython");
+    assert.equal(nameFor("jack sparrow", "pirates"), null);
+    assert.equal(nameFor("zeus", "norse-deities"), null);
+    assert.equal(nameFor("mars", "greek-deities"), null);
+  });
+  it("E23 short names match exactly", () => {
+    assert.equal(nameFor("ra", "egyptian-deities"), "Ra");
+    assert.equal(nameFor("go", "programming-languages"), "Go");
+  });
+});

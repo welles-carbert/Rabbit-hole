@@ -1,6 +1,6 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { PROMPT_DURATION_SECONDS, ROUND_SIZE } from "../config";
-import { matchAnswer } from "../lib/match";
+import { matchAnswer, normalizeText } from "../lib/match";
 import { PromptAnswer, PromptFile } from "../types/content";
 
 interface PromptCardProps {
@@ -27,6 +27,17 @@ export const PromptCard: React.FC<PromptCardProps> = ({
   const [missNotice, setMissNotice] = useState(false);
   const [shaking, setShaking] = useState(false);
   const [remainingFraction, setRemainingFraction] = useState(1);
+
+  // Live correction (rule book R3.8): while typing, show the answer the guess
+  // will count as, so the player sees "Houdni" become "Harry Houdini" before pressing Dig.
+  const liveMatch = useMemo(() => {
+    const norm = normalizeText(input);
+    if (norm.length < 3) return null;
+    const outcome = matchAnswer(input, promptFile.answers);
+    if (outcome.status === "none") return null;
+    if (normalizeText(outcome.answer.name) === norm) return null; // already spelled right
+    return outcome.answer;
+  }, [input, promptFile.answers]);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const latestInputRef = useRef("");
@@ -198,8 +209,13 @@ export const PromptCard: React.FC<PromptCardProps> = ({
         </button>
       </form>
 
-      {/* Invalid guess notice */}
+      {/* Live correction, or the invalid-guess notice */}
       <div className="mt-2 min-h-[18px]">
+        {liveMatch && !missNotice && (
+          <p aria-live="polite" className="text-xs font-bold text-[#4A5D23]">
+            ↳ {liveMatch.name}
+          </p>
+        )}
         {missNotice && (
           <p role="status" className="text-xs font-bold text-[#96281B]">
             Not in the files

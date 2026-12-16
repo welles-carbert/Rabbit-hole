@@ -1,0 +1,824 @@
+{
+  "id": "roman-emperors",
+  "prompt": "Name a Roman emperor",
+  "topic": "Strange History",
+  "answers": [
+    {
+      "name": "Augustus",
+      "aliases": [],
+      "desc": "first emperor of the Roman Empire and founder of the Julio-Claudian dynasty",
+      "url": "https://en.wikipedia.org/wiki/Augustus",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Marcus Aurelius",
+      "aliases": [],
+      "desc": "16th Roman Emperor from 161 to 180 and Stoic philosopher",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Constantine the Great",
+      "aliases": [],
+      "desc": "Roman emperor from 306 to 337 and first to convert to Christianity (272–337)",
+      "url": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Nero",
+      "aliases": [],
+      "desc": "fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)",
+      "url": "https://en.wikipedia.org/wiki/Nero",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Caligula",
+      "aliases": [],
+      "desc": "third Roman emperor (37–41)",
+      "url": "https://en.wikipedia.org/wiki/Caligula",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Tiberius",
+      "aliases": [],
+      "desc": "second Roman Emperor from 14 to 37 AD",
+      "url": "https://en.wikipedia.org/wiki/Tiberius",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Trajan",
+      "aliases": [],
+      "desc": "13th Roman Emperor (98–117)",
+      "url": "https://en.wikipedia.org/wiki/Trajan",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Vespasian",
+      "aliases": [],
+      "desc": "ninth Roman Emperor and founder of the Flavian dynasty (69–79)",
+      "url": "https://en.wikipedia.org/wiki/Vespasian",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Hadrian",
+      "aliases": [],
+      "desc": "14th Roman Emperor (117–138)",
+      "url": "https://en.wikipedia.org/wiki/Hadrian",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Claudius",
+      "aliases": [],
+      "desc": "fourth Roman emperor (41–54)",
+      "url": "https://en.wikipedia.org/wiki/Claudius",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Titus",
+      "aliases": [],
+      "desc": "tenth Roman Emperor (79–81)",
+      "url": "https://en.wikipedia.org/wiki/Titus",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Domitian",
+      "aliases": [],
+      "desc": "11th Roman Emperor (81–96)",
+      "url": "https://en.wikipedia.org/wiki/Domitian",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Diocletian",
+      "aliases": [],
+      "desc": "Augustus of the Eastern Roman Empire (244-311)",
+      "url": "https://en.wikipedia.org/wiki/Diocletian",
+      "rank": 13,
+      "tier": "gem",
+      "fact": "He voluntarily abdicated the Roman throne in 305 AD to retire and grow cabbages in Dalmatia."
+    },
+    {
+      "name": "Theodosius I",
+      "aliases": [],
+      "desc": "Roman emperor from 379 to 395",
+      "url": "https://en.wikipedia.org/wiki/Theodosius_I",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Antoninus Pius",
+      "aliases": [],
+      "desc": "15th Roman Emperor (138–161)",
+      "url": "https://en.wikipedia.org/wiki/Antoninus_Pius",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Julian",
+      "aliases": [],
+      "desc": "last Pagan Roman emperor, reigned 361 to 363",
+      "url": "https://en.wikipedia.org/wiki/Julian_(emperor)",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Septimius Severus",
+      "aliases": [],
+      "desc": "Roman emperor from 193 to 211",
+      "url": "https://en.wikipedia.org/wiki/Septimius_Severus",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Galba",
+      "aliases": [],
+      "desc": "sixth Roman Emperor (68–69)",
+      "url": "https://en.wikipedia.org/wiki/Galba",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Caracalla",
+      "aliases": [],
+      "desc": "Roman emperor from 198 to 217",
+      "url": "https://en.wikipedia.org/wiki/Caracalla",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Otho",
+      "aliases": [],
+      "desc": "seventh Roman Emperor (69)",
+      "url": "https://en.wikipedia.org/wiki/Otho",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Aurelian",
+      "aliases": [],
+      "desc": "Roman Emperor (C.E.214-275)",
+      "url": "https://en.wikipedia.org/wiki/Aurelian",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Commodus",
+      "aliases": [],
+      "desc": "17th Roman Emperor (180–192)",
+      "url": "https://en.wikipedia.org/wiki/Commodus",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elagabalus",
+      "aliases": [],
+      "desc": "Roman Emperor (218-222)",
+      "url": "https://en.wikipedia.org/wiki/Elagabalus",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vitellius",
+      "aliases": [],
+      "desc": "eighth Roman Emperor (69)",
+      "url": "https://en.wikipedia.org/wiki/Vitellius",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nerva",
+      "aliases": [],
+      "desc": "12th Roman Emperor (96–98)",
+      "url": "https://en.wikipedia.org/wiki/Nerva",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Severus Alexander",
+      "aliases": [],
+      "desc": "Roman Emperor (208-235)",
+      "url": "https://en.wikipedia.org/wiki/Severus_Alexander",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Macrinus",
+      "aliases": [],
+      "desc": "Roman emperor from 217 to 218",
+      "url": "https://en.wikipedia.org/wiki/Macrinus",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Decius",
+      "aliases": [],
+      "desc": "Roman Emperor (201-251)",
+      "url": "https://en.wikipedia.org/wiki/Decius",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Didius Julianus",
+      "aliases": [],
+      "desc": "emperor of ancient Rome (193 CE)",
+      "url": "https://en.wikipedia.org/wiki/Didius_Julianus",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pertinax",
+      "aliases": [],
+      "desc": "emperor of Ancient Rome (126-193)",
+      "url": "https://en.wikipedia.org/wiki/Pertinax",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Constantius Chlorus",
+      "aliases": [],
+      "desc": "Roman emperor (250-306)",
+      "url": "https://en.wikipedia.org/wiki/Constantius_Chlorus",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Constantius II",
+      "aliases": [],
+      "desc": "Roman emperor (317-361)",
+      "url": "https://en.wikipedia.org/wiki/Constantius_II",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Philip the Arab",
+      "aliases": [],
+      "desc": "Roman Emperor (204-249)",
+      "url": "https://en.wikipedia.org/wiki/Philip_the_Arab",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lucius Verus",
+      "aliases": [],
+      "desc": "joint Roman Emperor with Marcus Aurelius (161–169)",
+      "url": "https://en.wikipedia.org/wiki/Lucius_Verus",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Theodosius II",
+      "aliases": [],
+      "desc": "Byzantine Emperor (401–450)",
+      "url": "https://en.wikipedia.org/wiki/Theodosius_II",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Valentinian I",
+      "aliases": [],
+      "desc": "Roman emperor from 364 to 375",
+      "url": "https://en.wikipedia.org/wiki/Valentinian_I",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Valerian",
+      "aliases": [],
+      "desc": "Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Valerian_(emperor)",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maximinus Thrax",
+      "aliases": [],
+      "desc": "Roman Emperor (173-238)",
+      "url": "https://en.wikipedia.org/wiki/Maximinus_Thrax",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Valens",
+      "aliases": [],
+      "desc": "Roman emperor from 364 to 378",
+      "url": "https://en.wikipedia.org/wiki/Valens",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Claudius Gothicus",
+      "aliases": [],
+      "desc": "Roman Emperor from 268 to 270 (213–270)",
+      "url": "https://en.wikipedia.org/wiki/Claudius_Gothicus",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gordian I",
+      "aliases": [],
+      "desc": "Roman Emperor",
+      "url": "https://en.wikipedia.org/wiki/Gordian_I",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gordian III",
+      "aliases": [],
+      "desc": "Roman emperor (225-244)",
+      "url": "https://en.wikipedia.org/wiki/Gordian_III",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Licinius",
+      "aliases": [],
+      "desc": "Roman emperor from 308 to 324",
+      "url": "https://en.wikipedia.org/wiki/Licinius",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Constantine II",
+      "aliases": [],
+      "desc": "Roman emperor (316-340)",
+      "url": "https://en.wikipedia.org/wiki/Constantine_II_(emperor)",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gallienus",
+      "aliases": [],
+      "desc": "Roman emperor (218-268)",
+      "url": "https://en.wikipedia.org/wiki/Gallienus",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maurice",
+      "aliases": [],
+      "desc": "Byzantine Emperor (539-602)",
+      "url": "https://en.wikipedia.org/wiki/Maurice_(emperor)",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Geta",
+      "aliases": [],
+      "desc": "Roman emperor from 209 to 211",
+      "url": "https://en.wikipedia.org/wiki/Geta_(emperor)",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maximian",
+      "aliases": [],
+      "desc": "Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Maximian",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aemilian",
+      "aliases": [],
+      "desc": "Roman emperor (207-253)",
+      "url": "https://en.wikipedia.org/wiki/Aemilianus",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Galerius",
+      "aliases": [],
+      "desc": "Roman emperor (250-311)",
+      "url": "https://en.wikipedia.org/wiki/Galerius",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Probus",
+      "aliases": [],
+      "desc": "3rd-century Roman Emperor (232-282)",
+      "url": "https://en.wikipedia.org/wiki/Probus_(emperor)",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pupienus",
+      "aliases": [],
+      "desc": "Roman Emperor",
+      "url": "https://en.wikipedia.org/wiki/Pupienus",
+      "rank": 52,
+      "tier": "rare"
+    },
+    {
+      "name": "Balbinus",
+      "aliases": [],
+      "desc": "Roman Emperor (178-238)",
+      "url": "https://en.wikipedia.org/wiki/Balbinus",
+      "rank": 53,
+      "tier": "rare"
+    },
+    {
+      "name": "Jovian",
+      "aliases": [],
+      "desc": "Roman emperor from 363 to 364",
+      "url": "https://en.wikipedia.org/wiki/Jovian_(emperor)",
+      "rank": 54,
+      "tier": "rare"
+    },
+    {
+      "name": "Maxentius",
+      "aliases": [],
+      "desc": "Roman emperor (r. 306–312)",
+      "url": "https://en.wikipedia.org/wiki/Maxentius",
+      "rank": 55,
+      "tier": "rare"
+    },
+    {
+      "name": "Quintillus",
+      "aliases": [],
+      "desc": "Roman emperor (270)",
+      "url": "https://en.wikipedia.org/wiki/Quintillus",
+      "rank": 56,
+      "tier": "rare"
+    },
+    {
+      "name": "Tacitus",
+      "aliases": [],
+      "desc": "Roman emperor from 275 to 276",
+      "url": "https://en.wikipedia.org/wiki/Tacitus_(emperor)",
+      "rank": 57,
+      "tier": "rare"
+    },
+    {
+      "name": "Trebonianus Gallus",
+      "aliases": [],
+      "desc": "Roman Emperor from 251 to 253 (206-253)",
+      "url": "https://en.wikipedia.org/wiki/Trebonianus_Gallus",
+      "rank": 58,
+      "tier": "rare"
+    },
+    {
+      "name": "Gordian II",
+      "aliases": [],
+      "desc": "Roman Emperor in 238 AD",
+      "url": "https://en.wikipedia.org/wiki/Gordian_II",
+      "rank": 59,
+      "tier": "rare"
+    },
+    {
+      "name": "Gratian",
+      "aliases": [],
+      "desc": "Roman emperor from 367 to 383",
+      "url": "https://en.wikipedia.org/wiki/Gratian",
+      "rank": 60,
+      "tier": "rare"
+    },
+    {
+      "name": "Carus",
+      "aliases": [],
+      "desc": "Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Carus",
+      "rank": 61,
+      "tier": "rare"
+    },
+    {
+      "name": "Diadumenian",
+      "aliases": [],
+      "desc": "Roman emperor (218)",
+      "url": "https://en.wikipedia.org/wiki/Diadumenian",
+      "rank": 62,
+      "tier": "rare"
+    },
+    {
+      "name": "Florian",
+      "aliases": [],
+      "desc": "Roman emperor (276)",
+      "url": "https://en.wikipedia.org/wiki/Florianus",
+      "rank": 63,
+      "tier": "rare"
+    },
+    {
+      "name": "Carinus",
+      "aliases": [],
+      "desc": "Roman emperor from 283 to 285",
+      "url": "https://en.wikipedia.org/wiki/Carinus",
+      "rank": 64,
+      "tier": "rare"
+    },
+    {
+      "name": "Constans",
+      "aliases": [],
+      "desc": "Roman emperor from 337 to 350",
+      "url": "https://en.wikipedia.org/wiki/Constans",
+      "rank": 65,
+      "tier": "rare"
+    },
+    {
+      "name": "Severus",
+      "aliases": [],
+      "desc": "early 4th century Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Severus_II",
+      "rank": 66,
+      "tier": "rare"
+    },
+    {
+      "name": "Hostilian",
+      "aliases": [],
+      "desc": "Roman emperor in 251",
+      "url": "https://en.wikipedia.org/wiki/Hostilian",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "Maximinus Daza",
+      "aliases": [],
+      "desc": "Roman emperor from 310 to 313",
+      "url": "https://en.wikipedia.org/wiki/Maximinus_Daza",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Valentinian II",
+      "aliases": [],
+      "desc": "Roman emperor from 375 to 392",
+      "url": "https://en.wikipedia.org/wiki/Valentinian_II",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "Numerian",
+      "aliases": [],
+      "desc": "Roman emperor (r. 283–284)",
+      "url": "https://en.wikipedia.org/wiki/Numerian",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "Volusian",
+      "aliases": [],
+      "desc": "3rd-century Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Volusianus",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "Herennius Etruscus",
+      "aliases": [],
+      "desc": "Roman emperor (220-251)",
+      "url": "https://en.wikipedia.org/wiki/Herennius_Etruscus",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "Magnus Maximus",
+      "aliases": [],
+      "desc": "late 4th-century Roman emperor of Britain and usurper of the West",
+      "url": "https://en.wikipedia.org/wiki/Magnus_Maximus",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Saloninus",
+      "aliases": [],
+      "desc": "Roman nobleman and briefly emperor (c. 242 – 260)",
+      "url": "https://en.wikipedia.org/wiki/Saloninus",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "Martinianus",
+      "aliases": [],
+      "desc": "early 4th-century Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Martinian_(emperor)",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Vetranio",
+      "aliases": [],
+      "desc": "Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Vetranio",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Valerius Valens",
+      "aliases": [],
+      "desc": "Roman emperor from 316 to 317",
+      "url": "https://en.wikipedia.org/wiki/Valerius_Valens",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Regalianus",
+      "aliases": [],
+      "desc": "Roman emperor or usurper (died 260/261)",
+      "url": "https://en.wikipedia.org/wiki/Regalian",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Constans II",
+      "aliases": [],
+      "desc": "Western Roman Emperor from 409 to 411",
+      "url": "https://en.wikipedia.org/wiki/Constans_II_(son_of_Constantine_III)",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "Procopius",
+      "aliases": [],
+      "desc": "4th-century Roman usurper",
+      "url": "https://en.wikipedia.org/wiki/Procopius_(usurper)",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Ingenuus",
+      "aliases": [],
+      "desc": "usurper of the Roman Empire (died 260)",
+      "url": "https://en.wikipedia.org/wiki/Ingenuus",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Flavius Victor",
+      "aliases": [],
+      "desc": "emperor of the Western Roman Empire",
+      "url": "https://en.wikipedia.org/wiki/Victor_(emperor)",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Pacatian",
+      "aliases": [],
+      "desc": "usurper of the Roman Empire (died c. 248)",
+      "url": "https://en.wikipedia.org/wiki/Pacatian",
+      "rank": 83,
+      "tier": "deep"
+    },
+    {
+      "name": "Macrianus Major",
+      "aliases": [],
+      "desc": "Usurper of the Roman Empire (died 261)",
+      "url": "https://en.wikipedia.org/wiki/Macrianus_Major",
+      "rank": 84,
+      "tier": "deep"
+    },
+    {
+      "name": "Jotapianus",
+      "aliases": [],
+      "desc": "3rd century rebel leader against the Roman emperor Philip the Arab",
+      "url": "https://en.wikipedia.org/wiki/Jotapian",
+      "rank": 85,
+      "tier": "deep"
+    },
+    {
+      "name": "Sabinian",
+      "aliases": [],
+      "desc": "usurper of the Roman Empire (240)",
+      "url": "https://en.wikipedia.org/wiki/Sabinian_(proconsul)",
+      "rank": 86,
+      "tier": "deep"
+    },
+    {
+      "name": "Silbannacus",
+      "aliases": [],
+      "desc": "3rd century Roman emperor or usurper",
+      "url": "https://en.wikipedia.org/wiki/Silbannacus",
+      "rank": 87,
+      "tier": "deep"
+    },
+    {
+      "name": "Sponsianus",
+      "aliases": [],
+      "desc": "possible ancient Roman regional ruler/imperial usurper (probably in Dacia, circa 240s-260s) only known from a few Roman coins o...",
+      "url": "https://en.wikipedia.org/wiki/Sponsianus",
+      "rank": 88,
+      "tier": "deep"
+    },
+    {
+      "name": "Valerian II",
+      "aliases": [],
+      "desc": "Roman emperor",
+      "url": "https://en.wikipedia.org/wiki/Valerian_II",
+      "rank": 89,
+      "tier": "deep"
+    },
+    {
+      "name": "Bonosus",
+      "aliases": [],
+      "desc": "Usurper of the Roman Empire (died 280)",
+      "url": "https://en.wikipedia.org/wiki/Bonosus_(usurper)",
+      "rank": 90,
+      "tier": "deep"
+    },
+    {
+      "name": "Julius Saturninus",
+      "aliases": [],
+      "desc": "3rd-century Roman usurper",
+      "url": "https://en.wikipedia.org/wiki/Julius_Saturninus",
+      "rank": 91,
+      "tier": "deep"
+    },
+    {
+      "name": "Marcus",
+      "aliases": [],
+      "desc": "Byzantine usurper (5th c.)",
+      "url": "https://en.wikipedia.org/wiki/Marcus_(son_of_Basiliscus)",
+      "rank": 92,
+      "tier": "deep"
+    },
+    {
+      "name": "Maximus of Hispania",
+      "aliases": [],
+      "desc": "earlu 5th-century Roman usurper",
+      "url": "https://en.wikipedia.org/wiki/Maximus_of_Hispania",
+      "rank": 93,
+      "tier": "deep"
+    },
+    {
+      "name": "Silvanus",
+      "aliases": [],
+      "desc": "4th-century Roman general and usurper",
+      "url": "https://en.wikipedia.org/wiki/Silvanus_(magister_peditum)",
+      "rank": 94,
+      "tier": "deep"
+    },
+    {
+      "name": "Uranius",
+      "aliases": [],
+      "desc": "two possible 3rd century Roman imperial usurpers",
+      "url": "https://en.wikipedia.org/wiki/Uranius",
+      "rank": 95,
+      "tier": "deep"
+    },
+    {
+      "name": "Gaius Julius Verus Maximus",
+      "aliases": [],
+      "desc": "son of Roman Emperor Maximinus Thrax",
+      "url": "https://en.wikipedia.org/wiki/Gaius_Julius_Verus_Maximus",
+      "rank": 96,
+      "tier": "deep"
+    },
+    {
+      "name": "Sabinus Iulianus",
+      "aliases": [],
+      "desc": "Roman usurper",
+      "url": "https://en.wikipedia.org/wiki/Julian_of_Pannonia",
+      "rank": 97,
+      "tier": "deep"
+    },
+    {
+      "name": "Sebastianus",
+      "aliases": [],
+      "desc": "5th-century Roman usurper",
+      "url": "https://en.wikipedia.org/wiki/Sebastianus",
+      "rank": 98,
+      "tier": "deep"
+    },
+    {
+      "name": "Septimius",
+      "aliases": [],
+      "desc": "usurper of the Roman Empire during 271 or 272",
+      "url": "https://en.wikipedia.org/wiki/Septimius_(usurper)",
+      "rank": 99,
+      "tier": "deep"
+    },
+    {
+      "name": "Flavius Severianus",
+      "aliases": [],
+      "desc": "son of the Roman emperor Flavius Valerius Severus",
+      "url": "https://en.wikipedia.org/wiki/Flavius_Severianus",
+      "rank": 100,
+      "tier": "deep"
+    },
+    {
+      "name": "Marcellus",
+      "aliases": [],
+      "desc": "Roman officer and usurper (4th c.)",
+      "url": "https://en.wikipedia.org/wiki/Marcellus_(usurper)",
+      "rank": 101,
+      "tier": "deep"
+    },
+    {
+      "name": "Victorinus Junior",
+      "aliases": [],
+      "desc": "3rd century Roman imperial usurper (likely fictional)",
+      "url": "https://en.wikipedia.org/wiki/Victorinus_Junior",
+      "rank": 102,
+      "tier": "deep"
+    }
+  ]
+}

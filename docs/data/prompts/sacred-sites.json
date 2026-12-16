@@ -1,0 +1,3151 @@
+{
+  "id": "sacred-sites",
+  "prompt": "Name an ancient temple",
+  "topic": "Mysteries",
+  "answers": [
+    {
+      "name": "Ajanta Caves",
+      "aliases": [],
+      "desc": "2nd century BCE to 1st century CE Buddhist cave monuments located in Maharashtra, India",
+      "url": "https://en.wikipedia.org/wiki/Ajanta_Caves",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Temple in Jerusalem",
+      "aliases": [],
+      "desc": "Structures on the Temple Mount in Jerusalem serving as Israelite religious centers",
+      "url": "https://en.wikipedia.org/wiki/Temple_in_Jerusalem",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Heaven",
+      "aliases": [],
+      "desc": "imperial complex of religious buildings in Beijing, China",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Karnak Temple Complex",
+      "aliases": [],
+      "desc": "ancient Egyptian temple complex",
+      "url": "https://en.wikipedia.org/wiki/Karnak",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Heliopolis",
+      "aliases": [],
+      "desc": "city of ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Luxor Temple",
+      "aliases": [],
+      "desc": "ancient Egyptian temple",
+      "url": "https://en.wikipedia.org/wiki/Luxor_Temple",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Lotus Temple",
+      "aliases": [],
+      "desc": "Bahá'í House of Worship in Delhi, India",
+      "url": "https://en.wikipedia.org/wiki/Lotus_Temple",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Pyramid of the Sun",
+      "aliases": [],
+      "desc": "Mesoamerica structure in Teotihuacan, first built in 100 CE",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Ġgantija",
+      "aliases": [],
+      "desc": "megalithic temple complex from the Neolithic on the Mediterranean island of Gozo",
+      "url": "https://en.wikipedia.org/wiki/%C4%A0gantija",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Edfu",
+      "aliases": [],
+      "desc": "ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Pashupatinath Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Kathmandu",
+      "url": "https://en.wikipedia.org/wiki/Pashupatinath_Temple",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Bayon",
+      "aliases": [],
+      "desc": "Khmer temple in Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Bayon",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Garni Temple",
+      "aliases": [],
+      "desc": "sacred architecture",
+      "url": "https://en.wikipedia.org/wiki/Garni_Temple",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Kukulcan",
+      "aliases": [],
+      "desc": "pyramid in Chichén Itzá",
+      "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Bulguksa",
+      "aliases": [],
+      "desc": "Buddhist temple in Gyeongju, South Korea",
+      "url": "https://en.wikipedia.org/wiki/Bulguksa",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Vesta",
+      "aliases": [],
+      "desc": "ancient religious monument in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Vesta",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Akshardham",
+      "aliases": [],
+      "desc": "spiritual and cultural Mandir dedicated to devotion, learning and harmony",
+      "url": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Saturn",
+      "aliases": [],
+      "desc": "ancient Roman temple to the god Saturn, in what is now Rome, Italy, at the foot of the Capitoline Hill",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Saturn",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Bel",
+      "aliases": [],
+      "desc": "ruins of a temple to Bel located in Palmyra, Syria",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bel",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Antoninus and Faustina",
+      "aliases": [],
+      "desc": "2nd century Roman temple in Rome which was later converted into a Roman Catholic church, the Chiesa di San Lorenzo in Miranda o...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Antoninus_and_Faustina",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Portunus",
+      "aliases": [],
+      "desc": "Roman temple in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Portunus",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Banteay Srei",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Banteay_Srei",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Baphuon",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Baphuon",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Dendera Temple complex",
+      "aliases": [],
+      "desc": "ancient Egyptian temple complex",
+      "url": "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Sarmizegetusa Regia",
+      "aliases": [],
+      "desc": "ancient Dacian settlement",
+      "url": "https://en.wikipedia.org/wiki/Sarmizegetusa_Regia",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Jupiter Optimus Maximus",
+      "aliases": [],
+      "desc": "The poliadic temple of the ancient city of Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_Optimus_Maximus",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Caesar",
+      "aliases": [],
+      "desc": "building in Roman Forum, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Caesar",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Templo Mayor",
+      "aliases": [],
+      "desc": "main Temple of Tenochtitlan",
+      "url": "https://en.wikipedia.org/wiki/Templo_Mayor",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Venus and Roma",
+      "aliases": [],
+      "desc": "Located on the Velian Hill, between the eastern edge of the Forum Romanum and the Colosseum, in Rome, it was dedicated to the g...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Venus_and_Roma",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Esagila",
+      "aliases": [],
+      "desc": "Temple of Marduk in Iraq (Babylon)",
+      "url": "https://en.wikipedia.org/wiki/Esagila",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Kom Ombo",
+      "aliases": [],
+      "desc": "building in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Baalshamin",
+      "aliases": [],
+      "desc": "Temple in Palmyra, Syria",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Baalshamin",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Concord",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Concord",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Hercules Victor",
+      "aliases": [],
+      "desc": "The Temple of Hercules Victor or Hercules Olivarius is a Roman temple in Piazza Bocca della Verità, in the area of the Forum Bo...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hercules_Victor",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Peace",
+      "aliases": [],
+      "desc": "Temple dedicated to the goddess Pax in ancient Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Peace,_Rome",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Dakshineswar Kali Temple",
+      "aliases": [],
+      "desc": "Hindu temple in West Bengal, India",
+      "url": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Shrine of the Báb",
+      "aliases": [],
+      "desc": "tomb of the founder of the Bábí Faith in Haifa, Israel",
+      "url": "https://en.wikipedia.org/wiki/Shrine_of_the_B%C3%A1b",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Banteay Kdei",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Banteay_Kdei",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Serapeum of Alexandria",
+      "aliases": [],
+      "desc": "temple in Alexandria",
+      "url": "https://en.wikipedia.org/wiki/Serapeum_of_Alexandria",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Vespasian and Titus",
+      "aliases": [],
+      "desc": "temple at the Forum Romanum",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Vespasian_and_Titus",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "A-Ma Temple",
+      "aliases": [],
+      "desc": "temple in Macau",
+      "url": "https://en.wikipedia.org/wiki/A-Ma_Temple",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Baksei Chamkrong",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Prasat_Baksei_Chamkrong",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Eanna",
+      "aliases": [],
+      "desc": "Ancient Sumerian temple in Uruk",
+      "url": "https://en.wikipedia.org/wiki/Eanna",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Serabit el-Khadim",
+      "aliases": [],
+      "desc": "Archaeological site in southwestern Sinai",
+      "url": "https://en.wikipedia.org/wiki/Serabit_el-Khadim",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Banteay Samré",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Banteay_Samr%C3%A9",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Temple at Uppsala",
+      "aliases": [],
+      "desc": "nordic temple",
+      "url": "https://en.wikipedia.org/wiki/Temple_at_Uppsala",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Augustus in Ankara",
+      "aliases": [],
+      "desc": "historic temple in Ankara",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus_and_Rome",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Venus Genetrix",
+      "aliases": [],
+      "desc": "the main temple in the Forum of Julius Caesar at Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Venus_Genetrix",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Earth",
+      "aliases": [],
+      "desc": "building in Dongcheng District, China",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Earth",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Baidicheng",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Baidicheng",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Hekatompedon temple",
+      "aliases": [],
+      "desc": "ancient temple in Athens Acropolis",
+      "url": "https://en.wikipedia.org/wiki/Hekatompedon",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Quba Mere Diwane",
+      "aliases": [],
+      "desc": "Yazidi Temple",
+      "url": "https://en.wikipedia.org/wiki/Quba_M%C3%AAr%C3%AA_D%C3%AEwan%C3%AA",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Augustus",
+      "aliases": [],
+      "desc": "Roman temple in Pula, Croatia",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus,_Pula",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Po Nagar",
+      "aliases": [],
+      "desc": "8th century Hindu temples complex in Nha Trang, Vietnam",
+      "url": "https://en.wikipedia.org/wiki/Po_Nagar",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Romuva",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Romuva_(temple)",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Sukuh",
+      "aliases": [],
+      "desc": "15th century Javanese Hindu temple",
+      "url": "https://en.wikipedia.org/wiki/Sukuh",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Chennakesava Temple at Somanathapura Mysore",
+      "aliases": [],
+      "desc": "13th-century Hoysala Hindu temple in south Karnataka",
+      "url": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Somanathapura",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Dashavatara Temple, Deogarh",
+      "aliases": [],
+      "desc": "an ancient stone-masonry Hindu temple, to Vishnu, dated c. 500 CE",
+      "url": "https://en.wikipedia.org/wiki/Dashavatara_Temple,_Deogarh",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Kapaleeshwarar Temple",
+      "aliases": [],
+      "desc": "temple of Shivan (Kapaleeswarar) and a form of Shiva's consort Parvati called Karpagambal (\"Goddess of the Wish-Yielding Tree\")...",
+      "url": "https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Metekhi church",
+      "aliases": [],
+      "desc": "church in Tbilisi",
+      "url": "https://en.wikipedia.org/wiki/Metekhi_Church",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Monastery of Santa Cruz",
+      "aliases": [],
+      "desc": "building or structure in Coimbra, Portugal",
+      "url": "https://en.wikipedia.org/wiki/Monastery_of_the_Holy_Cross_(Coimbra)",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of the Moon",
+      "aliases": [],
+      "desc": "temple in Beijing, China",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_Moon_(China)",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of the Sun",
+      "aliases": [],
+      "desc": "building in Chaoyang District, China",
+      "url": "https://en.wikipedia.org/wiki/Ritan_(Beijing)",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "West Mebon",
+      "aliases": [],
+      "desc": "archeological site in Cambodia",
+      "url": "https://en.wikipedia.org/wiki/West_Mebon",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Bhainsdehi",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Bhainsdehi",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Capela dos Ossos",
+      "aliases": [],
+      "desc": "small interior chapel in Evora, Portugal",
+      "url": "https://en.wikipedia.org/wiki/Capela_dos_Ossos",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Apollo",
+      "aliases": [],
+      "desc": "temple in Pompei",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Pompeii)",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Isis in Philae",
+      "aliases": [],
+      "desc": "Temple of Isis in Philae now located on Agilkia island",
+      "url": "https://en.wikipedia.org/wiki/Philae_temple_complex",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Mars Ultor",
+      "aliases": [],
+      "desc": "Roman temple of the Corinthian order vowed by Octavian in 42 BCE and completed in 2 BCE, centerpiece of the Forum of Augustus",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Mars_Ultor",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Brahma Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Pushkar, Rajasthan, India",
+      "url": "https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Buddha Dhatu Jadi",
+      "aliases": [],
+      "desc": "The largest Theravada Buddhist temple in Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Buddha_Dhatu_Jadi",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Lakshmana Temple",
+      "aliases": [],
+      "desc": "10th century Vishnu temple in Khajuraho, India",
+      "url": "https://en.wikipedia.org/wiki/Lakshmana_Temple,_Khajuraho",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Muktinath Temple",
+      "aliases": [],
+      "desc": "sacred place in Muktinath Valley, Nepal",
+      "url": "https://en.wikipedia.org/wiki/Muktinath",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Osireion",
+      "aliases": [],
+      "desc": "archaeological site in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Osireion",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Pura Ulun Danu Batur",
+      "aliases": [],
+      "desc": "Balinese hindu temple in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Hercules",
+      "aliases": [],
+      "desc": "historic site in Amman, Jordan",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hercules_(Amman)",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Hibis",
+      "aliases": [],
+      "desc": "building in Africa",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hibis",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Timotesubani",
+      "aliases": [],
+      "desc": "temple, monastery and church building in Borjomi Municipality, Georgia",
+      "url": "https://en.wikipedia.org/wiki/Timotesubani_Monastery",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Triyuginarayan Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Triyuginarayan_Temple",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Mussenden Temple",
+      "aliases": [],
+      "desc": "library building in Castlerock, County Londonderry, Northern Ireland",
+      "url": "https://en.wikipedia.org/wiki/Mussenden_Temple",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Older Parthenon",
+      "aliases": [],
+      "desc": "ancient temple in the Acropolis of Athens",
+      "url": "https://en.wikipedia.org/wiki/Older_Parthenon",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sharada Peeth",
+      "aliases": [],
+      "desc": "ruined temple and ancient centre of learning in Pakistan Occupied Kashmir, India",
+      "url": "https://en.wikipedia.org/wiki/Sharada_Peeth",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Apollo Sosianus",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_Sosianus",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Awwam",
+      "aliases": [],
+      "desc": "Archaeological site in Yemen",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Awwam",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Bacchus",
+      "aliases": [],
+      "desc": "ruins of the Greco-Roman period",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bacchus",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Bellona",
+      "aliases": [],
+      "desc": "archaeological site in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bellona,_Rome",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Isis",
+      "aliases": [],
+      "desc": "a Roman temple dedicated to the Egyptian goddess Isis. This small and almost intact temple was one of the first discoveries dur...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Isis_(Pompeii)",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter, Damascus",
+      "aliases": [],
+      "desc": "Roman temple of Damascus",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter,_Damascus",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter, Split",
+      "aliases": [],
+      "desc": "Roman temple in Split, Croatia",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter,_Split",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Kalabsha",
+      "aliases": [],
+      "desc": "building in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Banke Bihari Temple",
+      "aliases": [],
+      "desc": "temple of Radha Krishna in Vrindavan, India",
+      "url": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Barbar Temple",
+      "aliases": [],
+      "desc": "sacred architecture",
+      "url": "https://en.wikipedia.org/wiki/Barbar_Temple",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Imamzadeh Mausoleum (Ganja)",
+      "aliases": [],
+      "desc": "Islamic complex in Ganja, Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Imamzadeh_Complex_(Ganja)",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mahalakshmi Temple",
+      "aliases": [],
+      "desc": "Temple of Lakshmi",
+      "url": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mallikarjuna Temple",
+      "aliases": [],
+      "desc": "Hindu temple",
+      "url": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shrine of Venus Cloacina",
+      "aliases": [],
+      "desc": "Shrine of Venus Cloacina — the \"Shrine of Venus of the Sewer\" — was a small sanctuary on the Roman Forum, honoring the divinity...",
+      "url": "https://en.wikipedia.org/wiki/Shrine_of_Venus_Cloacina",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Cybele",
+      "aliases": [],
+      "desc": "temple on the Palatine Hill dedicated on 11 April 191 BC",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Cybele_(Palatine)",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Isis and Serapis",
+      "aliases": [],
+      "desc": "double temple in Rome dedicated to the Egyptian deities Isis and Serapis",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Isis_and_Serapis",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter",
+      "aliases": [],
+      "desc": "ruined Roman temple in Baalbek",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Baalbek)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vithoba Temple",
+      "aliases": [],
+      "desc": "Temple in India",
+      "url": "https://en.wikipedia.org/wiki/Vithoba_Temple",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lenyadri",
+      "aliases": [],
+      "desc": "cave in India",
+      "url": "https://en.wikipedia.org/wiki/Lenyadri",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Multan Sun Temple",
+      "aliases": [],
+      "desc": "Destroyed Surya temple in Multan, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Multan_Sun_Temple",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Precinct of Mut",
+      "aliases": [],
+      "desc": "temple in Karnak, near Thebes, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Precinct_of_Mut",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Amenhotep IV",
+      "aliases": [],
+      "desc": "ancient Egyptian temple",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Amenhotep_IV",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Clitumnus",
+      "aliases": [],
+      "desc": "medieval church in Campello sul Clitunno, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Clitumnus",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Dakka",
+      "aliases": [],
+      "desc": "ancient Egyptian temple",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Dakka",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter Stator",
+      "aliases": [],
+      "desc": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_Stator_(3rd_century_BC)",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tikal Temple I",
+      "aliases": [],
+      "desc": "ancient site",
+      "url": "https://en.wikipedia.org/wiki/Tikal_Temple_I",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chamundeshwari Temple",
+      "aliases": [],
+      "desc": "temple in the state of Karnataka in India",
+      "url": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dhammayangyi Temple",
+      "aliases": [],
+      "desc": "Buddhist temple in Bagan, Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Dhammayangyi_Temple",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gedong Songo",
+      "aliases": [],
+      "desc": "Hindu temple in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Gedong_Songo",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kollur Mookambika Temple",
+      "aliases": [],
+      "desc": "Temple of the goddess",
+      "url": "https://en.wikipedia.org/wiki/Kollur_Mookambika_Temple",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Morgaon Ganesha Temple",
+      "aliases": [],
+      "desc": "Hindu temple dedicated to Ganesha in Morgaon, India",
+      "url": "https://en.wikipedia.org/wiki/Ganesha_Temple,_Morgaon",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Parthasarathy Temple",
+      "aliases": [],
+      "desc": "temple in India",
+      "url": "https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Chennai",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Simhachalam Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Andhra Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Varaha_Lakshmi_Narasimha_temple,_Simhachalam",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sri Srinivasa Perumal Temple, Singapore",
+      "aliases": [],
+      "desc": "19th century Hindu temple in Singapore",
+      "url": "https://en.wikipedia.org/wiki/Sri_Srinivasa_Perumal_Temple",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St Lawrence's Church",
+      "aliases": [],
+      "desc": "church in Macau",
+      "url": "https://en.wikipedia.org/wiki/St._Lawrence%27s_Church,_Macau",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St. Alexander Nevsky's Church, Novocherkassk",
+      "aliases": [],
+      "desc": "temple in Novocherkassk, Russia",
+      "url": "https://en.wikipedia.org/wiki/St._Alexander_Nevsky%27s_Church,_Novocherkassk",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Aphrodite Urania",
+      "aliases": [],
+      "desc": "temple in the Ancient Agora of Athens",
+      "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Aphrodite_Urania",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Augustus and Livia",
+      "aliases": [],
+      "desc": "Roman temple located in Vienne (Isère), in France",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus_and_Livia",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Claudius",
+      "aliases": [],
+      "desc": "large ancient Roman temple in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Claudius",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "temple of Diana",
+      "aliases": [],
+      "desc": "temple in Nîmes, France",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Diana_(N%C3%AEmes)",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Friendship",
+      "aliases": [],
+      "desc": "temple in Sanssouci, Potsdam, Germany",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Friendship",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of the Nymphs",
+      "aliases": [],
+      "desc": "temple in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_Nymphs",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thatbyinnyu Temple",
+      "aliases": [],
+      "desc": "Theravada Buddhist temple",
+      "url": "https://en.wikipedia.org/wiki/Thatbyinnyu_Temple",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thean Hou Temple",
+      "aliases": [],
+      "desc": "Chinese temple in Kuala Lumpur",
+      "url": "https://en.wikipedia.org/wiki/Thean_Hou_Temple",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thian Hock Keng",
+      "aliases": [],
+      "desc": "Mazu temple in Singapore",
+      "url": "https://en.wikipedia.org/wiki/Thian_Hock_Keng_Temple",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Akshardham (Gandhinagar)",
+      "aliases": [],
+      "desc": "spiritual and cultural Mandir dedicated to devotion, learning and harmony",
+      "url": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Gandhinagar)",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Birla Mandir, Hyderabad",
+      "aliases": [],
+      "desc": "Hindu temple in Hyderabad, India",
+      "url": "https://en.wikipedia.org/wiki/Birla_Mandir,_Hyderabad",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chinnamasta Bhagawati",
+      "aliases": [],
+      "desc": "Hindu temple in Nepal",
+      "url": "https://en.wikipedia.org/wiki/Chinnamasta_Bhagawati_Temple",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Durga temple, Aihole",
+      "aliases": [],
+      "desc": "8th-century Hindu temple in Aihole, Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Durga_temple,_Aihole",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Guhyeshwari Temple",
+      "aliases": [],
+      "desc": "Nepalese Hindu temple",
+      "url": "https://en.wikipedia.org/wiki/Guhyeshwari_Temple",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gundicha Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Gundicha_Temple",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jaromarsburg",
+      "aliases": [],
+      "desc": "ancient cult location",
+      "url": "https://en.wikipedia.org/wiki/Jaromarsburg",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kanaka Durga Temple",
+      "aliases": [],
+      "desc": "Hindu Temple in Andhra Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kankalini Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Nepal",
+      "url": "https://en.wikipedia.org/wiki/Kankalini_Temple",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kataragama temple",
+      "aliases": [],
+      "desc": "Temple complex in Kataragama, Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Kataragama_Temple",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Menri Monastery",
+      "aliases": [],
+      "desc": "monastery in Namling county, Shigatse, Tibet, China",
+      "url": "https://en.wikipedia.org/wiki/Menri_Monastery",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Na Tcha Temple",
+      "aliases": [],
+      "desc": "temple in Macau, China",
+      "url": "https://en.wikipedia.org/wiki/Na_Tcha_Temple",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pompeion",
+      "aliases": [],
+      "desc": "ancient structure in Athens, Greece",
+      "url": "https://en.wikipedia.org/wiki/Pompeion",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ptghnavank",
+      "aliases": [],
+      "desc": "cultural heritage monument of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Ptghnavank",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shite-thaung Temple",
+      "aliases": [],
+      "desc": "temple in Mrauk U, Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Shite-thaung_Temple",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sulamani Temple",
+      "aliases": [],
+      "desc": "Buddhist temple in Burma",
+      "url": "https://en.wikipedia.org/wiki/Sulamani_Temple",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tal-Qadi Temple",
+      "aliases": [],
+      "desc": "Megalithic temple in Malta",
+      "url": "https://en.wikipedia.org/wiki/Tal-Qadi_Temple",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Ellesyia",
+      "aliases": [],
+      "desc": "ancient Egyptian rock-cut temple",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Ellesyia",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Trajan",
+      "aliases": [],
+      "desc": "archaeological site in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Trajan",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vishnupad Temple, Gaya",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Vishnupad_Temple",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yue Fei Temple",
+      "aliases": [],
+      "desc": "temple near West Lake in Hangzhou, China, dedicated to the Song general Yue Fei",
+      "url": "https://en.wikipedia.org/wiki/Yue_Fei_Temple",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aqaba Church",
+      "aliases": [],
+      "desc": "church building in Aqaba, Jordan",
+      "url": "https://en.wikipedia.org/wiki/Aqaba_Church",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arya Diwaker",
+      "aliases": [],
+      "desc": "Hindu temple in Paramaribo, Suriname",
+      "url": "https://en.wikipedia.org/wiki/Arya_Diwaker",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Buġibba Temple",
+      "aliases": [],
+      "desc": "Megalithic temple ruins in Malta",
+      "url": "https://en.wikipedia.org/wiki/Bu%C4%A1ibba_Temple",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Church of Christ the Savior",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Christ_the_Savior_(Krym)",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Church of the Ascension",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Ascension_(Bataysk)",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Church of the Intercession",
+      "aliases": [],
+      "desc": "orthodox church in Rostov Oblast, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Intercession_(Kamensk-Shakhtinsky)",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dharmaraya Swamy Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Dharmaraya_Swamy_Temple",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kalaram Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Maharashtra, India",
+      "url": "https://en.wikipedia.org/wiki/Kalaram_Temple",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kalasasaya",
+      "aliases": [],
+      "desc": "archaeological structure that is part of Tiwanaku, an ancient archeological complex in the Andes of western Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Kalasasaya",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kiosk of Qertassi",
+      "aliases": [],
+      "desc": "Egyptian temple",
+      "url": "https://en.wikipedia.org/wiki/Kiosk_of_Qertassi",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Koneswaram Temple",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Koneswaram_Temple",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mahavira Hall",
+      "aliases": [],
+      "desc": "main hall of a Buddhist temple in China, Korea or Vietnam",
+      "url": "https://en.wikipedia.org/wiki/Mahavira_Hall",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Musmeah Yeshua Synagogue",
+      "aliases": [],
+      "desc": "antique synagogue",
+      "url": "https://en.wikipedia.org/wiki/Musmeah_Yeshua_Synagogue",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nan Hua Temple",
+      "aliases": [],
+      "desc": "building in South Africa",
+      "url": "https://en.wikipedia.org/wiki/Nan_Hua_Temple",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Olomouc Orthodox Church",
+      "aliases": [],
+      "desc": "church in Olomouc District of Olomouc region",
+      "url": "https://en.wikipedia.org/wiki/Olomouc_Orthodox_Church",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ranakpur Jain Temple",
+      "aliases": [],
+      "desc": "Jain temple of Ranakpur",
+      "url": "https://en.wikipedia.org/wiki/Ranakpur_Jain_temple",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Roman temple of Bziza",
+      "aliases": [],
+      "desc": "cultural heritage building in Bziza, Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Roman_temple_of_Bziza",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Hera, Paestum",
+      "aliases": [],
+      "desc": "building in Capaccio, Italy",
+      "url": "https://en.wikipedia.org/wiki/First_Temple_of_Hera_(Paestum)",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Hercules Musarum",
+      "aliases": [],
+      "desc": "temple dedicated to Hercules in ancient Rome, near the Circus Flaminius built by Marcus Fulvius Nobilior, who conquered the Gre...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hercules_Musarum",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter Feretrius",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_Feretrius",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Rome and Augustus",
+      "aliases": [],
+      "desc": "a Roman temple in the Acropolis of Athens dating to the late 1st c. BCE",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Roma_and_Augustus",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Serapis",
+      "aliases": [],
+      "desc": "sanctuary in ancient Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Serapis_(Quirinal_Hill)",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Templo de Kun Iam Tong",
+      "aliases": [],
+      "desc": "temple in Macau",
+      "url": "https://en.wikipedia.org/wiki/Kun_Iam_Temple",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vimala Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Puri",
+      "url": "https://en.wikipedia.org/wiki/Vimala_Temple",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cao'an",
+      "aliases": [],
+      "desc": "Manichean temple in Fujian province, China",
+      "url": "https://en.wikipedia.org/wiki/Cao%27an",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Church of John the Baptist",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_John_the_Baptist_(Nesvetay)",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Church of St. Seraphim of Sarov, Rostov-on-Don",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_St._Seraphim_of_Sarov,_Rostov-on-Don",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Church of the Transfiguration",
+      "aliases": [],
+      "desc": "Russian Orthodox church in Zaymo-Obryv, Rostov Oblast, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Transfiguration_(Zaymo-Obryv)",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Comilla Jagannath Temple",
+      "aliases": [],
+      "desc": "archaeological Temple of Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Comilla_Jagannath_Temple",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dieng temples",
+      "aliases": [],
+      "desc": "Hindu temple in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Dieng_temples",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Draupadi Ratha",
+      "aliases": [],
+      "desc": "Hindu temple in Tamil Nadu, India",
+      "url": "https://en.wikipedia.org/wiki/Draupadi_Ratha",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "E-ninnu",
+      "aliases": [],
+      "desc": "sumerian temple for Ningirsu in Girsu",
+      "url": "https://en.wikipedia.org/wiki/E-ninnu",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gadhimai",
+      "aliases": [],
+      "desc": "Hindu temple in Bara District, Nepal",
+      "url": "https://en.wikipedia.org/wiki/Gadhimai_Temple",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Great Temple",
+      "aliases": [],
+      "desc": "temple in Jordan",
+      "url": "https://en.wikipedia.org/wiki/Great_Temple_(Petra)",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hangseshwari Temple",
+      "aliases": [],
+      "desc": "Temple in Bansberia",
+      "url": "https://en.wikipedia.org/wiki/Hangseshwari_Temple",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hiranya Varna Mahavihar",
+      "aliases": [],
+      "desc": "newar Buddhist temple in Nepal",
+      "url": "https://en.wikipedia.org/wiki/Hiranya_Varna_Mahavihar",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Htukkanthein Temple",
+      "aliases": [],
+      "desc": "notable Buddhist temple in Mrauk U, Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Htukkanthein_Temple",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jinci Temple",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Jinci",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kukke Subramanya Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Karnataka,India",
+      "url": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mortuary Temple of Thutmosis III",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Thutmose_III",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Prahladpuri Temple, Multan",
+      "aliases": [],
+      "desc": "destroyed Hindu temple in Multan, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Prahladpuri_Temple",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rakovica monastery",
+      "aliases": [],
+      "desc": "Serbian monastery",
+      "url": "https://en.wikipedia.org/wiki/Rakovica_Monastery",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St. Nicholas' Church",
+      "aliases": [],
+      "desc": "church in Rostov Oblast, Russia",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas%27_Church_(Shakhty)",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Bona Dea",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bona_Dea",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter Tonans",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_Tonans",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Marquis Wu, Chengdu",
+      "aliases": [],
+      "desc": "building in Chengdu, China",
+      "url": "https://en.wikipedia.org/wiki/Wuhou_Shrine,_Chengdu",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Quirinus",
+      "aliases": [],
+      "desc": "ancient Roman temple built near the Capitolium Vetus",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Quirinus",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Satet",
+      "aliases": [],
+      "desc": "ancient Egyptian temple",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Satet",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Victory",
+      "aliases": [],
+      "desc": "archaeological site in Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Victory",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trinity Church",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Trinity_Church_(Novocherkassk)",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "Yaroslav Cathedral Mosque",
+      "aliases": [],
+      "desc": "temple in Yaroslavl, Russia",
+      "url": "https://en.wikipedia.org/wiki/Yaroslavl_Cathedral_Mosque",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "108 Divya desams",
+      "aliases": [],
+      "desc": "108 Vishnu temples mentioned in the works of the Tamil saint Alvars",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "Alarnatha Temple",
+      "aliases": [],
+      "desc": "Vishnu temple located in Brahmagiri, near Puri, India",
+      "url": "https://en.wikipedia.org/wiki/Alarnatha_Mandira",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Amruteshwar Temple",
+      "aliases": [],
+      "desc": "temple in Ahmednagar district, Maharashtra",
+      "url": "https://en.wikipedia.org/wiki/Amruteshwar_Temple",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Candi Jago",
+      "aliases": [],
+      "desc": "Hindu temple in East Java (13th century)",
+      "url": "https://en.wikipedia.org/wiki/Jago_Temple",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Chatteshwari Temple",
+      "aliases": [],
+      "desc": "temple of Chittagong, Banngladesh",
+      "url": "https://en.wikipedia.org/wiki/Chatteshwari_Temple",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of the Holy Mother of God, Bolshiye Saly",
+      "aliases": [],
+      "desc": "church in Bolshiye Saly, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Mother_of_God,_Bolshiye_Saly",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Danteshwari Temple",
+      "aliases": [],
+      "desc": "Hindu goddess temple – one of 52 Shakti Pithas in India",
+      "url": "https://en.wikipedia.org/wiki/Danteshwari_Temple",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Deo Surya Mandir",
+      "aliases": [],
+      "desc": "temple in India, built during the 8th century by God Goldsmith Vishwkarma",
+      "url": "https://en.wikipedia.org/wiki/Deo_Surya_Mandir",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Embekka Devalaya",
+      "aliases": [],
+      "desc": "A Sinhalese indigenous deity shrine in Kandy District, Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Embekka_Devalaya",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Gnana Saraswati Temple",
+      "aliases": [],
+      "desc": "Hindu temple located on the banks of the Godavari River",
+      "url": "https://en.wikipedia.org/wiki/Gnana_Saraswati_Temple",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Jagannath Temple",
+      "aliases": [],
+      "desc": "Temple at Delhi",
+      "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Delhi",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Jagannath Temple, Hyderabad",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Hyderabad",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Jyotisar",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Jyotisar",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Kheer Bhawani",
+      "aliases": [],
+      "desc": "Hindu Temple in Kashmir",
+      "url": "https://en.wikipedia.org/wiki/Kheer_Bhawani_Temple",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Khirachora Gopinatha Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Khirachora_Gopinatha_Temple",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Koe-thaung Temple",
+      "aliases": [],
+      "desc": "largest Buddhist temple in Mrauk U, Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Koe-thaung_Temple",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Nainativu Nagapooshani Amman Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Northern, Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Nainativu_Nagapooshani_Amman_Temple",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Nookalamma",
+      "aliases": [],
+      "desc": "Temple and goddess in India",
+      "url": "https://en.wikipedia.org/wiki/Nookalamma",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Pancha Ratna Govinda Temple",
+      "aliases": [],
+      "desc": "temple in Rajshahi district of Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Pancha_Ratna_Govinda_Temple",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Panchapandava Cave Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Panchapandava_Cave_Temple",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Pir Mardakan Khanqah",
+      "aliases": [],
+      "desc": "historic architectural monument located in Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Pir_Mardakan_Khanqah",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Raghunath Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Raghunath_Temple",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Rajdevi Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Nepal",
+      "url": "https://en.wikipedia.org/wiki/Rajdevi_Temple",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "St. George's Church",
+      "aliases": [],
+      "desc": "church in Sultan-Saly, Russia",
+      "url": "https://en.wikipedia.org/wiki/St._George%27s_Church_(Sultan-Saly)",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "St. John's Church, Goygol",
+      "aliases": [],
+      "desc": "former Lutheran church, now museum, in Goygol, Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/St._John%27s_Church,_Goygol",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "St. Nicholas' Church (Nikolaevka, Rostov Oblast)",
+      "aliases": [],
+      "desc": "temple in Nikolaevka, Russia",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas%27_Church_(Nikolaevka,_Rostov_Oblast)",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Stanydale Temple",
+      "aliases": [],
+      "desc": "temple in Shetland Islands, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Stanydale_Temple",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Sts. Constantine and Helen Church, Novocherkassk",
+      "aliases": [],
+      "desc": "temple in Novocherkassk, Russia",
+      "url": "https://en.wikipedia.org/wiki/Sts._Constantine_and_Helen_Church,_Novocherkassk",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Al-Lat",
+      "aliases": [],
+      "desc": "ancient temple located in Palmyra, Syria dedicated to the goddess Al-Lat",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Al-Lat",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Faunus",
+      "aliases": [],
+      "desc": "ancient Roman temple on the northern end of the Tiber Island in Rome, dedicated to Faunus",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Faunus",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Matidia",
+      "aliases": [],
+      "desc": "ancient site in Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Matidia",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Monthu",
+      "aliases": [],
+      "desc": "building in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Montu_(Medamud)",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Reason",
+      "aliases": [],
+      "desc": "form of French atheistic religious building",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Reason",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Tianmenshan Temple",
+      "aliases": [],
+      "desc": "Buddhist temple in China",
+      "url": "https://en.wikipedia.org/wiki/Tianmenshan_Temple",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Virxe da Barca sanctuary",
+      "aliases": [],
+      "desc": "church in Muxía, Spain",
+      "url": "https://en.wikipedia.org/wiki/Virxe_da_Barca_sanctuary",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Wat Banan",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Wat_Banan",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Xumi Fushou Temple",
+      "aliases": [],
+      "desc": "building in People's Republic of China",
+      "url": "https://en.wikipedia.org/wiki/Xumi_Fushou_Temple",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Aggsbach Charterhouse",
+      "aliases": [],
+      "desc": "church building in Lower Austria, Austria",
+      "url": "https://en.wikipedia.org/wiki/Aggsbach_Charterhouse",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Ambika Mata Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Rajasthan, India",
+      "url": "https://en.wikipedia.org/wiki/Ambika_Mata_Temple",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Bageshwori Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Nepalgunj",
+      "url": "https://en.wikipedia.org/wiki/Bageshwori_Temple",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Bambleshwari Temple",
+      "aliases": [],
+      "desc": "temple in India",
+      "url": "https://en.wikipedia.org/wiki/Bambleshwari_Temple",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Bhadrachalam Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Telangana, India",
+      "url": "https://en.wikipedia.org/wiki/Sita_Ramachandraswamy_Temple,_Bhadrachalam",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Birla Mandir",
+      "aliases": [],
+      "desc": "temple in Kolkata",
+      "url": "https://en.wikipedia.org/wiki/Birla_Mandir,_Kolkata",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Candi Sumberawan",
+      "aliases": [],
+      "desc": "Buddhist stupa near Malang, East Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Sumberawan",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Capitoline Temple",
+      "aliases": [],
+      "desc": "temple in Kingdom of Mauretania, Morocco",
+      "url": "https://en.wikipedia.org/wiki/Capitoline_Temple",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of the Dormition of the Theotokos, Aksai",
+      "aliases": [],
+      "desc": "temple in Aksay, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Assumption_(Aksay)",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of the Life-Giving Trinity",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Life-Giving_Trinity_(Volchensky)",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of the Virgin Hodegetria",
+      "aliases": [],
+      "desc": "church in Rostov Oblast, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Virgin_Hodegetria_(Agrafenovka)",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Court Church in Cetinje",
+      "aliases": [],
+      "desc": "church in Cetinje, Montenegro",
+      "url": "https://en.wikipedia.org/wiki/Court_Church_(Cetinje)",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Ducal Crypt",
+      "aliases": [],
+      "desc": "building in Vienna, Austria",
+      "url": "https://en.wikipedia.org/wiki/Ducal_Crypt,_Vienna",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "El Templete",
+      "aliases": [],
+      "desc": "Small commemorative chapel in Havana, Cuba",
+      "url": "https://en.wikipedia.org/wiki/El_Templete",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Ezekiel's Temple",
+      "aliases": [],
+      "desc": "unbuilt temple structure described in the biblical Book of Ezekiel",
+      "url": "https://en.wikipedia.org/wiki/Ezekiel%27s_Temple",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Ganesha Ratha",
+      "aliases": [],
+      "desc": "Temple in India",
+      "url": "https://en.wikipedia.org/wiki/Ganesha_Ratha",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Garjiya Devi Temple",
+      "aliases": [],
+      "desc": "Hindu Temple in Uttarakhand",
+      "url": "https://en.wikipedia.org/wiki/Garjiya_Devi",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Harihareshwara Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Harihareshwara_Temple",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Jagannath Temple, Koraput",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Koraput",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Jagannath Temple, Sialkot",
+      "aliases": [],
+      "desc": "Hindu Temple in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Sialkot",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Janardanaswamy Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Janardanaswamy_Temple",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Kalleshvara Temple, Bagali",
+      "aliases": [],
+      "desc": "village in Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Kalleshvara_Temple,_Bagali",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Karmanghat Hanuman Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Hyderabad, Telangana",
+      "url": "https://en.wikipedia.org/wiki/Karmanghat_Hanuman_Temple",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Kolaramma Temple",
+      "aliases": [],
+      "desc": "female given name",
+      "url": "https://en.wikipedia.org/wiki/Kolaramma",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Kottankulangara Devi Temple, Chavara",
+      "aliases": [],
+      "desc": "Durga Hindu temple in Kerala",
+      "url": "https://en.wikipedia.org/wiki/Kottankulangara_Devi_Temple",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Luohan Temple",
+      "aliases": [],
+      "desc": "building in China",
+      "url": "https://en.wikipedia.org/wiki/Luohan_Temple_(Chongqing)",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Mangaladevi Temple",
+      "aliases": [],
+      "desc": "temple in India",
+      "url": "https://en.wikipedia.org/wiki/Mangaladevi_Temple",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Monastery of Saint Archangel Gabriel",
+      "aliases": [],
+      "desc": "Serbian Orthodox monastery",
+      "url": "https://en.wikipedia.org/wiki/Monastery_of_St._Archangel_Gabriel,_Zemun",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Ngọc Sơn Temple",
+      "aliases": [],
+      "desc": "Temple in Vietnam",
+      "url": "https://en.wikipedia.org/wiki/Ng%E1%BB%8Dc_S%C6%A1n_Temple",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Oratorio di Santa Maria in Valle",
+      "aliases": [],
+      "desc": "building in Cividale del Friuli, Italy",
+      "url": "https://en.wikipedia.org/wiki/Oratorio_di_Santa_Maria_in_Valle",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Quán Thánh Temple",
+      "aliases": [],
+      "desc": "Taoist temple in Hanoi, Vietnam",
+      "url": "https://en.wikipedia.org/wiki/Qu%C3%A1n_Th%C3%A1nh_Temple",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Radha Vallabh Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Vindravan, Uttar Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Radha_Vallabh_Temple,_Vrindavan",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Sanamahi Lainingkol",
+      "aliases": [],
+      "desc": "Laikon of Sanamahism religion",
+      "url": "https://en.wikipedia.org/wiki/Lainingthou_Sanamahi_Kiyong",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Shanta Durga Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Goa, India",
+      "url": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Shantinatha temple",
+      "aliases": [],
+      "desc": "building in Khajuraho, India",
+      "url": "https://en.wikipedia.org/wiki/Shantinatha_temple,_Khajuraho",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Shri Naimishnath Vishnu Temple",
+      "aliases": [],
+      "desc": "temple in India",
+      "url": "https://en.wikipedia.org/wiki/Shri_Naimishnath_Vishnu_Temple",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Siddhikali Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Nepal",
+      "url": "https://en.wikipedia.org/wiki/Siddhikali_Temple",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Sri Appakkudathaan Perumal Temple",
+      "aliases": [],
+      "desc": "vishnu temple in Koviladi",
+      "url": "https://en.wikipedia.org/wiki/Appakkudathaan_Perumal_Temple",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Sri Ranganathaswamy Temple (Srirangapatna)",
+      "aliases": [],
+      "desc": "Hindu temple in south India",
+      "url": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangapatna",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Stoibadeion",
+      "aliases": [],
+      "desc": "sanctuary of Dionysus on Delos",
+      "url": "https://en.wikipedia.org/wiki/Stoibadeion",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Tamresari Temple",
+      "aliases": [],
+      "desc": "Hindu temple in India",
+      "url": "https://en.wikipedia.org/wiki/Tamreswari_Temple",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Antas",
+      "aliases": [],
+      "desc": "ancient Carthaginian-Roman temple in the commune of Fluminimaggiore, southern Sardinia, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Antas",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Fortuna Equestris",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Fortuna_Equestris",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Hera, Mon Repos",
+      "aliases": [],
+      "desc": "archaic temple in Corfu, Greece",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hera,_Mon_Repos",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Hercules Gaditanus",
+      "aliases": [],
+      "desc": "Roman temple in Cádiz",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hercules_Gaditanus",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Janus",
+      "aliases": [],
+      "desc": "Romano-Celtic Temple in Autun, France",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Janus_(Autun)",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Janus (Forum Holitorium)",
+      "aliases": [],
+      "desc": "ancient religious monument in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Janus_(Forum_Holitorium)",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Juno Lucina",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Juno_Lucina",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Juno Sospita",
+      "aliases": [],
+      "desc": "an ancient Roman temple on the Palatine Hill in Rome, possibly dating from as early as 338 BC",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Juno_Sospita_(Palatine)",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Jupiter Custos",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_Custos",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Luna",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Luna",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Mars",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Mars",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Minerva",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Minerva_(Aventine)",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Ops",
+      "aliases": [],
+      "desc": "minor temple on the Capitoline Hill in Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Ops",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Piety",
+      "aliases": [],
+      "desc": "temple vowed by M ’. Acilius Glabrio prior to the Battle of Thermopylae in 191 BCE",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Piety",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of the gens Flavia",
+      "aliases": [],
+      "desc": "Roman temple on the Quirinal Hill, dedicated by Domitian at the end of the 1st century",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_gens_Flavia",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple romain de Château-Bas",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Roman_temple_of_Ch%C3%A2teau-Bas",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Thirunadhikkara Cave Temple",
+      "aliases": [],
+      "desc": "temple in India",
+      "url": "https://en.wikipedia.org/wiki/Thirunadhikkara_Cave_Temple",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Transfiguration Church, Starocherkasskaya",
+      "aliases": [],
+      "desc": "church building in Starocherkasskaya, Russia",
+      "url": "https://en.wikipedia.org/wiki/Transfiguration_Church,_Starocherkasskaya",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Ulugh-Beg madrasah in Gijduvan",
+      "aliases": [],
+      "desc": "building in Bukhara, Uzbekistan",
+      "url": "https://en.wikipedia.org/wiki/Ulugbek_Madrasah_(Gijduvan)",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Vinh Trang Temple",
+      "aliases": [],
+      "desc": "Buddhist temple in Mỹ Tho, Vietnam",
+      "url": "https://en.wikipedia.org/wiki/V%C4%A9nh_Tr%C3%A0ng_Temple",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Yadagirigutta Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Telangana, India",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lakshmi_Narasimha_Swamy_Temple,_Yadagirigutta",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Yueh Hai Ching Temple",
+      "aliases": [],
+      "desc": "Chinese temple in Singapore",
+      "url": "https://en.wikipedia.org/wiki/Yueh_Hai_Ching_Temple",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Akkanna Madanna Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Akkanna_Madanna_Temple",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Ananta Basudeba Temple",
+      "aliases": [],
+      "desc": "temple in Bansberia",
+      "url": "https://en.wikipedia.org/wiki/Ananta_Basudeba_Temple",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Annapoorneshwari Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Annapoorneshwari_Temple",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Annavaram Satyanarayana Temple",
+      "aliases": [],
+      "desc": "Hindu temple in India",
+      "url": "https://en.wikipedia.org/wiki/Satyanarayana_Temple,_Annavaram",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Ardhagiri",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Ardhagiri",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Bagh Bhairab Temple",
+      "aliases": [],
+      "desc": "HIndu temple in Kirtipur, Kathmandu",
+      "url": "https://en.wikipedia.org/wiki/Bagh_Bhairab_Temple",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Banashankari Temple",
+      "aliases": [],
+      "desc": "Hindu temple located in Amargol, Dharwad District, Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Banashankari_Temple,_Amargol",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Basilica of St. Anthony of Padua",
+      "aliases": [],
+      "desc": "church in Nukualofa, Tonga",
+      "url": "https://en.wikipedia.org/wiki/Basilica_of_St._Anthony_of_Padua,_Tonga",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Bhand Deva Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Baran district, Rajasthan, India",
+      "url": "https://en.wikipedia.org/wiki/Bhand_Deva_Temple",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Bhuleshwar Temple, Pune",
+      "aliases": [],
+      "desc": "temple in Pune district, Maharashtra",
+      "url": "https://en.wikipedia.org/wiki/Bhuleshwar_Temple",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Chilkur Balaji Temple",
+      "aliases": [],
+      "desc": "Hindu temple",
+      "url": "https://en.wikipedia.org/wiki/Chilkoor_Balaji_Temple",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Chinese temple of Dili",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Temple_of_Dili",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of Alibeglo",
+      "aliases": [],
+      "desc": "Church in Qakh District, Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Alibeglo",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of All Saints",
+      "aliases": [],
+      "desc": "an Orthodox temple in Sinyavskoe village",
+      "url": "https://en.wikipedia.org/wiki/Church_of_All_Saints_(Sinyavskoe)",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of Moscow Metropolitan Alexius",
+      "aliases": [],
+      "desc": "temple in Russua",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Moscow_Metropolitan_Alexius",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of San Francisco",
+      "aliases": [],
+      "desc": "church building in Puebla, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Convent_Church_of_San_Francisco,_Puebla",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Church of St. Nicholas",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_St._Nicholas_(Elanskaya)",
+      "rank": 316,
+      "tier": "deep"
+    },
+    {
+      "name": "Church of the Dormition of the Theotokos, Nedvigovka",
+      "aliases": [],
+      "desc": "temple in Nedvigovka, Russia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Assumption,_Nedvigovka",
+      "rank": 317,
+      "tier": "deep"
+    },
+    {
+      "name": "Contra Latopolis",
+      "aliases": [],
+      "desc": "temple in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Contra_Latopolis",
+      "rank": 318,
+      "tier": "deep"
+    },
+    {
+      "name": "Fan Sin Temple",
+      "aliases": [],
+      "desc": "building in Hong Kong, China",
+      "url": "https://en.wikipedia.org/wiki/Fan_Sin_Temple",
+      "rank": 319,
+      "tier": "deep"
+    },
+    {
+      "name": "Foguang Temple, Mangshi",
+      "aliases": [],
+      "desc": "building in China",
+      "url": "https://en.wikipedia.org/wiki/Foguang_Temple_(Mangshi)",
+      "rank": 320,
+      "tier": "deep"
+    },
+    {
+      "name": "Gandhi Temple, Bhatara",
+      "aliases": [],
+      "desc": "Temple dedicated to Mahatma Gandhi",
+      "url": "https://en.wikipedia.org/wiki/Gandhi_Temple,_Bhatara",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Gaurishvara Temple, Yelandur",
+      "aliases": [],
+      "desc": "temple in India",
+      "url": "https://en.wikipedia.org/wiki/Gaurishvara_Temple,_Yelandur",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Haizhou Guandi Temple",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Haizhou_Emperor_Guan_Temple",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Harishankar Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Harishankar_Temple",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Herod's Temple",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/The_Temple_of_Herod",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Hyderabad Kalibari",
+      "aliases": [],
+      "desc": "Hindu temple in Hyderabad, India",
+      "url": "https://en.wikipedia.org/wiki/Hyderabad_Kalibari",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Iglesia ni Cristo Central Temple",
+      "aliases": [],
+      "desc": "main temple of the Iglesia ni Cristo found in Quezon City, Philippines",
+      "url": "https://en.wikipedia.org/wiki/INC_Central_Temple",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Jvaraharesvara Temple",
+      "aliases": [],
+      "desc": "temple in Tamil Nadu, India",
+      "url": "https://en.wikipedia.org/wiki/Jurahareswarar_temple,_Kanchipuram",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Kainchi Dham",
+      "aliases": [],
+      "desc": "spiritual ashram and temple",
+      "url": "https://en.wikipedia.org/wiki/Kainchi_Dham",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Khandoba Temple, Jejuri",
+      "aliases": [],
+      "desc": "temple in Jejuri, Maharashtra, India",
+      "url": "https://en.wikipedia.org/wiki/Khandoba_Temple,_Jejuri",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Khoo Kongsi",
+      "aliases": [],
+      "desc": "Chinese clan temple in George Town, Penang, Malaysia",
+      "url": "https://en.wikipedia.org/wiki/Khoo_Kongsi",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Krishna Cave Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Tamil Nadu, India",
+      "url": "https://en.wikipedia.org/wiki/Krishna_Mandapam,_Mahabalipuram",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Krishna Mandir",
+      "aliases": [],
+      "desc": "Hindu temple in Lalitpur, Nepal",
+      "url": "https://en.wikipedia.org/wiki/Krishna_Mandir,_Patan",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Madayi Kavu",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Madayi_Kavu",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Munneswaram temple",
+      "aliases": [],
+      "desc": "Hindu temple in Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Munneswaram_temple",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Nalanda Gedige",
+      "aliases": [],
+      "desc": "ancient temple in Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Nalanda_Gedige",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Nilamadhav Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Nilamadhav_Temple",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Olakkannesvara Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Tamil Nadu, India",
+      "url": "https://en.wikipedia.org/wiki/Olakkannesvara_Temple",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Pancha Ratna Shiva Temple",
+      "aliases": [],
+      "desc": "Hindu temple of the Puthia Temple Complex",
+      "url": "https://en.wikipedia.org/wiki/Pancha_Ratna_Shiva_Temple",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Patalathri Narasimhar Temple",
+      "aliases": [],
+      "desc": "Vishnu Temple In Singaperumalkoil",
+      "url": "https://en.wikipedia.org/wiki/Padalathri_Narasimhar_Temple",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Patriarchal Monastery of the Holy Trinity",
+      "aliases": [],
+      "desc": "monastery near Veliko Tarnovo, Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Patriarchal_Monastery_of_the_Holy_Trinity",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Peddamma temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Sri_Peddamma_Thalli_Temple",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Pundarikakshan Perumal Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Pundarikakshan_Perumal_Temple",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Radha Ramana",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Radha_Ramana",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Ranjangaon Ganpati",
+      "aliases": [],
+      "desc": "One of the Ashtavinayak temples of the Hindu deity Ganesha",
+      "url": "https://en.wikipedia.org/wiki/Ranjangaon_Ganpati",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "San Francisco Acatepec church",
+      "aliases": [],
+      "desc": "Catholic church",
+      "url": "https://en.wikipedia.org/wiki/Church_of_San_Francisco_Acatepec",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Sapta Badri",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Sapta_Badri",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Seongjusa",
+      "aliases": [],
+      "desc": "temple site",
+      "url": "https://en.wikipedia.org/wiki/S%C5%8Fngjusa",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Shamkir Lutheran church",
+      "aliases": [],
+      "desc": "neogothic in U. Hajibeyov Street",
+      "url": "https://en.wikipedia.org/wiki/Shamkir_Lutheran_Church",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Shiva temple, Bhumara",
+      "aliases": [],
+      "desc": "5th or 6th-century Gupta era Hindu temple",
+      "url": "https://en.wikipedia.org/wiki/Bhumara_Temple",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "St. Alexander Nevsky Church",
+      "aliases": [],
+      "desc": "church in Russia, Russia",
+      "url": "https://en.wikipedia.org/wiki/St._Alexander_Nevsky_Church_(Shakhty)",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Sultan Ezid Temple",
+      "aliases": [],
+      "desc": "yazidi temple in Tbilisi, Georgia",
+      "url": "https://en.wikipedia.org/wiki/Sultan_Ezid_Temple",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Suryavinayak Temple",
+      "aliases": [],
+      "desc": "Hindu Temple in Nepal",
+      "url": "https://en.wikipedia.org/wiki/Suryavinayak_Temple",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Tanot Mata Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Rajasthan, India",
+      "url": "https://en.wikipedia.org/wiki/Tanot_Mata_Temple",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Claudius in Colchester",
+      "aliases": [],
+      "desc": "Roman temple dedicated to deified Claudius in Colchester, United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Claudius,_Colchester",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Fides",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Fides",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Gareus",
+      "aliases": [],
+      "desc": "One of the most important temples located near the city of Warka archaeological in Iraq, and is located in the Warka district i...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Gareus",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Juno Regina",
+      "aliases": [],
+      "desc": "temple on the Aventine Hill vowed by Camillus in 396 BCE",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Juno_Regina_(Aventine)",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Jupiter Anxur",
+      "aliases": [],
+      "desc": "archaeological site in Terracina, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_Anxur",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Mars, Corseul",
+      "aliases": [],
+      "desc": "Roman temple located in Côtes-d'Armor, in France",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Mars_(Corseul)",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Mercury",
+      "aliases": [],
+      "desc": "temple in Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Mercury",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Minerva Chalcidica",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Minerva_Chalcidica",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Pudicitia Patricia",
+      "aliases": [],
+      "desc": "ancient temple in Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Pudicitia_Patricia",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Tellus",
+      "aliases": [],
+      "desc": "ancient building in Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Tellus",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of the Winged Lions",
+      "aliases": [],
+      "desc": "temple complex located in Petra, Jordan",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_Winged_Lions",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Venus Erycina",
+      "aliases": [],
+      "desc": "lost ancient temple on the Capitoline hill in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Venus_Erycina_(Capitoline_Hill)",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Thalagireeshwarar Temple",
+      "aliases": [],
+      "desc": "temple in India",
+      "url": "https://en.wikipedia.org/wiki/Thalagireeshwarar_Temple",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Thanthania Kalibari",
+      "aliases": [],
+      "desc": "temple in Kolkata",
+      "url": "https://en.wikipedia.org/wiki/Thanthania_Kalibari",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Transfiguration Church, Krasnoyarsk",
+      "aliases": [],
+      "desc": "church in Krasnoyarsk, Russia",
+      "url": "https://en.wikipedia.org/wiki/Transfiguration_Church,_Krasnoyarsk",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Upali Ordination Hall",
+      "aliases": [],
+      "desc": "Buddhist ordination hall in Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Upali_Ordination_Hall",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Vaikunda Perumal Temple, Uthiramerur",
+      "aliases": [],
+      "desc": "temple in Uthiramerur, Tamil Nadu, India",
+      "url": "https://en.wikipedia.org/wiki/Vaikunda_Perumal_Temple,_Uthiramerur",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Varahi Deula",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Varahi_Deula,_Chaurasi",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Veera Narayana Temple, Belavadi",
+      "aliases": [],
+      "desc": "Hindu temple in Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Veera_Narayana_Temple,_Belavadi",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Wargal Saraswati Temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Wargal_Saraswati_Temple",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Xianshen Lou",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Xianshenlou",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Yuen Yuen Institute",
+      "aliases": [],
+      "desc": "temple in Hong Kong",
+      "url": "https://en.wikipedia.org/wiki/Yuen_Yuen_Institute",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Zayzid Church",
+      "aliases": [],
+      "desc": "historic site in Orta Zəyzid",
+      "url": "https://en.wikipedia.org/wiki/Z%C9%99yzid_church",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Alattiyur Hanuman Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Kerala, India",
+      "url": "https://en.wikipedia.org/wiki/Alattiyur_Hanuman_Temple",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Ashtalakshmi Temple, Hyderabad",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Ashtalakshmi_Temple,_Hyderabad",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Capitolium Vetus",
+      "aliases": [],
+      "desc": "an archaic temple in ancient Rome, dedicated to the Capitoline Triad",
+      "url": "https://en.wikipedia.org/wiki/Capitolium_Vetus",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Jagannath Temple, Pabna",
+      "aliases": [],
+      "desc": "temple in Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Pabna",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Kakatpur Mangala Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Odisha, India",
+      "url": "https://en.wikipedia.org/wiki/Maa_Mangala_Mandir,_Kakatpur",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Lakshmi Devi Temple",
+      "aliases": [],
+      "desc": "Hindu temple in Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Lakshmi_Devi_Temple,_Doddagaddavalli",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Mithraeum, Dura-Europos",
+      "aliases": [],
+      "desc": "temple to Mithras discovered in the ruins at Dura-Europos Syria",
+      "url": "https://en.wikipedia.org/wiki/Mithraeum_of_Dura-Europos",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Radha Damodar Temple, Vrindavan",
+      "aliases": [],
+      "desc": "Hindu temple dedicated to Radha Krishna in Vrindavan",
+      "url": "https://en.wikipedia.org/wiki/Radha_Damodar_Temple,_Vrindavan",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Salasar Balaji",
+      "aliases": [],
+      "desc": "Hindu temple in Rajasthan, India",
+      "url": "https://en.wikipedia.org/wiki/Salasar_Balaji_Temple",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Sharon Temple",
+      "aliases": [],
+      "desc": "sharon's history museum",
+      "url": "https://en.wikipedia.org/wiki/Sharon_Temple",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Tempio di Santo Stefano della Vittoria",
+      "aliases": [],
+      "desc": "Temple in Foiano della Chiana",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Santo_Stefano_della_Vittoria",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Flora",
+      "aliases": [],
+      "desc": "Roman temple of Flora at Cerreto Sannita",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Flora_(Cerreto_Sannita)",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Flora in Rome (Quirinal)",
+      "aliases": [],
+      "desc": "ancient temple of Flora located on the Quirinal Hill in Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Flora",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Mercury (Puy de Dôme)",
+      "aliases": [],
+      "desc": "Gallo-roman temple located in Puy-de-Dôme, in France",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Mercury_(Puy_de_D%C3%B4me)",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Saint Anthony of Padua",
+      "aliases": [],
+      "desc": "Catholic church in Aguascalientes",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Saint_Anthony_of_Padua",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Zhang Fei Temple",
+      "aliases": [],
+      "desc": "sacred architecture",
+      "url": "https://en.wikipedia.org/wiki/Zhang_Fei_Temple",
+      "rank": 393,
+      "tier": "deep"
+    }
+  ]
+}

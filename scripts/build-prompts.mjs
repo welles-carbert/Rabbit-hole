@@ -6,7 +6,7 @@
  * Wikidata SPARQL query against https://query.wikidata.org/sparql, ranks
  * answers by sitelinks (most language Wikipedias = most famous), assigns tiers
  * (20% common / 30% uncommon / 30% rare / 20% deep), applies optional tier
- * overrides and hand-picked Gem answers, caps at 400 answers, writes
+ * overrides and hand-picked Gem answers, keeps every answer (cap 5000), writes
  * public/data/prompts/<id>.json, and builds public/data/schedule.json
  * (7 prompts/day, no two from the same topic on one day, ordered by list size
  * descending so bigger/easier lists come first, no repeats until all used).
@@ -27,7 +27,7 @@ const ENDPOINT = "https://query.wikidata.org/sparql";
 const USER_AGENT =
   "RabbitHoleBuilder/1.0 (https://github.com/welles-carbert/Rabbit-hole)";
 const DEFAULT_DELAY_MS = 2000;
-const MAX_ANSWERS = 400;
+const MAX_ANSWERS = 5000; // rule book R4.1: keep every real answer (was 400, which cut real answers)
 const MIN_ANSWERS_WARNING = 15;
 const PROMPTS_PER_DAY = 7;
 

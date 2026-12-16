@@ -1,0 +1,1063 @@
+{
+  "id": "historical-expeditions",
+  "prompt": "Name a famous historical expedition",
+  "topic": "Strange History",
+  "answers": [
+    {
+      "name": "First Fleet",
+      "aliases": [],
+      "desc": "11 ships that left Great Britain to found the penal colony that became the first European settlement in Australia",
+      "url": "https://en.wikipedia.org/wiki/First_Fleet",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Magellan-Elcano expedition",
+      "aliases": [],
+      "desc": "16th-century Spanish maritime expedition",
+      "url": "https://en.wikipedia.org/wiki/Magellan_expedition",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Treasure Voyages",
+      "aliases": [],
+      "desc": "seven Ming-era maritime voyages of the treasure fleet between 1405 and 1433",
+      "url": "https://en.wikipedia.org/wiki/Ming_treasure_voyages",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "S. A. Andrée's Arctic Balloon Expedition of 1897",
+      "aliases": [],
+      "desc": "S. A. Andrée's Arctic Balloon Expedition of 1897",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9e%27s_Arctic_balloon_expedition",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "voyages by Christopher Columbus",
+      "aliases": [],
+      "desc": "1492–1504 voyages to the Americas; beginning of the Columbian exchange",
+      "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Operation Highjump",
+      "aliases": [],
+      "desc": "United States Navy operation",
+      "url": "https://en.wikipedia.org/wiki/Operation_Highjump",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Pancho Villa Expedition",
+      "aliases": [],
+      "desc": "1916 U.S. military operation against revolutionary forces in northern Mexico",
+      "url": "https://en.wikipedia.org/wiki/Pancho_Villa_Expedition",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Voyage of the James Caird",
+      "aliases": [],
+      "desc": "small-boat journey by Sir Ernest Shackleton and five companions",
+      "url": "https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Burke and Wills expedition",
+      "aliases": [],
+      "desc": "Australian exploration expedition in 1860–61 led by Robert O'Hara Burke and William John Wills",
+      "url": "https://en.wikipedia.org/wiki/Burke_and_Wills_expedition",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Ross Sea party",
+      "aliases": [],
+      "desc": "1914–1917 Antarctic exploration",
+      "url": "https://en.wikipedia.org/wiki/Ross_Sea_party",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Operation Tabarin",
+      "aliases": [],
+      "desc": "British operation in Antarctica during World War II",
+      "url": "https://en.wikipedia.org/wiki/Operation_Tabarin",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Operation Windmill",
+      "aliases": [],
+      "desc": "Antarctica expedition",
+      "url": "https://en.wikipedia.org/wiki/Operation_Windmill",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Second German Antarctic Expedition",
+      "aliases": [],
+      "desc": "antarctic research expedition",
+      "url": "https://en.wikipedia.org/wiki/Second_German_Antarctic_Expedition",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Soviet Antarctic Expedition",
+      "aliases": [],
+      "desc": "Antarctica research agency of the Soviet Union",
+      "url": "https://en.wikipedia.org/wiki/Soviet_Antarctic_Expedition",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "First Russian Antarctic expedition",
+      "aliases": [],
+      "desc": "1819–1821 expedition to explore the Southern Ocean and Antarctica",
+      "url": "https://en.wikipedia.org/wiki/First_Russian_Antarctic_Expedition",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "German Antarctic Expedition (1938–1939)",
+      "aliases": [],
+      "desc": "nazi Germany polar expedition",
+      "url": "https://en.wikipedia.org/wiki/German_Antarctic_Expedition_(1938%E2%80%931939)",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "1954 Italian Karakoram expedition to K2",
+      "aliases": [],
+      "desc": "The 1954 Italian Karakoram expedition to K2 was the first to successfully climb the second highest mountain",
+      "url": "https://en.wikipedia.org/wiki/1954_Italian_expedition_to_K2",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Portolà expedition",
+      "aliases": [],
+      "desc": "exploration of the present-day state of California, United States, 1769–1770",
+      "url": "https://en.wikipedia.org/wiki/Portol%C3%A1_expedition",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Theban Mapping Project",
+      "aliases": [],
+      "desc": "archaeological expedition devoted to Ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Theban_Mapping_Project",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Denmark Expedition",
+      "aliases": [],
+      "desc": "1906–1908 expedition to Greenland",
+      "url": "https://en.wikipedia.org/wiki/Denmark_expedition",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Emin Pasha Relief Expedition",
+      "aliases": [],
+      "desc": "European expedition to the African interior",
+      "url": "https://en.wikipedia.org/wiki/Emin_Pasha_Relief_Expedition",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Loaysa Expedition",
+      "aliases": [],
+      "desc": "Early Spanish expedition to Southeast Asia",
+      "url": "https://en.wikipedia.org/wiki/Loa%C3%ADsa_expedition",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Narváez expedition",
+      "aliases": [],
+      "desc": "16th-century Spanish journey of exploration in North America",
+      "url": "https://en.wikipedia.org/wiki/Narv%C3%A1ez_expedition",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Nile exploration by Roman emperor Nero",
+      "aliases": [],
+      "desc": "attempt to find the source of the Nile by Nero",
+      "url": "https://en.wikipedia.org/wiki/Nero%27s_exploration_of_the_Nile",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Croisière jaune",
+      "aliases": [],
+      "desc": "French trans-Asian expedition",
+      "url": "https://en.wikipedia.org/wiki/Yellow_Expedition",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Vancouver Expedition",
+      "aliases": [],
+      "desc": "1791 voyage commanded by George Vancouver",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Expedition",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Acali",
+      "aliases": [],
+      "desc": "raft on which the Acali experiment took place",
+      "url": "https://en.wikipedia.org/wiki/Acali",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Crusade of the Poor",
+      "aliases": [],
+      "desc": "military expedition",
+      "url": "https://en.wikipedia.org/wiki/Crusade_of_the_Poor",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Far Eastern Party",
+      "aliases": [],
+      "desc": "sledging component of the 1911–14 Australasian Antarctic Expedition",
+      "url": "https://en.wikipedia.org/wiki/Far_Eastern_Party",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "First Russian circumnavigation",
+      "aliases": [],
+      "desc": "Russian Voyage",
+      "url": "https://en.wikipedia.org/wiki/First_Russian_circumnavigation",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fourth voyage of Christopher Columbus",
+      "aliases": [],
+      "desc": "Spanish maritidition, 1502–1504",
+      "url": "https://en.wikipedia.org/wiki/Fourth_voyage_of_Columbus",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thornton expedition",
+      "aliases": [],
+      "desc": "1608 Italian expedition in South America",
+      "url": "https://en.wikipedia.org/wiki/Thornton_expedition",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arabian expedition",
+      "aliases": [],
+      "desc": "Expedition led by Carsten Niebuhr",
+      "url": "https://en.wikipedia.org/wiki/Danish_Arabia_expedition",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Carstensz Expedition",
+      "aliases": [],
+      "desc": "Dutch geological expedition in Netherlands New Guinee (1936)",
+      "url": "https://en.wikipedia.org/wiki/Carstensz_expedition",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dominguez-Escalante Expedition",
+      "aliases": [],
+      "desc": "Spanish journey of exploration",
+      "url": "https://en.wikipedia.org/wiki/Dom%C3%ADnguez%E2%80%93Escalante_expedition",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expedition of At-Tufail ibn 'Amr Ad-Dausi",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Expedition_of_At-Tufail_ibn_%27Amr_Ad-Dausi",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "First Dutch Expedition to Nusantara",
+      "aliases": [],
+      "desc": "first voyage of Dutch ships to Nusantara in 1595–1597",
+      "url": "https://en.wikipedia.org/wiki/First_Dutch_Expedition_to_the_East_Indies",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Prussian expedition to East Asia (1859-1862)",
+      "aliases": [],
+      "desc": "diplomatic mission conducted by Friedrich Albrecht zu Eulenburg on behalf of Prussia and the German Customs Union in 1859–1862...",
+      "url": "https://en.wikipedia.org/wiki/Eulenburg_expedition",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sino-Swedish Expedition",
+      "aliases": [],
+      "desc": "bilateral Chinese-English expedition, led by Sven Hedin, which carried out scientific research in north and northwest China, 19...",
+      "url": "https://en.wikipedia.org/wiki/Sino-Swedish_Expedition",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1773 Phipps expedition towards the North Pole",
+      "aliases": [],
+      "desc": "British Royal Navy expedition",
+      "url": "https://en.wikipedia.org/wiki/1773_Phipps_expedition_towards_the_North_Pole",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1939 Japanese expedition to Tibet",
+      "aliases": [],
+      "desc": "expedition",
+      "url": "https://en.wikipedia.org/wiki/1939_Japanese_expedition_to_Tibet",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1960 Chinese Mount Everest expedition",
+      "aliases": [],
+      "desc": "first ascent of Mount Everest via the North Ridge",
+      "url": "https://en.wikipedia.org/wiki/1960_Chinese_Mount_Everest_expedition",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dutch expedition to Valdivia",
+      "aliases": [],
+      "desc": "naval expedition",
+      "url": "https://en.wikipedia.org/wiki/Dutch_expedition_to_Valdivia",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Falkland Islands and Dependencies Aerial Survey Expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Falkland_Islands_and_Dependencies_Aerial_Survey_Expedition",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Houston–Mount Everest flight expedition",
+      "aliases": [],
+      "desc": "1933 aircraft flight by Douglas-Hamilton and David McIntyre",
+      "url": "https://en.wikipedia.org/wiki/Houston%E2%80%93Mount_Everest_flight_expedition",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MOSAiC Expedition",
+      "aliases": [],
+      "desc": "scientific expedition into the Arctic in 2019-2020",
+      "url": "https://en.wikipedia.org/wiki/MOSAiC_Expedition",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Second Fleet",
+      "aliases": [],
+      "desc": "Fleet of British convicts vessels bound for Australia",
+      "url": "https://en.wikipedia.org/wiki/Second_Fleet_(Australia)",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Spanish assault on Djerba (1520)",
+      "aliases": [],
+      "desc": "Spanish expedition in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Spanish_assault_on_Djerba_(1520)",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yellowstone Expedition of 1873",
+      "aliases": [],
+      "desc": "1873 US Army expedition to Dakota and Montana Territories to survey a rail route",
+      "url": "https://en.wikipedia.org/wiki/Yellowstone_Expedition_of_1873",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1934 Nanga Parbat Climbing Disaster",
+      "aliases": [],
+      "desc": "Himalayan expedition",
+      "url": "https://en.wikipedia.org/wiki/1934_Nanga_Parbat_climbing_disaster",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1965 Indian Everest Expedition",
+      "aliases": [],
+      "desc": "first successful Indian summit of Mount Everest",
+      "url": "https://en.wikipedia.org/wiki/1965_Indian_Everest_Expedition",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1979 Yugoslav Mount Everest expedition",
+      "aliases": [],
+      "desc": "first West Ridge ascent of Mount Everest",
+      "url": "https://en.wikipedia.org/wiki/1979_Yugoslav_Mount_Everest_expedition",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "British Arctic Air Route Expedition",
+      "aliases": [],
+      "desc": "1930-31 privately funded East Greenland exploration mission",
+      "url": "https://en.wikipedia.org/wiki/British_Arctic_Air_Route_Expedition",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "First expedition to Palembang",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/First_expedition_to_Palembang",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hume and Hovell expedition",
+      "aliases": [],
+      "desc": "exploration of eastern Australia from 1824 to 1825",
+      "url": "https://en.wikipedia.org/wiki/Hume_and_Hovell_expedition",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "La Canela",
+      "aliases": [],
+      "desc": "legendary location in South America",
+      "url": "https://en.wikipedia.org/wiki/La_Canela",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mendeleev's Ural expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Mendeleev%27s_Ural_Expedition",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Missão Artística Francesa",
+      "aliases": [],
+      "desc": "Gruppe französischer Künstler und Handwerker, die vom portugiesischen König Dom João VI nach Brasilien kamen",
+      "url": "https://en.wikipedia.org/wiki/Miss%C3%A3o_Art%C3%ADstica_Francesa",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Russian Antarctic Expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Russian_Antarctic_Expedition",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "San Juan Expedition",
+      "aliases": [],
+      "desc": "expedition in the American War of Independence",
+      "url": "https://en.wikipedia.org/wiki/San_Juan_Expedition_(1780)",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Second expedition to Palembang",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Second_expedition_to_Palembang",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Western Union Telegraph Expedition",
+      "aliases": [],
+      "desc": "1865-1867 expedition organized by the Smithsonian Institution to Canada, Russian-America (Alaska), and Asia",
+      "url": "https://en.wikipedia.org/wiki/Russian%E2%80%93American_Telegraph",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1935 British Mount Everest reconnaissance expedition",
+      "aliases": [],
+      "desc": "Mountaineering expedition led by Eric Shipton",
+      "url": "https://en.wikipedia.org/wiki/1935_British_Mount_Everest_reconnaissance_expedition",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1938 American Karakoram expedition to K2",
+      "aliases": [],
+      "desc": "Failed attempt to climb second-highest mountain",
+      "url": "https://en.wikipedia.org/wiki/1938_American_Karakoram_expedition_to_K2",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Antonio de Vea expedition",
+      "aliases": [],
+      "desc": "Spanish expedition to Patagonia, 1675–1676",
+      "url": "https://en.wikipedia.org/wiki/Antonio_de_Vea_expedition",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bone wars",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Second_Bone_War",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brusilov Expedition",
+      "aliases": [],
+      "desc": "Russian maritime expedition to the Arctic",
+      "url": "https://en.wikipedia.org/wiki/Brusilov_expedition",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "De Rays Expedition",
+      "aliases": [],
+      "desc": "third New Guinea expedition of Marquis de Rays",
+      "url": "https://en.wikipedia.org/wiki/De_Rays_Expedition",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Humana and Leyva expedition",
+      "aliases": [],
+      "desc": "expedition to the Great Plains in 1594 or 1595",
+      "url": "https://en.wikipedia.org/wiki/Humana_and_Leyva_expedition",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "Nias Expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Nias_Expedition",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "Raynolds Expedition",
+      "aliases": [],
+      "desc": "United States Army exploring and mapping party",
+      "url": "https://en.wikipedia.org/wiki/Raynolds_Expedition",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "Second Dutch Expedition to Nusantara",
+      "aliases": [],
+      "desc": "second voyage of Dutch ships to Nusantara in 1598–1600",
+      "url": "https://en.wikipedia.org/wiki/Second_Dutch_Expedition_to_the_East_Indies",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "Second Zambesi Expedition",
+      "aliases": [],
+      "desc": "exploration of the Zambezi river by Dr. Livingstone and colleagues",
+      "url": "https://en.wikipedia.org/wiki/Second_Zambezi_expedition",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Swedish Magellanic Expedition",
+      "aliases": [],
+      "desc": "scientific expedition to study the geography, geology and flora of Patagonia (1907-1909)",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Magellanic_Expedition",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "The Bratvaag Expedition 1930",
+      "aliases": [],
+      "desc": "Norwegian expedition to Franz Josef Land in the Svalbard Arctic region 1930",
+      "url": "https://en.wikipedia.org/wiki/Bratvaag_Expedition",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "1905 Kanchenjunga Expedition",
+      "aliases": [],
+      "desc": "Failed attempt to climb the Kangchenjunga in 1905",
+      "url": "https://en.wikipedia.org/wiki/1905_Kanchenjunga_expedition",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "1936 British Mount Everest expedition",
+      "aliases": [],
+      "desc": "unsuccessful expedition led by Hugh Ruttledge",
+      "url": "https://en.wikipedia.org/wiki/1936_British_Mount_Everest_expedition",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "1939 American Karakoram expedition to K2",
+      "aliases": [],
+      "desc": "failed attempt to climb second-highest mountain",
+      "url": "https://en.wikipedia.org/wiki/1939_American_Karakoram_expedition_to_K2",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "1951 British Mount Everest reconnaissance expedition",
+      "aliases": [],
+      "desc": "First major reconnaissance from Nepal",
+      "url": "https://en.wikipedia.org/wiki/1951_British_Mount_Everest_reconnaissance_expedition",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "1963 American Mount Everest Expedition",
+      "aliases": [],
+      "desc": "first traverse and American ascent",
+      "url": "https://en.wikipedia.org/wiki/1963_American_Mount_Everest_expedition",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "1990 International Trans-Antarctica Expedition",
+      "aliases": [],
+      "desc": "first non-mechanised crossing of Antarctica",
+      "url": "https://en.wikipedia.org/wiki/1990_International_Trans-Antarctica_Expedition",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "1996 Indo-Tibetan Border Police expedition to Mount Everest",
+      "aliases": [],
+      "desc": "Expedition to Mount Everesy",
+      "url": "https://en.wikipedia.org/wiki/1996_Indo-Tibetan_Border_Police_expedition_to_Mount_Everest",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "2006 Philippine Mount Everest Expedition",
+      "aliases": [],
+      "desc": "Filipino mountaineering expedition",
+      "url": "https://en.wikipedia.org/wiki/2006_Philippine_Mount_Everest_expedition",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Bartleson–Bidwell Party",
+      "aliases": [],
+      "desc": "group of American settlers in 1841",
+      "url": "https://en.wikipedia.org/wiki/Bartleson%E2%80%93Bidwell_Party",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Calvert Expedition",
+      "aliases": [],
+      "desc": "1896 exploring expedition in north-central Western Australia",
+      "url": "https://en.wikipedia.org/wiki/Calvert_expedition",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Chamuscado and Rodriguez Expedition",
+      "aliases": [],
+      "desc": "expedition to New Mexico",
+      "url": "https://en.wikipedia.org/wiki/Chamuscado_and_Rodr%C3%ADguez_Expedition",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "China-Canada Dinosaur Project",
+      "aliases": [],
+      "desc": "1986-1991 dinosaur research mission",
+      "url": "https://en.wikipedia.org/wiki/China-Canada_Dinosaur_Project",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Danish Expedition to Queen Louise Land",
+      "aliases": [],
+      "desc": "Danish expedition to North Greenland",
+      "url": "https://en.wikipedia.org/wiki/Danish_Expedition_to_Queen_Louise_Land",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "English expedition to Valdivia",
+      "aliases": [],
+      "desc": "John Narborough's expedition to Chile in 1670",
+      "url": "https://en.wikipedia.org/wiki/English_expedition_to_Valdivia",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Expedition Lambaréné",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Expedition_Lambar%C3%A9n%C3%A9",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Expedition to the West Coast of Borneo",
+      "aliases": [],
+      "desc": "Dutch-Kongsi war (1823)",
+      "url": "https://en.wikipedia.org/wiki/Expedition_to_the_West_Coast_of_Borneo",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "Henry Morton Stanley's first trans-Africa exploration",
+      "aliases": [],
+      "desc": "Expedition in the 1870s",
+      "url": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley%27s_first_trans-Africa_expedition",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Palembang Highlands Expeditions",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Palembang_Highlands_Expeditions",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "South African Everest expedition, 1996",
+      "aliases": [],
+      "desc": "1996 mountain climbing expedition",
+      "url": "https://en.wikipedia.org/wiki/1996_South_African_Everest_expedition",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "Tangaroa Expedition",
+      "aliases": [],
+      "desc": "2006 raft journey from Peru to Polynesia",
+      "url": "https://en.wikipedia.org/wiki/Tangaroa_Expedition",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Texas Santa Fe Expedition",
+      "aliases": [],
+      "desc": "failed commercial and military expedition in 1841 by the Republic of Texas",
+      "url": "https://en.wikipedia.org/wiki/Texan_Santa_Fe_Expedition",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Vostok traverse",
+      "aliases": [],
+      "desc": "1962 Australian expedition across Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Vostok_traverse",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Yangtze Freshwater Dolphin Expedition 2006",
+      "aliases": [],
+      "desc": "six-week dolphin expedition",
+      "url": "https://en.wikipedia.org/wiki/Yangtze_Freshwater_Dolphin_Expedition_2006",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "Zion's Camp",
+      "aliases": [],
+      "desc": "Camp of Israel in Latter Day Saint history",
+      "url": "https://en.wikipedia.org/wiki/Zion%27s_Camp",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "1813 crossing of the Blue Mountains in New South Wales",
+      "aliases": [],
+      "desc": "Australian mountaineering expedition",
+      "url": "https://en.wikipedia.org/wiki/1813_crossing_of_the_Blue_Mountains",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "1932-33 East Greenland expedition",
+      "aliases": [],
+      "desc": "pan Am-financed Arctic exploration mission",
+      "url": "https://en.wikipedia.org/wiki/1932%E2%80%9333_East_Greenland_expedition",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "1948 American-Australian Scientific Expedition to Arnhem Land",
+      "aliases": [],
+      "desc": "1948 scientific research expedition to Arnhem Land in northern Australia",
+      "url": "https://en.wikipedia.org/wiki/1948_American-Australian_Scientific_Expedition_to_Arnhem_Land",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "1952 British Cho Oyu expedition",
+      "aliases": [],
+      "desc": "failed climbing expedition to Cho Oyu",
+      "url": "https://en.wikipedia.org/wiki/1952_British_Cho_Oyu_expedition",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "1955 French Makalu expedition",
+      "aliases": [],
+      "desc": "first ascent of fifth-highest mountain in the world",
+      "url": "https://en.wikipedia.org/wiki/1955_French_Makalu_expedition",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "1976 British and Nepalese Army Expedition to Everest",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/1976_British_and_Nepalese_Army_Expedition_to_Everest",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Andaman Islands Expedition",
+      "aliases": [],
+      "desc": "British expedition to the Andaman Islands to retrieve naval sailors",
+      "url": "https://en.wikipedia.org/wiki/Andaman_Islands_expedition",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Atlantis Expedition",
+      "aliases": [],
+      "desc": "Raft journey across Atlantic in 1984",
+      "url": "https://en.wikipedia.org/wiki/Atlantis_Expedition",
+      "rank": 107,
+      "tier": "deep"
+    },
+    {
+      "name": "Azerbaijan Scientific Expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Azerbaijan_Scientific_Expedition",
+      "rank": 108,
+      "tier": "deep"
+    },
+    {
+      "name": "Bailey–Morshead exploration of Tsangpo Gorge",
+      "aliases": [],
+      "desc": "1913 expedition that discovered route of Tsangpo River through Himalaya",
+      "url": "https://en.wikipedia.org/wiki/Bailey%E2%80%93Morshead_exploration_of_Tsangpo_Gorge",
+      "rank": 109,
+      "tier": "deep"
+    },
+    {
+      "name": "Björling-Kallstenius Expedition",
+      "aliases": [],
+      "desc": "ill-fated Arctic expedition",
+      "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rling%E2%80%93Kallstenius_Expedition",
+      "rank": 110,
+      "tier": "deep"
+    },
+    {
+      "name": "Blossom Expedition",
+      "aliases": [],
+      "desc": "ornithological expedition to Africa, South America, and islands of the South Atlantic",
+      "url": "https://en.wikipedia.org/wiki/Blossom_expedition",
+      "rank": 111,
+      "tier": "deep"
+    },
+    {
+      "name": "Broadway expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Broadway_expedition",
+      "rank": 112,
+      "tier": "deep"
+    },
+    {
+      "name": "Carnegie expedition of 1896",
+      "aliases": [],
+      "desc": "Western Australian exploration in 1896",
+      "url": "https://en.wikipedia.org/wiki/Carnegie_expedition_of_1896",
+      "rank": 113,
+      "tier": "deep"
+    },
+    {
+      "name": "Court Treatt expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Court_Treatt_expedition",
+      "rank": 114,
+      "tier": "deep"
+    },
+    {
+      "name": "Dakar-Djibouti Mission",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Dakar-Djibouti_Mission",
+      "rank": 115,
+      "tier": "deep"
+    },
+    {
+      "name": "Eyre's 1839 expeditions",
+      "aliases": [],
+      "desc": "two expeditions",
+      "url": "https://en.wikipedia.org/wiki/Eyre%27s_1839_expeditions",
+      "rank": 116,
+      "tier": "deep"
+    },
+    {
+      "name": "Forbes Expedition",
+      "aliases": [],
+      "desc": "military operation",
+      "url": "https://en.wikipedia.org/wiki/Forbes_Expedition",
+      "rank": 117,
+      "tier": "deep"
+    },
+    {
+      "name": "German Greenland Expedition",
+      "aliases": [],
+      "desc": "1930–1931 expedition to the Greenland ice sheet led by Alfred Wegener",
+      "url": "https://en.wikipedia.org/wiki/German_Greenland_Expedition",
+      "rank": 118,
+      "tier": "deep"
+    },
+    {
+      "name": "Glenn-Fowler Expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Glenn%E2%80%93Fowler_expedition",
+      "rank": 119,
+      "tier": "deep"
+    },
+    {
+      "name": "Grovestins' Cavalry Raid",
+      "aliases": [],
+      "desc": "1712 cavalry expedition by Dutch States Army",
+      "url": "https://en.wikipedia.org/wiki/Grovestins%27s_cavalry_raid",
+      "rank": 120,
+      "tier": "deep"
+    },
+    {
+      "name": "Journey of Manuel II to Western Europe",
+      "aliases": [],
+      "desc": "Travel",
+      "url": "https://en.wikipedia.org/wiki/Journey_of_Manuel_II_to_Western_Europe",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "Kon-Tiki2",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Kon-Tiki2",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "La Grange expedition",
+      "aliases": [],
+      "desc": "1865 search operation in Western Australia",
+      "url": "https://en.wikipedia.org/wiki/La_Grange_expedition",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "Mørkefjord Expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/M%C3%B8rkefjord_expedition",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "Northwest Passage expedition of 1741",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Passage_expedition_of_1741",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "Overland Relief Expedition",
+      "aliases": [],
+      "desc": "whaler rescue operation",
+      "url": "https://en.wikipedia.org/wiki/Overland_Relief_Expedition",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "Robert Gray's Columbia River expedition",
+      "aliases": [],
+      "desc": "expedition conducted in 1792 in the Pacifif Northwest",
+      "url": "https://en.wikipedia.org/wiki/Robert_Gray%27s_Columbia_River_expedition",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Rondon Commission",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Rondon_Commission",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Second Dragoon Expedition",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Second_Dragoon_Expedition",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "Southern Ocean Expedition",
+      "aliases": [],
+      "desc": "an expedition to Antarctica, led by John Biscoe between 1830 and 1833",
+      "url": "https://en.wikipedia.org/wiki/Southern_Ocean_Expedition",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Thomas Cavendish's circumnavigation",
+      "aliases": [],
+      "desc": "British naval voyage 1586–1588",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Cavendish%27s_circumnavigation",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "United States and Mexican Boundary Survey",
+      "aliases": [],
+      "desc": "1848–1855 land survey that determined the Mexico–United States border",
+      "url": "https://en.wikipedia.org/wiki/United_States_and_Mexican_Boundary_Survey",
+      "rank": 132,
+      "tier": "deep"
+    }
+  ]
+}

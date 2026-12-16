@@ -1,0 +1,1967 @@
+{
+  "id": "intelligence-agencies",
+  "prompt": "Name an intelligence agency",
+  "topic": "Secrets & Spies",
+  "answers": [
+    {
+      "name": "Central Intelligence Agency",
+      "aliases": [],
+      "desc": "national foreign intelligence agency of the United States",
+      "url": "https://en.wikipedia.org/wiki/Central_Intelligence_Agency",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Federal Bureau of Investigation",
+      "aliases": [],
+      "desc": "U.S. federal law enforcement agency",
+      "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Mossad",
+      "aliases": [],
+      "desc": "national intelligence agency of Israel",
+      "url": "https://en.wikipedia.org/wiki/Mossad",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Islamic Revolutionary Guard Corps",
+      "aliases": [],
+      "desc": "military organization to protect the political system of the Islamic Republic in Iran",
+      "url": "https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "National Security Agency",
+      "aliases": [],
+      "desc": "signals intelligence organization of the United States",
+      "url": "https://en.wikipedia.org/wiki/National_Security_Agency",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Secret Intelligence Service",
+      "aliases": [],
+      "desc": "British foreign intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/MI6",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Ministerium für Staatssicherheit",
+      "aliases": [],
+      "desc": "official state security service of the German Democratic Republic (East Germany) (1950–1990)",
+      "url": "https://en.wikipedia.org/wiki/Stasi",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "SD-Hauptamt",
+      "aliases": [],
+      "desc": "intelligence agency of the SS and the Nazi Party in Nazi Germany",
+      "url": "https://en.wikipedia.org/wiki/Sicherheitsdienst",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Drug Enforcement Administration",
+      "aliases": [],
+      "desc": "United States federal law enforcement agency",
+      "url": "https://en.wikipedia.org/wiki/Drug_Enforcement_Administration",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Reich Main Security Office",
+      "aliases": [],
+      "desc": "central Intelligence and Police Service (usually in plain clothes) of the SS under the National Socialist regime in Germany fro...",
+      "url": "https://en.wikipedia.org/wiki/Reich_Security_Main_Office",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Securitate",
+      "aliases": [],
+      "desc": "secret police agency of the Socialist Republic of Romania",
+      "url": "https://en.wikipedia.org/wiki/Securitate",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Foreign Intelligence Service",
+      "aliases": [],
+      "desc": "Russian foreign intelligency agency",
+      "url": "https://en.wikipedia.org/wiki/Foreign_Intelligence_Service_(Russia)",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Security Service of Ukraine",
+      "aliases": [],
+      "desc": "national intelligence and law enforcement agency of Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Security_Service_of_Ukraine",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "SMERSH",
+      "aliases": [],
+      "desc": "soviet intelligence agency specialized in counterintelligence, existing 1943-1946",
+      "url": "https://en.wikipedia.org/wiki/SMERSH",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "National Reconnaissance Office",
+      "aliases": [],
+      "desc": "US intelligence agency in charge of satellite intelligence",
+      "url": "https://en.wikipedia.org/wiki/National_Reconnaissance_Office",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Office of Strategic Services",
+      "aliases": [],
+      "desc": "United States intelligence agency (1942-1945)",
+      "url": "https://en.wikipedia.org/wiki/Office_of_Strategic_Services",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Special Operations Executive",
+      "aliases": [],
+      "desc": "British intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Special_Operations_Executive",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Government Communications Headquarters",
+      "aliases": [],
+      "desc": "British intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/GCHQ",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Defense Intelligence Agency",
+      "aliases": [],
+      "desc": "military intelligence agency of the United States federal government",
+      "url": "https://en.wikipedia.org/wiki/Defense_Intelligence_Agency",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "National Intelligence Organization",
+      "aliases": [],
+      "desc": "Intelligence agency of Turkey",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Organization",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Research and Analysis Wing",
+      "aliases": [],
+      "desc": "Indian External Intelligence Agency",
+      "url": "https://en.wikipedia.org/wiki/Research_%26_Analysis_Wing",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Ministry of Intelligence",
+      "aliases": [],
+      "desc": "Iranian intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Ministry_of_Intelligence_(Iran)",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "National Geospatial-Intelligence Agency",
+      "aliases": [],
+      "desc": "intelligence agency of the United States of America",
+      "url": "https://en.wikipedia.org/wiki/National_Geospatial-Intelligence_Agency",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "National Intelligence Service",
+      "aliases": [],
+      "desc": "intelligence agency of South Korea",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Service_(South_Korea)",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "General Intelligence and Security Service",
+      "aliases": [],
+      "desc": "Agency of the Netherlands",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_and_Security_Service",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Australian Security Intelligence Organisation",
+      "aliases": [],
+      "desc": "Australian domestic intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Australian_Security_Intelligence_Organisation",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Canadian Security Intelligence Service",
+      "aliases": [],
+      "desc": "Canadian intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Security_Intelligence_Service",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Ministry for State Security",
+      "aliases": [],
+      "desc": "Soviet state security apparatus, secret police and security service",
+      "url": "https://en.wikipedia.org/wiki/Ministry_of_State_Security_(Soviet_Union)",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Finnish Security and Intelligence Service",
+      "aliases": [],
+      "desc": "national security agency of Finland",
+      "url": "https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Military Counterintelligence Service",
+      "aliases": [],
+      "desc": "military counterintelligence and security agency in Germany",
+      "url": "https://en.wikipedia.org/wiki/Military_Counterintelligence_Service_(Germany)",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Bureau of Intelligence and Research",
+      "aliases": [],
+      "desc": "intelligence bureau in the United States Department of State",
+      "url": "https://en.wikipedia.org/wiki/Bureau_of_Intelligence_and_Research",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Cabinet Intelligence and Research Office",
+      "aliases": [],
+      "desc": "Japanese intelligence agency under the Cabinet Secretariat",
+      "url": "https://en.wikipedia.org/wiki/Cabinet_Intelligence_and_Research_Office",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Deuxième Bureau",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Deuxi%C3%A8me_Bureau",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Intelligence Bureau",
+      "aliases": [],
+      "desc": "Indian internal intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Bureau_(India)",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Communications Security Establishment Canada",
+      "aliases": [],
+      "desc": "national cryptologic agency of the Government of Canada",
+      "url": "https://en.wikipedia.org/wiki/Communications_Security_Establishment",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Main Directorate of State Security",
+      "aliases": [],
+      "desc": "Soviet national security agency (1934-1943)",
+      "url": "https://en.wikipedia.org/wiki/Main_Directorate_of_State_Security",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "National Counterterrorism Center",
+      "aliases": [],
+      "desc": "U.S. government organization responsible for national and international counterterrorism efforts",
+      "url": "https://en.wikipedia.org/wiki/National_Counterterrorism_Center",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Gehlen Organization",
+      "aliases": [],
+      "desc": "intelligence agency established in June 1946 by the US in the US zone of post-war occupied Germany",
+      "url": "https://en.wikipedia.org/wiki/Gehlen_Organization",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Norwegian Intelligence Service",
+      "aliases": [],
+      "desc": "national intelligence agency of Norway",
+      "url": "https://en.wikipedia.org/wiki/Norwegian_Intelligence_Service",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Ottoman Special Organization",
+      "aliases": [],
+      "desc": "paramilitary organization in the Ottoman Empire",
+      "url": "https://en.wikipedia.org/wiki/Special_Organization_(Ottoman_Empire)",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "People's Commissariat for State Security",
+      "aliases": [],
+      "desc": "Soviet secret police, intelligence and counter-intelligence force (1941 and 1943)",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Commissariat_for_State_Security",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Public Security Intelligence Agency",
+      "aliases": [],
+      "desc": "Japanese intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Public_Security_Intelligence_Agency",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Security Information Service",
+      "aliases": [],
+      "desc": "Intelligence agency of the Czech Republic",
+      "url": "https://en.wikipedia.org/wiki/Security_Information_Service",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Service de Documentation Extérieure et de Contre-Espionnage",
+      "aliases": [],
+      "desc": "France's former external intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Service_de_documentation_ext%C3%A9rieure_et_de_contre-espionnage",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "State Security",
+      "aliases": [],
+      "desc": "former name for the Bulgarian secret service",
+      "url": "https://en.wikipedia.org/wiki/Committee_for_State_Security_(Bulgaria)",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Centro Nacional de Inteligencia",
+      "aliases": [],
+      "desc": "organization",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Centre_(Spain)",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Main Directorate for Reconnaissance",
+      "aliases": [],
+      "desc": "foreign intelligence service of the German Democratic Republic (1955–1990)",
+      "url": "https://en.wikipedia.org/wiki/Main_Directorate_for_Reconnaissance",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Norwegian Police Security Service",
+      "aliases": [],
+      "desc": "domestic intelligence service in Norway",
+      "url": "https://en.wikipedia.org/wiki/Norwegian_Police_Security_Service",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Counterintelligence Corps",
+      "aliases": [],
+      "desc": "intelligence agency within the United States Army (1941-1961)",
+      "url": "https://en.wikipedia.org/wiki/Counterintelligence_Corps",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Egyptian General Intelligence Service",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_Service_(Egypt)",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "General Intelligence Directorate",
+      "aliases": [],
+      "desc": "intelligence agency of Jordan",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_Department_(Jordan)",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "General Security Directorate",
+      "aliases": [],
+      "desc": "Syrian intelligence service",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_Directorate_(Syria)",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Intelligence Directorate",
+      "aliases": [],
+      "desc": "Cuba's main intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Directorate_(Cuba)",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iraqi Intelligence Service",
+      "aliases": [],
+      "desc": "premier intelligence agency of Iraq under Saddam Hussein",
+      "url": "https://en.wikipedia.org/wiki/Iraqi_Intelligence_Service",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "State Security Service",
+      "aliases": [],
+      "desc": "national intelligence agency of the government of Uzbekistan",
+      "url": "https://en.wikipedia.org/wiki/State_Security_Service_(Uzbekistan)",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Australian Signals Directorate",
+      "aliases": [],
+      "desc": "Australian signals intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Australian_Signals_Directorate",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cabinet noir",
+      "aliases": [],
+      "desc": "type of government intelligence gathering office",
+      "url": "https://en.wikipedia.org/wiki/Cabinet_noir",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Directorate of Military Intelligence",
+      "aliases": [],
+      "desc": "intelligence agency of the United Kingdom, part of the War Office",
+      "url": "https://en.wikipedia.org/wiki/Directorate_of_Military_Intelligence_(United_Kingdom)",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "EU Intelligence and Situation Centre",
+      "aliases": [],
+      "desc": "intelligence service of the European Union",
+      "url": "https://en.wikipedia.org/wiki/European_Union_Intelligence_and_Situation_Centre",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "General Intelligence Presidency",
+      "aliases": [],
+      "desc": "government intelligence agency Saudi Arabia",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_Presidency",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "National Security Committee of the Republic of Kazakhstan",
+      "aliases": [],
+      "desc": "government agency",
+      "url": "https://en.wikipedia.org/wiki/National_Security_Committee_(Kazakhstan)",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Secretariat of Intelligence of the State",
+      "aliases": [],
+      "desc": "Argentine intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Secretariat_of_Intelligence",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bolivarian Intelligence Servi",
+      "aliases": [],
+      "desc": "Venezuelan national intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Bolivarian_National_Intelligence_Service",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Direction du renseignement militaire",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Direction_du_renseignement_militaire",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lekem",
+      "aliases": [],
+      "desc": "former Israeli intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Lekem",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Naval Intelligence Division",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Naval_Intelligence_Division_(United_Kingdom)",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Office of Intelligence and Counterintelligence",
+      "aliases": [],
+      "desc": "government organization in Washington D.C., United States",
+      "url": "https://en.wikipedia.org/wiki/Office_of_Intelligence_and_Counterintelligence",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Servizio Informazioni Militari",
+      "aliases": [],
+      "desc": "military unit",
+      "url": "https://en.wikipedia.org/wiki/Servizio_Informazioni_Militare",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Slovenská informačná služba",
+      "aliases": [],
+      "desc": "Slovak intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Slovensk%C3%A1_informa%C4%8Dn%C3%A1_slu%C5%BEba",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2nd Spetsnaz Brigade",
+      "aliases": [],
+      "desc": "Russian Armed Forces Brigade",
+      "url": "https://en.wikipedia.org/wiki/2nd_Guards_Spetsnaz_Brigade",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Air Force Intelligence, Surveillance and Reconnaissance Agency",
+      "aliases": [],
+      "desc": "former field operating agency of the USAF",
+      "url": "https://en.wikipedia.org/wiki/Air_Force_Intelligence,_Surveillance_and_Reconnaissance_Agency",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Center for Research and National Security",
+      "aliases": [],
+      "desc": "Mexican intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Centro_de_Investigaci%C3%B3n_y_Seguridad_Nacional_(M%C3%A9xico)",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Defence Intelligence",
+      "aliases": [],
+      "desc": "intelligence agency of the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Defence_Intelligence",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Directorate of Operations",
+      "aliases": [],
+      "desc": "one of the main components of the US Central Intelligence Agency",
+      "url": "https://en.wikipedia.org/wiki/Directorate_of_Operations_(CIA)",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Government Communications Security Bureau",
+      "aliases": [],
+      "desc": "New Zealand signals intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Government_Communications_Security_Bureau",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Indonesian State Intelligence Agency",
+      "aliases": [],
+      "desc": "Main intelligence agency in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/State_Intelligence_Agency_(Indonesia)",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Internal Troops of Azerbaijan",
+      "aliases": [],
+      "desc": "gendarmerie branch of Azerbaijan's military forces",
+      "url": "https://en.wikipedia.org/wiki/Internal_Troops_of_Azerbaijan",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "JİTEM",
+      "aliases": [],
+      "desc": "Turkish Intelligence Organization",
+      "url": "https://en.wikipedia.org/wiki/Gendarmerie_Intelligence_Organization",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ministry of National Security of Azerbaijan",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Ministry_of_National_Security_of_Azerbaijan",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "New Zealand Security Intelligence Service",
+      "aliases": [],
+      "desc": "national intelligence agency of New Zealand",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Security_Intelligence_Service",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Office of Foreign Relations and Information",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Office_for_Foreign_Relations_and_Information",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Serviciul Român de Informații.",
+      "aliases": [],
+      "desc": "Romanian domestic intelligence service",
+      "url": "https://en.wikipedia.org/wiki/Romanian_Intelligence_Service",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bureau Central de Renseignements et d'Action",
+      "aliases": [],
+      "desc": "French intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Bureau_central_de_renseignements_et_d%27action",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Information Office Hungary",
+      "aliases": [],
+      "desc": "Hungarian intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Inform%C3%A1ci%C3%B3s_Hivatal",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MI4",
+      "aliases": [],
+      "desc": "department of the British Directorate of Military Intelligence",
+      "url": "https://en.wikipedia.org/wiki/MI4",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "National Intelligence Bureau",
+      "aliases": [],
+      "desc": "intelligence agency of Japan",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Bureau_(Japan)",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Special Communications Service of Russia",
+      "aliases": [],
+      "desc": "government agency",
+      "url": "https://en.wikipedia.org/wiki/Special_Communications_Service_of_Russia",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dirección Nacional de Inteligencia",
+      "aliases": [],
+      "desc": "national intelligence agency of Colombia",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Directorate_(Colombia)",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Direction générale de la surveillance du territoire",
+      "aliases": [],
+      "desc": "Moroccan domestic intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/General_Directorate_for_Territorial_Surveillance",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "DPSD",
+      "aliases": [],
+      "desc": "French security agency",
+      "url": "https://en.wikipedia.org/wiki/DRSD",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Federal Intelligence Service",
+      "aliases": [],
+      "desc": "national intelligence agency of Switzerland",
+      "url": "https://en.wikipedia.org/wiki/Federal_Intelligence_Service_(Switzerland)",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "General Intelligence Agency of Mongolia",
+      "aliases": [],
+      "desc": "intelligence agency of Mongolia",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_Agency_of_Mongolia",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Intelligence-Security Agency of Bosnia and Herzegovina",
+      "aliases": [],
+      "desc": "intelligence and security agency of Bosnia and Herzegovina",
+      "url": "https://en.wikipedia.org/wiki/Intelligence-Security_Agency_of_Bosnia_and_Herzegovina",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Internal Security Department",
+      "aliases": [],
+      "desc": "government agency in Singapure",
+      "url": "https://en.wikipedia.org/wiki/Internal_Security_Department_(Singapore)",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iraqi National Intelligence Service",
+      "aliases": [],
+      "desc": "government Agency",
+      "url": "https://en.wikipedia.org/wiki/Iraqi_National_Intelligence_Service",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mukhabarat el-Jamahiriya",
+      "aliases": [],
+      "desc": "former Libyan national intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Mukhabarat_el-Jamahiriya",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "National Directorate of Intelligence and Prevention Services",
+      "aliases": [],
+      "desc": "Venezuelan intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Directorate_of_Intelligence_and_Prevention_Services",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Agencia Nacional de Inteligencia",
+      "aliases": [],
+      "desc": "national intelligence agency of Chile",
+      "url": "https://en.wikipedia.org/wiki/Agencia_Nacional_de_Inteligencia",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Australian Geospatial-Intelligence Organisation",
+      "aliases": [],
+      "desc": "geospatial intelligence organisation within the Australian Department of Defence",
+      "url": "https://en.wikipedia.org/wiki/Australian_Geospatial-Intelligence_Organisation",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "British Security Co-ordination",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/British_Security_Co-ordination",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Federal Intelligence Agency",
+      "aliases": [],
+      "desc": "former intelligence agency of Argentina",
+      "url": "https://en.wikipedia.org/wiki/Federal_Intelligence_Agency",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Information and Security Service of the Republic of Moldova",
+      "aliases": [],
+      "desc": "Moldovan state body",
+      "url": "https://en.wikipedia.org/wiki/Security_and_Intelligence_Service_of_Moldova",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Intelligence Agency of North Macedonia",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Agency_of_North_Macedonia",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Intelligence Center for Counter-Terrorism and Organized Crime",
+      "aliases": [],
+      "desc": "Spanish domestic intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Center_for_Counter-Terrorism_and_Organized_Crime",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kosovo Intelligence Agency",
+      "aliases": [],
+      "desc": "civilian intelligence agency of Kosovo",
+      "url": "https://en.wikipedia.org/wiki/Kosovo_Intelligence_Agency",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Main Directorate of Deep-Sea Research",
+      "aliases": [],
+      "desc": "Russian defence intelligence organization",
+      "url": "https://en.wikipedia.org/wiki/Main_Directorate_of_Deep-Sea_Research",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "National Security Intelligence",
+      "aliases": [],
+      "desc": "national intelligence agency of Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/National_Security_Intelligence",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Reconnaissance General Bureau",
+      "aliases": [],
+      "desc": "North Korean intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Reconnaissance_General_Bureau",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Research Office of the Reich Air Ministry",
+      "aliases": [],
+      "desc": "signals intelligence and cryptanalytic agency of Nazi Germany",
+      "url": "https://en.wikipedia.org/wiki/Research_Office_of_the_Reich_Air_Ministry",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Slovenian Intelligence and Security Agency",
+      "aliases": [],
+      "desc": "security Agency",
+      "url": "https://en.wikipedia.org/wiki/Slovenian_Intelligence_and_Security_Agency",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Twenty-Fifth Air Force",
+      "aliases": [],
+      "desc": "numbered air force of the United States Air Force responsible for intelligence forces",
+      "url": "https://en.wikipedia.org/wiki/Twenty-Fifth_Air_Force",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ustaše Surveillance Service",
+      "aliases": [],
+      "desc": "intelligence, counter-intelligence and political police service of the Independent State of Croatia (NDH)",
+      "url": "https://en.wikipedia.org/wiki/Usta%C5%A1e_Surveillance_Service",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Centro de Inteligencia de las Fuerzas Armadas",
+      "aliases": [],
+      "desc": "Spanish Armed Forces Intelligence Centre",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Armed_Forces_Intelligence_Center",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Directorate of Revenue Intelligence",
+      "aliases": [],
+      "desc": "Premier Intelligence Agency of Indian Customs, Government of India",
+      "url": "https://en.wikipedia.org/wiki/Directorate_of_Revenue_Intelligence",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "General Intelligence Service",
+      "aliases": [],
+      "desc": "Sudanese intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_Service_(Sudan)",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Human Intelligence 504",
+      "aliases": [],
+      "desc": "Israeli military intelligence unit",
+      "url": "https://en.wikipedia.org/wiki/Unit_504",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joint Threat Research Intelligence Group",
+      "aliases": [],
+      "desc": "British intelligence agency unit",
+      "url": "https://en.wikipedia.org/wiki/Joint_Threat_Research_Intelligence_Group",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lab 110",
+      "aliases": [],
+      "desc": "North Korean hacking group",
+      "url": "https://en.wikipedia.org/wiki/Lab_110",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MI1",
+      "aliases": [],
+      "desc": "department of the British Directorate of Military Intelligence",
+      "url": "https://en.wikipedia.org/wiki/MI1",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MI11",
+      "aliases": [],
+      "desc": "British Military Intelligence section 11",
+      "url": "https://en.wikipedia.org/wiki/MI11",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "National Intelligence Agency",
+      "aliases": [],
+      "desc": "Thai governmental intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Agency_(Thailand)",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Office of the Coordinator of Information",
+      "aliases": [],
+      "desc": "defunct US intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Office_of_the_Coordinator_of_Information",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Presidential Security Service",
+      "aliases": [],
+      "desc": "Belarusian law enforcement agency",
+      "url": "https://en.wikipedia.org/wiki/Presidential_Security_Service_(Belarus)",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Serviço de Informações Estratégicas de Defesa",
+      "aliases": [],
+      "desc": "Portuguese Foreign strategic intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Servi%C3%A7o_de_Informa%C3%A7%C3%B5es_Estrat%C3%A9gicas_de_Defesa",
+      "rank": 124,
+      "tier": "rare"
+    },
+    {
+      "name": "South African Bureau of State Security",
+      "aliases": [],
+      "desc": "national security agency",
+      "url": "https://en.wikipedia.org/wiki/Bureau_of_State_Security",
+      "rank": 125,
+      "tier": "rare"
+    },
+    {
+      "name": "State Security Service of Latvia",
+      "aliases": [],
+      "desc": "Latvian civil counterintelligence and internal security service",
+      "url": "https://en.wikipedia.org/wiki/State_Security_Service_(Latvia)",
+      "rank": 126,
+      "tier": "rare"
+    },
+    {
+      "name": "Sûreté",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/S%C3%BBret%C3%A9",
+      "rank": 127,
+      "tier": "rare"
+    },
+    {
+      "name": "Centre for Combating Extremism",
+      "aliases": [],
+      "desc": "law enforcement agency",
+      "url": "https://en.wikipedia.org/wiki/Centre_for_Combating_Extremism",
+      "rank": 128,
+      "tier": "rare"
+    },
+    {
+      "name": "Centro Superior de Información de la Defensa",
+      "aliases": [],
+      "desc": "(1977-2002)",
+      "url": "https://en.wikipedia.org/wiki/Centro_Superior_de_Informaci%C3%B3n_de_la_Defensa",
+      "rank": 129,
+      "tier": "rare"
+    },
+    {
+      "name": "CTG Kurdistan",
+      "aliases": [],
+      "desc": "counter terrorism group",
+      "url": "https://en.wikipedia.org/wiki/CTG_Kurdistan",
+      "rank": 130,
+      "tier": "rare"
+    },
+    {
+      "name": "Cyprus Intelligence Service",
+      "aliases": [],
+      "desc": "intelligence and security agency in Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Cypriot_Intelligence_Service",
+      "rank": 131,
+      "tier": "rare"
+    },
+    {
+      "name": "Dirección de Inteligencia Militar",
+      "aliases": [],
+      "desc": "Venezuelan agency",
+      "url": "https://en.wikipedia.org/wiki/General_Directorate_of_Military_Counterintelligence",
+      "rank": 132,
+      "tier": "rare"
+    },
+    {
+      "name": "Direction centrale des renseignements généraux",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Direction_centrale_des_renseignements_g%C3%A9n%C3%A9raux",
+      "rank": 133,
+      "tier": "rare"
+    },
+    {
+      "name": "Direction générale des études et de la documentation",
+      "aliases": [],
+      "desc": "external intelligence agency of Morocco",
+      "url": "https://en.wikipedia.org/wiki/General_Directorate_of_Studies_and_Documentation",
+      "rank": 134,
+      "tier": "rare"
+    },
+    {
+      "name": "Financial Monitoring Service",
+      "aliases": [],
+      "desc": "Azerbaijan anti-money laundering agency",
+      "url": "https://en.wikipedia.org/wiki/Financial_Monitoring_Service_(Azerbaijan)",
+      "rank": 135,
+      "tier": "rare"
+    },
+    {
+      "name": "General Commissariat of Judiciary Police",
+      "aliases": [],
+      "desc": "Spanish police intelligence service",
+      "url": "https://en.wikipedia.org/wiki/General_Commissariat_of_Judiciary_Police",
+      "rank": 136,
+      "tier": "rare"
+    },
+    {
+      "name": "General Directorate of General Security",
+      "aliases": [],
+      "desc": "Lebanese intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/General_Directorate_of_General_Security",
+      "rank": 137,
+      "tier": "rare"
+    },
+    {
+      "name": "Intelligence Bureau for the East",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Bureau_for_the_East",
+      "rank": 138,
+      "tier": "rare"
+    },
+    {
+      "name": "Kontoret för särskild inhämtning",
+      "aliases": [],
+      "desc": "secret part of the Swedish Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Kontoret_f%C3%B6r_s%C3%A4rskild_inh%C3%A4mtning",
+      "rank": 139,
+      "tier": "rare"
+    },
+    {
+      "name": "La Main Rouge",
+      "aliases": [],
+      "desc": "French intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/La_Main_Rouge",
+      "rank": 140,
+      "tier": "rare"
+    },
+    {
+      "name": "Main Directorate of Information of the Polish Army",
+      "aliases": [],
+      "desc": "Polish counter-espionage organization",
+      "url": "https://en.wikipedia.org/wiki/Main_Directorate_of_Information_of_the_Polish_Army",
+      "rank": 141,
+      "tier": "rare"
+    },
+    {
+      "name": "Main Military-Political Directorate of the Russian Armed Forces",
+      "aliases": [],
+      "desc": "military unit",
+      "url": "https://en.wikipedia.org/wiki/Main_Military-Political_Directorate_of_the_Russian_Armed_Forces",
+      "rank": 142,
+      "tier": "rare"
+    },
+    {
+      "name": "National Intelligence Council",
+      "aliases": [],
+      "desc": "Intelligence agency of Japan",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Council_(Japan)",
+      "rank": 143,
+      "tier": "rare"
+    },
+    {
+      "name": "Palestinian General Intelligence Service",
+      "aliases": [],
+      "desc": "Palestinian intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/General_Intelligence_Service_(Palestine)",
+      "rank": 144,
+      "tier": "rare"
+    },
+    {
+      "name": "Qatar State Security",
+      "aliases": [],
+      "desc": "Qatari security intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Qatar_State_Security",
+      "rank": 145,
+      "tier": "rare"
+    },
+    {
+      "name": "Servicio de investigación Militar",
+      "aliases": [],
+      "desc": "political police of the Spanish Republican Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Servicio_de_Informaci%C3%B3n_Militar",
+      "rank": 146,
+      "tier": "rare"
+    },
+    {
+      "name": "Sluzhba Bezpeky",
+      "aliases": [],
+      "desc": "WWII Ukrainian partisan underground intelligence service",
+      "url": "https://en.wikipedia.org/wiki/Sluzhba_Bezpeky",
+      "rank": 147,
+      "tier": "rare"
+    },
+    {
+      "name": "Society Department",
+      "aliases": [],
+      "desc": "former Chinese intelligence service",
+      "url": "https://en.wikipedia.org/wiki/Central_Social_Affairs_Department",
+      "rank": 148,
+      "tier": "rare"
+    },
+    {
+      "name": "State Security Agency",
+      "aliases": [],
+      "desc": "department of the South African government",
+      "url": "https://en.wikipedia.org/wiki/State_Security_Agency_(South_Africa)",
+      "rank": 149,
+      "tier": "rare"
+    },
+    {
+      "name": "State Security Presidium",
+      "aliases": [],
+      "desc": "Sovereign Security and Intelligence Agency",
+      "url": "https://en.wikipedia.org/wiki/Presidency_of_State_Security",
+      "rank": 150,
+      "tier": "rare"
+    },
+    {
+      "name": "Undersecretariat of Public Order and Security",
+      "aliases": [],
+      "desc": "former governmental intelligence organization of Turkey",
+      "url": "https://en.wikipedia.org/wiki/Undersecretariat_of_Public_Order_and_Security",
+      "rank": 151,
+      "tier": "rare"
+    },
+    {
+      "name": "Australian Transaction Reports and Analysis Centre",
+      "aliases": [],
+      "desc": "Australian government agency",
+      "url": "https://en.wikipedia.org/wiki/Australian_Transaction_Reports_and_Analysis_Centre",
+      "rank": 152,
+      "tier": "rare"
+    },
+    {
+      "name": "C-byrån",
+      "aliases": [],
+      "desc": "Swedish secret intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/C-byr%C3%A5n",
+      "rank": 153,
+      "tier": "rare"
+    },
+    {
+      "name": "Cabinet Intelligence Bureau",
+      "aliases": [],
+      "desc": "Japanese government organization (1940–45)",
+      "url": "https://en.wikipedia.org/wiki/Cabinet_Intelligence_Bureau",
+      "rank": 154,
+      "tier": "rare"
+    },
+    {
+      "name": "Central Intelligence Group",
+      "aliases": [],
+      "desc": "United States security agency",
+      "url": "https://en.wikipedia.org/wiki/Central_Intelligence_Group",
+      "rank": 155,
+      "tier": "rare"
+    },
+    {
+      "name": "Central Investigation Department",
+      "aliases": [],
+      "desc": "former Chinese intelligence service",
+      "url": "https://en.wikipedia.org/wiki/Central_Investigation_Department",
+      "rank": 156,
+      "tier": "rare"
+    },
+    {
+      "name": "Intelligence Protection Organization of Army of the Guardians of the Islamic Revolution",
+      "aliases": [],
+      "desc": "Iranian intelligence organization affiliated with IRGC",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Protection_Organization_of_the_Islamic_Revolutionary_Guard_Corps",
+      "rank": 157,
+      "tier": "rare"
+    },
+    {
+      "name": "Kor Risik DiRaja",
+      "aliases": [],
+      "desc": "military unit",
+      "url": "https://en.wikipedia.org/wiki/Royal_Intelligence_Corps",
+      "rank": 158,
+      "tier": "rare"
+    },
+    {
+      "name": "Marine Corps Intelligence Activity",
+      "aliases": [],
+      "desc": "field activity of Marine Corps Intelligence",
+      "url": "https://en.wikipedia.org/wiki/Marine_Corps_Intelligence_Activity",
+      "rank": 159,
+      "tier": "rare"
+    },
+    {
+      "name": "National Assessments Bureau",
+      "aliases": [],
+      "desc": "intelligence assessment agency of New Zealand",
+      "url": "https://en.wikipedia.org/wiki/National_Assessments_Bureau",
+      "rank": 160,
+      "tier": "rare"
+    },
+    {
+      "name": "National Intelligence Center",
+      "aliases": [],
+      "desc": "Mexican State Intelligence Agency",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_Centre_(Mexico)",
+      "rank": 161,
+      "tier": "rare"
+    },
+    {
+      "name": "National Intelligence Security Service",
+      "aliases": [],
+      "desc": "intelligence agency of the Ethiopian federal government",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_and_Security_Service",
+      "rank": 162,
+      "tier": "rare"
+    },
+    {
+      "name": "Office of National Intelligence",
+      "aliases": [],
+      "desc": "Australian government body, 1977-",
+      "url": "https://en.wikipedia.org/wiki/Office_of_National_Intelligence",
+      "rank": 163,
+      "tier": "rare"
+    },
+    {
+      "name": "Office of the Director of National Intelligence",
+      "aliases": [],
+      "desc": "U.S. government national security agency",
+      "url": "https://en.wikipedia.org/wiki/Office_of_the_Director_of_National_Intelligence",
+      "rank": 164,
+      "tier": "rare"
+    },
+    {
+      "name": "Psy-Group",
+      "aliases": [],
+      "desc": "Israeli private intelligence and political consulting firm (2014-18)",
+      "url": "https://en.wikipedia.org/wiki/Psy-Group",
+      "rank": 165,
+      "tier": "rare"
+    },
+    {
+      "name": "Sistema de Inteligencia Nacional",
+      "aliases": [],
+      "desc": "Argentinian national Intelligence system",
+      "url": "https://en.wikipedia.org/wiki/Sistema_de_Inteligencia_Nacional",
+      "rank": 166,
+      "tier": "rare"
+    },
+    {
+      "name": "Agency 114",
+      "aliases": [],
+      "desc": "West german counterintelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Agency_114",
+      "rank": 167,
+      "tier": "rare"
+    },
+    {
+      "name": "Allied Intelligence Bureau",
+      "aliases": [],
+      "desc": "WWII Allied intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Allied_Intelligence_Bureau",
+      "rank": 168,
+      "tier": "rare"
+    },
+    {
+      "name": "Allied Translator and Interpreter Section",
+      "aliases": [],
+      "desc": "joint Australian/American intelligence agency that translated intercepted Japanese communications during World War II",
+      "url": "https://en.wikipedia.org/wiki/Allied_Translator_and_Interpreter_Section",
+      "rank": 169,
+      "tier": "rare"
+    },
+    {
+      "name": "Aviation Research Centre",
+      "aliases": [],
+      "desc": "part of the Research and Analysis Wing (R&AW) of the Cabinet Secretariat, India",
+      "url": "https://en.wikipedia.org/wiki/Aviation_Research_Centre",
+      "rank": 170,
+      "tier": "rare"
+    },
+    {
+      "name": "Bangladeshi intelligence community",
+      "aliases": [],
+      "desc": "Group of intelligence agencies of Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Bangladeshi_intelligence_community",
+      "rank": 171,
+      "tier": "rare"
+    },
+    {
+      "name": "British Baltic Fishery Protection Service",
+      "aliases": [],
+      "desc": "intelligence agency of the MI6",
+      "url": "https://en.wikipedia.org/wiki/British_Baltic_Fishery_Protection_Service",
+      "rank": 172,
+      "tier": "rare"
+    },
+    {
+      "name": "Bureau Central d'Investigation Judiciaire",
+      "aliases": [],
+      "desc": "Moroccan counter-terrorism agency",
+      "url": "https://en.wikipedia.org/wiki/Bureau_Central_d%27Investigations_Judiciaires",
+      "rank": 173,
+      "tier": "rare"
+    },
+    {
+      "name": "Bureau of Special Investigation",
+      "aliases": [],
+      "desc": "Government agency of Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Bureau_of_Special_Investigation",
+      "rank": 174,
+      "tier": "rare"
+    },
+    {
+      "name": "Central Bureau",
+      "aliases": [],
+      "desc": "military unit",
+      "url": "https://en.wikipedia.org/wiki/Central_Bureau",
+      "rank": 175,
+      "tier": "rare"
+    },
+    {
+      "name": "Central Bureau of Investigation and Statistics",
+      "aliases": [],
+      "desc": "Intelligence agency in Nationalist China (1927–1946)",
+      "url": "https://en.wikipedia.org/wiki/Central_Bureau_of_Investigation_and_Statistics",
+      "rank": 176,
+      "tier": "rare"
+    },
+    {
+      "name": "Central Special Branch",
+      "aliases": [],
+      "desc": "former Chinese intelligence service",
+      "url": "https://en.wikipedia.org/wiki/Central_Special_Branch",
+      "rank": 177,
+      "tier": "rare"
+    },
+    {
+      "name": "Civil Guard Information Service",
+      "aliases": [],
+      "desc": "Intelligence service within Spanish Civil Guard",
+      "url": "https://en.wikipedia.org/wiki/Civil_Guard_Information_Service",
+      "rank": 178,
+      "tier": "rare"
+    },
+    {
+      "name": "Committee for State Security of the Belarusian Soviet Socialist Republic",
+      "aliases": [],
+      "desc": "Belarusian branch of the KGB",
+      "url": "https://en.wikipedia.org/wiki/Committee_for_State_Security_of_the_Byelorussian_Soviet_Socialist_Republic",
+      "rank": 179,
+      "tier": "rare"
+    },
+    {
+      "name": "Committee for State Security of the Ukrainian SSR",
+      "aliases": [],
+      "desc": "soviet Ukraine security authority",
+      "url": "https://en.wikipedia.org/wiki/Committee_for_State_Security_(Ukraine)",
+      "rank": 180,
+      "tier": "rare"
+    },
+    {
+      "name": "Department of National Intelligence and Security",
+      "aliases": [],
+      "desc": "defunct security service of the African National Congress (ANC) in exile",
+      "url": "https://en.wikipedia.org/wiki/Department_of_National_Intelligence_and_Security_(South_Africa)",
+      "rank": 181,
+      "tier": "rare"
+    },
+    {
+      "name": "Dirección Nacional de Inteligencia Estratégica Militar",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Direcci%C3%B3n_Nacional_de_Inteligencia_Estrat%C3%A9gica_Militar",
+      "rank": 182,
+      "tier": "rare"
+    },
+    {
+      "name": "DKRO",
+      "aliases": [],
+      "desc": "Department of the Russian Federal Security Service",
+      "url": "https://en.wikipedia.org/wiki/Department_of_Counterintelligence_Operations",
+      "rank": 183,
+      "tier": "rare"
+    },
+    {
+      "name": "Far' Falastin",
+      "aliases": [],
+      "desc": "Syrian jail",
+      "url": "https://en.wikipedia.org/wiki/Far%27_Falastin",
+      "rank": 184,
+      "tier": "rare"
+    },
+    {
+      "name": "Groupement de Commandos Mixtes Aéroportés",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Groupement_de_Commandos_Mixtes_A%C3%A9roport%C3%A9s",
+      "rank": 185,
+      "tier": "rare"
+    },
+    {
+      "name": "High-Value Interrogation Group",
+      "aliases": [],
+      "desc": "U.S. government unit for interrogating important terrorism suspects",
+      "url": "https://en.wikipedia.org/wiki/High-Value_Detainee_Interrogation_Group",
+      "rank": 186,
+      "tier": "rare"
+    },
+    {
+      "name": "Indonesian Strategic Intelligence Agency",
+      "aliases": [],
+      "desc": "military unit",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_Strategic_Intelligence_Agency",
+      "rank": 187,
+      "tier": "rare"
+    },
+    {
+      "name": "Information Network Security Agency",
+      "aliases": [],
+      "desc": "Ethiopian government agency",
+      "url": "https://en.wikipedia.org/wiki/Information_Network_Security_Agency",
+      "rank": 188,
+      "tier": "rare"
+    },
+    {
+      "name": "KGB of RSFSR",
+      "aliases": [],
+      "desc": "security agency for the Russian Soviet Federative Socialist Republic",
+      "url": "https://en.wikipedia.org/wiki/KGB_of_the_RSFSR",
+      "rank": 189,
+      "tier": "rare"
+    },
+    {
+      "name": "La Oficina",
+      "aliases": [],
+      "desc": "Chilean civilian intelligence organisation",
+      "url": "https://en.wikipedia.org/wiki/La_Oficina",
+      "rank": 190,
+      "tier": "rare"
+    },
+    {
+      "name": "National Counterintelligence and Security Center",
+      "aliases": [],
+      "desc": "office of the United States Federal Government",
+      "url": "https://en.wikipedia.org/wiki/National_Counterintelligence_and_Security_Center",
+      "rank": 191,
+      "tier": "rare"
+    },
+    {
+      "name": "National Electronic Security Authority",
+      "aliases": [],
+      "desc": "UAE intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Signals_Intelligence_Agency",
+      "rank": 192,
+      "tier": "rare"
+    },
+    {
+      "name": "National Security Agency of El Salvador",
+      "aliases": [],
+      "desc": "Salvadoran intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/National_Security_Agency_of_El_Salvador",
+      "rank": 193,
+      "tier": "rare"
+    },
+    {
+      "name": "National Technical Research Organisation",
+      "aliases": [],
+      "desc": "technical Intelligence Agency of India",
+      "url": "https://en.wikipedia.org/wiki/National_Technical_Research_Organisation",
+      "rank": 194,
+      "tier": "rare"
+    },
+    {
+      "name": "Netherlands Indies Government Information Service",
+      "aliases": [],
+      "desc": "intelligence and propaganda arm of the Netherlands Indies government in exile",
+      "url": "https://en.wikipedia.org/wiki/Netherlands_Indies_Government_Information_Service",
+      "rank": 195,
+      "tier": "rare"
+    },
+    {
+      "name": "Office of National Assessments",
+      "aliases": [],
+      "desc": "Australian former intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Office_of_National_Assessments",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "Political Security Protection Bureau",
+      "aliases": [],
+      "desc": "Chinese intelligence organization",
+      "url": "https://en.wikipedia.org/wiki/Political_Security_Protection_Bureau",
+      "rank": 197,
+      "tier": "deep"
+    },
+    {
+      "name": "Politieke Inlichtingendienst",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Politieke_Inlichtingendienst",
+      "rank": 198,
+      "tier": "deep"
+    },
+    {
+      "name": "Protection and Guard Service",
+      "aliases": [],
+      "desc": "Romanian government agency",
+      "url": "https://en.wikipedia.org/wiki/Protection_and_Guard_Service",
+      "rank": 199,
+      "tier": "deep"
+    },
+    {
+      "name": "Second Investigation Department",
+      "aliases": [],
+      "desc": "Lithuanian intelligence agency under the Ministry of National Defence",
+      "url": "https://en.wikipedia.org/wiki/Second_Investigation_Department",
+      "rank": 200,
+      "tier": "deep"
+    },
+    {
+      "name": "Security and Intelligence Division",
+      "aliases": [],
+      "desc": "Singapore intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Security_and_Intelligence_Division",
+      "rank": 201,
+      "tier": "deep"
+    },
+    {
+      "name": "Service d'Intelligence National",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Service_d%27Intelligence_National",
+      "rank": 202,
+      "tier": "deep"
+    },
+    {
+      "name": "Servicio Federal de Lucha contra el Narcotráfico",
+      "aliases": [],
+      "desc": "Argentine intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Servicio_Federal_de_Lucha_contra_el_Narcotr%C3%A1fico",
+      "rank": 203,
+      "tier": "deep"
+    },
+    {
+      "name": "Serviciul de Telecomunicații Speciale",
+      "aliases": [],
+      "desc": "Romanian intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Serviciul_de_Telecomunica%C8%9Bii_Speciale",
+      "rank": 204,
+      "tier": "deep"
+    },
+    {
+      "name": "Sino-American Cooperative Organization",
+      "aliases": [],
+      "desc": "World War II intelligence organisation",
+      "url": "https://en.wikipedia.org/wiki/Sino-American_Cooperative_Organization",
+      "rank": 205,
+      "tier": "deep"
+    },
+    {
+      "name": "SIOS",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/SIOS",
+      "rank": 206,
+      "tier": "deep"
+    },
+    {
+      "name": "Special Intelligence Service",
+      "aliases": [],
+      "desc": "covert counterintelligence branch of the United States Federal Bureau of Investigation (FBI) located in South America during Wo...",
+      "url": "https://en.wikipedia.org/wiki/Special_Intelligence_Service",
+      "rank": 207,
+      "tier": "deep"
+    },
+    {
+      "name": "State Intelligence Services",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/State_Intelligence_Services_(The_Gambia)",
+      "rank": 208,
+      "tier": "deep"
+    },
+    {
+      "name": "Station IX",
+      "aliases": [],
+      "desc": "British military equipment factory",
+      "url": "https://en.wikipedia.org/wiki/Station_IX",
+      "rank": 209,
+      "tier": "deep"
+    },
+    {
+      "name": "Tennessee Bureau of Investigation",
+      "aliases": [],
+      "desc": "investigative law enforcement agency within the state of Tennessee",
+      "url": "https://en.wikipedia.org/wiki/Tennessee_Bureau_of_Investigation",
+      "rank": 210,
+      "tier": "deep"
+    },
+    {
+      "name": "Vojenská spravodajská služba",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Vojensk%C3%A1_spravodajsk%C3%A1_slu%C5%BEba",
+      "rank": 211,
+      "tier": "deep"
+    },
+    {
+      "name": "Vojenské spravodajstvo",
+      "aliases": [],
+      "desc": "Slovak military intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Vojensk%C3%A9_spravodajstvo",
+      "rank": 212,
+      "tier": "deep"
+    },
+    {
+      "name": "Y-service",
+      "aliases": [],
+      "desc": "British signals intelligence collection network of sites during WW1 and WW2",
+      "url": "https://en.wikipedia.org/wiki/Y_service",
+      "rank": 213,
+      "tier": "deep"
+    },
+    {
+      "name": "Agence nationale de sécurité de l'État",
+      "aliases": [],
+      "desc": "Chadian intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Agence_nationale_de_s%C3%A9curit%C3%A9",
+      "rank": 214,
+      "tier": "deep"
+    },
+    {
+      "name": "Antimilitärischer Apparat",
+      "aliases": [],
+      "desc": "German communist party intelligence service",
+      "url": "https://en.wikipedia.org/wiki/Antimilit%C3%A4rischer_Apparat",
+      "rank": 215,
+      "tier": "deep"
+    },
+    {
+      "name": "Beijing State Security Bureau",
+      "aliases": [],
+      "desc": "Beijing municipal subsidiary of the Chinese Ministry of State Security",
+      "url": "https://en.wikipedia.org/wiki/Beijing_State_Security_Bureau",
+      "rank": 216,
+      "tier": "deep"
+    },
+    {
+      "name": "Confederate Secret Service",
+      "aliases": [],
+      "desc": "number of secret service operations by the Confederate States of America",
+      "url": "https://en.wikipedia.org/wiki/Confederate_Secret_Service",
+      "rank": 217,
+      "tier": "deep"
+    },
+    {
+      "name": "Consolidated Intelligence Center",
+      "aliases": [],
+      "desc": "Controversial US intelligence facility under construction in Wiesbaden",
+      "url": "https://en.wikipedia.org/wiki/Consolidated_Intelligence_Center",
+      "rank": 218,
+      "tier": "deep"
+    },
+    {
+      "name": "Crime Intelligence",
+      "aliases": [],
+      "desc": "South African intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Crime_Intelligence_Division",
+      "rank": 219,
+      "tier": "deep"
+    },
+    {
+      "name": "Cyber Threat Intelligence Integration Center",
+      "aliases": [],
+      "desc": "US government intelligence center",
+      "url": "https://en.wikipedia.org/wiki/Cyber_Threat_Intelligence_Integration_Center",
+      "rank": 220,
+      "tier": "deep"
+    },
+    {
+      "name": "Dirección de Observaciones Judiciales",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Direcci%C3%B3n_de_Observaciones_Judiciales",
+      "rank": 221,
+      "tier": "deep"
+    },
+    {
+      "name": "Dirección Nacional de Inteligencia Criminal",
+      "aliases": [],
+      "desc": "Argentine government agency",
+      "url": "https://en.wikipedia.org/wiki/Direcci%C3%B3n_Nacional_de_Inteligencia_Criminal",
+      "rank": 222,
+      "tier": "deep"
+    },
+    {
+      "name": "Direcția Generală de Protecție Internă",
+      "aliases": [],
+      "desc": "Romanian government body",
+      "url": "https://en.wikipedia.org/wiki/Direc%C8%9Bia_General%C4%83_de_Protec%C8%9Bie_Intern%C4%83",
+      "rank": 223,
+      "tier": "deep"
+    },
+    {
+      "name": "Directorate of Intelligence and Security",
+      "aliases": [],
+      "desc": "National Intelligence of Botswana",
+      "url": "https://en.wikipedia.org/wiki/Directorate_of_Intelligence_and_Security",
+      "rank": 224,
+      "tier": "deep"
+    },
+    {
+      "name": "Electronics and Technical Services",
+      "aliases": [],
+      "desc": "classified government agency in India",
+      "url": "https://en.wikipedia.org/wiki/Electronics_and_Technical_Services",
+      "rank": 225,
+      "tier": "deep"
+    },
+    {
+      "name": "Financial Crimes Investigation Board",
+      "aliases": [],
+      "desc": "Financial intelligence agency in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Financial_Crimes_Investigation_Board_(Turkey)",
+      "rank": 226,
+      "tier": "deep"
+    },
+    {
+      "name": "Hubei State Security Department",
+      "aliases": [],
+      "desc": "regional branch of China's Ministry of State Security",
+      "url": "https://en.wikipedia.org/wiki/Hubei_Provincial_Department_of_State_Security",
+      "rank": 227,
+      "tier": "deep"
+    },
+    {
+      "name": "Indian Political Intelligence Office",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Indian_Political_Intelligence_Office",
+      "rank": 228,
+      "tier": "deep"
+    },
+    {
+      "name": "Intelligence Academy",
+      "aliases": [],
+      "desc": "intelligence training agency of the Republic of South Africa",
+      "url": "https://en.wikipedia.org/wiki/South_African_National_Academy_of_Intelligence",
+      "rank": 229,
+      "tier": "deep"
+    },
+    {
+      "name": "Intelligence Branch",
+      "aliases": [],
+      "desc": "personnel branch of the Canadian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Branch",
+      "rank": 230,
+      "tier": "deep"
+    },
+    {
+      "name": "Jiangsu State Security Department",
+      "aliases": [],
+      "desc": "Provincial department of China's Ministry of State Security",
+      "url": "https://en.wikipedia.org/wiki/Jiangsu_State_Security_Department",
+      "rank": 231,
+      "tier": "deep"
+    },
+    {
+      "name": "Namibian Central Intelligence Service",
+      "aliases": [],
+      "desc": "Intelligence agency of Namibia",
+      "url": "https://en.wikipedia.org/wiki/Namibia_Central_Intelligence_Service",
+      "rank": 232,
+      "tier": "deep"
+    },
+    {
+      "name": "National Communications Centre",
+      "aliases": [],
+      "desc": "intelligence-gathering agency of the Republic of South Africa by interception of signals",
+      "url": "https://en.wikipedia.org/wiki/National_Communications_Centre",
+      "rank": 233,
+      "tier": "deep"
+    },
+    {
+      "name": "National Cyber Security Centre (New Zealand)",
+      "aliases": [],
+      "desc": "intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/National_Cyber_Security_Centre_(New_Zealand)",
+      "rank": 234,
+      "tier": "deep"
+    },
+    {
+      "name": "National Intelligence and Security Agency (Rwanda)",
+      "aliases": [],
+      "desc": "Rwandan security agency",
+      "url": "https://en.wikipedia.org/wiki/National_Intelligence_and_Security_Service_(Rwanda)",
+      "rank": 235,
+      "tier": "deep"
+    },
+    {
+      "name": "National Telecommunication Monitoring Centre",
+      "aliases": [],
+      "desc": "Government Telecommunication Monitoring Agency of Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/National_Telecommunication_Monitoring_Centre",
+      "rank": 236,
+      "tier": "deep"
+    },
+    {
+      "name": "Palestinian Military Intelligence Service",
+      "aliases": [],
+      "desc": "Palestinian security",
+      "url": "https://en.wikipedia.org/wiki/Military_Intelligence_(Palestine)",
+      "rank": 237,
+      "tier": "deep"
+    },
+    {
+      "name": "Qatar Financial Information Unit",
+      "aliases": [],
+      "desc": "Qatari government regulatory agency",
+      "url": "https://en.wikipedia.org/wiki/Qatar_Financial_Information_Unit",
+      "rank": 238,
+      "tier": "deep"
+    },
+    {
+      "name": "Sinyal İstihbaratı Başkanlığı",
+      "aliases": [],
+      "desc": "Turkish intelligence agency",
+      "url": "https://en.wikipedia.org/wiki/Sinyal_%C4%B0stihbarat%C4%B1_Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1",
+      "rank": 239,
+      "tier": "deep"
+    },
+    {
+      "name": "Syrian General Intelligence Branch 251",
+      "aliases": [],
+      "desc": "Syrian General Intelligence Directorate (GID) Internal Branch 251",
+      "url": "https://en.wikipedia.org/wiki/Syrian_General_Intelligence_Branch_251",
+      "rank": 240,
+      "tier": "deep"
+    },
+    {
+      "name": "The Entity",
+      "aliases": [],
+      "desc": "intelligence service of the Holy See",
+      "url": "https://en.wikipedia.org/wiki/The_Entity_(intelligence_service)",
+      "rank": 241,
+      "tier": "deep"
+    },
+    {
+      "name": "Tianjin State Security Bureau",
+      "aliases": [],
+      "desc": "Tianjin provincial office of China's Ministry of State Security",
+      "url": "https://en.wikipedia.org/wiki/Tianjin_State_Security_Bureau",
+      "rank": 242,
+      "tier": "deep"
+    },
+    {
+      "name": "U.S. Army Intelligence Agency",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/U.S._Army_Intelligence_Agency",
+      "rank": 243,
+      "tier": "deep"
+    },
+    {
+      "name": "Überwachung Post- und Fernmeldeverkehr",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/%C3%9Cberwachung_Post-_und_Fernmeldeverkehr",
+      "rank": 244,
+      "tier": "deep"
+    },
+    {
+      "name": "UM 0215",
+      "aliases": [],
+      "desc": "Romanian intelligence agency (1990-1998)",
+      "url": "https://en.wikipedia.org/wiki/UM_0215",
+      "rank": 245,
+      "tier": "deep"
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "id": "economic-bubbles",
+  "prompt": "Name a financial crisis or market bubble",
+  "topic": "Crime & Capers",
+  "answers": [
+    {
+      "name": "2007–2008 financial crisis",
+      "aliases": [],
+      "desc": "global financial crisis triggered by bursting of the United States housing bubble and the devaluation of housing-related securi...",
+      "url": "https://en.wikipedia.org/wiki/2008_financial_crisis",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "1997 Asian financial crisis",
+      "aliases": [],
+      "desc": "financial crisis in many East/Southeast Asian countries starting in 1997",
+      "url": "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "1998 Russian financial crisis",
+      "aliases": [],
+      "desc": "economic crisis which happened in Russia halfway through 1998",
+      "url": "https://en.wikipedia.org/wiki/1998_Russian_financial_crisis",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "2008–2011 Icelandic financial crisis",
+      "aliases": [],
+      "desc": "default of all three of Iceland's major commercial banks",
+      "url": "https://en.wikipedia.org/wiki/2008%E2%80%932011_Icelandic_financial_crisis",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "economic impact of the Russian invasion of Ukraine",
+      "aliases": [],
+      "desc": "financial crisis resulting from Russia's 2022 invasion of Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Economic_consequences_of_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Panic of 1893",
+      "aliases": [],
+      "desc": "financial crisis",
+      "url": "https://en.wikipedia.org/wiki/Panic_of_1893",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Black Wednesday",
+      "aliases": [],
+      "desc": "financial crisis in 1992",
+      "url": "https://en.wikipedia.org/wiki/Black_Wednesday",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "2014 Russian financial crisis",
+      "aliases": [],
+      "desc": "a period of devaluation of the Russian ruble, linked to the Crimean conflict.",
+      "url": "https://en.wikipedia.org/wiki/Russian_financial_crisis_(2014%E2%80%932016)",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Panic of 1837",
+      "aliases": [],
+      "desc": "financial crisis in the United States",
+      "url": "https://en.wikipedia.org/wiki/Panic_of_1837",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "2012–2013 Cypriot financial crisis",
+      "aliases": [],
+      "desc": "economic crisis in the Republic of Cyprus",
+      "url": "https://en.wikipedia.org/wiki/2012%E2%80%932013_Cypriot_financial_crisis",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "2008–2014 Spanish financial crisis",
+      "aliases": [],
+      "desc": "economic situation in Spain",
+      "url": "https://en.wikipedia.org/wiki/2008%E2%80%932014_Spanish_financial_crisis",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Abraha de la Cruz",
+      "aliases": [],
+      "desc": "financial crisis in many Latin American countries that started in the early 1980s",
+      "url": "https://en.wikipedia.org/wiki/Latin_American_debt_crisis",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2026 Paraguay banking crisis",
+      "aliases": [],
+      "desc": "Political, banking and financial crisis in the Republic of Paraguay in 2026",
+      "url": "https://en.wikipedia.org/wiki/2026_Paraguayan_banking_crisis",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "savings and loan crisis",
+      "aliases": [],
+      "desc": "financial crisis of Savings and Loan Association failures",
+      "url": "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lebanese liquidity crisis",
+      "aliases": [],
+      "desc": "financial crisis in Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Lebanese_liquidity_crisis",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shōwa financial crisis",
+      "aliases": [],
+      "desc": "1927 Japanese economic crisis",
+      "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa_financial_crisis",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2015 Chinese stock market crash",
+      "aliases": [],
+      "desc": "financial events",
+      "url": "https://en.wikipedia.org/wiki/2015%E2%80%932016_Chinese_stock_market_turbulence",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2014 Brazilian economic crisis",
+      "aliases": [],
+      "desc": "crisis that began during the presidency of Dilma Rousseff",
+      "url": "https://en.wikipedia.org/wiki/2014_Brazilian_economic_crisis",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "crisis portugal",
+      "aliases": [],
+      "desc": "economic recession in Portugal",
+      "url": "https://en.wikipedia.org/wiki/2010%E2%80%932014_Portuguese_financial_crisis",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2008–2013 Irish financial crisis",
+      "aliases": [],
+      "desc": "economic downturn in Ireland",
+      "url": "https://en.wikipedia.org/wiki/Post-2008_Irish_economic_downturn",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baring crisis",
+      "aliases": [],
+      "desc": "international recession in 1890",
+      "url": "https://en.wikipedia.org/wiki/Baring_crisis",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Financial crisis in Belarus",
+      "aliases": [],
+      "desc": "2011 financial crisis in Belarus",
+      "url": "https://en.wikipedia.org/wiki/2011_Belarus_financial_crisis",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Panic of 1792",
+      "aliases": [],
+      "desc": "financial credit crisis in the United States",
+      "url": "https://en.wikipedia.org/wiki/Panic_of_1792",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "People's Republic of China real estate market crisis (2020–present)",
+      "aliases": [],
+      "desc": "ongoing financial crisis in China",
+      "url": "https://en.wikipedia.org/wiki/Chinese_real_estate_crisis_(2020%E2%80%93present)",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Swedish banking rescue",
+      "aliases": [],
+      "desc": "early 1990's economic crisis in Sweden",
+      "url": "https://en.wikipedia.org/wiki/1990%E2%80%931994_Swedish_financial_crisis",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2008 Latvian financial crisis",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/2008_Latvian_financial_crisis",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2008–2009 Ukrainian financial crisis",
+      "aliases": [],
+      "desc": "Economic decline caused by Great Recession",
+      "url": "https://en.wikipedia.org/wiki/2008%E2%80%932009_Ukrainian_financial_crisis",
+      "rank": 27,
+      "tier": "rare"
+    },
+    {
+      "name": "1976 IMF Crisis",
+      "aliases": [],
+      "desc": "situation of prolonged doubt in Britain's pound",
+      "url": "https://en.wikipedia.org/wiki/1976_sterling_crisis",
+      "rank": 28,
+      "tier": "rare"
+    },
+    {
+      "name": "United States housing market correction",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/2000s_United_States_housing_market_correction",
+      "rank": 29,
+      "tier": "rare"
+    },
+    {
+      "name": "1973–1974 stock market crash",
+      "aliases": [],
+      "desc": "stock market crash",
+      "url": "https://en.wikipedia.org/wiki/1973%E2%80%931974_stock_market_crash",
+      "rank": 30,
+      "tier": "rare"
+    },
+    {
+      "name": "1988–1992 Norwegian banking crisis",
+      "aliases": [],
+      "desc": "financial crisis in Norway",
+      "url": "https://en.wikipedia.org/wiki/1988%E2%80%931992_Norwegian_banking_crisis",
+      "rank": 31,
+      "tier": "rare"
+    },
+    {
+      "name": "1991 India economic crisis",
+      "aliases": [],
+      "desc": "Indian economic crisis of 1991",
+      "url": "https://en.wikipedia.org/wiki/1991_Indian_economic_crisis",
+      "rank": 32,
+      "tier": "rare"
+    },
+    {
+      "name": "2008–2009 Belgian financial crisis",
+      "aliases": [],
+      "desc": "Financial crisis in Belgium",
+      "url": "https://en.wikipedia.org/wiki/2008%E2%80%932009_Belgian_financial_crisis",
+      "rank": 33,
+      "tier": "rare"
+    },
+    {
+      "name": "2008–2013 Irish banking crisis",
+      "aliases": [],
+      "desc": "Post-2008 Irish economic downturn",
+      "url": "https://en.wikipedia.org/wiki/Post-2008_Irish_banking_crisis",
+      "rank": 34,
+      "tier": "rare"
+    },
+    {
+      "name": "Credit crisis of 1772",
+      "aliases": [],
+      "desc": "British banking crisis",
+      "url": "https://en.wikipedia.org/wiki/British_credit_crisis_of_1772%E2%80%931773",
+      "rank": 35,
+      "tier": "rare"
+    },
+    {
+      "name": "Great grain robbery",
+      "aliases": [],
+      "desc": "Soviet purchase of American grain that increased global food prices",
+      "url": "https://en.wikipedia.org/wiki/1973_United_States%E2%80%93Soviet_Union_wheat_deal",
+      "rank": 36,
+      "tier": "rare"
+    },
+    {
+      "name": "Paris Bourse crash of 1882",
+      "aliases": [],
+      "desc": "1882 stock market crash in France",
+      "url": "https://en.wikipedia.org/wiki/Paris_Bourse_crash_of_1882",
+      "rank": 37,
+      "tier": "rare"
+    },
+    {
+      "name": "1998–99 Ecuador banking crisis",
+      "aliases": [],
+      "desc": "Period of economic instability",
+      "url": "https://en.wikipedia.org/wiki/1998%E2%80%931999_Ecuador_economic_crisis",
+      "rank": 38,
+      "tier": "rare"
+    },
+    {
+      "name": "2003 Myanmar banking crisis",
+      "aliases": [],
+      "desc": "Burmese financial crisis",
+      "url": "https://en.wikipedia.org/wiki/2003_Myanmar_banking_crisis",
+      "rank": 39,
+      "tier": "rare"
+    },
+    {
+      "name": "Financial Assistance Programme for Spain",
+      "aliases": [],
+      "desc": "bank bilout plan for Spain",
+      "url": "https://en.wikipedia.org/wiki/Financial_Assistance_Programme_for_Spain",
+      "rank": 40,
+      "tier": "rare"
+    },
+    {
+      "name": "Financial crisis of 1914",
+      "aliases": [],
+      "desc": "European selloff of American securities following the outbreak of WWI",
+      "url": "https://en.wikipedia.org/wiki/Financial_crisis_of_1914",
+      "rank": 41,
+      "tier": "rare"
+    },
+    {
+      "name": "Panic of 1930",
+      "aliases": [],
+      "desc": "United States financial crisis",
+      "url": "https://en.wikipedia.org/wiki/Panic_of_1930",
+      "rank": 42,
+      "tier": "deep"
+    },
+    {
+      "name": "South Korea during the 1997 Asian Financial Crisis",
+      "aliases": [],
+      "desc": "financial crisis in South Korea (1997–2001)",
+      "url": "https://en.wikipedia.org/wiki/South_Korea_and_the_International_Monetary_Fund",
+      "rank": 43,
+      "tier": "deep"
+    },
+    {
+      "name": "2023–2024 Egyptian financial crisis",
+      "aliases": [],
+      "desc": "Egyptian economic event",
+      "url": "https://en.wikipedia.org/wiki/2023%E2%80%932024_Egyptian_financial_crisis",
+      "rank": 44,
+      "tier": "deep"
+    },
+    {
+      "name": "Arendal crash",
+      "aliases": [],
+      "desc": "economic crisis in Norway",
+      "url": "https://en.wikipedia.org/wiki/Arendal_crash",
+      "rank": 45,
+      "tier": "deep"
+    },
+    {
+      "name": "August 2011 stock markets fall",
+      "aliases": [],
+      "desc": "International sharp drop in stock prices",
+      "url": "https://en.wikipedia.org/wiki/August_2011_stock_markets_fall",
+      "rank": 46,
+      "tier": "deep"
+    },
+    {
+      "name": "Bern banking crisis of 1720",
+      "aliases": [],
+      "desc": "Swiss speculative market failure",
+      "url": "https://en.wikipedia.org/wiki/Bern_banking_crisis_of_1720",
+      "rank": 47,
+      "tier": "deep"
+    },
+    {
+      "name": "Black Monday",
+      "aliases": [],
+      "desc": "economic crisis in Newfoundland",
+      "url": "https://en.wikipedia.org/wiki/Black_Monday_(1894)",
+      "rank": 48,
+      "tier": "deep"
+    },
+    {
+      "name": "Financial crisis of 33",
+      "aliases": [],
+      "desc": "financial and economic crisis in the Roman Empire",
+      "url": "https://en.wikipedia.org/wiki/Financial_crisis_of_33",
+      "rank": 49,
+      "tier": "deep"
+    },
+    {
+      "name": "Kibbutz crisis",
+      "aliases": [],
+      "desc": "1980s starting financial crisis of Israeli Kibbutzim",
+      "url": "https://en.wikipedia.org/wiki/Kibbutz_crisis",
+      "rank": 50,
+      "tier": "deep"
+    },
+    {
+      "name": "Türkiye investment fund crisis of 2026",
+      "aliases": [],
+      "desc": "financial and political scandal in Turkey",
+      "url": "https://en.wikipedia.org/wiki/2026_Turkish_investment_fund_scandal",
+      "rank": 51,
+      "tier": "deep"
+    }
+  ]
+}

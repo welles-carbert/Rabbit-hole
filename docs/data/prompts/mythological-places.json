@@ -1,0 +1,1183 @@
+{
+  "id": "mythological-places",
+  "prompt": "Name a mythical or legendary place",
+  "topic": "Myths & Lore",
+  "answers": [
+    {
+      "name": "hell",
+      "aliases": [],
+      "desc": "religious or mythological place of (often eternal) suffering",
+      "url": "https://en.wikipedia.org/wiki/Hell",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "purgatory",
+      "aliases": [],
+      "desc": "intermediate state after death for purification, according to the belief of some Christians",
+      "url": "https://en.wikipedia.org/wiki/Purgatory",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Garden of Eden",
+      "aliases": [],
+      "desc": "mythological \"garden of God\" in the Bible and the Qur'an",
+      "url": "https://en.wikipedia.org/wiki/Garden_of_Eden",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Tartarus",
+      "aliases": [],
+      "desc": "deep abyss, place of punishment, in ancient Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Tartarus",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "El Dorado",
+      "aliases": [],
+      "desc": "South American myth",
+      "url": "https://en.wikipedia.org/wiki/El_Dorado",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Erebos",
+      "aliases": [],
+      "desc": "primordial deity in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Erebus",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Meru",
+      "aliases": [],
+      "desc": "sacred geographical object",
+      "url": "https://en.wikipedia.org/wiki/Mount_Meru",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Camelot",
+      "aliases": [],
+      "desc": "mythical castle and court associated with King Arthur",
+      "url": "https://en.wikipedia.org/wiki/Camelot",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "limbo",
+      "aliases": [],
+      "desc": "Catholic viewpoint concerning the afterlife condition",
+      "url": "https://en.wikipedia.org/wiki/Limbo",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Duat",
+      "aliases": [],
+      "desc": "underworld in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Duat",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Shangri-La",
+      "aliases": [],
+      "desc": "synonym of an earthly paradise, particularly a mythical Himalayan utopia",
+      "url": "https://en.wikipedia.org/wiki/Shangri-La",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Pohjola",
+      "aliases": [],
+      "desc": "location in Finnish mythology",
+      "url": "https://en.wikipedia.org/wiki/Pohjola",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Gog and Magog",
+      "aliases": [],
+      "desc": "pair of individuals, peoples, or lands in the Bible and the Qur'an",
+      "url": "https://en.wikipedia.org/wiki/Gog_and_Magog",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Greek underworld",
+      "aliases": [],
+      "desc": "location in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Greek_underworld",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Hyperborea",
+      "aliases": [],
+      "desc": "area north of Thrace in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Hyperborea",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Tír na nÓg",
+      "aliases": [],
+      "desc": "Land of Eternal Youth in Irish mythology",
+      "url": "https://en.wikipedia.org/wiki/T%C3%ADr_na_n%C3%93g",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Iram of the Pillars",
+      "aliases": [],
+      "desc": "lost city, region or tribe mentioned in the Quran",
+      "url": "https://en.wikipedia.org/wiki/Iram_of_the_Pillars",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Svarga",
+      "aliases": [],
+      "desc": "higher lokas",
+      "url": "https://en.wikipedia.org/wiki/Svarga",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Xibalba",
+      "aliases": [],
+      "desc": "Mayan underworld",
+      "url": "https://en.wikipedia.org/wiki/Xibalba",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Aaru",
+      "aliases": [],
+      "desc": "The heavenly paradise where Osiris ruled and good souls reside in the AfterLife",
+      "url": "https://en.wikipedia.org/wiki/Aaru",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Libertatia",
+      "aliases": [],
+      "desc": "purported pirate colony",
+      "url": "https://en.wikipedia.org/wiki/Libertalia",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Agartha",
+      "aliases": [],
+      "desc": "legendary subterranean kingdom",
+      "url": "https://en.wikipedia.org/wiki/Agartha",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "abyss",
+      "aliases": [],
+      "desc": "mythologic bottomless pit",
+      "url": "https://en.wikipedia.org/wiki/Abyss_(religion)",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Sukhavati",
+      "aliases": [],
+      "desc": "pure land of Amitābha in Mahayana Buddhism",
+      "url": "https://en.wikipedia.org/wiki/Sukhavati",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Cockaigne",
+      "aliases": [],
+      "desc": "medieval mythical land of plenty",
+      "url": "https://en.wikipedia.org/wiki/Cockaigne",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Mictlantecuhtli",
+      "aliases": [],
+      "desc": "Aztec death god",
+      "url": "https://en.wikipedia.org/wiki/Mictl%C4%81nt%C4%93cutli",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Ocean of Milk",
+      "aliases": [],
+      "desc": "Mythological ocean of milk in Hinduism and Jainism",
+      "url": "https://en.wikipedia.org/wiki/Kshira_Sagara",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Airyanem Vaejah",
+      "aliases": [],
+      "desc": "mythological homeland of the early Iranians",
+      "url": "https://en.wikipedia.org/wiki/Airyanem_Vaejah",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Arcadia",
+      "aliases": [],
+      "desc": "utopian ideal",
+      "url": "https://en.wikipedia.org/wiki/Arcadia_(utopia)",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Paititi",
+      "aliases": [],
+      "desc": "Pre-inca lost city",
+      "url": "https://en.wikipedia.org/wiki/Paititi",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Pure land",
+      "aliases": [],
+      "desc": "celestial realm or pure abode of a buddha or bodhisattva in Mahayana Buddhism",
+      "url": "https://en.wikipedia.org/wiki/Pure_Land",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Annwn",
+      "aliases": [],
+      "desc": "Otherworld in Welsh mythology",
+      "url": "https://en.wikipedia.org/wiki/Annwn",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Land of Nod",
+      "aliases": [],
+      "desc": "place mentioned in the Bible, the abode of Cain",
+      "url": "https://en.wikipedia.org/wiki/Land_of_Nod",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aratta",
+      "aliases": [],
+      "desc": "land that appears in Sumerian myths",
+      "url": "https://en.wikipedia.org/wiki/Aratta",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brahmapura",
+      "aliases": [],
+      "desc": "in Hindu religious beliefs, a loka, the home of the god Brahma, located on Mt. Meru",
+      "url": "https://en.wikipedia.org/wiki/Brahmaloka",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ryūgū-jō",
+      "aliases": [],
+      "desc": "undersea palace of Ryūjin in Japanese folklore",
+      "url": "https://en.wikipedia.org/wiki/Ry%C5%ABg%C5%AB-j%C5%8D",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Suvarnabhumi",
+      "aliases": [],
+      "desc": "name of a land mentioned in many ancient sources such as the Mahavamsa, some stories of the Jataka tales, and Milinda Panha",
+      "url": "https://en.wikipedia.org/wiki/Suvarnabhumi",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ancient Mesopotamian underworld",
+      "aliases": [],
+      "desc": "underworld in Sumerian culture",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Mesopotamian_underworld",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Asphodel Meadows",
+      "aliases": [],
+      "desc": "section of the Underworld in ancient Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Asphodel_Meadows",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Empyrean",
+      "aliases": [],
+      "desc": "highest heaven in ancient cosmologies",
+      "url": "https://en.wikipedia.org/wiki/Empyrean",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Navan Fort",
+      "aliases": [],
+      "desc": "archaeological site in County Armagh, Northern Ireland, UK",
+      "url": "https://en.wikipedia.org/wiki/Navan_Fort",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fusang",
+      "aliases": [],
+      "desc": "fabulous eastern land in ancient Chinese mythology and the mulberry Tree of the Sun located there",
+      "url": "https://en.wikipedia.org/wiki/Fusang",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Naraka",
+      "aliases": [],
+      "desc": "Hindu equivalent of Hell",
+      "url": "https://en.wikipedia.org/wiki/Naraka_in_Hinduism",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Symplegades",
+      "aliases": [],
+      "desc": "mythical rocks in the Bosphorus strait",
+      "url": "https://en.wikipedia.org/wiki/Symplegades",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chicomoztoc",
+      "aliases": [],
+      "desc": "Nahuas mythical origin place",
+      "url": "https://en.wikipedia.org/wiki/Chicomoztoc",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "hellmouth",
+      "aliases": [],
+      "desc": "mythological entrance to Hell",
+      "url": "https://en.wikipedia.org/wiki/Hellmouth",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lyonesse",
+      "aliases": [],
+      "desc": "country in Arthurian legend",
+      "url": "https://en.wikipedia.org/wiki/Lyonesse",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Red Jews",
+      "aliases": [],
+      "desc": "in German legends, a Jewish nation that would invade Europe during the tribulations leading to the end of the world",
+      "url": "https://en.wikipedia.org/wiki/Red_Jews",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zerzura",
+      "aliases": [],
+      "desc": "mythical desert city in Egypt or Libya",
+      "url": "https://en.wikipedia.org/wiki/Zerzura",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amano-Iwato",
+      "aliases": [],
+      "desc": "cave in Japanese mythology",
+      "url": "https://en.wikipedia.org/wiki/Amano-Iwato",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "cosmic ocean",
+      "aliases": [],
+      "desc": "mythological motif representing the world or cosmos as enveloped by primordial waters",
+      "url": "https://en.wikipedia.org/wiki/Cosmic_ocean",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Heorot",
+      "aliases": [],
+      "desc": "location in the Anglo-Saxon poem Beowulf",
+      "url": "https://en.wikipedia.org/wiki/Heorot",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tamoanchan",
+      "aliases": [],
+      "desc": "mythical place",
+      "url": "https://en.wikipedia.org/wiki/Tamoanchan",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Waq-Waq",
+      "aliases": [],
+      "desc": "island in medieval Arabic geographical and imaginative literature",
+      "url": "https://en.wikipedia.org/wiki/Al-Wakwak",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Blockula",
+      "aliases": [],
+      "desc": "Devil's secret island in Swedish legend",
+      "url": "https://en.wikipedia.org/wiki/Blockula",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "lake of fire",
+      "aliases": [],
+      "desc": "place of punishment for evildoers in Christianity and ancient Egyptian religions; less literally, the infinite misery which mus...",
+      "url": "https://en.wikipedia.org/wiki/Lake_of_fire",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lost City of Z",
+      "aliases": [],
+      "desc": "name given by Col. Percy Harrison Fawcett to an indigenous city that he claimed existed in the jungle of the Mato Grosso region...",
+      "url": "https://en.wikipedia.org/wiki/Lost_City_of_Z",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Reidgotaland",
+      "aliases": [],
+      "desc": "mythical location",
+      "url": "https://en.wikipedia.org/wiki/Reidgotaland",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rupes Nigrisss",
+      "aliases": [],
+      "desc": "phantom island, was believed to be a 33-mile-wide magnetic island of black rock located at the Magnetic North Pole",
+      "url": "https://en.wikipedia.org/wiki/Rupes_Nigra",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tehom",
+      "aliases": [],
+      "desc": "primordial waters of creation in the Bible",
+      "url": "https://en.wikipedia.org/wiki/Tehom",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tlalocan",
+      "aliases": [],
+      "desc": "paradise",
+      "url": "https://en.wikipedia.org/wiki/Tl%C4%81l%C5%8Dc%C4%81n",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vineta",
+      "aliases": [],
+      "desc": "mythical city in the Baltic Sea",
+      "url": "https://en.wikipedia.org/wiki/Vineta",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Acherusia",
+      "aliases": [],
+      "desc": "lakes in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Acherusia",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ashok Vatika",
+      "aliases": [],
+      "desc": "garden in Lanka in Hindu mythology",
+      "url": "https://en.wikipedia.org/wiki/Ashoka_Vatika",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lake Tritonis",
+      "aliases": [],
+      "desc": "legendary lake in Libya",
+      "url": "https://en.wikipedia.org/wiki/Lake_Tritonis",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Santa's workshop",
+      "aliases": [],
+      "desc": "fictional workshop in the story of Santa Claus",
+      "url": "https://en.wikipedia.org/wiki/Santa%27s_workshop",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Atlantis of the Sands",
+      "aliases": [],
+      "desc": "The lost land in the Arabian desert",
+      "url": "https://en.wikipedia.org/wiki/Atlantis_of_the_Sands",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Corbenic",
+      "aliases": [],
+      "desc": "castle in the Matter of Britain",
+      "url": "https://en.wikipedia.org/wiki/Corbenic",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oechalia",
+      "aliases": [],
+      "desc": "ancient city of Thessaly",
+      "url": "https://en.wikipedia.org/wiki/Oechalia_(Thessaly)",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarras",
+      "aliases": [],
+      "desc": "legendary location in the King Arthur legends",
+      "url": "https://en.wikipedia.org/wiki/Sarras",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alaka",
+      "aliases": [],
+      "desc": "City of Kubera in Hindu mythology",
+      "url": "https://en.wikipedia.org/wiki/Alaka",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "happy hunting ground",
+      "aliases": [],
+      "desc": "American Indian concept of the afterlife",
+      "url": "https://en.wikipedia.org/wiki/Happy_hunting_ground",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lake Parime",
+      "aliases": [],
+      "desc": "mythical lake in South America, believed to be the site of the city of El Dorado",
+      "url": "https://en.wikipedia.org/wiki/Lake_Parime",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lakshagraha",
+      "aliases": [],
+      "desc": "house of lacquer in the Mahabharata",
+      "url": "https://en.wikipedia.org/wiki/Lakshagriha",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Manidvipa",
+      "aliases": [],
+      "desc": "Supreme Goddess's abode",
+      "url": "https://en.wikipedia.org/wiki/Manidvipa",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Baralku",
+      "aliases": [],
+      "desc": "place in Northern Territory, Australia",
+      "url": "https://en.wikipedia.org/wiki/Baralku",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Cantre'r Gwaelod",
+      "aliases": [],
+      "desc": "legendary Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Cantre%27r_Gwaelod",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Diamond Realm",
+      "aliases": [],
+      "desc": "metaphysical space in Vajrayana Buddhism inhabited by the Five Tathagatas",
+      "url": "https://en.wikipedia.org/wiki/Diamond_Realm",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Fiddler's Green",
+      "aliases": [],
+      "desc": "Legendary supposed afterlife",
+      "url": "https://en.wikipedia.org/wiki/Fiddler%27s_Green",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "Homer's Ithaca",
+      "aliases": [],
+      "desc": "Ithaca as featured in Homer's Odyssey",
+      "url": "https://en.wikipedia.org/wiki/Homer%27s_Ithaca",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Hwan-guk",
+      "aliases": [],
+      "desc": "mythical Korean nation",
+      "url": "https://en.wikipedia.org/wiki/Hwan-guk",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Kailasha",
+      "aliases": [],
+      "desc": "celestial abode of Shiva in Hinduism",
+      "url": "https://en.wikipedia.org/wiki/Kailasha",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Mashu",
+      "aliases": [],
+      "desc": "mythical cosmological mountain",
+      "url": "https://en.wikipedia.org/wiki/Mashu",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Norumbega",
+      "aliases": [],
+      "desc": "legendary settlement in northeastern North America",
+      "url": "https://en.wikipedia.org/wiki/Norumbega",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Pallantium",
+      "aliases": [],
+      "desc": "City in the Aeneid",
+      "url": "https://en.wikipedia.org/wiki/Pallantium",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Planctae",
+      "aliases": [],
+      "desc": "group of moving rocks in ancient Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Planctae",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "Rainbow Bridge",
+      "aliases": [],
+      "desc": "theme of several works of poetry",
+      "url": "https://en.wikipedia.org/wiki/Rainbow_Bridge_(pets)",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Rivers of Paradise",
+      "aliases": [],
+      "desc": "Rivers described in Genesis",
+      "url": "https://en.wikipedia.org/wiki/Rivers_of_Paradise",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Venusberg",
+      "aliases": [],
+      "desc": "Mythological Mountain of Venus",
+      "url": "https://en.wikipedia.org/wiki/Venusberg_(mythology)",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Vourukasha",
+      "aliases": [],
+      "desc": "zoroastrian mythical sea",
+      "url": "https://en.wikipedia.org/wiki/Vourukasha",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "City of the Caesars",
+      "aliases": [],
+      "desc": "Mythical city in South America",
+      "url": "https://en.wikipedia.org/wiki/City_of_the_Caesars",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "Dvaita Forest",
+      "aliases": [],
+      "desc": "forest in the Mahabharata",
+      "url": "https://en.wikipedia.org/wiki/Dvaita_Forest",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Land of Darkness",
+      "aliases": [],
+      "desc": "mythical land",
+      "url": "https://en.wikipedia.org/wiki/Land_of_Darkness",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "Rasā",
+      "aliases": [],
+      "desc": "mythical river mentioned in the Rigveda",
+      "url": "https://en.wikipedia.org/wiki/Ras%C4%81",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "Tamag",
+      "aliases": [],
+      "desc": "name of hell in Tengrism",
+      "url": "https://en.wikipedia.org/wiki/Tamag",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Womb Realm",
+      "aliases": [],
+      "desc": "metaphysical space inhabited by the Wisdom Kings in Vajrayana Buddhism",
+      "url": "https://en.wikipedia.org/wiki/Womb_Realm",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Bing Province",
+      "aliases": [],
+      "desc": "one of the Nine Provinces of ancient Chinese legend, along with numerous different actual regions named for it",
+      "url": "https://en.wikipedia.org/wiki/Bingzhou",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Dis",
+      "aliases": [],
+      "desc": "the fictional city in The Divine Comedy that contains the lower circles of hell",
+      "url": "https://en.wikipedia.org/wiki/Dis_(Divine_Comedy)",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "Gastropnir",
+      "aliases": [],
+      "desc": "wall in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Gastropnir",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "Kalapa",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Kalapa",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "Pacaritambo",
+      "aliases": [],
+      "desc": "mythical place in Incan mythology",
+      "url": "https://en.wikipedia.org/wiki/Paqariq_Tampu",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "Pierian Spring",
+      "aliases": [],
+      "desc": "aquatic feature in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Pierian_Spring",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "Tlillan-Tlapallan",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Tlillan-Tlapallan",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Trinovantum",
+      "aliases": [],
+      "desc": "original name of the city of London, according to a legend reported by Geoffroy de Monmouth",
+      "url": "https://en.wikipedia.org/wiki/Trinovantum",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Uçmag",
+      "aliases": [],
+      "desc": "name of heaven in Tengrism",
+      "url": "https://en.wikipedia.org/wiki/U%C3%A7mag",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Wonderstrands",
+      "aliases": [],
+      "desc": "Coastline in the Sagas of Icelanders",
+      "url": "https://en.wikipedia.org/wiki/Wonderstrands",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Yomotsuhirasaka",
+      "aliases": [],
+      "desc": "mythical entrance of the underworld in Matsue, Japan",
+      "url": "https://en.wikipedia.org/wiki/Yomotsu_Hirasaka",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "Youdu",
+      "aliases": [],
+      "desc": "capital of Diyu in Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Youdu",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "Aegilips",
+      "aliases": [],
+      "desc": "unidentified place mentioned in Homer",
+      "url": "https://en.wikipedia.org/wiki/Aegilips",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "Anavatapta",
+      "aliases": [],
+      "desc": "Buddhist holy lake",
+      "url": "https://en.wikipedia.org/wiki/Anavatapta",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "Astolat",
+      "aliases": [],
+      "desc": "town and castle from Arthurian legends",
+      "url": "https://en.wikipedia.org/wiki/Astolat",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "Bhogavati",
+      "aliases": [],
+      "desc": "capital of the nagas in Indian religions",
+      "url": "https://en.wikipedia.org/wiki/Bhogavati",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "Hitakami province",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Hitakami",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "Lysa Hora",
+      "aliases": [],
+      "desc": "Witchcraft location in Slavic mythology",
+      "url": "https://en.wikipedia.org/wiki/Bald_Mountain_(folklore)",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "Mayasabha",
+      "aliases": [],
+      "desc": "legendary palace mentioned in Mahabharata",
+      "url": "https://en.wikipedia.org/wiki/Mayasabha",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "Quivira",
+      "aliases": [],
+      "desc": "Legendary North American city",
+      "url": "https://en.wikipedia.org/wiki/Quivira",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "Telepylos",
+      "aliases": [],
+      "desc": "mythical city of the Laestrygonians",
+      "url": "https://en.wikipedia.org/wiki/Telepylos",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "Uttarakuru",
+      "aliases": [],
+      "desc": "terrestrial world in the cosmologies of Hinduism, Buddhism and Jainism",
+      "url": "https://en.wikipedia.org/wiki/Uttarakuru",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "Yong Province",
+      "aliases": [],
+      "desc": "one of the Nine Provinces of ancient Chinese legend, along with numerous different actual regions named for it (break up asap)",
+      "url": "https://en.wikipedia.org/wiki/Yongzhou_(ancient_China)",
+      "rank": 119,
+      "tier": "deep"
+    },
+    {
+      "name": "Zarahemla",
+      "aliases": [],
+      "desc": "in the Book of Mormon, a city in the Americas that functions as the political and religious center of the Nephites",
+      "url": "https://en.wikipedia.org/wiki/Zarahemla",
+      "rank": 120,
+      "tier": "deep"
+    },
+    {
+      "name": "Dudael",
+      "aliases": [],
+      "desc": "Underworld",
+      "url": "https://en.wikipedia.org/wiki/Dudael",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "Dulkug",
+      "aliases": [],
+      "desc": "Mesopotamian mythology term",
+      "url": "https://en.wikipedia.org/wiki/Du-Ku",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "Gate of the Ghosts",
+      "aliases": [],
+      "desc": "place in Underworld, Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Gate_of_the_Ghosts",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "Guanghan Palace",
+      "aliases": [],
+      "desc": "palace on the Moon in ancient Chinese folklore",
+      "url": "https://en.wikipedia.org/wiki/Guanghan_Palace",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "Hrefnesholt",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Hrefnesholt",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "Kanathos",
+      "aliases": [],
+      "desc": "spring where Hera annually renewed her virginity",
+      "url": "https://en.wikipedia.org/wiki/Kanathos",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "Kingdom of Opona",
+      "aliases": [],
+      "desc": "mythical kingdom in Russian folklore",
+      "url": "https://en.wikipedia.org/wiki/Oponskoye_Kingdom",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Kyöpelinvuori",
+      "aliases": [],
+      "desc": "Finnish mythology",
+      "url": "https://en.wikipedia.org/wiki/Ky%C3%B6pelinvuori",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Paristan",
+      "aliases": [],
+      "desc": "home of parīs in Persian cosmology",
+      "url": "https://en.wikipedia.org/wiki/Paristan",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "Tzoah Rotachat",
+      "aliases": [],
+      "desc": "location in Gehenna where the souls of Jews who committed certain sins are sent for punishment",
+      "url": "https://en.wikipedia.org/wiki/Tzoah_Rotachat",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Aruanda",
+      "aliases": [],
+      "desc": "utopian location in Brazilian syncretic religions",
+      "url": "https://en.wikipedia.org/wiki/Aruanda",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "Black tooth country",
+      "aliases": [],
+      "desc": "former country",
+      "url": "https://en.wikipedia.org/wiki/Black_tooth_country",
+      "rank": 132,
+      "tier": "deep"
+    },
+    {
+      "name": "Land of dreams",
+      "aliases": [],
+      "desc": "location in the Greek underworld",
+      "url": "https://en.wikipedia.org/wiki/Land_of_dreams_(mythology)",
+      "rank": 133,
+      "tier": "deep"
+    },
+    {
+      "name": "Mazandaran",
+      "aliases": [],
+      "desc": "land in Shahnameh",
+      "url": "https://en.wikipedia.org/wiki/Mazandaran_(Shahnameh)",
+      "rank": 134,
+      "tier": "deep"
+    },
+    {
+      "name": "Shujukoku",
+      "aliases": [],
+      "desc": "historical country in Japan",
+      "url": "https://en.wikipedia.org/wiki/Shujukoku",
+      "rank": 135,
+      "tier": "deep"
+    },
+    {
+      "name": "Terra Feminarum",
+      "aliases": [],
+      "desc": "Name for an area in medieval northern Europe",
+      "url": "https://en.wikipedia.org/wiki/Terra_Feminarum",
+      "rank": 136,
+      "tier": "deep"
+    },
+    {
+      "name": "Yalbuz",
+      "aliases": [],
+      "desc": "legendary mountain in Turkic mythology",
+      "url": "https://en.wikipedia.org/wiki/Yalbuz",
+      "rank": 137,
+      "tier": "deep"
+    },
+    {
+      "name": "Boösaule",
+      "aliases": [],
+      "desc": "Cave in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Bo%C3%B6saule",
+      "rank": 138,
+      "tier": "deep"
+    },
+    {
+      "name": "Caer Dathyl",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Caer_Dathyl_(Prydain)",
+      "rank": 139,
+      "tier": "deep"
+    },
+    {
+      "name": "Celliwig",
+      "aliases": [],
+      "desc": "Welsh spelling of the earliest location of King Arthur's court",
+      "url": "https://en.wikipedia.org/wiki/Celliwig",
+      "rank": 140,
+      "tier": "deep"
+    },
+    {
+      "name": "East Sea",
+      "aliases": [],
+      "desc": "East China Sea + Yellow Sea + Bohai Sea collectively in Chinese literature",
+      "url": "https://en.wikipedia.org/wiki/East_Sea_(Chinese_literature)",
+      "rank": 141,
+      "tier": "deep"
+    },
+    {
+      "name": "Fields of sorrow",
+      "aliases": [],
+      "desc": "mythic location in the Aeneid",
+      "url": "https://en.wikipedia.org/wiki/Fields_of_sorrow",
+      "rank": 142,
+      "tier": "deep"
+    },
+    {
+      "name": "Hymylä",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Hymyl%C3%A4",
+      "rank": 143,
+      "tier": "deep"
+    },
+    {
+      "name": "Pen Rhionydd",
+      "aliases": [],
+      "desc": "location of King Arthur's northern court according to one of the Welsh Triads",
+      "url": "https://en.wikipedia.org/wiki/Pen_Rhionydd",
+      "rank": 144,
+      "tier": "deep"
+    },
+    {
+      "name": "Phlegyas",
+      "aliases": [],
+      "desc": "ancient town of Boeotia, possibly mythical",
+      "url": "https://en.wikipedia.org/wiki/Phlegyas_(Boeotia)",
+      "rank": 145,
+      "tier": "deep"
+    },
+    {
+      "name": "Rarohenga",
+      "aliases": [],
+      "desc": "subterranean realm in Māori oral tradition",
+      "url": "https://en.wikipedia.org/wiki/Rarohenga",
+      "rank": 146,
+      "tier": "deep"
+    },
+    {
+      "name": "Red Apple Tree",
+      "aliases": [],
+      "desc": "legendary place",
+      "url": "https://en.wikipedia.org/wiki/Red_Apple_Tree",
+      "rank": 147,
+      "tier": "deep"
+    }
+  ]
+}

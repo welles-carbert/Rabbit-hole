@@ -1,0 +1,3208 @@
+{
+  "id": "programming-languages",
+  "prompt": "Name a programming language",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "JavaScript",
+      "aliases": [],
+      "desc": "high-level programming language",
+      "url": "https://en.wikipedia.org/wiki/JavaScript",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Java",
+      "aliases": [],
+      "desc": "object-oriented programming language",
+      "url": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "C++",
+      "aliases": [],
+      "desc": "general-purpose programming language",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Cascading Style Sheets",
+      "aliases": [],
+      "desc": "declarative language for styling web pages",
+      "url": "https://en.wikipedia.org/wiki/CSS",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "SQL",
+      "aliases": [],
+      "desc": "relational database language that allows to extract from data tables a series of records with selection, sorting and computatio...",
+      "url": "https://en.wikipedia.org/wiki/SQL",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Perl",
+      "aliases": [],
+      "desc": "interpreted programming language first released in 1987",
+      "url": "https://en.wikipedia.org/wiki/Perl",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Ruby",
+      "aliases": [],
+      "desc": "general-purpose programming language",
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Lua",
+      "aliases": [],
+      "desc": "lightweight programming language",
+      "url": "https://en.wikipedia.org/wiki/Lua",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Classic Visual Basic",
+      "aliases": [],
+      "desc": "legacy programming language by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Visual_Basic_(classic)",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Fortran",
+      "aliases": [],
+      "desc": "general-purpose programming language",
+      "url": "https://en.wikipedia.org/wiki/Fortran",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "assembly language",
+      "aliases": [],
+      "desc": "any low-level programming language in which there is a very strong correspondence between the instructions in the language and...",
+      "url": "https://en.wikipedia.org/wiki/Assembly_language",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "COBOL",
+      "aliases": [],
+      "desc": "programming language with English-like syntax",
+      "url": "https://en.wikipedia.org/wiki/COBOL",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "MATLAB",
+      "aliases": [],
+      "desc": "numerical computing environment",
+      "url": "https://en.wikipedia.org/wiki/MATLAB",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Ada",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Haskell",
+      "aliases": [],
+      "desc": "purely functional programming language",
+      "url": "https://en.wikipedia.org/wiki/Haskell",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Go",
+      "aliases": [],
+      "desc": "programming language developed by Google and the open-source community",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Prolog",
+      "aliases": [],
+      "desc": "programming language that uses first order logic",
+      "url": "https://en.wikipedia.org/wiki/Prolog",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Rust",
+      "aliases": [],
+      "desc": "memory-safe programming language without garbage collection",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Scratch",
+      "aliases": [],
+      "desc": "programming language learning environment",
+      "url": "https://en.wikipedia.org/wiki/Scratch_(programming_language)",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "ALGOL",
+      "aliases": [],
+      "desc": "family of imperative computer programming languages",
+      "url": "https://en.wikipedia.org/wiki/ALGOL",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Swift",
+      "aliases": [],
+      "desc": "general-purpose, multi-paradigm, compiled programming language",
+      "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "ActionScript",
+      "aliases": [],
+      "desc": "object-oriented programming language",
+      "url": "https://en.wikipedia.org/wiki/ActionScript",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "TeX",
+      "aliases": [],
+      "desc": "typesetting system",
+      "url": "https://en.wikipedia.org/wiki/TeX",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "GNU Octave",
+      "aliases": [],
+      "desc": "numerical computation software",
+      "url": "https://en.wikipedia.org/wiki/GNU_Octave",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Smalltalk",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Smalltalk",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Active Server Pages",
+      "aliases": [],
+      "desc": "server-side script engine",
+      "url": "https://en.wikipedia.org/wiki/Active_Server_Pages",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Brainfuck",
+      "aliases": [],
+      "desc": "esoteric, minimalist programming language",
+      "url": "https://en.wikipedia.org/wiki/Brainfuck",
+      "rank": 27,
+      "tier": "gem",
+      "fact": "Created in 1993 with just eight punctuation commands, it is still Turing complete."
+    },
+    {
+      "name": "Logo",
+      "aliases": [],
+      "desc": "computer programming language",
+      "url": "https://en.wikipedia.org/wiki/Logo_(programming_language)",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Objective-C",
+      "aliases": [],
+      "desc": "general-purpose, high-level, object-oriented programming language",
+      "url": "https://en.wikipedia.org/wiki/Objective-C",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Scala",
+      "aliases": [],
+      "desc": "general-purpose programming language",
+      "url": "https://en.wikipedia.org/wiki/Scala_(programming_language)",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "TypeScript",
+      "aliases": [],
+      "desc": "programming language, superset of JavaScript that compiles to JavaScript",
+      "url": "https://en.wikipedia.org/wiki/TypeScript",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Mathematica",
+      "aliases": [],
+      "desc": "computational software program",
+      "url": "https://en.wikipedia.org/wiki/Wolfram_Mathematica",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "XSLT",
+      "aliases": [],
+      "desc": "language for transforming XML documents",
+      "url": "https://en.wikipedia.org/wiki/XSLT",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Clojure",
+      "aliases": [],
+      "desc": "dialect of the Lisp programming language",
+      "url": "https://en.wikipedia.org/wiki/Clojure",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Erlang",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Erlang_(programming_language)",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Forth",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Forth_(programming_language)",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Visual Basic for Applications",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Visual_Basic_for_Applications",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Common Lisp",
+      "aliases": [],
+      "desc": "ANSI-standardized dialect of Lisp",
+      "url": "https://en.wikipedia.org/wiki/Common_Lisp",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Gambas",
+      "aliases": [],
+      "desc": "integrated development environment for the BASIC dialect Gambas",
+      "url": "https://en.wikipedia.org/wiki/Gambas",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "PL/I",
+      "aliases": [],
+      "desc": "procedural, imperative computer programming language",
+      "url": "https://en.wikipedia.org/wiki/PL/I",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Simula",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Simula",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "F#",
+      "aliases": [],
+      "desc": "Microsoft programming language",
+      "url": "https://en.wikipedia.org/wiki/F_Sharp_(programming_language)",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Maple",
+      "aliases": [],
+      "desc": "computer algebra system",
+      "url": "https://en.wikipedia.org/wiki/Maple_(software)",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Turbo Pascal",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Turbo_Pascal",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "XPath",
+      "aliases": [],
+      "desc": "query language for selecting nodes from an XML document",
+      "url": "https://en.wikipedia.org/wiki/XPath",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "BCPL",
+      "aliases": [],
+      "desc": "multi-paradigm programming language",
+      "url": "https://en.wikipedia.org/wiki/BCPL",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "PL/SQL",
+      "aliases": [],
+      "desc": "One of the technologies in Oracle Database, a programming language that combines SQL syntax",
+      "url": "https://en.wikipedia.org/wiki/PL/SQL",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Scilab",
+      "aliases": [],
+      "desc": "free and open source software for numerical computation",
+      "url": "https://en.wikipedia.org/wiki/Scilab",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "ABC",
+      "aliases": [],
+      "desc": "node js",
+      "url": "https://en.wikipedia.org/wiki/ABC_(programming_language)",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "make",
+      "aliases": [],
+      "desc": "standard UNIX utility and programming language for build automation",
+      "url": "https://en.wikipedia.org/wiki/Make_(software)",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Object Pascal",
+      "aliases": [],
+      "desc": "branch of object-oriented derivatives of Pascal programming language",
+      "url": "https://en.wikipedia.org/wiki/Object_Pascal",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "QBasic",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/QBasic",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Elixir",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Elixir_(programming_language)",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "ML",
+      "aliases": [],
+      "desc": "functional programming language",
+      "url": "https://en.wikipedia.org/wiki/ML_(programming_language)",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Processing",
+      "aliases": [],
+      "desc": "programming environment and graphics library",
+      "url": "https://en.wikipedia.org/wiki/Processing",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "REXX",
+      "aliases": [],
+      "desc": "interpreted programming language",
+      "url": "https://en.wikipedia.org/wiki/Rexx",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "VisiCalc",
+      "aliases": [],
+      "desc": "spreadsheet software",
+      "url": "https://en.wikipedia.org/wiki/VisiCalc",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "assembler",
+      "aliases": [],
+      "desc": "program that turns assembly language into machine code",
+      "url": "https://en.wikipedia.org/wiki/Assembler_(computing)",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "WebGL",
+      "aliases": [],
+      "desc": "JavaScript bindings for OpenGL in web browsers",
+      "url": "https://en.wikipedia.org/wiki/WebGL",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "FreeBASIC",
+      "aliases": [],
+      "desc": "compiled programming language",
+      "url": "https://en.wikipedia.org/wiki/FreeBASIC",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Bourne shell",
+      "aliases": [],
+      "desc": "command line interpreter for operating systems",
+      "url": "https://en.wikipedia.org/wiki/Bourne_shell",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "OpenCL",
+      "aliases": [],
+      "desc": "open standard for programming heterogenous computing systems, such as CPUs or GPUs",
+      "url": "https://en.wikipedia.org/wiki/OpenCL",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Zig",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Zig_(programming_language)",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Common Intermediate Language",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Common_Intermediate_Language",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "G-code",
+      "aliases": [],
+      "desc": "programming languages",
+      "url": "https://en.wikipedia.org/wiki/G-code",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "JScript",
+      "aliases": [],
+      "desc": "implementation of ECMAScript by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/JScript",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Modula-2",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Modula-2",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Simulink",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Simulink",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Visual FoxPro",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Visual_FoxPro",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "XML User Interface Language",
+      "aliases": [],
+      "desc": "user interface markup language implemented as an XML dialect",
+      "url": "https://en.wikipedia.org/wiki/XUL",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Boo",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Boo_(programming_language)",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Extensible Application Markup Language",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Extensible_Application_Markup_Language",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Plankalkül",
+      "aliases": [],
+      "desc": "programming language designed 1942 to 1945",
+      "url": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Sass",
+      "aliases": [],
+      "desc": "Syntactically Awesome StyleSheets stylesheet language",
+      "url": "https://en.wikipedia.org/wiki/Sass_(style_sheet_language)",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Altair BASIC",
+      "aliases": [],
+      "desc": "interpreter for the BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/Altair_BASIC",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "C shell",
+      "aliases": [],
+      "desc": "Unix shell",
+      "url": "https://en.wikipedia.org/wiki/C_shell",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "CoffeeScript",
+      "aliases": [],
+      "desc": "programming language which compiles to JavaScript",
+      "url": "https://en.wikipedia.org/wiki/CoffeeScript",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "extended Backus–Naur form",
+      "aliases": [],
+      "desc": "family of metasyntax notations, any of which can be used to express a context-free grammar",
+      "url": "https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "INTERCAL",
+      "aliases": [],
+      "desc": "esoteric programming language",
+      "url": "https://en.wikipedia.org/wiki/INTERCAL",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Mathcad",
+      "aliases": [],
+      "desc": "computer algebra system",
+      "url": "https://en.wikipedia.org/wiki/Mathcad",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "RPG",
+      "aliases": [],
+      "desc": "programming language from IBM",
+      "url": "https://en.wikipedia.org/wiki/IBM_RPG",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hack",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Hack_(programming_language)",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "J#",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Visual_J_Sharp",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ladder logic",
+      "aliases": [],
+      "desc": "programming language that represents a program by a graphical diagram based on the circuit diagrams of relay logic hardware; us...",
+      "url": "https://en.wikipedia.org/wiki/Ladder_logic",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Malbolge",
+      "aliases": [],
+      "desc": "1998 esoteric programming language",
+      "url": "https://en.wikipedia.org/wiki/Malbolge",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "A+",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/A%2B_(programming_language)",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "bc",
+      "aliases": [],
+      "desc": "UNIX utility which implements an arbitrary-precision arithmetic language",
+      "url": "https://en.wikipedia.org/wiki/Bc_(programming_language)",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clipper",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Clipper_(programming_language)",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "LOLCODE",
+      "aliases": [],
+      "desc": "esoteric programming language",
+      "url": "https://en.wikipedia.org/wiki/LOLCODE",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Netwide Assembler",
+      "aliases": [],
+      "desc": "assembler and disassembler for the Intel x86 architecture",
+      "url": "https://en.wikipedia.org/wiki/Netwide_Assembler",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oberon",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Oberon_(programming_language)",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SNOBOL",
+      "aliases": [],
+      "desc": "text-oriented programming language developed between 1962 and 1967 at AT&T Bell Laboratories by David J. Farber, Ralph Griswold...",
+      "url": "https://en.wikipedia.org/wiki/SNOBOL",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Squeak",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Squeak_(programming_language)",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Whitespace",
+      "aliases": [],
+      "desc": "esoteric programming language",
+      "url": "https://en.wikipedia.org/wiki/Whitespace_(programming_language)",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CLU",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/CLU_(programming_language)",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dylan",
+      "aliases": [],
+      "desc": "multi-paradigm programming language with support for functional and object-oriented programming",
+      "url": "https://en.wikipedia.org/wiki/Dylan_(programming_language)",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Haxe",
+      "aliases": [],
+      "desc": "cross-platform open-source programming language",
+      "url": "https://en.wikipedia.org/wiki/Haxe",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "QuickBASIC",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/QuickBASIC",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Svelte",
+      "aliases": [],
+      "desc": "JavaScript framework",
+      "url": "https://en.wikipedia.org/wiki/Svelte",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Transact-SQL",
+      "aliases": [],
+      "desc": "Microsoft's and Sybase's proprietary extension to SQL (Structured Query Language) used to interact with relational databases",
+      "url": "https://en.wikipedia.org/wiki/Transact-SQL",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ALGOL 60",
+      "aliases": [],
+      "desc": "member of the ALGOL family of computer programming languages",
+      "url": "https://en.wikipedia.org/wiki/ALGOL_60",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ALGOL 68",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/ALGOL_68",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Befunge",
+      "aliases": [],
+      "desc": "2-dimensional esoteric programming language",
+      "url": "https://en.wikipedia.org/wiki/Befunge",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cython",
+      "aliases": [],
+      "desc": "programming language compatible with Python",
+      "url": "https://en.wikipedia.org/wiki/Cython",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Job Control Language",
+      "aliases": [],
+      "desc": "scripting languages used on IBM mainframe operating systems to instruct the system on how to run a batch job or start a subsystem",
+      "url": "https://en.wikipedia.org/wiki/Job_Control_Language",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lean",
+      "aliases": [],
+      "desc": "software for interactive and automated theorem proving",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Microsoft Small Basic",
+      "aliases": [],
+      "desc": "programming language dialect and development environment",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Small_Basic",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Miranda",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Miranda_(programming_language)",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "occam",
+      "aliases": [],
+      "desc": "concurrent programming language",
+      "url": "https://en.wikipedia.org/wiki/Occam_(programming_language)",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "OpenGL Shading Language",
+      "aliases": [],
+      "desc": "shading language",
+      "url": "https://en.wikipedia.org/wiki/OpenGL_Shading_Language",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Racket",
+      "aliases": [],
+      "desc": "functional and contractual programming language, with strong, dynamic and reflective typing, derived from Scheme",
+      "url": "https://en.wikipedia.org/wiki/Racket_(programming_language)",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "REBOL",
+      "aliases": [],
+      "desc": "programming language designed by Carl Sassenrath",
+      "url": "https://en.wikipedia.org/wiki/Rebol",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stata",
+      "aliases": [],
+      "desc": "statistical software package",
+      "url": "https://en.wikipedia.org/wiki/Stata",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Carbon",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Carbon_(programming_language)",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CPL",
+      "aliases": [],
+      "desc": "multi-paradigm programming language",
+      "url": "https://en.wikipedia.org/wiki/CPL_(programming_language)",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Icon",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Icon_(programming_language)",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nim",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Nim_(programming_language)",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oz",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Oz_(programming_language)",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Snap!",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Snap!_(programming_language)",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Solidity",
+      "aliases": [],
+      "desc": "object-oriented programming language for writing smart contracts.",
+      "url": "https://en.wikipedia.org/wiki/Solidity",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Visual J++",
+      "aliases": [],
+      "desc": "Microsoft's discontinued implementation of Java",
+      "url": "https://en.wikipedia.org/wiki/Visual_J%2B%2B",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "AspectJ",
+      "aliases": [],
+      "desc": "aspect-oriented programming (AOP) extension created at PARC for the Java programming language",
+      "url": "https://en.wikipedia.org/wiki/AspectJ",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "AutoLISP",
+      "aliases": [],
+      "desc": "dialect of the programming language Lisp built specifically for use with the full version of AutoCAD and its derivatives",
+      "url": "https://en.wikipedia.org/wiki/AutoLISP",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ceylon",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Ceylon_(programming_language)",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Emacs Lisp",
+      "aliases": [],
+      "desc": "dialect of Lisp used in GNU Emacs",
+      "url": "https://en.wikipedia.org/wiki/Emacs_Lisp",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Game Maker Language",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Game_Maker_Language",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Limbo",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Limbo_(programming_language)",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MetaPost",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/MetaPost",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Raku",
+      "aliases": [],
+      "desc": "member of the Perl family of programming languages",
+      "url": "https://en.wikipedia.org/wiki/Raku_(programming_language)",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Singularity",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Singularity_(operating_system)",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Blitz BASIC",
+      "aliases": [],
+      "desc": "programming language family",
+      "url": "https://en.wikipedia.org/wiki/Blitz_BASIC",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Google Apps Script",
+      "aliases": [],
+      "desc": "scripting platform developed by Google",
+      "url": "https://en.wikipedia.org/wiki/Google_Apps_Script",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Microsoft BASIC",
+      "aliases": [],
+      "desc": "foundation product of the Microsoft company",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_BASIC",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Modula",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Modula",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "NetLogo",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/NetLogo",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Turbo C++",
+      "aliases": [],
+      "desc": "compiler and integrated development environment and computer language originally from Borland",
+      "url": "https://en.wikipedia.org/wiki/Turbo_C%2B%2B",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wolfram Language",
+      "aliases": [],
+      "desc": "programming language and environment",
+      "url": "https://en.wikipedia.org/wiki/Wolfram_Language",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "AMOS",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/AMOS_(programming_language)",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CLIPS",
+      "aliases": [],
+      "desc": "public domain software tool for building expert systems",
+      "url": "https://en.wikipedia.org/wiki/CLIPS",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Io",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Io_(programming_language)",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "m4",
+      "aliases": [],
+      "desc": "traditional UNIX macro processor",
+      "url": "https://en.wikipedia.org/wiki/M4_(computer_language)",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mercury",
+      "aliases": [],
+      "desc": "functional logic programming language",
+      "url": "https://en.wikipedia.org/wiki/Mercury_(programming_language)",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Microsoft Macro Assembler",
+      "aliases": [],
+      "desc": "x86 assembler that uses the Intel syntax for MS-DOS and Microsoft Windows",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Macro_Assembler",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Modelica",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Modelica",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paradox",
+      "aliases": [],
+      "desc": "relational database management system",
+      "url": "https://en.wikipedia.org/wiki/Paradox_(database)",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PL/M",
+      "aliases": [],
+      "desc": "high-level programming language for Intel microprocessors",
+      "url": "https://en.wikipedia.org/wiki/PL/M",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "QML",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/QML",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Self",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Self_(programming_language)",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "TECO",
+      "aliases": [],
+      "desc": "programmable text editor",
+      "url": "https://en.wikipedia.org/wiki/TECO_(text_editor)",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BETA",
+      "aliases": [],
+      "desc": "object-oriented programming language",
+      "url": "https://en.wikipedia.org/wiki/BETA_(programming_language)",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "C++/CLI",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B/CLI",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crystal",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Crystal_(programming_language)",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Euphoria",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Euphoria_(programming_language)",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "GNU Guile",
+      "aliases": [],
+      "desc": "Scheme implementation intended especially for extensions",
+      "url": "https://en.wikipedia.org/wiki/GNU_Guile",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Inform",
+      "aliases": [],
+      "desc": "programming language and design system for interactive fiction",
+      "url": "https://en.wikipedia.org/wiki/Inform",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "JOVIAL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/JOVIAL",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Piet",
+      "aliases": [],
+      "desc": "visual programming language",
+      "url": "https://en.wikipedia.org/wiki/Piet_(programming_language)",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "root",
+      "aliases": [],
+      "desc": "data analysis software",
+      "url": "https://en.wikipedia.org/wiki/ROOT",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "WEB",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Web_(programming_system)",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clean",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Clean_(programming_language)",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Interactive Data Language",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/IDL_(programming_language)",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MUMPS",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/MUMPS",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pike",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Pike_(programming_language)",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PureBasic",
+      "aliases": [],
+      "desc": "commercially distributed procedural computer programming language and integrated development environment",
+      "url": "https://en.wikipedia.org/wiki/PureBasic",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Blockly",
+      "aliases": [],
+      "desc": "Blockly visual programming language",
+      "url": "https://en.wikipedia.org/wiki/Blockly",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CICS",
+      "aliases": [],
+      "desc": "IBM customer data and transaction management application",
+      "url": "https://en.wikipedia.org/wiki/CICS",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Curl",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Curl_(programming_language)",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "DRAKON",
+      "aliases": [],
+      "desc": "algorithmic visual programming and modeling language",
+      "url": "https://en.wikipedia.org/wiki/DRAKON",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Factor",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Factor_(programming_language)",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "FoxPro",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/FoxPro",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Karel",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Karel_(programming_language)",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maclisp",
+      "aliases": [],
+      "desc": "dialect of the Lisp programming language",
+      "url": "https://en.wikipedia.org/wiki/Maclisp",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Modula-3",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Modula-3",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "OpenOffice Basic",
+      "aliases": [],
+      "desc": "dialect of the programming language BASIC",
+      "url": "https://en.wikipedia.org/wiki/OpenOffice_Basic",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PowerBASIC",
+      "aliases": [],
+      "desc": "brand of several commercial compilers by PowerBASIC Inc. that compile a dialect of the BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/PowerBASIC",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Turbo Basic",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Turbo_Basic",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "UCSD Pascal",
+      "aliases": [],
+      "desc": "Pascal programming language system",
+      "url": "https://en.wikipedia.org/wiki/UCSD_Pascal",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BLISS",
+      "aliases": [],
+      "desc": "systems programming language",
+      "url": "https://en.wikipedia.org/wiki/BLISS",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CLISP",
+      "aliases": [],
+      "desc": "software implementation of the programming language Common Lisp",
+      "url": "https://en.wikipedia.org/wiki/CLISP",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "COMAL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/COMAL",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "FLOW-MATIC",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/FLOW-MATIC",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "High Level Assembly",
+      "aliases": [],
+      "desc": "high-level assembly language",
+      "url": "https://en.wikipedia.org/wiki/High_Level_Assembly",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Integer BASIC",
+      "aliases": [],
+      "desc": "BASIC interpreter of the Apple I and original Apple II computers",
+      "url": "https://en.wikipedia.org/wiki/Integer_BASIC",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "QB64",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/QB64",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Agda",
+      "aliases": [],
+      "desc": "dependently typed, purely functional programming language and proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Agda_(programming_language)",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Applesoft BASIC",
+      "aliases": [],
+      "desc": "floating-point BASIC interpreter",
+      "url": "https://en.wikipedia.org/wiki/Applesoft_BASIC",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Asymptote",
+      "aliases": [],
+      "desc": "descriptive vector graphics language",
+      "url": "https://en.wikipedia.org/wiki/Asymptote_(vector_graphics_language)",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cobra",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Cobra_(programming_language)",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Commodore BASIC",
+      "aliases": [],
+      "desc": "BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/Commodore_BASIC",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "GAP",
+      "aliases": [],
+      "desc": "computer algebra system for computational discrete algebra",
+      "url": "https://en.wikipedia.org/wiki/GAP_(computer_algebra_system)",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Idris",
+      "aliases": [],
+      "desc": "purely functional programming language",
+      "url": "https://en.wikipedia.org/wiki/Idris_(programming_language)",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mizar",
+      "aliases": [],
+      "desc": "proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Mizar_system",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SQL*Plus",
+      "aliases": [],
+      "desc": "Interactive and batch query tool installed with Oracle Database installations",
+      "url": "https://en.wikipedia.org/wiki/SQL_Plus",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SystemVerilog",
+      "aliases": [],
+      "desc": "hardware description and hardware verification language",
+      "url": "https://en.wikipedia.org/wiki/SystemVerilog",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Unobtrusive JavaScript",
+      "aliases": [],
+      "desc": "general approach to the use of JavaScript in web pages",
+      "url": "https://en.wikipedia.org/wiki/Unobtrusive_JavaScript",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "UnrealScript",
+      "aliases": [],
+      "desc": "The scripting language that Unreal Engine used for authoring game code and gameplay events before the release of Unreal Engine 4.",
+      "url": "https://en.wikipedia.org/wiki/UnrealScript",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ALGOL W",
+      "aliases": [],
+      "desc": "programming language based on a proposal for ALGOL X",
+      "url": "https://en.wikipedia.org/wiki/ALGOL_W",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amiga E",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Amiga_E",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Argus",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Argus_(programming_language)",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Atari BASIC",
+      "aliases": [],
+      "desc": "BASIC interpreter",
+      "url": "https://en.wikipedia.org/wiki/Atari_BASIC",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BBC BASIC",
+      "aliases": [],
+      "desc": "version of the BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/BBC_BASIC",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "CHILL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/CHILL",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Clarion",
+      "aliases": [],
+      "desc": "commercial, proprietary, 4GL, multi-paradigm, programming language and Integrated Development Environment",
+      "url": "https://en.wikipedia.org/wiki/Clarion_(programming_language)",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "IBM BASIC",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/IBM_BASIC",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Java Agent Development Framework",
+      "aliases": [],
+      "desc": "software framework",
+      "url": "https://en.wikipedia.org/wiki/Java_Agent_Development_Framework",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "LiveCode",
+      "aliases": [],
+      "desc": "cross-platform rapid application development runtime environment inspired by HyperCard",
+      "url": "https://en.wikipedia.org/wiki/LiveCode",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Mesa",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Mesa_(programming_language)",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "MSX BASIC",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/MSX_BASIC",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Pharo",
+      "aliases": [],
+      "desc": "open-source Smalltalk environment",
+      "url": "https://en.wikipedia.org/wiki/Pharo",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Quartz Composer",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Quartz_Composer",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "structured text",
+      "aliases": [],
+      "desc": "one of the five languages supported by the IEC 61131-3 standard, designed for programmable logic controllers (PLCs)",
+      "url": "https://en.wikipedia.org/wiki/Structured_text",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Unified Parallel C",
+      "aliases": [],
+      "desc": "extension of the C programming language designed for high-performance computing on large-scale parallel machines",
+      "url": "https://en.wikipedia.org/wiki/Unified_Parallel_C",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Unlambda",
+      "aliases": [],
+      "desc": "functional programming language",
+      "url": "https://en.wikipedia.org/wiki/Unlambda",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Xojo",
+      "aliases": [],
+      "desc": "programming environment and programming language",
+      "url": "https://en.wikipedia.org/wiki/Xojo",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Alef",
+      "aliases": [],
+      "desc": "discontinued concurrent programming language, designed as part of the Plan 9 operating system",
+      "url": "https://en.wikipedia.org/wiki/Alef_(programming_language)",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Alice",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Alice_(programming_language)",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Arc",
+      "aliases": [],
+      "desc": "dialect of the Lisp programming language.",
+      "url": "https://en.wikipedia.org/wiki/Arc_(programming_language)",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "asm.js",
+      "aliases": [],
+      "desc": "intermediate programming language",
+      "url": "https://en.wikipedia.org/wiki/Asm.js",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "autocode",
+      "aliases": [],
+      "desc": "early programming languages",
+      "url": "https://en.wikipedia.org/wiki/Autocode",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "BeanShell",
+      "aliases": [],
+      "desc": "Java-like scripting language",
+      "url": "https://en.wikipedia.org/wiki/BeanShell",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Charm++",
+      "aliases": [],
+      "desc": "parallel object-oriented programming language based on C++",
+      "url": "https://en.wikipedia.org/wiki/Charm%2B%2B",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Cyclone",
+      "aliases": [],
+      "desc": "Programming language",
+      "url": "https://en.wikipedia.org/wiki/Cyclone_(programming_language)",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Expect",
+      "aliases": [],
+      "desc": "extension to the Tcl scripting language",
+      "url": "https://en.wikipedia.org/wiki/Expect",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "LPC",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/LPC_(programming_language)",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Visual Prolog",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Visual_Prolog",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "4DOS",
+      "aliases": [],
+      "desc": "command line interpreter",
+      "url": "https://en.wikipedia.org/wiki/4DOS",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Address programming language",
+      "aliases": [],
+      "desc": "high-level programming language",
+      "url": "https://en.wikipedia.org/wiki/Address_programming_language",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "ALGOL 58",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/ALGOL_58",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Altera Hardware Description Language",
+      "aliases": [],
+      "desc": "proprietary hardware description language (HDL)",
+      "url": "https://en.wikipedia.org/wiki/Altera_Hardware_Description_Language",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "ARexx",
+      "aliases": [],
+      "desc": "implementation of the REXX language for Commodore Amiga computers",
+      "url": "https://en.wikipedia.org/wiki/ARexx",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "COMIT",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/COMIT",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Dartmouth BASIC",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Dartmouth_BASIC",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "DataFlex",
+      "aliases": [],
+      "desc": "software",
+      "url": "https://en.wikipedia.org/wiki/DataFlex",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Etoys",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Etoys_(programming_language)",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Fantom",
+      "aliases": [],
+      "desc": "general purpose object-oriented programming language",
+      "url": "https://en.wikipedia.org/wiki/Fantom_(programming_language)",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "FP",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/FP_(programming_language)",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "GFA BASIC",
+      "aliases": [],
+      "desc": "dialect of the BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/GFA_BASIC",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "GNU Common Lisp",
+      "aliases": [],
+      "desc": "implementation of Common Lisp",
+      "url": "https://en.wikipedia.org/wiki/GNU_Common_Lisp",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Haml",
+      "aliases": [],
+      "desc": "templating system that is designed to avoid writing inline code in a web document and make the HTML cleaner",
+      "url": "https://en.wikipedia.org/wiki/Haml",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Information Processing Language",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Information_Processing_Language",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Instruction list",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Instruction_list",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "InterSystems Caché",
+      "aliases": [],
+      "desc": "commercial operational database management system from InterSystems",
+      "url": "https://en.wikipedia.org/wiki/InterSystems_Cach%C3%A9",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "ISWIM",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/ISWIM",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Jakarta Expression Language",
+      "aliases": [],
+      "desc": "domain-specific language used in Jakarta EE web applications",
+      "url": "https://en.wikipedia.org/wiki/Jakarta_Expression_Language",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "JavaFX Script",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/JavaFX_Script",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Opa",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Opa_(programming_language)",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Oxygene",
+      "aliases": [],
+      "desc": "Object Pascal-based programming language",
+      "url": "https://en.wikipedia.org/wiki/Oxygene_(programming_language)",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "SETL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/SETL",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "SolidThinking Embed",
+      "aliases": [],
+      "desc": "VisSim is a visual language for modeling and simulating nonlinear dynamic systems. With 9 integration methods, 4 optimization m...",
+      "url": "https://en.wikipedia.org/wiki/VisSim",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Tiny BASIC",
+      "aliases": [],
+      "desc": "dialect of the BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/Tiny_BASIC",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Uniface",
+      "aliases": [],
+      "desc": "low-code development platform",
+      "url": "https://en.wikipedia.org/wiki/Uniface_(programming_language)",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "XL",
+      "aliases": [],
+      "desc": "an extensible programming language",
+      "url": "https://en.wikipedia.org/wiki/XL_(programming_language)",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Zebra",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Zebra_Programming_Language",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Action!",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Action!_(programming_language)",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "C++/CX",
+      "aliases": [],
+      "desc": "language extension for C++ compilers",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B/CX",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Cilk",
+      "aliases": [],
+      "desc": "Parallel programming language",
+      "url": "https://en.wikipedia.org/wiki/Cilk",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "ColdFusion Markup Language",
+      "aliases": [],
+      "desc": "scripting language for web development",
+      "url": "https://en.wikipedia.org/wiki/ColdFusion_Markup_Language",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Data Language Interface",
+      "aliases": [],
+      "desc": "database language",
+      "url": "https://en.wikipedia.org/wiki/Data_Language_Interface",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "DYNAMO",
+      "aliases": [],
+      "desc": "simulation language and accompanying graphical notation",
+      "url": "https://en.wikipedia.org/wiki/DYNAMO_(programming_language)",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "GAUSS",
+      "aliases": [],
+      "desc": "matrix programming language for mathematics and statistics",
+      "url": "https://en.wikipedia.org/wiki/GAUSS_(software)",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Geometric Description Language",
+      "aliases": [],
+      "desc": "computer programming language",
+      "url": "https://en.wikipedia.org/wiki/Geometric_Description_Language",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "GPSS",
+      "aliases": [],
+      "desc": "general-purpose programming language",
+      "url": "https://en.wikipedia.org/wiki/GPSS",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Hollywood",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Hollywood_(programming_language)",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Hy",
+      "aliases": [],
+      "desc": "dialect of the Lisp programming language designed to interact with Python",
+      "url": "https://en.wikipedia.org/wiki/Hy_(programming_language)",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "IDEF1X",
+      "aliases": [],
+      "desc": "IDEF Integration Definition for data modelling",
+      "url": "https://en.wikipedia.org/wiki/IDEF1X",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Incr Tcl",
+      "aliases": [],
+      "desc": "object-oriented extensions for the Tcl programming language",
+      "url": "https://en.wikipedia.org/wiki/Incr_Tcl",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Jess",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Jess_(programming_language)",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "JOSS",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/JOSS",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Liberty BASIC",
+      "aliases": [],
+      "desc": "commercial computer programming language and integrated development environment (IDE)",
+      "url": "https://en.wikipedia.org/wiki/Liberty_BASIC",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "LotusScript",
+      "aliases": [],
+      "desc": "object oriented programming language used by Lotus Notes",
+      "url": "https://en.wikipedia.org/wiki/LotusScript",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Lustre",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Lustre_(programming_language)",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "MBASIC",
+      "aliases": [],
+      "desc": "Microsoft BASIC implementation for the CP/M operating system",
+      "url": "https://en.wikipedia.org/wiki/MBASIC",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "mIRC scripting language",
+      "aliases": [],
+      "desc": "scripting language embedded in mIRC, an IRC client for Windows",
+      "url": "https://en.wikipedia.org/wiki/MIRC_scripting_language",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Nemerle",
+      "aliases": [],
+      "desc": "general-purpose high-level statically typed programming language",
+      "url": "https://en.wikipedia.org/wiki/Nemerle",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "PEARL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/PEARL_(programming_language)",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Planner",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Planner_(programming_language)",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Rapira",
+      "aliases": [],
+      "desc": "educational procedural programming language",
+      "url": "https://en.wikipedia.org/wiki/Rapira",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Ratfor",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Ratfor",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "rc",
+      "aliases": [],
+      "desc": "command line interpreter for Version 10 Unix and Plan 9 operating systems",
+      "url": "https://en.wikipedia.org/wiki/Rc_(Unix_shell)",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "RPL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/RPL_(programming_language)",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "SPARK",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/SPARK_(programming_language)",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "TI-BASIC",
+      "aliases": [],
+      "desc": "programming language used in Texas Instruments calculators",
+      "url": "https://en.wikipedia.org/wiki/TI-BASIC",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "TTCN",
+      "aliases": [],
+      "desc": "programming language used for testing of communication protocols and web services",
+      "url": "https://en.wikipedia.org/wiki/TTCN",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Wiring",
+      "aliases": [],
+      "desc": "computer software for electronics prototyping",
+      "url": "https://en.wikipedia.org/wiki/Wiring_(software)",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "WMLScript",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/WMLScript",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "XACML",
+      "aliases": [],
+      "desc": "standard language for evaluating access requests according to rules defined in attribute-based access control policies",
+      "url": "https://en.wikipedia.org/wiki/XACML",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Yorick",
+      "aliases": [],
+      "desc": "interpreted programming language",
+      "url": "https://en.wikipedia.org/wiki/Yorick_(programming_language)",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Basic4android",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Basic4android",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "CHICKEN",
+      "aliases": [],
+      "desc": "Scheme-based programming language implementation",
+      "url": "https://en.wikipedia.org/wiki/Chicken_(Scheme_implementation)",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "CHIP-8",
+      "aliases": [],
+      "desc": "interpreted programming language",
+      "url": "https://en.wikipedia.org/wiki/CHIP-8",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "CLIST",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/CLIST",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "DIGITAL Command Language",
+      "aliases": [],
+      "desc": "command language adopted by several operating systems (OSs)",
+      "url": "https://en.wikipedia.org/wiki/DIGITAL_Command_Language",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "EGL",
+      "aliases": [],
+      "desc": "common language and programming model across languages, frameworks, and runtime platforms",
+      "url": "https://en.wikipedia.org/wiki/EGL_(programming_language)",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Fortress",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Fortress_(programming_language)",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "GnuCOBOL",
+      "aliases": [],
+      "desc": "COBOL compiler and runtime",
+      "url": "https://en.wikipedia.org/wiki/GnuCOBOL",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Harbour",
+      "aliases": [],
+      "desc": "programming language, primarily used to create database/business programs",
+      "url": "https://en.wikipedia.org/wiki/Harbour_(programming_language)",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "High Performance Fortran",
+      "aliases": [],
+      "desc": "extension of Fortran 90 with constructs that support parallel computing",
+      "url": "https://en.wikipedia.org/wiki/High_Performance_Fortran",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "IBM Informix-4GL",
+      "aliases": [],
+      "desc": "4GL programming language",
+      "url": "https://en.wikipedia.org/wiki/Informix-4GL",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Interlisp",
+      "aliases": [],
+      "desc": "dialect of the Lisp programming language",
+      "url": "https://en.wikipedia.org/wiki/Interlisp",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "ISLISP",
+      "aliases": [],
+      "desc": "programming language in the Lisp family",
+      "url": "https://en.wikipedia.org/wiki/ISLISP",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Joy",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Joy_(programming_language)",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "JSFuck",
+      "aliases": [],
+      "desc": "esoteric programming language that uses 6 characters to write all JavaScript code",
+      "url": "https://en.wikipedia.org/wiki/JSFuck",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Lingo",
+      "aliases": [],
+      "desc": "scripting language",
+      "url": "https://en.wikipedia.org/wiki/Lingo_(programming_language)",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Locomotive BASIC",
+      "aliases": [],
+      "desc": "proprietary dialect of the BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/Locomotive_BASIC",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "MIT/GNU Scheme",
+      "aliases": [],
+      "desc": "a Scheme implementation with integrated editor and debugger",
+      "url": "https://en.wikipedia.org/wiki/MIT/GNU_Scheme",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "nesC",
+      "aliases": [],
+      "desc": "extension of the programming language C especially created for TinyOS",
+      "url": "https://en.wikipedia.org/wiki/NesC",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "newLISP",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/NewLISP",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Object REXX",
+      "aliases": [],
+      "desc": "object-oriented scripting language for the operating system OS/2",
+      "url": "https://en.wikipedia.org/wiki/Object_REXX",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Openmodelica",
+      "aliases": [],
+      "desc": "free and open source environment based on the Modelica modeling language for modeling",
+      "url": "https://en.wikipedia.org/wiki/OpenModelica",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "P4",
+      "aliases": [],
+      "desc": "programming language designed to allow programming of packet forwarding planes",
+      "url": "https://en.wikipedia.org/wiki/P4_(programming_language)",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "PARI/GP",
+      "aliases": [],
+      "desc": "computer algebra system",
+      "url": "https://en.wikipedia.org/wiki/PARI/GP",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "PL/0",
+      "aliases": [],
+      "desc": "programming language, intended as an educational programming language, that is similar to but much simpler than Pascal",
+      "url": "https://en.wikipedia.org/wiki/PL/0",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "PureScript",
+      "aliases": [],
+      "desc": "strongly typed language that compiles to JavaScript",
+      "url": "https://en.wikipedia.org/wiki/PureScript",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Red",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Red_(programming_language)",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Sather",
+      "aliases": [],
+      "desc": "object-oriented programming language similar to Eiffel",
+      "url": "https://en.wikipedia.org/wiki/Sather",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Seed7",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Seed7",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Sieve",
+      "aliases": [],
+      "desc": "Programming language that can be used for email filtering",
+      "url": "https://en.wikipedia.org/wiki/Sieve_(mail_filtering_language)",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Stencyl",
+      "aliases": [],
+      "desc": "video game development tool that allows users to create 2D video games for computers, mobile devices, and the web",
+      "url": "https://en.wikipedia.org/wiki/Stencyl",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Stylus",
+      "aliases": [],
+      "desc": "style sheet language",
+      "url": "https://en.wikipedia.org/wiki/Stylus_(style_sheet_language)",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Turbo-BASIC XL",
+      "aliases": [],
+      "desc": "advanced version of BASIC for the Atari 8-bit family of home computers",
+      "url": "https://en.wikipedia.org/wiki/Turbo-BASIC_XL",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "TurboWarp",
+      "aliases": [],
+      "desc": "Visual programming language forked from Scratch",
+      "url": "https://en.wikipedia.org/wiki/TurboWarp",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Turing",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Turing_(programming_language)",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Unicon",
+      "aliases": [],
+      "desc": "programming language descended from Icon",
+      "url": "https://en.wikipedia.org/wiki/Unicon_(programming_language)",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Visual Objects",
+      "aliases": [],
+      "desc": "object-oriented computer programming language",
+      "url": "https://en.wikipedia.org/wiki/Visual_Objects",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "X10",
+      "aliases": [],
+      "desc": "programming language, part of the Productive, Easy-to-use, Reliable Computing System (PERCS) project",
+      "url": "https://en.wikipedia.org/wiki/X10_(programming_language)",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "ABSYS",
+      "aliases": [],
+      "desc": "declarative programming language",
+      "url": "https://en.wikipedia.org/wiki/Absys",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Amiga Basic",
+      "aliases": [],
+      "desc": "BASIC programming language implementation for Amiga computers",
+      "url": "https://en.wikipedia.org/wiki/Amiga_Basic",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Atari Microsoft BASIC",
+      "aliases": [],
+      "desc": "variant of the BASIC programming language",
+      "url": "https://en.wikipedia.org/wiki/Atari_Microsoft_BASIC",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "ATLAS Transformation Language",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/ATLAS_Transformation_Language",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Automatically Programmed Tool",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/APT_(programming_language)",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Catrobat",
+      "aliases": [],
+      "desc": "open source visual programming language",
+      "url": "https://en.wikipedia.org/wiki/Catrobat",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "CMU Common Lisp",
+      "aliases": [],
+      "desc": "free Common Lisp implementation",
+      "url": "https://en.wikipedia.org/wiki/CMU_Common_Lisp",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Component Pascal",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Component_Pascal",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Flowgorithm",
+      "aliases": [],
+      "desc": "graphical authoring tool which allows users to write and execute programs using flowcharts",
+      "url": "https://en.wikipedia.org/wiki/Flowgorithm",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "FOCAL",
+      "aliases": [],
+      "desc": "level programming language for the Lego Mindstorms NXT",
+      "url": "https://en.wikipedia.org/wiki/FOCAL_(programming_language)",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "FreeFem++",
+      "aliases": [],
+      "desc": "Programming and software language",
+      "url": "https://en.wikipedia.org/wiki/FreeFem%2B%2B",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Gremlin",
+      "aliases": [],
+      "desc": "graph traversal language",
+      "url": "https://en.wikipedia.org/wiki/Gremlin_(query_language)",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "HAL/S",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/HAL/S",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "JAL",
+      "aliases": [],
+      "desc": "Pascal-like programming language and compiler that generates executable code for PIC microcontrollers",
+      "url": "https://en.wikipedia.org/wiki/JAL_(compiler)",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Keysight VEE",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Keysight_VEE",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Kojo",
+      "aliases": [],
+      "desc": "programming language and integrated development environment (IDE) for computer programming and learning",
+      "url": "https://en.wikipedia.org/wiki/Kojo_(learning_environment)",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Lasso",
+      "aliases": [],
+      "desc": "Programming language",
+      "url": "https://en.wikipedia.org/wiki/Lasso_(programming_language)",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "LibreOffice Basic",
+      "aliases": [],
+      "desc": "expansion of OpenOffice Basic",
+      "url": "https://en.wikipedia.org/wiki/LibreOffice_Basic",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Linda",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Linda_(coordination_language)",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Magik",
+      "aliases": [],
+      "desc": "object-oriented programming language that supports multiple inheritance and polymorphism",
+      "url": "https://en.wikipedia.org/wiki/Magik_(programming_language)",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Managed Extensions for C++",
+      "aliases": [],
+      "desc": "now-deprecated set of language extensions for C++",
+      "url": "https://en.wikipedia.org/wiki/Managed_Extensions_for_C%2B%2B",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Microsoft Pascal",
+      "aliases": [],
+      "desc": "implementation of Pascal programming language",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Pascal",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Mozart Programming System",
+      "aliases": [],
+      "desc": "major implementation of the Oz programming language",
+      "url": "https://en.wikipedia.org/wiki/Mozart_Programming_System",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Not eXactly C",
+      "aliases": [],
+      "desc": "high-level programming language for the Lego Mindstorms NXT",
+      "url": "https://en.wikipedia.org/wiki/Not_eXactly_C",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "P′′",
+      "aliases": [],
+      "desc": "primitive computer programming language",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%B2%E2%80%B2",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "PascalABC.NET",
+      "aliases": [],
+      "desc": "integrated development environment with integrated debugger",
+      "url": "https://en.wikipedia.org/wiki/PascalABC.NET",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "PicoLisp",
+      "aliases": [],
+      "desc": "programming language, a dialect of the language Lisp",
+      "url": "https://en.wikipedia.org/wiki/PicoLisp",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Pro*C",
+      "aliases": [],
+      "desc": "embedded SQL programming language used by Oracle Database management systems",
+      "url": "https://en.wikipedia.org/wiki/Pro*C",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Qalb",
+      "aliases": [],
+      "desc": "programming language with Arabic keywords",
+      "url": "https://en.wikipedia.org/wiki/Qalb_(programming_language)",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "QUEL",
+      "aliases": [],
+      "desc": "relational database query language",
+      "url": "https://en.wikipedia.org/wiki/QUEL_query_languages",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Reaktor",
+      "aliases": [],
+      "desc": "graphical modular software music studio",
+      "url": "https://en.wikipedia.org/wiki/Reaktor",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Refal",
+      "aliases": [],
+      "desc": "functional programming language oriented toward symbolic computations",
+      "url": "https://en.wikipedia.org/wiki/Refal",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "RGSS",
+      "aliases": [],
+      "desc": "interpreter",
+      "url": "https://en.wikipedia.org/wiki/RGSS",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "S-PLUS",
+      "aliases": [],
+      "desc": "commercial implementation of the S programming language",
+      "url": "https://en.wikipedia.org/wiki/S-PLUS",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Script.NET",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Script.NET",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Short Code",
+      "aliases": [],
+      "desc": "one of the first higher-level languages ever developed for an electronic computer",
+      "url": "https://en.wikipedia.org/wiki/Short_Code_(computer_language)",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "StarLogo",
+      "aliases": [],
+      "desc": "agent-based simulation language",
+      "url": "https://en.wikipedia.org/wiki/StarLogo",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "TADS",
+      "aliases": [],
+      "desc": "programming language and IDE for interactive fiction",
+      "url": "https://en.wikipedia.org/wiki/Text_Adventure_Development_System",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "TLA+",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Transaction Application Language",
+      "aliases": [],
+      "desc": "block-structured, procedural language optimized for use on Tandem hardware",
+      "url": "https://en.wikipedia.org/wiki/Transaction_Application_Language",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "True BASIC",
+      "aliases": [],
+      "desc": "variant of the BASIC programming language descended from Dartmouth BASIC",
+      "url": "https://en.wikipedia.org/wiki/True_BASIC",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "TTCN-3",
+      "aliases": [],
+      "desc": "testing language for telecommunication systems",
+      "url": "https://en.wikipedia.org/wiki/TTCN-3",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Vimscript",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Vim_script",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Visual DialogScript",
+      "aliases": [],
+      "desc": "interpreted programming language",
+      "url": "https://en.wikipedia.org/wiki/Visual_DialogScript",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "WordBASIC",
+      "aliases": [],
+      "desc": "subset of Microsoft QuickBASIC customized for word-processing",
+      "url": "https://en.wikipedia.org/wiki/WordBASIC",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "WQL",
+      "aliases": [],
+      "desc": "Microsoft's implementation of the CIM Query Language",
+      "url": "https://en.wikipedia.org/wiki/WQL",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Xtend",
+      "aliases": [],
+      "desc": "general-purpose high-level programming language",
+      "url": "https://en.wikipedia.org/wiki/Xtend",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "ALTRAN",
+      "aliases": [],
+      "desc": "FORTRAN extension providing rational algebra",
+      "url": "https://en.wikipedia.org/wiki/ALTRAN",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "ASIC",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/ASIC_programming_language",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "AspectC++",
+      "aliases": [],
+      "desc": "aspect-oriented extension to C and C++",
+      "url": "https://en.wikipedia.org/wiki/AspectC%2B%2B",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "ATS",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/ATS_(programming_language)",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Boomerang",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Boomerang_(programming_language)",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "C/AL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/C/AL",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Chapel",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Chapel_(programming_language)",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Chipmunk Basic",
+      "aliases": [],
+      "desc": "freeware Basic interpreter",
+      "url": "https://en.wikipedia.org/wiki/Chipmunk_Basic",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Coral 66",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/CORAL",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "CycL",
+      "aliases": [],
+      "desc": "ontology language used by Doug Lenat's Cyc artificial intelligence project",
+      "url": "https://en.wikipedia.org/wiki/CycL",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Embedded C",
+      "aliases": [],
+      "desc": "C language extensions for embedded systems",
+      "url": "https://en.wikipedia.org/wiki/Embedded_C",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Fjölnir",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Fj%C3%B6lnir_(programming_language)",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "FL",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/FL_(programming_language)",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "FORMAC",
+      "aliases": [],
+      "desc": "computer algebra system based on FORTRAN",
+      "url": "https://en.wikipedia.org/wiki/FORMAC",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "FutureBASIC",
+      "aliases": [],
+      "desc": "free BASIC compiler for Apple Inc.'s Macintosh",
+      "url": "https://en.wikipedia.org/wiki/FutureBASIC",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Generative Modelling Language",
+      "aliases": [],
+      "desc": "extension of PostScript used for the concise description of complex 3D shapes",
+      "url": "https://en.wikipedia.org/wiki/Generative_Modelling_Language",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Gödel",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del_(programming_language)",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "GT.M",
+      "aliases": [],
+      "desc": "an application suite consisting of a key-value storage subsystem, a language subsystem and an application development platform...",
+      "url": "https://en.wikipedia.org/wiki/GT.M",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Hope",
+      "aliases": [],
+      "desc": "functional programming language",
+      "url": "https://en.wikipedia.org/wiki/Hope_(programming_language)",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Iota and Jot",
+      "aliases": [],
+      "desc": "minimalistic Turing-complete programming languages based on combinatory logic",
+      "url": "https://en.wikipedia.org/wiki/Iota_and_Jot",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Kent Recursive Calculator",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Kent_Recursive_Calculator",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Linotte",
+      "aliases": [],
+      "desc": "4th generation programming language with french syntax",
+      "url": "https://en.wikipedia.org/wiki/Linotte",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "LOOP",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/LOOP_(programming_language)",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Lucid",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Lucid_(programming_language)",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Newsqueak",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Newsqueak",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Not Quite C",
+      "aliases": [],
+      "desc": "programming language",
+      "url": "https://en.wikipedia.org/wiki/Not_Quite_C",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "OpenEdge Advanced Business Language",
+      "aliases": [],
+      "desc": "business application development language",
+      "url": "https://en.wikipedia.org/wiki/OpenEdge_Advanced_Business_Language",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "PLEX",
+      "aliases": [],
+      "desc": "programming language for Ericsson's AXE telephone exchanges",
+      "url": "https://en.wikipedia.org/wiki/PLEX_(programming_language)",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}
