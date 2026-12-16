@@ -1,0 +1,1192 @@
+{
+  "id": "egyptian-deities",
+  "prompt": "Name an Egyptian god or goddess",
+  "topic": "Myths & Lore",
+  "answers": [
+    {
+      "name": "Isis",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Isis",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Ra",
+      "aliases": [],
+      "desc": "ancient Egyptian solar deity",
+      "url": "https://en.wikipedia.org/wiki/Ra",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Osiris",
+      "aliases": [],
+      "desc": "god of the afterlife in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Osiris",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Anubis",
+      "aliases": [],
+      "desc": "Egyptian deity of mummification and the afterlife, usually depicted as a man with a canine head",
+      "url": "https://en.wikipedia.org/wiki/Anubis",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Amun",
+      "aliases": [],
+      "desc": "Egyptian and Berber deity",
+      "url": "https://en.wikipedia.org/wiki/Amun",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Aten",
+      "aliases": [],
+      "desc": "ancient Egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Aten",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Hathor",
+      "aliases": [],
+      "desc": "major goddess in ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Hathor",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Imhotep",
+      "aliases": [],
+      "desc": "Egyptian architect, physician, astronomer, and god of medicine in ancient Egyptian mythology.",
+      "url": "https://en.wikipedia.org/wiki/Imhotep",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Seth",
+      "aliases": [],
+      "desc": "God of the desert, storms, and foreigners in ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Set_(deity)",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Thoth",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Thoth",
+      "rank": 10,
+      "tier": "gem",
+      "fact": "Depicted with the head of an ibis, he was credited with inventing writing and measuring time."
+    },
+    {
+      "name": "Sobek",
+      "aliases": [],
+      "desc": "Egyptian crocodile deity",
+      "url": "https://en.wikipedia.org/wiki/Sobek",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Nut",
+      "aliases": [],
+      "desc": "goddess of the sky in the Ennead of Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Nut_(goddess)",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Ptah",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Ptah",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Maat",
+      "aliases": [],
+      "desc": "Egyptian deity and concepts of truth, order and justice",
+      "url": "https://en.wikipedia.org/wiki/Maat",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Atum",
+      "aliases": [],
+      "desc": "ancient Egyptian creator deity",
+      "url": "https://en.wikipedia.org/wiki/Atum",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Sekhmet",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Sekhmet",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Mut",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Mut",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Apophis",
+      "aliases": [],
+      "desc": "snake god in ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Apophis",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Geb",
+      "aliases": [],
+      "desc": "Egyptian deity of the Earth",
+      "url": "https://en.wikipedia.org/wiki/Geb",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Shu",
+      "aliases": [],
+      "desc": "primordial Egyptian god, a personification of dry air, spouse and counterpart to goddess Tefnut",
+      "url": "https://en.wikipedia.org/wiki/Shu_(god)",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Khonsu",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Khonsu",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Anuket",
+      "aliases": [],
+      "desc": "Egyptian deity of the cataracts of the Nile and Lower Nubia in general, worshipped especially at Elephantine near the First Cat...",
+      "url": "https://en.wikipedia.org/wiki/Anuket",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Khnum",
+      "aliases": [],
+      "desc": "god of creation and the waters in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Khnum",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Tefnut",
+      "aliases": [],
+      "desc": "deity of moisture, moist air, dew and rain in Ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Tefnut",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Apis",
+      "aliases": [],
+      "desc": "sacred bull in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Apis_(deity)",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Khepri",
+      "aliases": [],
+      "desc": "Egyptian deity of the rising sun",
+      "url": "https://en.wikipedia.org/wiki/Khepri",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Bes",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Bes",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Ammit",
+      "aliases": [],
+      "desc": "female demon in ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Ammit",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Amunet",
+      "aliases": [],
+      "desc": "Egyptian goddess, wife of Amun",
+      "url": "https://en.wikipedia.org/wiki/Amunet",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Min",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Min_(god)",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Serapis",
+      "aliases": [],
+      "desc": "Graeco-Egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Serapis",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Taweret",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Taweret",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nun",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Nun_(mythology)",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wadjet",
+      "aliases": [],
+      "desc": "ancient Egyptian snake-headed goddess, symbolizing Lower Egypt",
+      "url": "https://en.wikipedia.org/wiki/Wadjet",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nekhbet",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Nekhbet",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Monthu",
+      "aliases": [],
+      "desc": "falcon-god of war in Ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Montu",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nefertem",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Nefertem",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Heqet",
+      "aliases": [],
+      "desc": "Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Heqet",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Seshat",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Seshat",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wepwawet",
+      "aliases": [],
+      "desc": "Egyptian deity of funerary rites, war, and royalty association, whose cult centre was Asyut in Upper Egypt (Lycopolis in the Gr...",
+      "url": "https://en.wikipedia.org/wiki/Wepwawet",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sokar",
+      "aliases": [],
+      "desc": "falcon god in Egyptian religion linked to Ptah and Osiris in the underworld",
+      "url": "https://en.wikipedia.org/wiki/Sokar",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aker",
+      "aliases": [],
+      "desc": "Egyptian deity of the eastern and western horizons and an earth and underworld god",
+      "url": "https://en.wikipedia.org/wiki/Aker_(deity)",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Meretseger",
+      "aliases": [],
+      "desc": "cobra-goddess in ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Meretseger",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anat",
+      "aliases": [],
+      "desc": "Canaanite war deity",
+      "url": "https://en.wikipedia.org/wiki/Anat",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bat",
+      "aliases": [],
+      "desc": "cow goddess in Egyptian mythology depicted as a human face with cow ears and horns",
+      "url": "https://en.wikipedia.org/wiki/Bat_(goddess)",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kek",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Kek_(mythology)",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Onuris",
+      "aliases": [],
+      "desc": "Egyptian deity of war who was worshipped in the Egyptian area of Abydos, and particularly in Thinis",
+      "url": "https://en.wikipedia.org/wiki/Onuris",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Satis",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Satis_(goddess)",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Harpocrates",
+      "aliases": [],
+      "desc": "God-child in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Harpocrates",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maahes",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Maahes",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amenhotep, son of Hapu",
+      "aliases": [],
+      "desc": "Egyptian architect and priest",
+      "url": "https://en.wikipedia.org/wiki/Amenhotep,_son_of_Hapu",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Meskhenet",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Meskhenet",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Heh",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Heh_(god)",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Heka",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Heka_(god)",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sopdu",
+      "aliases": [],
+      "desc": "god of the sky and of eastern border regions in ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Sopdu",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Imsety",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Imset",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Menhit",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Menhit",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Renenutet",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Renenutet",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sopdet",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Sopdet",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wosret",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Wosret",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Duamutef",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Duamutef",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iah",
+      "aliases": [],
+      "desc": "Egyptian moon god",
+      "url": "https://en.wikipedia.org/wiki/Iah",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ihy",
+      "aliases": [],
+      "desc": "Egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Ihy",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kebehet",
+      "aliases": [],
+      "desc": "mythical character",
+      "url": "https://en.wikipedia.org/wiki/Kebechet",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anput",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Anput",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Resheph",
+      "aliases": [],
+      "desc": "deity associated with plague in ancient Canaanite religion later adopted into ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Resheph",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tatenen",
+      "aliases": [],
+      "desc": "god of the primordial mound in ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Tatenen",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mafdet",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess of protection against snakes and scorpions",
+      "url": "https://en.wikipedia.org/wiki/Mafdet",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qebehsenuef",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Qebehsenuef",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pakhet",
+      "aliases": [],
+      "desc": "Egyptian lioness warrior goddess.",
+      "url": "https://en.wikipedia.org/wiki/Pakhet",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qetesh",
+      "aliases": [],
+      "desc": "Canaanite and Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Qetesh",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hapy (Son of Horus)",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Hapi_(Son_of_Horus)",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mnevis",
+      "aliases": [],
+      "desc": "ancient Egyptian bull deity",
+      "url": "https://en.wikipedia.org/wiki/Mnevis",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wadj-wer",
+      "aliases": [],
+      "desc": "water deity",
+      "url": "https://en.wikipedia.org/wiki/Wadj-wer",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hu",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Hu_(mythology)",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Imentet",
+      "aliases": [],
+      "desc": "Egyptian goddess of the necropolises west of the Nile.",
+      "url": "https://en.wikipedia.org/wiki/Imentet",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Shai",
+      "aliases": [],
+      "desc": "deification of the concept of fate in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Shai",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Werethekau",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Werethekau",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Heryshaf",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Heryshaf",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "Hesat",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Hesat",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Neper",
+      "aliases": [],
+      "desc": "Egyptian god of grain",
+      "url": "https://en.wikipedia.org/wiki/Neper_(mythology)",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Andjety",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Andjety",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Banebdjedet",
+      "aliases": [],
+      "desc": "ancient Egyptian deity of fecondity, with a cult centre at Mendes",
+      "url": "https://en.wikipedia.org/wiki/Banebdjedet",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Sia",
+      "aliases": [],
+      "desc": "deification of perception in the Heliopolitan Ennead cosmogony",
+      "url": "https://en.wikipedia.org/wiki/Sia_(god)",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Ash",
+      "aliases": [],
+      "desc": "ancient Egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Ash_(deity)",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Dedun",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Dedun",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "Mandulis",
+      "aliases": [],
+      "desc": "Nubian deity",
+      "url": "https://en.wikipedia.org/wiki/Mandulis",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Medjed",
+      "aliases": [],
+      "desc": "ancient Egyptian a minor god, mentioned in certain copies of the Book of the Dead.",
+      "url": "https://en.wikipedia.org/wiki/Medjed",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Mehet-Weret",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Mehet-Weret",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Khenti-Amentiu",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Khenti-Amentiu",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Arensnuphis",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Arensnuphis",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "Raet-Tawy",
+      "aliases": [],
+      "desc": "ancient Egyptian solar goddess",
+      "url": "https://en.wikipedia.org/wiki/Raet-Tawy",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Babi",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Babi_(mythology)",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "Mehen",
+      "aliases": [],
+      "desc": "Egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Mehen",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "Mehit",
+      "aliases": [],
+      "desc": "ancient Egyptian lionness goddess",
+      "url": "https://en.wikipedia.org/wiki/Mehit",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Nehebkau",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Nehebkau",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Iusaaset",
+      "aliases": [],
+      "desc": "mythical character",
+      "url": "https://en.wikipedia.org/wiki/Iusaaset",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Qebui",
+      "aliases": [],
+      "desc": "Egyptian god of the north winds",
+      "url": "https://en.wikipedia.org/wiki/Qebui",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "Unut",
+      "aliases": [],
+      "desc": "Prehistoric Egyptian snake deity, later depicted as a hare- or lion-headed goddess",
+      "url": "https://en.wikipedia.org/wiki/Unut",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "Ba-Pef",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Ba-Pef",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "Renpet",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Renpet",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "Tutu",
+      "aliases": [],
+      "desc": "Egyptian god protector of tombs and sleepers",
+      "url": "https://en.wikipedia.org/wiki/Tutu_(Egyptian_god)",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "Petsuchos",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Petsuchos",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Shed",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Shed_(deity)",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Tayt",
+      "aliases": [],
+      "desc": "Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Tayt",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Tjenenyet",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Tjenenyet",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Amun-Ra",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Amun-Ra",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "Bata",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Bata_(god)",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "Ha",
+      "aliases": [],
+      "desc": "god of the deserts to the west of Egypt",
+      "url": "https://en.wikipedia.org/wiki/Ha_(mythology)",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "Hedetet",
+      "aliases": [],
+      "desc": "scorpion goddess of the ancient Egyptian religion",
+      "url": "https://en.wikipedia.org/wiki/Hedetet",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "Hemen",
+      "aliases": [],
+      "desc": "ancient Egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Hemen",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "Iunit",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess, wife of the god Mentu",
+      "url": "https://en.wikipedia.org/wiki/Iunit",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "Nebethetepet",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Nebethetepet",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "Shesmetet",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Shesmetet",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "Hauron",
+      "aliases": [],
+      "desc": "Canaanite-Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Hauron",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "Hemsut",
+      "aliases": [],
+      "desc": "minor Egyptian deities",
+      "url": "https://en.wikipedia.org/wiki/Hemsut",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "Khensit",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Khensit",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "Petbe",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Petbe",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "Ta-Bitjet",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Ta-Bitjet",
+      "rank": 119,
+      "tier": "rare"
+    },
+    {
+      "name": "Weneg",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Weneg_(deity)",
+      "rank": 120,
+      "tier": "deep"
+    },
+    {
+      "name": "Nehmetawy",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Nehmetawy",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "Akhty",
+      "aliases": [],
+      "desc": "ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Akhty_(deity)",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "Kherty",
+      "aliases": [],
+      "desc": "Egyptian god of the Duat",
+      "url": "https://en.wikipedia.org/wiki/Kherty",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "Rem",
+      "aliases": [],
+      "desc": "Egyptian god sometimes called Remi",
+      "url": "https://en.wikipedia.org/wiki/Rem_(mythology)",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "Harsomtus",
+      "aliases": [],
+      "desc": "Egyptian deity, son of Hathor and Horus",
+      "url": "https://en.wikipedia.org/wiki/Harsomtus",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "Hedjhotep",
+      "aliases": [],
+      "desc": "minor ancient Egyptian deity, a god of fabrics and clothes and, to a lesser extent, of weaving and the deceased",
+      "url": "https://en.wikipedia.org/wiki/Hedjhotep",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "Assessors of Maat",
+      "aliases": [],
+      "desc": "The 42 judges before whom the deceased stands trial in the afterlife, in accordance with Ancient Egyptian religion (Kemetism; N...",
+      "url": "https://en.wikipedia.org/wiki/Assessors_of_Maat",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Her-Inmutef",
+      "aliases": [],
+      "desc": "form of Horus",
+      "url": "https://en.wikipedia.org/wiki/Iunmutef",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Igai",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Igai_(deity)",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "Khenti-kheti",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Khenti-kheti",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Nebtuwi",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Nebtuwi",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "Wepset",
+      "aliases": [],
+      "desc": "ancient Egyptian goddess",
+      "url": "https://en.wikipedia.org/wiki/Wepset",
+      "rank": 132,
+      "tier": "deep"
+    },
+    {
+      "name": "Kolanthes",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Kolanthes",
+      "rank": 133,
+      "tier": "deep"
+    },
+    {
+      "name": "Ptah-Patek",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Ptah-Patek",
+      "rank": 134,
+      "tier": "deep"
+    },
+    {
+      "name": "Abaset",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Abaset",
+      "rank": 135,
+      "tier": "deep"
+    },
+    {
+      "name": "Rekhyt bird",
+      "aliases": [],
+      "desc": "ethnic group and god",
+      "url": "https://en.wikipedia.org/wiki/Rekhyt",
+      "rank": 136,
+      "tier": "deep"
+    },
+    {
+      "name": "Sedjem",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Sedjem",
+      "rank": 137,
+      "tier": "deep"
+    },
+    {
+      "name": "Anit",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Anit",
+      "rank": 138,
+      "tier": "deep"
+    },
+    {
+      "name": "Gengen Wer",
+      "aliases": [],
+      "desc": "celestial goose god in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Gengen-Wer",
+      "rank": 139,
+      "tier": "deep"
+    },
+    {
+      "name": "Henet",
+      "aliases": [],
+      "desc": "Egyptian Pelican deity",
+      "url": "https://en.wikipedia.org/wiki/Henet",
+      "rank": 140,
+      "tier": "deep"
+    },
+    {
+      "name": "Perit",
+      "aliases": [],
+      "desc": "underworld goddess in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Perit_(goddess)",
+      "rank": 141,
+      "tier": "deep"
+    },
+    {
+      "name": "Qed-Her",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Qed-her",
+      "rank": 142,
+      "tier": "deep"
+    },
+    {
+      "name": "Panebtawy",
+      "aliases": [],
+      "desc": "Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Panebtawy",
+      "rank": 143,
+      "tier": "deep"
+    },
+    {
+      "name": "Sebeg",
+      "aliases": [],
+      "desc": "Egyptian deity associated with the planet Mercury",
+      "url": "https://en.wikipedia.org/wiki/Sebeg",
+      "rank": 144,
+      "tier": "deep"
+    },
+    {
+      "name": "Apesh",
+      "aliases": [],
+      "desc": "ancient egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Apesh",
+      "rank": 145,
+      "tier": "deep"
+    },
+    {
+      "name": "Celestial Ferryman",
+      "aliases": [],
+      "desc": "egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Celestial_Ferryman",
+      "rank": 146,
+      "tier": "deep"
+    },
+    {
+      "name": "Renpetneferet",
+      "aliases": [],
+      "desc": "sister or wife of Imhotep",
+      "url": "https://en.wikipedia.org/wiki/Renpetneferet",
+      "rank": 147,
+      "tier": "deep"
+    },
+    {
+      "name": "Shepsy",
+      "aliases": [],
+      "desc": "Ancient Egyptian deity",
+      "url": "https://en.wikipedia.org/wiki/Shepsy",
+      "rank": 148,
+      "tier": "deep"
+    }
+  ]
+}

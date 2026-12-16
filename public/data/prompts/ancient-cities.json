@@ -1,0 +1,3208 @@
+{
+  "id": "ancient-cities",
+  "prompt": "Name an ancient city",
+  "topic": "Lost Places",
+  "answers": [
+    {
+      "name": "Cairo",
+      "aliases": [],
+      "desc": "capital city of Egypt",
+      "url": "https://en.wikipedia.org/wiki/Cairo",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Damascus",
+      "aliases": [],
+      "desc": "capital and largest city of Syria",
+      "url": "https://en.wikipedia.org/wiki/Damascus",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Machu Picchu",
+      "aliases": [],
+      "desc": "15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Xi'an",
+      "aliases": [],
+      "desc": "capital of Shaanxi Province, China",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Constantinople",
+      "aliases": [],
+      "desc": "capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Constantinople",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Trier",
+      "aliases": [],
+      "desc": "city in Rhineland-Palatinate, Germany",
+      "url": "https://en.wikipedia.org/wiki/Trier",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Babylon",
+      "aliases": [],
+      "desc": "capital city of Babylonia and an archaeological site in modern-day Iraq",
+      "url": "https://en.wikipedia.org/wiki/Babylon",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Pompeii",
+      "aliases": [],
+      "desc": "ancient Roman city near modern Naples, Italy",
+      "url": "https://en.wikipedia.org/wiki/Pompeii",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Carthage",
+      "aliases": [],
+      "desc": "historical city in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Carthage",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Petra",
+      "aliases": [],
+      "desc": "ancient rock-cut historical city in Jordan",
+      "url": "https://en.wikipedia.org/wiki/Petra",
+      "rank": 10,
+      "tier": "gem",
+      "fact": "Nabataean engineers carved the rose-red city into sandstone cliffs with flash-flood cisterns."
+    },
+    {
+      "name": "Chichen Itza",
+      "aliases": [],
+      "desc": "pre-Columbian Maya city in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Chichen_Itza",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Palmyra",
+      "aliases": [],
+      "desc": "ancient city in Homs Governorate, Syria",
+      "url": "https://en.wikipedia.org/wiki/Palmyra",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Sparta",
+      "aliases": [],
+      "desc": "city and city-state in ancient Greece",
+      "url": "https://en.wikipedia.org/wiki/Sparta",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Persepolis",
+      "aliases": [],
+      "desc": "ancient city in Marvdasht County, Iranian national heritage site and World heritage site",
+      "url": "https://en.wikipedia.org/wiki/Persepolis",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Tyre",
+      "aliases": [],
+      "desc": "city in the South Governorate of Lebanon, also an ancient Phoenician city and the legendary birthplace of Europa and Elissa (Dido)",
+      "url": "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Mohenjo-daro",
+      "aliases": [],
+      "desc": "archaeological site in the province of Sindh, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Sidon",
+      "aliases": [],
+      "desc": "capital city of South Governorate, Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Sidon",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Angkor",
+      "aliases": [],
+      "desc": "former capital city; region of Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Angkor",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Mycenae",
+      "aliases": [],
+      "desc": "ancient city, now an archaeological site in Argolis, Greece",
+      "url": "https://en.wikipedia.org/wiki/Mycenae",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Baalbek",
+      "aliases": [],
+      "desc": "city in Baalbek-Hermel, Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Baalbek",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Delphi",
+      "aliases": [],
+      "desc": "ancient town in Fokida, Greece",
+      "url": "https://en.wikipedia.org/wiki/Delphi",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Memphis",
+      "aliases": [],
+      "desc": "ancient capital of Egypt",
+      "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Nineveh",
+      "aliases": [],
+      "desc": "ancient Assyrian city, capital of the Neo-Assyrian Empire",
+      "url": "https://en.wikipedia.org/wiki/Nineveh",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Ur",
+      "aliases": [],
+      "desc": "ancient Mesopotamian city-state",
+      "url": "https://en.wikipedia.org/wiki/Ur",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Thebes",
+      "aliases": [],
+      "desc": "ancient Egyptian city",
+      "url": "https://en.wikipedia.org/wiki/Thebes,_Egypt",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Antioch",
+      "aliases": [],
+      "desc": "ancient Greek city in southern Turkey",
+      "url": "https://en.wikipedia.org/wiki/Antioch",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Assur",
+      "aliases": [],
+      "desc": "archaeological site in Iraq, former capital of Assyria",
+      "url": "https://en.wikipedia.org/wiki/Assur",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Bagan",
+      "aliases": [],
+      "desc": "ancient city in Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Bagan",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Ujjain",
+      "aliases": [],
+      "desc": "ancient city beside the Kshipra River in the central Indian state of Madhya Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Ujjain",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Susa",
+      "aliases": [],
+      "desc": "ancient city in Iran, World Heritage site in Iran",
+      "url": "https://en.wikipedia.org/wiki/Susa",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Byzantium",
+      "aliases": [],
+      "desc": "ancient Greek city, precursor of Constantinople",
+      "url": "https://en.wikipedia.org/wiki/Byzantium",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Kamakura",
+      "aliases": [],
+      "desc": "city in Kanagawa prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Kamakura",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Ctesiphon",
+      "aliases": [],
+      "desc": "capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq",
+      "url": "https://en.wikipedia.org/wiki/Ctesiphon",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Tikal",
+      "aliases": [],
+      "desc": "ruins of major ancient Maya city",
+      "url": "https://en.wikipedia.org/wiki/Tikal",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Uruk",
+      "aliases": [],
+      "desc": "ancient city of Sumer and Babylonia",
+      "url": "https://en.wikipedia.org/wiki/Uruk",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Pergamon",
+      "aliases": [],
+      "desc": "ancient city of Ionia in modern-day Turkey and UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Pergamon",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Hattusa",
+      "aliases": [],
+      "desc": "capital of Hittite empire",
+      "url": "https://en.wikipedia.org/wiki/Hattusa",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Herculaneum",
+      "aliases": [],
+      "desc": "Roman town destroyed by eruption of Mount Vesuvius",
+      "url": "https://en.wikipedia.org/wiki/Herculaneum",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Merv",
+      "aliases": [],
+      "desc": "archaeological site in Turkmenistan",
+      "url": "https://en.wikipedia.org/wiki/Merv",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Tiwanaku",
+      "aliases": [],
+      "desc": "archaeological site in Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Leptis Magna",
+      "aliases": [],
+      "desc": "ancient city in modern Libya",
+      "url": "https://en.wikipedia.org/wiki/Leptis_Magna",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Capernaum",
+      "aliases": [],
+      "desc": "village at Lake Tiberias in the north of historical Judea, associated with Jesus",
+      "url": "https://en.wikipedia.org/wiki/Capernaum",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Chogha Zanbil",
+      "aliases": [],
+      "desc": "complex in Khuzestan Province, Iran",
+      "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Nippur",
+      "aliases": [],
+      "desc": "ancient city in modern day Iraq",
+      "url": "https://en.wikipedia.org/wiki/Nippur",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Palenque",
+      "aliases": [],
+      "desc": "former Maya city state in southern Mexico",
+      "url": "https://en.wikipedia.org/wiki/Palenque",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Pasargadae",
+      "aliases": [],
+      "desc": "ancient city and archaeological site in Fars Province, Iranian national heritage site",
+      "url": "https://en.wikipedia.org/wiki/Pasargadae",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Meroë",
+      "aliases": [],
+      "desc": "ancient city from Nubia along the eastern bank of the Nile River in Northern Sudan",
+      "url": "https://en.wikipedia.org/wiki/Mero%C3%AB",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Ugarit",
+      "aliases": [],
+      "desc": "ancient port city in northern Syria",
+      "url": "https://en.wikipedia.org/wiki/Ugarit",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Chersonesus",
+      "aliases": [],
+      "desc": "ancient city in today's Sevastopol, Crimea",
+      "url": "https://en.wikipedia.org/wiki/Chersonesus",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Akkad",
+      "aliases": [],
+      "desc": "ancient Mesopotamian city",
+      "url": "https://en.wikipedia.org/wiki/Akkad_(city)",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Hatra",
+      "aliases": [],
+      "desc": "ancient city in northern Iraq",
+      "url": "https://en.wikipedia.org/wiki/Hatra",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Heliopolis",
+      "aliases": [],
+      "desc": "city of ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Nimrud",
+      "aliases": [],
+      "desc": "ancient Assyrian city",
+      "url": "https://en.wikipedia.org/wiki/Nimrud",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "City of David",
+      "aliases": [],
+      "desc": "archaeological site in Jerusalem",
+      "url": "https://en.wikipedia.org/wiki/City_of_David_(archaeological_site)",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Epidaurus",
+      "aliases": [],
+      "desc": "ancient city in Argolis, Greece",
+      "url": "https://en.wikipedia.org/wiki/Epidaurus",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Old Goa",
+      "aliases": [],
+      "desc": "ancient city in Ilhas district, Goa",
+      "url": "https://en.wikipedia.org/wiki/Old_Goa",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Ani",
+      "aliases": [],
+      "desc": "ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Ani",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Karakorum",
+      "aliases": [],
+      "desc": "first capital of the Mongol empire, established in 1220",
+      "url": "https://en.wikipedia.org/wiki/Karakorum",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Sardis",
+      "aliases": [],
+      "desc": "ancient city in Anatolia, today an archaeological site at Sart, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Sardis",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Amarna",
+      "aliases": [],
+      "desc": "Egyptian archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Amarna",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Kish",
+      "aliases": [],
+      "desc": "ancient Sumerian city",
+      "url": "https://en.wikipedia.org/wiki/Kish_(Sumer)",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Sabratha",
+      "aliases": [],
+      "desc": "city in Libya",
+      "url": "https://en.wikipedia.org/wiki/Sabratha",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Copán",
+      "aliases": [],
+      "desc": "maya archaeological site in western Honduras",
+      "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Ebla",
+      "aliases": [],
+      "desc": "ancient city",
+      "url": "https://en.wikipedia.org/wiki/Ebla",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Paestum",
+      "aliases": [],
+      "desc": "ancient Greek city in present-day village Paestum, Italy",
+      "url": "https://en.wikipedia.org/wiki/Paestum",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Hierapolis",
+      "aliases": [],
+      "desc": "ancient city of Phrygia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Hierapolis",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Cahokia",
+      "aliases": [],
+      "desc": "archaeological site near East St. Louis, Illinois, USA",
+      "url": "https://en.wikipedia.org/wiki/Cahokia",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Nicaea",
+      "aliases": [],
+      "desc": "ancient city of Bithynia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Nicaea",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Eridu",
+      "aliases": [],
+      "desc": "archaeological site in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Eridu",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Pella",
+      "aliases": [],
+      "desc": "capital of the ancient kingdom of Macedon",
+      "url": "https://en.wikipedia.org/wiki/Pella",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Volubilis",
+      "aliases": [],
+      "desc": "archaeological site in Morocco",
+      "url": "https://en.wikipedia.org/wiki/Volubilis",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Halicarnassus",
+      "aliases": [],
+      "desc": "ancient Greek city in Caria, present day Bodrum in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Halicarnassus",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Birka",
+      "aliases": [],
+      "desc": "archaeological site on the island of Björkö in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Birka",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Philippi",
+      "aliases": [],
+      "desc": "ancient city in eastern Macedonia, in the Edonis region",
+      "url": "https://en.wikipedia.org/wiki/Philippi",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Shahr-e Sukhteh",
+      "aliases": [],
+      "desc": "archaeological site in Sistan and Baluchistan Province, Iran",
+      "url": "https://en.wikipedia.org/wiki/Shahr-e_Sukhteh",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Ecbatana",
+      "aliases": [],
+      "desc": "ancient city that was the capital of the Median empire",
+      "url": "https://en.wikipedia.org/wiki/Ecbatana",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Nisa",
+      "aliases": [],
+      "desc": "capital of Parthian Empire",
+      "url": "https://en.wikipedia.org/wiki/Nisa,_Turkmenistan",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Bethsaida",
+      "aliases": [],
+      "desc": "archaeological site in Israel",
+      "url": "https://en.wikipedia.org/wiki/Bethsaida",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Cumae",
+      "aliases": [],
+      "desc": "ancient Roman city near Naples, Italy",
+      "url": "https://en.wikipedia.org/wiki/Cumae",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Lothal",
+      "aliases": [],
+      "desc": "prominent city of the ancient Indus valley civilization (present-day Gujarat, India)",
+      "url": "https://en.wikipedia.org/wiki/Lothal",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Ostia",
+      "aliases": [],
+      "desc": "ancient Roman city and colony",
+      "url": "https://en.wikipedia.org/wiki/Ostia_Antica",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tanis",
+      "aliases": [],
+      "desc": "village and ancient city in Sharqia Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Tanis",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pataliputra",
+      "aliases": [],
+      "desc": "ancient Indian city, Emperor Asoka’s classic capital city; present day Patna, the capital city of state of Bihar in India",
+      "url": "https://en.wikipedia.org/wiki/Pataliputra",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shangdu",
+      "aliases": [],
+      "desc": "former summer capital of Kublai Khan's Yuan Dynasty",
+      "url": "https://en.wikipedia.org/wiki/Shangdu",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arwad",
+      "aliases": [],
+      "desc": "island in Syria",
+      "url": "https://en.wikipedia.org/wiki/Arwad",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Napata",
+      "aliases": [],
+      "desc": "city",
+      "url": "https://en.wikipedia.org/wiki/Napata",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nicomedia",
+      "aliases": [],
+      "desc": "ancient city of Bithynia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Nicomedia",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Seleucia",
+      "aliases": [],
+      "desc": "capital of the Seleucid Empire",
+      "url": "https://en.wikipedia.org/wiki/Seleucia",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sirmium",
+      "aliases": [],
+      "desc": "Roman and Byzantine city in Serbia",
+      "url": "https://en.wikipedia.org/wiki/Sirmium",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Apollonia",
+      "aliases": [],
+      "desc": "ancient city in modern Albania",
+      "url": "https://en.wikipedia.org/wiki/Apollonia_(Illyria)",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chalcedon",
+      "aliases": [],
+      "desc": "ancient city of Bithynia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Chalcedon",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chavin de Huantar",
+      "aliases": [],
+      "desc": "archaeological site in Peru",
+      "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aphrodisias",
+      "aliases": [],
+      "desc": "ancient city in Geyre, Aydın, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Aphrodisias",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edessa",
+      "aliases": [],
+      "desc": "ancient city in upper Mesopotamia, modern day Urfa, Southeast Turkey",
+      "url": "https://en.wikipedia.org/wiki/Edessa",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hedeby",
+      "aliases": [],
+      "desc": "historic fortified Viking town south of present-day Schleswig town in North Germany",
+      "url": "https://en.wikipedia.org/wiki/Hedeby",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nekhen",
+      "aliases": [],
+      "desc": "religious and political capital of Upper Egypt in Ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Hierakonpolis",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tus",
+      "aliases": [],
+      "desc": "ancient city in Iran",
+      "url": "https://en.wikipedia.org/wiki/Tus,_Iran",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Xanthos",
+      "aliases": [],
+      "desc": "ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Xanthos",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zubarah",
+      "aliases": [],
+      "desc": "ruined and deserted town in Qatar",
+      "url": "https://en.wikipedia.org/wiki/Zubarah",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alba Longa",
+      "aliases": [],
+      "desc": "ancient city of Latium in central Italy",
+      "url": "https://en.wikipedia.org/wiki/Alba_Longa",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ancient Corinth",
+      "aliases": [],
+      "desc": "city-state in ancient Greece",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Corinth",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dura-Europos",
+      "aliases": [],
+      "desc": "ancient Syrian city",
+      "url": "https://en.wikipedia.org/wiki/Dura-Europos",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tel Hazor",
+      "aliases": [],
+      "desc": "Archeological site in Israel",
+      "url": "https://en.wikipedia.org/wiki/Tel_Hazor",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Apamea",
+      "aliases": [],
+      "desc": "ancient city in Al-Suqaylabiyah, Syria",
+      "url": "https://en.wikipedia.org/wiki/Apamea,_Syria",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Herakleopolis Magna",
+      "aliases": [],
+      "desc": "archaeological site in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Heracleopolis_Magna",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Myra",
+      "aliases": [],
+      "desc": "ancient city of Lycia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Myra",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salamis",
+      "aliases": [],
+      "desc": "historical state on Cyprus and archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Salamis,_Cyprus",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anshan Persia",
+      "aliases": [],
+      "desc": "ancient city of Elam",
+      "url": "https://en.wikipedia.org/wiki/Anshan_(Persia)",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Veii",
+      "aliases": [],
+      "desc": "Etruscan city",
+      "url": "https://en.wikipedia.org/wiki/Veii",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Emmaus",
+      "aliases": [],
+      "desc": "village near Jerusalem where the risen Jesus appeared to two disciples (Luke 24); its site is disputed",
+      "url": "https://en.wikipedia.org/wiki/Emmaus",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Khami",
+      "aliases": [],
+      "desc": "ruined city and capital of the Kingdom of Butua",
+      "url": "https://en.wikipedia.org/wiki/Khami",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oxyrhynchus",
+      "aliases": [],
+      "desc": "city in Ptolemaic/Roman Egypt",
+      "url": "https://en.wikipedia.org/wiki/Oxyrhynchus",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Băile Herculane",
+      "aliases": [],
+      "desc": "town in Caraș-Severin County, Romania",
+      "url": "https://en.wikipedia.org/wiki/B%C4%83ile_Herculane",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elis",
+      "aliases": [],
+      "desc": "ancient city-state, capital city of the district of Elis",
+      "url": "https://en.wikipedia.org/wiki/Elis_(city)",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Plataea",
+      "aliases": [],
+      "desc": "ancient city, located in Greece in southeastern Boeotia",
+      "url": "https://en.wikipedia.org/wiki/Plataea",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Segesta",
+      "aliases": [],
+      "desc": "ancient city",
+      "url": "https://en.wikipedia.org/wiki/Segesta",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stageira",
+      "aliases": [],
+      "desc": "ancient city in Macedonia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Stagira_(ancient_city)",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tartessos",
+      "aliases": [],
+      "desc": "semi-mythical harbor city and the surrounding culture on the south coast of the Iberian Peninsula",
+      "url": "https://en.wikipedia.org/wiki/Tartessos",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tigranocerta",
+      "aliases": [],
+      "desc": "capital of the ancient Kingdom of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Tigranocerta",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kültepe",
+      "aliases": [],
+      "desc": "important Bronze Age administrative center in Turkey",
+      "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pi-Ramesses",
+      "aliases": [],
+      "desc": "The capital city of the ancient Egyptian 19th dynasty.",
+      "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shravasti",
+      "aliases": [],
+      "desc": "archaeological site in Uttar Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Shravasti",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Borsippa",
+      "aliases": [],
+      "desc": "ancient Babylonian city",
+      "url": "https://en.wikipedia.org/wiki/Borsippa",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Girsu",
+      "aliases": [],
+      "desc": "ancient Sumerian city",
+      "url": "https://en.wikipedia.org/wiki/Girsu",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Naucratis",
+      "aliases": [],
+      "desc": "city of Ancient Egypt, on the Canopic branch of the Nile river",
+      "url": "https://en.wikipedia.org/wiki/Naucratis",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Perge",
+      "aliases": [],
+      "desc": "ancient city of Pamphylia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Perga",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shechem",
+      "aliases": [],
+      "desc": "ancient Canaanite and Israelite city in central Samaria in the West Bank",
+      "url": "https://en.wikipedia.org/wiki/Shechem",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aelia Capitolina",
+      "aliases": [],
+      "desc": "former Roman colony",
+      "url": "https://en.wikipedia.org/wiki/Aelia_Capitolina",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Colossae",
+      "aliases": [],
+      "desc": "ancient city of Phrygia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Colossae",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Istakhr",
+      "aliases": [],
+      "desc": "An ancient city in Fars Province, Iran, a monument registered in the National Monuments List of Iran",
+      "url": "https://en.wikipedia.org/wiki/Istakhr",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Laodicea on the Lycus",
+      "aliases": [],
+      "desc": "ancient city of Phrygia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Laodicea_on_the_Lycus",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pelusium",
+      "aliases": [],
+      "desc": "ancient Egyptian archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Pelusium",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salona",
+      "aliases": [],
+      "desc": "ancient Roman city on the Dalmatian coast, in present Croatia",
+      "url": "https://en.wikipedia.org/wiki/Salona",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shiloh",
+      "aliases": [],
+      "desc": "Biblical city",
+      "url": "https://en.wikipedia.org/wiki/Shiloh_(biblical_city)",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adab",
+      "aliases": [],
+      "desc": "city in Sumer",
+      "url": "https://en.wikipedia.org/wiki/Adab_(city)",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cyzicus",
+      "aliases": [],
+      "desc": "ancient city of Mysia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Cyzicus",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nicopolis",
+      "aliases": [],
+      "desc": "ancient city founded by Augustus after the battle of Actium",
+      "url": "https://en.wikipedia.org/wiki/Nicopolis",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vindobona",
+      "aliases": [],
+      "desc": "former Celtic settlement and Roman military camp on the site of Vienna",
+      "url": "https://en.wikipedia.org/wiki/Vindobona",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Akrotiri",
+      "aliases": [],
+      "desc": "Bronze Age settlement on the volcanic Greek island of Santorini (Thera)",
+      "url": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alalakh",
+      "aliases": [],
+      "desc": "archaeological site in Reyhanlı, Hatay, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Alalakh",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baia",
+      "aliases": [],
+      "desc": "human settlement in Bacoli, Metropolitan City of Naples, Campania, Italy",
+      "url": "https://en.wikipedia.org/wiki/Baiae",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iram of the Pillars",
+      "aliases": [],
+      "desc": "lost city, region or tribe mentioned in the Quran",
+      "url": "https://en.wikipedia.org/wiki/Iram_of_the_Pillars",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarmizegetusa Regia",
+      "aliases": [],
+      "desc": "ancient Dacian settlement",
+      "url": "https://en.wikipedia.org/wiki/Sarmizegetusa_Regia",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tarraco",
+      "aliases": [],
+      "desc": "ancient city on the site of modern Tarragona, Catalonia, Spain",
+      "url": "https://en.wikipedia.org/wiki/Tarraco",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aspendos",
+      "aliases": [],
+      "desc": "ancient Greco-Roman city in Antalya province of Turkey",
+      "url": "https://en.wikipedia.org/wiki/Aspendos",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Assos",
+      "aliases": [],
+      "desc": "ancient city of Troas in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Assos",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gezer",
+      "aliases": [],
+      "desc": "archaeological site in the foothills of the Judaean Mountains",
+      "url": "https://en.wikipedia.org/wiki/Gezer",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Khanbaliq",
+      "aliases": [],
+      "desc": "capital of the Yuan dynasty within present-day Beijing",
+      "url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Klazomenai",
+      "aliases": [],
+      "desc": "ancient city of Ionia, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Klazomenai",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Magdala",
+      "aliases": [],
+      "desc": "ancient city, biblical location",
+      "url": "https://en.wikipedia.org/wiki/Magdala",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Patara",
+      "aliases": [],
+      "desc": "Lycian settlement on the Mediterranean coast of Turkey",
+      "url": "https://en.wikipedia.org/wiki/Patara_(Lycia)",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thyatira",
+      "aliases": [],
+      "desc": "ancient city of Caria in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Thyatira",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Antioch of Pisidia",
+      "aliases": [],
+      "desc": "ancient city of Pisidia, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Antioch_of_Pisidia",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eburones",
+      "aliases": [],
+      "desc": "Germanic tribe",
+      "url": "https://en.wikipedia.org/wiki/Eburones",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gath",
+      "aliases": [],
+      "desc": "ancient city and archaeological site mentioned in the Bible and in Akkadian sources",
+      "url": "https://en.wikipedia.org/wiki/Gath_(city)",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kapilavastu",
+      "aliases": [],
+      "desc": "ancient Buddhist city",
+      "url": "https://en.wikipedia.org/wiki/Kapilavastu_(ancient_city)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Malkara",
+      "aliases": [],
+      "desc": "district of Tekirdağ, northwestern Turkey",
+      "url": "https://en.wikipedia.org/wiki/Malkara",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Perperikon",
+      "aliases": [],
+      "desc": "archaeological site in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Perperikon",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sepphoris",
+      "aliases": [],
+      "desc": "ancient city in Israel",
+      "url": "https://en.wikipedia.org/wiki/Sepphoris",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Batavia",
+      "aliases": [],
+      "desc": "capital of the Dutch East Indies (1619–1949), now the city of Jakarta",
+      "url": "https://en.wikipedia.org/wiki/Batavia,_Dutch_East_Indies",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Calydon",
+      "aliases": [],
+      "desc": "ancient Greek city in Aetolia",
+      "url": "https://en.wikipedia.org/wiki/Calydon",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gundeshapur",
+      "aliases": [],
+      "desc": "Sassanid city in Dezful County, Iranian national heritage site",
+      "url": "https://en.wikipedia.org/wiki/Gundeshapur",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iolcos",
+      "aliases": [],
+      "desc": "ancient city of Magnesia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Iolcus",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Olynthus",
+      "aliases": [],
+      "desc": "ancient city in Chalkidiki, Greece",
+      "url": "https://en.wikipedia.org/wiki/Olynthus",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Suyab",
+      "aliases": [],
+      "desc": "ancient Silk Road city",
+      "url": "https://en.wikipedia.org/wiki/Suyab",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tegea",
+      "aliases": [],
+      "desc": "ancient polis and archaeological site in Peloponnese, Greece",
+      "url": "https://en.wikipedia.org/wiki/Tegea",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Teos",
+      "aliases": [],
+      "desc": "maritime city of Ionia",
+      "url": "https://en.wikipedia.org/wiki/Teos",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Uplistsikhe",
+      "aliases": [],
+      "desc": "ancient city in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Uplistsikhe",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Olbia",
+      "aliases": [],
+      "desc": "ancient Greek city and archaeological site in Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Pontic_Olbia",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Panticapaeum",
+      "aliases": [],
+      "desc": "ancient Greek city and capital of the Bosporan Kingdom, located in modern Kerch, Crimea",
+      "url": "https://en.wikipedia.org/wiki/Pantikapaion",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Samosata",
+      "aliases": [],
+      "desc": "ancient city of Commagene, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Samosata",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ambracia",
+      "aliases": [],
+      "desc": "ancient city in Greece",
+      "url": "https://en.wikipedia.org/wiki/Ambracia",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ciudad Perdida",
+      "aliases": [],
+      "desc": "lost city",
+      "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dorestad",
+      "aliases": [],
+      "desc": "medieval emporium in the province of Utrecht, Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Dorestad",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Heracleion",
+      "aliases": [],
+      "desc": "ancient Egyptian city, now submerged, near Abukir",
+      "url": "https://en.wikipedia.org/wiki/Heracleion",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Potidaea",
+      "aliases": [],
+      "desc": "ancient city of Chalcidice",
+      "url": "https://en.wikipedia.org/wiki/Potidaea",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anazarbus",
+      "aliases": [],
+      "desc": "ancient city of Cilicia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Anazarbus",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hermonthis",
+      "aliases": [],
+      "desc": "town in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Armant,_Egypt",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kydonia",
+      "aliases": [],
+      "desc": "ancient city in Crete, Greece",
+      "url": "https://en.wikipedia.org/wiki/Kydonia",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pythagoreion",
+      "aliases": [],
+      "desc": "ancient fortified port in Samos, Greece",
+      "url": "https://en.wikipedia.org/wiki/Pythagoreion",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stobi",
+      "aliases": [],
+      "desc": "archaeological site in North Macedonia, ancient town of Paeonia",
+      "url": "https://en.wikipedia.org/wiki/Stobi",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amorium",
+      "aliases": [],
+      "desc": "ancient city, today in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Amorium",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Demetrias",
+      "aliases": [],
+      "desc": "ancient Greek city of Magnesia",
+      "url": "https://en.wikipedia.org/wiki/Demetrias",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fidenae",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Fidenae",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Helike",
+      "aliases": [],
+      "desc": "ancient city of Achaia, identified with an archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Helike",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mandu",
+      "aliases": [],
+      "desc": "uninhabited ancient city in the present-day Mandav area of the Dhar district, Madhya Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Mandu,_Madhya_Pradesh",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Messene",
+      "aliases": [],
+      "desc": "ancient Greek city in Peloponnese",
+      "url": "https://en.wikipedia.org/wiki/Messene",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pithom",
+      "aliases": [],
+      "desc": "ancient city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Pithom",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Seuthopolis",
+      "aliases": [],
+      "desc": "archeological site in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Seuthopolis",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vulci",
+      "aliases": [],
+      "desc": "Etruscan city",
+      "url": "https://en.wikipedia.org/wiki/Vulci",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Akshak",
+      "aliases": [],
+      "desc": "city-state in ancient Mesopotamian region",
+      "url": "https://en.wikipedia.org/wiki/Akshak",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alexandria Troas",
+      "aliases": [],
+      "desc": "ancient city of Troas in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Alexandria_Troas",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Armaztsikhe",
+      "aliases": [],
+      "desc": "ancient Georgian city",
+      "url": "https://en.wikipedia.org/wiki/Armazi",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aulis",
+      "aliases": [],
+      "desc": "ancient Greek port and sanctuary",
+      "url": "https://en.wikipedia.org/wiki/Aulis_(ancient_Greece)",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Emar",
+      "aliases": [],
+      "desc": "archaeological site in northern Syria",
+      "url": "https://en.wikipedia.org/wiki/Emar",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hecatompylos",
+      "aliases": [],
+      "desc": "former city in Persia",
+      "url": "https://en.wikipedia.org/wiki/Qumis,_Iran",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hippos",
+      "aliases": [],
+      "desc": "ancient city in Golan Heights",
+      "url": "https://en.wikipedia.org/wiki/Hippos_(ancient_site)",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Itjtawy",
+      "aliases": [],
+      "desc": "City in Ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Itjtawy",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Justiniana Prima",
+      "aliases": [],
+      "desc": "ancient city in Serbia",
+      "url": "https://en.wikipedia.org/wiki/Justiniana_Prima",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lampsacus",
+      "aliases": [],
+      "desc": "ancient city of Troas in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Lampsacus",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lixus",
+      "aliases": [],
+      "desc": "archaeological site in Morocco",
+      "url": "https://en.wikipedia.org/wiki/Lixus_(ancient_city)",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Mediolanum",
+      "aliases": [],
+      "desc": "ancient Milan, an Insubrian, later Roman city",
+      "url": "https://en.wikipedia.org/wiki/Mediolanum",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Olympos",
+      "aliases": [],
+      "desc": "ancient city of Lycia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Olympus_(Lycia)",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Termessus",
+      "aliases": [],
+      "desc": "ancient city of Pamphylia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Termessos",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Verulamium",
+      "aliases": [],
+      "desc": "ancient town in Roman Britain in St. Albans",
+      "url": "https://en.wikipedia.org/wiki/Verulamium",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Zeugma",
+      "aliases": [],
+      "desc": "ancient city of Commagene, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Zeugma_(Commagene)",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Cirta",
+      "aliases": [],
+      "desc": "major ancient city of Numidia, now Constantine in Algeria",
+      "url": "https://en.wikipedia.org/wiki/Cirta",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Emona",
+      "aliases": [],
+      "desc": "ancient city in Roman Italia, now Ljubljana",
+      "url": "https://en.wikipedia.org/wiki/Emona",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Gortyn",
+      "aliases": [],
+      "desc": "ancient city in Crete, Greece",
+      "url": "https://en.wikipedia.org/wiki/Gortyna",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Heshbon",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Heshbon",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Histria",
+      "aliases": [],
+      "desc": "ancient Greek city on the western coast of the Black Sea",
+      "url": "https://en.wikipedia.org/wiki/Histria_(ancient_city)",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Kaunos",
+      "aliases": [],
+      "desc": "ancient city in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Kaunos",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Magnesia ad Sipylum",
+      "aliases": [],
+      "desc": "ancient city of Lydia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Magnesia_ad_Sipylum",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Phlius",
+      "aliases": [],
+      "desc": "ancient city in Corinthia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Phlius",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Populonia",
+      "aliases": [],
+      "desc": "frazione of Italy",
+      "url": "https://en.wikipedia.org/wiki/Populonia",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Sagalassos",
+      "aliases": [],
+      "desc": "ancient city of Pisidia in modern-day Turkey; tentative UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Sagalassos",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Soluntum",
+      "aliases": [],
+      "desc": "ancient city on the northern coast of Sicily",
+      "url": "https://en.wikipedia.org/wiki/Soluntum",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Washukanni",
+      "aliases": [],
+      "desc": "capital of the Hurrian kingdom of Mitanni",
+      "url": "https://en.wikipedia.org/wiki/Wa%C5%A1%C5%A1ukanni",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Aizanoi",
+      "aliases": [],
+      "desc": "ancient Greek city in western Anatolia",
+      "url": "https://en.wikipedia.org/wiki/Aizanoi",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexandria Bucephalous",
+      "aliases": [],
+      "desc": "ancient city founded by Alexander the Great in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Boukephala_and_Nikaia",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexandria Eschate",
+      "aliases": [],
+      "desc": "city founded by Alexander the Great, at the south-western end of the Fergana Valley (modern Tajikistan) in August 329 BCE",
+      "url": "https://en.wikipedia.org/wiki/Alexandria_Eschate",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Kussara",
+      "aliases": [],
+      "desc": "Bronze Age kingdom in Anatolia",
+      "url": "https://en.wikipedia.org/wiki/Kussara",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Nicopolis ad Istrum",
+      "aliases": [],
+      "desc": "ancient Roman city in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Nicopolis_ad_Istrum",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Opis",
+      "aliases": [],
+      "desc": "ancient city of Mesopotamia",
+      "url": "https://en.wikipedia.org/wiki/Opis",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Pherae",
+      "aliases": [],
+      "desc": "ancient city of Thessaly",
+      "url": "https://en.wikipedia.org/wiki/Pherae",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Ptolemais",
+      "aliases": [],
+      "desc": "one of the ancient capitals of Cyrenaica",
+      "url": "https://en.wikipedia.org/wiki/Ptolemais,_Cyrenaica",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Scythian Neapolis",
+      "aliases": [],
+      "desc": "human settlement in Simferopol, Republic of Crimea, Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Scythian_Neapolis",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Tauresium",
+      "aliases": [],
+      "desc": "ancient city and site near Gradiste, North Macedonia",
+      "url": "https://en.wikipedia.org/wiki/Tauresium",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Tipasa",
+      "aliases": [],
+      "desc": "World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Tipasa",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Crocodilopolis",
+      "aliases": [],
+      "desc": "ancient city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Crocodilopolis",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Kameiros",
+      "aliases": [],
+      "desc": "ancient Greek city",
+      "url": "https://en.wikipedia.org/wiki/Camirus",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Aten",
+      "aliases": [],
+      "desc": "archeological site",
+      "url": "https://en.wikipedia.org/wiki/Aten_(city)",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Augusta Treverorum",
+      "aliases": [],
+      "desc": "Roman site, in modern-day Trier, Germany",
+      "url": "https://en.wikipedia.org/wiki/Augusta_Treverorum",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Cardia",
+      "aliases": [],
+      "desc": "ancient city of Thrace in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Cardia_(Thrace)",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Ekallatum",
+      "aliases": [],
+      "desc": "ancient city in upper Mesopotamia",
+      "url": "https://en.wikipedia.org/wiki/Ekallatum",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Idalion",
+      "aliases": [],
+      "desc": "ancient city in Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Idalion",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Lavinium",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Lavinium",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Myus",
+      "aliases": [],
+      "desc": "ancient city of Caria in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Myus",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Nova Roma",
+      "aliases": [],
+      "desc": "ancient place name, later known as Constantinople and then as Istanbul",
+      "url": "https://en.wikipedia.org/wiki/New_Rome",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Pessinus",
+      "aliases": [],
+      "desc": "ancient city and archaeological site in Turkey at modern Ballıhisar",
+      "url": "https://en.wikipedia.org/wiki/Pessinus",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Pumbedita",
+      "aliases": [],
+      "desc": "ancient city in modern-day Iraq",
+      "url": "https://en.wikipedia.org/wiki/Pumbedita",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Qinnasrin",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Qinnasrin",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Ulpia Traiana Sarmizegetusa",
+      "aliases": [],
+      "desc": "ancient Roman settlement",
+      "url": "https://en.wikipedia.org/wiki/Ulpia_Traiana_Sarmizegetusa",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Virunum",
+      "aliases": [],
+      "desc": "Roman settlement in the province of Noricum (modern-day Austria)",
+      "url": "https://en.wikipedia.org/wiki/Virunum",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Acanthus",
+      "aliases": [],
+      "desc": "ancient Greek city",
+      "url": "https://en.wikipedia.org/wiki/Akanthos_(Greece)",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Armavir",
+      "aliases": [],
+      "desc": "historical capital",
+      "url": "https://en.wikipedia.org/wiki/Armavir_(ancient_city)",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Barca",
+      "aliases": [],
+      "desc": "ancient city of Libya",
+      "url": "https://en.wikipedia.org/wiki/Barca_(ancient_city)",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Caesarea Philippi",
+      "aliases": [],
+      "desc": "ancient Roman city",
+      "url": "https://en.wikipedia.org/wiki/Caesarea_Philippi",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Letopolis",
+      "aliases": [],
+      "desc": "ancient city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Letopolis",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Perinthus",
+      "aliases": [],
+      "desc": "ancient city of Thrace in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Perinthus",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Tarḫuntašša",
+      "aliases": [],
+      "desc": "former Hittite country",
+      "url": "https://en.wikipedia.org/wiki/Tar%E1%B8%ABunta%C5%A1%C5%A1a",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Zincirli Höyük",
+      "aliases": [],
+      "desc": "former country and archaeological site in Islahiye, Gaziantep, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Sam%CA%BEal",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexandria on the Caucasus",
+      "aliases": [],
+      "desc": "colony of Alexander the Great on the Hindu-Kush mountains",
+      "url": "https://en.wikipedia.org/wiki/Alexandria_in_the_Caucasus",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Amnisos",
+      "aliases": [],
+      "desc": "ancient Minoan settlement",
+      "url": "https://en.wikipedia.org/wiki/Amnisos",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Anbar",
+      "aliases": [],
+      "desc": "former town in Al Anbar, Iraq",
+      "url": "https://en.wikipedia.org/wiki/Anbar_(town)",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Dorylaeum",
+      "aliases": [],
+      "desc": "ancient city of Phrygia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Dorylaeum",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Durankulak archaeological complex",
+      "aliases": [],
+      "desc": "archaeological site in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Durankulak_(archaeological_site)",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Durlach",
+      "aliases": [],
+      "desc": "borough of the German city of Karlsruhe",
+      "url": "https://en.wikipedia.org/wiki/Durlach",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Gadara",
+      "aliases": [],
+      "desc": "archaeological site in Jordan, former city of the ancient Decapolis",
+      "url": "https://en.wikipedia.org/wiki/Gadara",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Hariharalaya",
+      "aliases": [],
+      "desc": "ancient Hindu city of Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Hariharalaya",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Heraclea Lucania",
+      "aliases": [],
+      "desc": "ancient city of Magna Graecia",
+      "url": "https://en.wikipedia.org/wiki/Heraclea_(Lucania)",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Orchomenus",
+      "aliases": [],
+      "desc": "ancient Greek city-state of Arcadia",
+      "url": "https://en.wikipedia.org/wiki/Orchomenus_(Arcadia)",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Tharros",
+      "aliases": [],
+      "desc": "ancient city on the west coast of Sardinia, Italy",
+      "url": "https://en.wikipedia.org/wiki/Tharros",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Timna",
+      "aliases": [],
+      "desc": "human settlement in Yemen",
+      "url": "https://en.wikipedia.org/wiki/Timna",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Yervandashat",
+      "aliases": [],
+      "desc": "historical capital of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Yervandashat_(ancient_city)",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Zoara",
+      "aliases": [],
+      "desc": "biblical location",
+      "url": "https://en.wikipedia.org/wiki/Zoara",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Adramyttion",
+      "aliases": [],
+      "desc": "ancient city of Aeolis in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Adramyttium",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Altinum",
+      "aliases": [],
+      "desc": "ancient city in Veneto and archaeological site in the Italian municipality of Quarto d'Altino (VE)",
+      "url": "https://en.wikipedia.org/wiki/Altinum",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Ancient Argishtikhinili",
+      "aliases": [],
+      "desc": "cultural heritage monument of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Argi%C5%A1ti%E1%B8%ABinili",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Asine",
+      "aliases": [],
+      "desc": "ancient Greek city of Argolis",
+      "url": "https://en.wikipedia.org/wiki/Asine",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Charax Spasinu",
+      "aliases": [],
+      "desc": "ancient port at the head of the Persian Gulf, and the capital of the ancient kingdom of Characene",
+      "url": "https://en.wikipedia.org/wiki/Charax_Spasinu",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Circesium",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Circesium",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Cynopolis",
+      "aliases": [],
+      "desc": "ancient city in Upper Egypt",
+      "url": "https://en.wikipedia.org/wiki/Cynopolis",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "En Esur",
+      "aliases": [],
+      "desc": "large Chalcolithic village and Early Bronze Age city, Israel",
+      "url": "https://en.wikipedia.org/wiki/%27En_Esur",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Gerar",
+      "aliases": [],
+      "desc": "Philistine town",
+      "url": "https://en.wikipedia.org/wiki/Gerar",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Gerrha",
+      "aliases": [],
+      "desc": "ancient coastal city of Arabia",
+      "url": "https://en.wikipedia.org/wiki/Gerrha",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Hadrumetum",
+      "aliases": [],
+      "desc": "ancient city in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Hadrumetum",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Marcianopolis",
+      "aliases": [],
+      "desc": "ancient Roman city in Thracia",
+      "url": "https://en.wikipedia.org/wiki/Marcianopolis",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Nora",
+      "aliases": [],
+      "desc": "ancient city in today's Pula, Sardinia, Italy",
+      "url": "https://en.wikipedia.org/wiki/Nora,_Italy",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Paikend",
+      "aliases": [],
+      "desc": "human settlement in Uzbekistan",
+      "url": "https://en.wikipedia.org/wiki/Paykend",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Phoenice",
+      "aliases": [],
+      "desc": "ancient city and archaeological site in Albania",
+      "url": "https://en.wikipedia.org/wiki/Phoenice",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Ptolemais Hermiou",
+      "aliases": [],
+      "desc": "ancient city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Ptolemais_Hermiou",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Raphana",
+      "aliases": [],
+      "desc": "ancient Settlement probably in Syria",
+      "url": "https://en.wikipedia.org/wiki/Raphana",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Sis",
+      "aliases": [],
+      "desc": "ancient city",
+      "url": "https://en.wikipedia.org/wiki/Sis_(ancient_city)",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Solnitsata",
+      "aliases": [],
+      "desc": "prehistoric town near Provadia, Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Solnitsata",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Akhsikath",
+      "aliases": [],
+      "desc": "Tentative World Heritage Site in Uzbekistan",
+      "url": "https://en.wikipedia.org/wiki/Akhsikath",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Amyclae",
+      "aliases": [],
+      "desc": "ancient settlement and Apollo sanctuary in Lakonoia",
+      "url": "https://en.wikipedia.org/wiki/Amyclae",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Antigonia",
+      "aliases": [],
+      "desc": "ancient town of Epirus",
+      "url": "https://en.wikipedia.org/wiki/Antigonia_(Chaonia)",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Chinkultic",
+      "aliases": [],
+      "desc": "Maya site in Chiapas, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Chinkultic",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Doclea",
+      "aliases": [],
+      "desc": "archaeological site in Montenegro",
+      "url": "https://en.wikipedia.org/wiki/Doclea_(Illyria)",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Elateia",
+      "aliases": [],
+      "desc": "ancient city of Phokis",
+      "url": "https://en.wikipedia.org/wiki/Elateia",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Gnatia",
+      "aliases": [],
+      "desc": "archaeological site in Italy",
+      "url": "https://en.wikipedia.org/wiki/Gnatia",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Halabiye",
+      "aliases": [],
+      "desc": "archaeological site in Deir ez-Zor, Syria",
+      "url": "https://en.wikipedia.org/wiki/Halabiye",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Hoa Lư Ancient Capital",
+      "aliases": [],
+      "desc": "ancient capital of Vietnam",
+      "url": "https://en.wikipedia.org/wiki/Hoa_L%C6%B0_Ancient_Capital",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Lato",
+      "aliases": [],
+      "desc": "ancient city of Crete",
+      "url": "https://en.wikipedia.org/wiki/Lato",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Narona",
+      "aliases": [],
+      "desc": "ancient city",
+      "url": "https://en.wikipedia.org/wiki/Narona",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Nymphaion",
+      "aliases": [],
+      "desc": "ancient Greek colony in the Crimea",
+      "url": "https://en.wikipedia.org/wiki/Nymphaion_(Crimea)",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Pinara",
+      "aliases": [],
+      "desc": "large ancient city of Lycia",
+      "url": "https://en.wikipedia.org/wiki/Pinara",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Satala",
+      "aliases": [],
+      "desc": "location in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Satala",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Sharuhen",
+      "aliases": [],
+      "desc": "archaeological site in Southern District, Israel",
+      "url": "https://en.wikipedia.org/wiki/Sharuhen",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Sri Ksetra Kingdom",
+      "aliases": [],
+      "desc": "ancient Pyu city-state in Southern Burma",
+      "url": "https://en.wikipedia.org/wiki/Sri_Ksetra_kingdom",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Tamassos",
+      "aliases": [],
+      "desc": "Iron age city-state on Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Tamassos",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Thagaste",
+      "aliases": [],
+      "desc": "ancient city",
+      "url": "https://en.wikipedia.org/wiki/Thagaste",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Tlos",
+      "aliases": [],
+      "desc": "Lycian ruins in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Tlos",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Volsinii",
+      "aliases": [],
+      "desc": "ancient Etruscan city",
+      "url": "https://en.wikipedia.org/wiki/Volsinii",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Zvartnots",
+      "aliases": [],
+      "desc": "Town in Armavir, Armenia",
+      "url": "https://en.wikipedia.org/wiki/Zvartnots,_Armenia",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Abila",
+      "aliases": [],
+      "desc": "ancient city",
+      "url": "https://en.wikipedia.org/wiki/Abila_(Decapolis)",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Abiward",
+      "aliases": [],
+      "desc": "archaeological site in Turmenistan, ancient Sassanid city",
+      "url": "https://en.wikipedia.org/wiki/Abiward",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Abritus",
+      "aliases": [],
+      "desc": "Ruins of a Roman city in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Abritus",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexandria Arachosia",
+      "aliases": [],
+      "desc": "ancient Greek city, site of modern-day Kandahar, Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Alexandria_Arachosia",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexandria on the Indus",
+      "aliases": [],
+      "desc": "Greek settlement in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Alexandria_on_the_Indus",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Apamea Myrlea",
+      "aliases": [],
+      "desc": "ancient city of Bithynia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Apamea_Myrlea",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Cassandreia",
+      "aliases": [],
+      "desc": "ancient Macedonian city on site of Potidaea",
+      "url": "https://en.wikipedia.org/wiki/Cassandreia",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Dascylium",
+      "aliases": [],
+      "desc": "ancient city of Mysia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Dascylium",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Eryx",
+      "aliases": [],
+      "desc": "ancient city of Sicily",
+      "url": "https://en.wikipedia.org/wiki/Eryx_(city)",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Heraclea Sintica",
+      "aliases": [],
+      "desc": "ancient city, archaeological site in southwestern Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Heraclea_Sintica",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Kazallu",
+      "aliases": [],
+      "desc": "ancient Human Settlement",
+      "url": "https://en.wikipedia.org/wiki/Kazallu",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Olous",
+      "aliases": [],
+      "desc": "sunken settlement in Greece",
+      "url": "https://en.wikipedia.org/wiki/Olous",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Pagasae",
+      "aliases": [],
+      "desc": "ancient Greek city in Magnesia, Thessaly",
+      "url": "https://en.wikipedia.org/wiki/Pagasae",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Parium",
+      "aliases": [],
+      "desc": "ancient city of Troas in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Parium",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "Trachis",
+      "aliases": [],
+      "desc": "region and city-state in ancient Greece",
+      "url": "https://en.wikipedia.org/wiki/Trachis",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Tylis",
+      "aliases": [],
+      "desc": "ancient Celtic city in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Tylis",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Zemar",
+      "aliases": [],
+      "desc": "former city of Phoenicia",
+      "url": "https://en.wikipedia.org/wiki/Sumur_(Levant)",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Aeculanum",
+      "aliases": [],
+      "desc": "ancient town in Italy",
+      "url": "https://en.wikipedia.org/wiki/Aeclanum",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Aegae",
+      "aliases": [],
+      "desc": "ancient city of Cilicia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Aegae_(Cilicia)",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Aigai",
+      "aliases": [],
+      "desc": "ancient Macedonian capital",
+      "url": "https://en.wikipedia.org/wiki/Aegae_(Macedonia)",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Al-Qādisiyyah",
+      "aliases": [],
+      "desc": "ancient city in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Al-Qadisiyyah_(historical_city)",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Aptera",
+      "aliases": [],
+      "desc": "ancient city in western Crete, Greece",
+      "url": "https://en.wikipedia.org/wiki/Aptera_(Greece)",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Arsamosata",
+      "aliases": [],
+      "desc": "ancient city of Sophene",
+      "url": "https://en.wikipedia.org/wiki/Arsamosata",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Atarneus",
+      "aliases": [],
+      "desc": "ancient city of Ionia, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Atarneus",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Cleonae",
+      "aliases": [],
+      "desc": "ancient polis between Argos and Corinth",
+      "url": "https://en.wikipedia.org/wiki/Cleonae_(Argolis)",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Dambadeniya",
+      "aliases": [],
+      "desc": "ancient city in Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Dambadeniya",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Dyme",
+      "aliases": [],
+      "desc": "ancient Greek city in Achaea",
+      "url": "https://en.wikipedia.org/wiki/Dyme",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Eion",
+      "aliases": [],
+      "desc": "ancient city on the Strymon river, Greece",
+      "url": "https://en.wikipedia.org/wiki/Eion",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Elaiussa Sebaste",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Elaiussa_Sebaste",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Eleutherna (ancient city)",
+      "aliases": [],
+      "desc": "archaeological site of Crete",
+      "url": "https://en.wikipedia.org/wiki/Eleutherna",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Epidamnos",
+      "aliases": [],
+      "desc": "Greek colonial city in South Illyria",
+      "url": "https://en.wikipedia.org/wiki/Epidamnos",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Grumentum",
+      "aliases": [],
+      "desc": "ancient city and archaeological site in Italy",
+      "url": "https://en.wikipedia.org/wiki/Grumentum",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Helenopolis",
+      "aliases": [],
+      "desc": "ancient city of Bithynia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Helenopolis_(Bithynia)",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Hu",
+      "aliases": [],
+      "desc": "ancient city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Hu,_Egypt",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Huaca del Sol",
+      "aliases": [],
+      "desc": "protected area",
+      "url": "https://en.wikipedia.org/wiki/Huaca_del_Sol",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Iulia Valentia Banasa",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Iulia_Valentia_Banasa",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Kabalaka",
+      "aliases": [],
+      "desc": "historic human settlement in Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Qabala_castle",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Leontopolis",
+      "aliases": [],
+      "desc": "archaeological site in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Leontopolis_(Heliopolis)",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Mende",
+      "aliases": [],
+      "desc": "ancient Greek city",
+      "url": "https://en.wikipedia.org/wiki/Mende_(Chalcidice)",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Mogontiacum",
+      "aliases": [],
+      "desc": "the Roman fort at the present location of the German city of Mainz",
+      "url": "https://en.wikipedia.org/wiki/Mogontiacum",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Noreia",
+      "aliases": [],
+      "desc": "ancient lost city in the eastern Alps",
+      "url": "https://en.wikipedia.org/wiki/Noreia",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Phalasarna",
+      "aliases": [],
+      "desc": "ancient city and polis in Crete, Greece",
+      "url": "https://en.wikipedia.org/wiki/Falasarna",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Pisa",
+      "aliases": [],
+      "desc": "city-state of Greece, suppressed by Elis",
+      "url": "https://en.wikipedia.org/wiki/Pisa,_Greece",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Purushanda",
+      "aliases": [],
+      "desc": "former populated place in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Purushanda",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Sagala",
+      "aliases": [],
+      "desc": "ancient city in the Indian subcontinent where Sialkot, Pakistan, is today",
+      "url": "https://en.wikipedia.org/wiki/Sagala",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Sinuessa",
+      "aliases": [],
+      "desc": "ancient city in Campania",
+      "url": "https://en.wikipedia.org/wiki/Sinuessa",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Sirwah",
+      "aliases": [],
+      "desc": "ancient city in Yemen",
+      "url": "https://en.wikipedia.org/wiki/Sirwah",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Thapsus",
+      "aliases": [],
+      "desc": "city of Ancient Rome",
+      "url": "https://en.wikipedia.org/wiki/Thapsus",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Zama Regia",
+      "aliases": [],
+      "desc": "battleground of the Battle of Zama, the final battle in the Second Punic War",
+      "url": "https://en.wikipedia.org/wiki/Zama_(Tunisia)",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Alahan Monastery",
+      "aliases": [],
+      "desc": "Tentative UNESCO World Heritage Site in Mut, Mersin, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Alahan_Monastery",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Ankuwa",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Ankuwa",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Antandrus",
+      "aliases": [],
+      "desc": "ancient city of Troas in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Antandrus",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Arycanda",
+      "aliases": [],
+      "desc": "ancient city of Pamphylia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Arycanda",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Augusta Bilbilis",
+      "aliases": [],
+      "desc": "city of Ancient Rome in Hispania",
+      "url": "https://en.wikipedia.org/wiki/Bilbilis",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Azougui",
+      "aliases": [],
+      "desc": "site of the first capital of the Almoravids in the Adrar Region, Mauritania",
+      "url": "https://en.wikipedia.org/wiki/Azougui",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Bovillae",
+      "aliases": [],
+      "desc": "ancient town of Latium, currently part of Marino, in the Province of Rome",
+      "url": "https://en.wikipedia.org/wiki/Bovillae",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Chemtou",
+      "aliases": [],
+      "desc": "archaeological site of Simitthu in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Chemtou",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Collatia",
+      "aliases": [],
+      "desc": "lost ancient Italian settlement on the Aniene",
+      "url": "https://en.wikipedia.org/wiki/Collatia",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Develtos",
+      "aliases": [],
+      "desc": "human settlement in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Develtos",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Eski-Kermen",
+      "aliases": [],
+      "desc": "medieval cave town and fortress in Crimea (6th–13th century)",
+      "url": "https://en.wikipedia.org/wiki/Eski-Kermen",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Gelonus",
+      "aliases": [],
+      "desc": "ancient city, capital of the Gelonians",
+      "url": "https://en.wikipedia.org/wiki/Gelonus",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Golan",
+      "aliases": [],
+      "desc": "ancient city",
+      "url": "https://en.wikipedia.org/wiki/Golan",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Heraclea in Trachis",
+      "aliases": [],
+      "desc": "ancient city of central Greece",
+      "url": "https://en.wikipedia.org/wiki/Heraclea_in_Trachis",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Koroneia",
+      "aliases": [],
+      "desc": "ancient city in Boeotia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Coroneia_(Boeotia)",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Lanuvium",
+      "aliases": [],
+      "desc": "ancient city and archaeological site in Lavinio, Italy",
+      "url": "https://en.wikipedia.org/wiki/Lanuvium",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Mesembria",
+      "aliases": [],
+      "desc": "an ancient Greek city on the Black Sea coast of Bulgaria, modern Nesebar",
+      "url": "https://en.wikipedia.org/wiki/Mesembria",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Midea",
+      "aliases": [],
+      "desc": "Bronze Age citadel in the Argolid, Greece",
+      "url": "https://en.wikipedia.org/wiki/Midea_(Argolid)",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Nysa",
+      "aliases": [],
+      "desc": "ancient city of Caria in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Nysa_on_the_Maeander",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Opus",
+      "aliases": [],
+      "desc": "ancient city in Greece",
+      "url": "https://en.wikipedia.org/wiki/Opus,_Greece",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Pitane",
+      "aliases": [],
+      "desc": "ancient city of Aeolis in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Pitane_(Aeolis)",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Rhacotis",
+      "aliases": [],
+      "desc": "ancient city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Rhacotis",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Roma Quadrata",
+      "aliases": [],
+      "desc": "name of the initial settlement at Rome—particularly its fortifications—traditionally credited to Romulus in the mid-8th century BC",
+      "url": "https://en.wikipedia.org/wiki/Roma_quadrata",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Samshvilde",
+      "aliases": [],
+      "desc": "ruined historical city in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Samshvilde",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Selge",
+      "aliases": [],
+      "desc": "archaeological site in Manavgat, Antalya, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Selge",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Sentinum",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Sentinum",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Siponto",
+      "aliases": [],
+      "desc": "human settlement in Manfredonia, Province of Foggia, Apulia, Italy",
+      "url": "https://en.wikipedia.org/wiki/Siponto",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Stratonicea",
+      "aliases": [],
+      "desc": "ancient city of Caria in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Stratonicea_(Caria)",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Tamuda",
+      "aliases": [],
+      "desc": "ancient city in the North of Morocco",
+      "url": "https://en.wikipedia.org/wiki/Tamuda",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Tell el-Balamun",
+      "aliases": [],
+      "desc": "village in Dakahlia Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Tell_el-Balamun",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Tell el-Hammam",
+      "aliases": [],
+      "desc": "Archaeological site in Jordan",
+      "url": "https://en.wikipedia.org/wiki/Tell_el-Hammam",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Alexandria Prophthasia",
+      "aliases": [],
+      "desc": "ancient city of Drangiana",
+      "url": "https://en.wikipedia.org/wiki/Alexandria_Prophthasia",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Allianoi",
+      "aliases": [],
+      "desc": "Ancient Roman settlement in modern Turkey",
+      "url": "https://en.wikipedia.org/wiki/Allianoi",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Anactorium",
+      "aliases": [],
+      "desc": "ancient town of Acarnania, Greece",
+      "url": "https://en.wikipedia.org/wiki/Anactorium",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Ancient Linzi",
+      "aliases": [],
+      "desc": "archaeological site in China",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Linzi",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Antiochia in Mesopotamia",
+      "aliases": [],
+      "desc": "ancient city of Osroene",
+      "url": "https://en.wikipedia.org/wiki/Constantia_(Osrhoene)",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Barbalissos",
+      "aliases": [],
+      "desc": "ancient city in Syria",
+      "url": "https://en.wikipedia.org/wiki/Balis_(Syria)",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Boura",
+      "aliases": [],
+      "desc": "ancient city in Achea, Greece",
+      "url": "https://en.wikipedia.org/wiki/Bura_(Achaea)",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Capera",
+      "aliases": [],
+      "desc": "ancient city in Cáceres Province, Extremadura, Spain",
+      "url": "https://en.wikipedia.org/wiki/C%C3%A1parra",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Carthago Nova",
+      "aliases": [],
+      "desc": "ancient city of Spain",
+      "url": "https://en.wikipedia.org/wiki/Carthago_Nova",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Caryanda",
+      "aliases": [],
+      "desc": "ancient city of Caria in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Caryanda",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Caudium",
+      "aliases": [],
+      "desc": "ancient city of the Samnites",
+      "url": "https://en.wikipedia.org/wiki/Caudium",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Comana Pontica",
+      "aliases": [],
+      "desc": "ancient city of Pontus, in modern-day Turkey, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Comana_Pontica",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "Cosa",
+      "aliases": [],
+      "desc": "Latin colony founded ca. 273 BCE",
+      "url": "https://en.wikipedia.org/wiki/Cosa",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "Crisa",
+      "aliases": [],
+      "desc": "ancient city in Phocis, Greece",
+      "url": "https://en.wikipedia.org/wiki/Crissa",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

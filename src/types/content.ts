@@ -1,74 +1,67 @@
-export type Tier = "common" | "uncommon" | "rare" | "deep";
+export type Tier = "common" | "uncommon" | "rare" | "deep" | "gem";
 
-export type LevelName =
+export type DepthLayer =
   | "Topsoil"
   | "Roots"
   | "Burrow"
   | "Bedrock"
-  | "The Vault";
+  | "The Vault"
+  | "The Core";
 
-export interface HoleIndexEntry {
-  n: number;
-  id: string;
-  theme: string;
-}
-
-export interface HoleAnswer {
+export interface PromptAnswer {
   name: string;
   aliases: string[];
   desc: string;
   url: string;
   rank: number;
   tier: Tier;
+  fact?: string;
 }
 
-export interface HoleLevel {
-  level: LevelName;
-  prompt: string;
-  answers: HoleAnswer[];
-}
-
-export interface HoleData {
+export interface PromptFile {
   id: string;
-  theme: string;
-  levels: HoleLevel[];
+  prompt: string;
+  topic: string;
+  answers: PromptAnswer[];
 }
 
-export interface LevelResult {
-  level: LevelName;
+export type ScheduleData = string[][];
+
+export interface PromptRunResult {
+  promptId: string;
   prompt: string;
+  topic: string;
   playerInput: string;
-  matchedAnswer: HoleAnswer | null;
+  matchedAnswer: PromptAnswer | null;
   tier: Tier | "miss";
   feet: number;
   totalAnswers: number;
-  gaveUp?: boolean;
-  outOfTries?: boolean;
+  deepestAnswer: PromptAnswer | null;
+  timedOut?: boolean;
+  skipped?: boolean;
 }
 
-export interface HoleRunResult {
-  holeNumber: number;
-  holeId: string;
-  theme: string;
+export interface DigRunResult {
+  digNumber: number;
   dateKey: string;
-  results: LevelResult[];
+  results: PromptRunResult[];
   totalFeet: number;
-  finalLevel: LevelName;
+  finalLayer: DepthLayer;
+}
+
+export interface DailyHistoryEntry {
+  dateKey: string;
+  digNumber: number;
+  totalFeet: number;
 }
 
 export interface PlayerStats {
   currentStreak: number;
   bestStreak: number;
-  holesPlayed: number;
+  digsPlayed: number;
   deepestDigEver: number;
   totalFeetAccumulated: number;
   lastCompletedDateKey: string | null;
-  lastCompletedHoleNumber: number | null;
-}
-
-export interface PendingSuggestion {
-  holeId: string;
-  level: LevelName;
-  inputText: string;
-  date: string;
+  lastCompletedDigNumber: number | null;
+  recentHistory: DailyHistoryEntry[];
 }

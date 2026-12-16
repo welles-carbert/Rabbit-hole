@@ -1,0 +1,3208 @@
+{
+  "id": "ghost-towns",
+  "prompt": "Name a ghost town",
+  "topic": "Lost Places",
+  "answers": [
+    {
+      "name": "Plymouth",
+      "aliases": [],
+      "desc": "de jure capital of Montserrat, West Indies, now a ghost town",
+      "url": "https://en.wikipedia.org/wiki/Plymouth,_Montserrat",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Craco",
+      "aliases": [],
+      "desc": "Italian comune",
+      "url": "https://en.wikipedia.org/wiki/Craco",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Centralia",
+      "aliases": [],
+      "desc": "borough and near-ghost town in Columbia County, Pennsylvania, United States",
+      "url": "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania",
+      "rank": 3,
+      "tier": "gem",
+      "fact": "An underground coal-seam fire has burned beneath this Pennsylvania town since 1962."
+    },
+    {
+      "name": "Roanoke Colony",
+      "aliases": [],
+      "desc": "former colony in present-day Dare County, North Carolina, US (1585–1590)",
+      "url": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Kolmanskop",
+      "aliases": [],
+      "desc": "city",
+      "url": "https://en.wikipedia.org/wiki/Kolmanskop",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Varosha",
+      "aliases": [],
+      "desc": "human settlement in Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Varosha,_Famagusta",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Bodie",
+      "aliases": [],
+      "desc": "ghost town in California, United States",
+      "url": "https://en.wikipedia.org/wiki/Bodie,_California",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "La Güera",
+      "aliases": [],
+      "desc": "ghost town in Western Sahara",
+      "url": "https://en.wikipedia.org/wiki/La_G%C3%BCera",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Oatman",
+      "aliases": [],
+      "desc": "census-designated place in Mohave County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Oatman,_Arizona",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Yuxarı Əskipara",
+      "aliases": [],
+      "desc": "village in the Qazakh District of Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Yukhari_Askipara",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Chinese Camp",
+      "aliases": [],
+      "desc": "census-designated place in Tuolumne County, California",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Camp,_California",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Bayport",
+      "aliases": [],
+      "desc": "census-designated place in Hernando County, Florida",
+      "url": "https://en.wikipedia.org/wiki/Bayport,_Florida",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Darwin",
+      "aliases": [],
+      "desc": "census-designated place in Inyo County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Darwin,_California",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Elkport",
+      "aliases": [],
+      "desc": "ghost town in Clayton County, Iowa",
+      "url": "https://en.wikipedia.org/wiki/Elkport,_Iowa",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Tuleta",
+      "aliases": [],
+      "desc": "census-designated place in Bee County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Tuleta,_Texas",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Keeler",
+      "aliases": [],
+      "desc": "census-designated place in Inyo County, California",
+      "url": "https://en.wikipedia.org/wiki/Keeler,_California",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Laupāhoehoe",
+      "aliases": [],
+      "desc": "human settlement in Hawaii County, Hawaii, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Laup%C4%81hoehoe,_Hawaii",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Picher",
+      "aliases": [],
+      "desc": "ghost town and former city in Ottawa County, northeastern Oklahoma, United States",
+      "url": "https://en.wikipedia.org/wiki/Picher,_Oklahoma",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Tehuacana",
+      "aliases": [],
+      "desc": "ghost town in Limestone County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Tehuacana,_Texas",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Thurmond",
+      "aliases": [],
+      "desc": "town in Fayette County, West Virginia",
+      "url": "https://en.wikipedia.org/wiki/Thurmond,_West_Virginia",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Cayuga",
+      "aliases": [],
+      "desc": "unincorporated community in Oklahoma, USA",
+      "url": "https://en.wikipedia.org/wiki/Cayuga,_Oklahoma",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Pyote",
+      "aliases": [],
+      "desc": "town in Ward County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Pyote,_Texas",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Shasta",
+      "aliases": [],
+      "desc": "town in Shasta County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Shasta,_California",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Verulamium",
+      "aliases": [],
+      "desc": "ancient town in Roman Britain in St. Albans",
+      "url": "https://en.wikipedia.org/wiki/Verulamium",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Eola",
+      "aliases": [],
+      "desc": "census-designated place in Polk County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Eola,_Oregon",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Rhyolite",
+      "aliases": [],
+      "desc": "ghost town in Nye County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Rhyolite,_Nevada",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Cardin",
+      "aliases": [],
+      "desc": "human settlement in Ottawa County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Cardin,_Oklahoma",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Caribou",
+      "aliases": [],
+      "desc": "census-designated place in Plumas County, California",
+      "url": "https://en.wikipedia.org/wiki/Caribou,_California",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Carter",
+      "aliases": [],
+      "desc": "unincorporated community in Chouteau County, Montana",
+      "url": "https://en.wikipedia.org/wiki/Carter,_Montana",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Treece",
+      "aliases": [],
+      "desc": "ghost town in Cherokee County, Kansas, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Treece,_Kansas",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Chisana",
+      "aliases": [],
+      "desc": "human settlement in Valdez–Cordova Census Area, Alaska, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Chisana,_Alaska",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Terlingua",
+      "aliases": [],
+      "desc": "census-designated place in Brewster County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Terlingua,_Texas",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "White Hills",
+      "aliases": [],
+      "desc": "census-designated place in Mohave County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/White_Hills,_Arizona",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Avard",
+      "aliases": [],
+      "desc": "human settlement in Woods County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Avard,_Oklahoma",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Hackberry",
+      "aliases": [],
+      "desc": "ghost town in Mohave County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Hackberry,_Arizona",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Iultin",
+      "aliases": [],
+      "desc": "administrative territorial entity of Russia",
+      "url": "https://en.wikipedia.org/wiki/Iultin",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Kerby",
+      "aliases": [],
+      "desc": "census-designated place in Josephine County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Kerby,_Oregon",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Hanford",
+      "aliases": [],
+      "desc": "ghost town in Benton County, Washington, United States",
+      "url": "https://en.wikipedia.org/wiki/Hanford,_Washington",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Illorsuit",
+      "aliases": [],
+      "desc": "place on Illorsuit Island in Avannaata, Greenland, Kingdom of Denmark",
+      "url": "https://en.wikipedia.org/wiki/Illorsuit",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Nuugaatsiaq",
+      "aliases": [],
+      "desc": "abandoned settlement in Greenland",
+      "url": "https://en.wikipedia.org/wiki/Nuugaatsiaq",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Preston",
+      "aliases": [],
+      "desc": "prominent town located on the Red River in North Texas",
+      "url": "https://en.wikipedia.org/wiki/Preston,_Texas",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Table Rock",
+      "aliases": [],
+      "desc": "unincorporated community in Sweetwater County, Wyoming, United States",
+      "url": "https://en.wikipedia.org/wiki/Table_Rock,_Wyoming",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Amboy",
+      "aliases": [],
+      "desc": "ghost town in San Bernardino County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Amboy,_California",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Bannack",
+      "aliases": [],
+      "desc": "ghost town and former gold mine in Beaverhead County, Montana, United States",
+      "url": "https://en.wikipedia.org/wiki/Bannack,_Montana",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Forest City",
+      "aliases": [],
+      "desc": "suburb in Johor Bahru, Johor, Malaysia",
+      "url": "https://en.wikipedia.org/wiki/Forest_City,_Johor",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Piney",
+      "aliases": [],
+      "desc": "human settlement in Adair County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Piney,_Oklahoma",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Washington-on-the-Brazos",
+      "aliases": [],
+      "desc": "ghost town in Washington County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Washington-on-the-Brazos,_Texas",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Calico",
+      "aliases": [],
+      "desc": "ghost town in San Bernardino County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Calico,_California",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Elkhorn",
+      "aliases": [],
+      "desc": "town in Montana, United States",
+      "url": "https://en.wikipedia.org/wiki/Elkhorn,_Montana",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Piñon",
+      "aliases": [],
+      "desc": "ghost town in Otero County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Pi%C3%B1on,_New_Mexico",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Valley Wells",
+      "aliases": [],
+      "desc": "census-designated place in Inyo County, California",
+      "url": "https://en.wikipedia.org/wiki/Valley_Wells,_California",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Loring",
+      "aliases": [],
+      "desc": "human settlement in Ketchikan Gateway Borough, Alaska, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Loring,_Alaska",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Neftegorsk, Sakhalin Oblast",
+      "aliases": [],
+      "desc": "urban-type settlement",
+      "url": "https://en.wikipedia.org/wiki/Neftegorsk,_Sakhalin_Oblast",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Marysville",
+      "aliases": [],
+      "desc": "place in Montana, United States",
+      "url": "https://en.wikipedia.org/wiki/Marysville,_Montana",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "White Bluffs",
+      "aliases": [],
+      "desc": "ghost town in Benton County, Washington, USA",
+      "url": "https://en.wikipedia.org/wiki/White_Bluffs,_Washington",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Al Madam",
+      "aliases": [],
+      "desc": "town in Sharjah, United Arab Emirates",
+      "url": "https://en.wikipedia.org/wiki/Al_Madam",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Bağanıs Ayrım",
+      "aliases": [],
+      "desc": "village in the Qazakh District of Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Ba%C4%9Fan%C4%B1s_Ayr%C4%B1m",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Burj al Babas",
+      "aliases": [],
+      "desc": "Abandoned housing development in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Burj_Al_Babas",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Ludlow",
+      "aliases": [],
+      "desc": "ghost town in Las Animas County, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Ludlow,_Colorado",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Poliochne",
+      "aliases": [],
+      "desc": "archaeological site on Lemnos island, Greece",
+      "url": "https://en.wikipedia.org/wiki/Poliochne",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Qullissat",
+      "aliases": [],
+      "desc": "former settlement in Greenland",
+      "url": "https://en.wikipedia.org/wiki/Qullissat",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Riverton",
+      "aliases": [],
+      "desc": "ghost town in King County, Washington, United States",
+      "url": "https://en.wikipedia.org/wiki/Riverton,_Washington",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Dyea",
+      "aliases": [],
+      "desc": "ghost town",
+      "url": "https://en.wikipedia.org/wiki/Dyea,_Alaska",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Littleport",
+      "aliases": [],
+      "desc": "ghost town in Clayton County, Iowa",
+      "url": "https://en.wikipedia.org/wiki/Littleport,_Iowa",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Pony",
+      "aliases": [],
+      "desc": "ghost mining town in Madison County, Montana, USA",
+      "url": "https://en.wikipedia.org/wiki/Pony,_Montana",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Sexton",
+      "aliases": [],
+      "desc": "Ghost town in Iowa",
+      "url": "https://en.wikipedia.org/wiki/Sexton,_Iowa",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Thistle",
+      "aliases": [],
+      "desc": "ghost town in Utah County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Thistle,_Utah",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Brewster",
+      "aliases": [],
+      "desc": "census-designated place in Polk County, Florida",
+      "url": "https://en.wikipedia.org/wiki/Brewster,_Florida",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Gantts Quarry",
+      "aliases": [],
+      "desc": "ghost town in Talladega County, Alabama, United States",
+      "url": "https://en.wikipedia.org/wiki/Gantts_Quarry,_Alabama",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Idiotville",
+      "aliases": [],
+      "desc": "Ghost town in Tillamook County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Idiotville,_Oregon",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Luckenbach",
+      "aliases": [],
+      "desc": "ghost town in Gillespie County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Luckenbach,_Texas",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Skrunda-1",
+      "aliases": [],
+      "desc": "former Soviet early warning radar station in Latvia",
+      "url": "https://en.wikipedia.org/wiki/Mezaine",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Cahaba",
+      "aliases": [],
+      "desc": "former capital of the U.S. state of Alabama and seat of Dallas County",
+      "url": "https://en.wikipedia.org/wiki/Cahaba,_Alabama",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Climax",
+      "aliases": [],
+      "desc": "ghost town in Lake County, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Climax,_Colorado",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Cook",
+      "aliases": [],
+      "desc": "ghost town in South Australia",
+      "url": "https://en.wikipedia.org/wiki/Cook,_South_Australia",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Far West",
+      "aliases": [],
+      "desc": "ghost town and historic site in Caldwell County, Missouri, United States",
+      "url": "https://en.wikipedia.org/wiki/Far_West,_Missouri",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Flora",
+      "aliases": [],
+      "desc": "ghost town in Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Flora,_Oregon",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Glenrio",
+      "aliases": [],
+      "desc": "ghost town in Quay County, New Mexico and Deaf County, Texas in the United States",
+      "url": "https://en.wikipedia.org/wiki/Glenrio,_New_Mexico_and_Texas",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Palisade",
+      "aliases": [],
+      "desc": "ghost town in Eureka County, Nevada,, United States",
+      "url": "https://en.wikipedia.org/wiki/Palisade,_Nevada",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Pithole",
+      "aliases": [],
+      "desc": "human settlement in Venango County, Pennsylvania, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Pithole,_Pennsylvania",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Praha",
+      "aliases": [],
+      "desc": "unincorporated community in Fayette County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Praha,_Texas",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Reimerswaal",
+      "aliases": [],
+      "desc": "lost city in the Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Reimerswaal_(city)",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aurora",
+      "aliases": [],
+      "desc": "ghost town in Nevada, USA",
+      "url": "https://en.wikipedia.org/wiki/Aurora,_Nevada",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Barkerville",
+      "aliases": [],
+      "desc": "human settlement in Cariboo Regional District, British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Barkerville",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bingham Canyon",
+      "aliases": [],
+      "desc": "ghost town in Salt Lake County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Bingham_Canyon,_Utah",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crystal Springs",
+      "aliases": [],
+      "desc": "ghost town in Lincoln County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Crystal_Springs,_Nevada",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Danner",
+      "aliases": [],
+      "desc": "human settlement in Malheur County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Danner,_Oregon",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elcor",
+      "aliases": [],
+      "desc": "former town in St. Louis County, Minnesota, United States",
+      "url": "https://en.wikipedia.org/wiki/Elcor,_Minnesota",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hyampolis",
+      "aliases": [],
+      "desc": "city in ancient Phocis, Greece",
+      "url": "https://en.wikipedia.org/wiki/Hyampolis",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ingalls",
+      "aliases": [],
+      "desc": "human settlement in Payne County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Ingalls,_Oklahoma",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lida",
+      "aliases": [],
+      "desc": "ghost town in Nevada, USA",
+      "url": "https://en.wikipedia.org/wiki/Lida,_Nevada",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St. Elmo",
+      "aliases": [],
+      "desc": "ghost town in Colorado",
+      "url": "https://en.wikipedia.org/wiki/Saint_Elmo,_Colorado",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Unionville",
+      "aliases": [],
+      "desc": "census-designated place in Pershing County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Unionville,_Nevada",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ballarat",
+      "aliases": [],
+      "desc": "ghost town in California",
+      "url": "https://en.wikipedia.org/wiki/Ballarat,_California",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Betoota",
+      "aliases": [],
+      "desc": "ghost town in Queensland, Australia",
+      "url": "https://en.wikipedia.org/wiki/Betoota,_Queensland",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cerro Gordo Mines",
+      "aliases": [],
+      "desc": "abandoned mines located in the Inyo Mountains, California",
+      "url": "https://en.wikipedia.org/wiki/Cerro_Gordo_Mines",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charleston",
+      "aliases": [],
+      "desc": "ghost town in Cochise County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Charleston,_Arizona",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cochise",
+      "aliases": [],
+      "desc": "ghost town in Cochise County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Cochise,_Arizona",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crystal",
+      "aliases": [],
+      "desc": "ghost town in Gunnison County, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Crystal,_Gunnison_County,_Colorado",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Currie",
+      "aliases": [],
+      "desc": "unincorporated community in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Currie,_Nevada",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dawson",
+      "aliases": [],
+      "desc": "ghost town in Colfax County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Dawson,_New_Mexico",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Forty Mile",
+      "aliases": [],
+      "desc": "locality in Yukon, Canada (lat 64.45, lon -140.55)",
+      "url": "https://en.wikipedia.org/wiki/Forty_Mile,_Yukon",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fox",
+      "aliases": [],
+      "desc": "human settlement in Carbon County, Montana, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Fox,_Montana",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iditarod",
+      "aliases": [],
+      "desc": "ghost town in the Yukon-Koyukuk Census Area, Alaska, United States",
+      "url": "https://en.wikipedia.org/wiki/Iditarod,_Alaska",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kalawao",
+      "aliases": [],
+      "desc": "locality in Hawaii, United States",
+      "url": "https://en.wikipedia.org/wiki/Kalawao,_Hawaii",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Latourell",
+      "aliases": [],
+      "desc": "unincorporated community located in Multnomah County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Latourell,_Oregon",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mogollon",
+      "aliases": [],
+      "desc": "ghost town and historic district in Catron County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Mogollon,_New_Mexico",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ooldea",
+      "aliases": [],
+      "desc": "ghost town in South Australia",
+      "url": "https://en.wikipedia.org/wiki/Ooldea,_South_Australia",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Santa Rita",
+      "aliases": [],
+      "desc": "ghost town in Grant County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Santa_Rita,_New_Mexico",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Skidoo",
+      "aliases": [],
+      "desc": "ghost town in Inyo County, California",
+      "url": "https://en.wikipedia.org/wiki/Skidoo,_California",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St. Thomas",
+      "aliases": [],
+      "desc": "ghost town in Clark County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/St._Thomas,_Nevada",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Swansea",
+      "aliases": [],
+      "desc": "ghost town in La Paz County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Swansea,_Arizona",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Times Beach",
+      "aliases": [],
+      "desc": "human settlement in Missouri, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Times_Beach,_Missouri",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trzebiec (gmina Białogard)",
+      "aliases": [],
+      "desc": "village of Poland",
+      "url": "https://en.wikipedia.org/wiki/Trzebiec,_Gmina_Bia%C5%82ogard",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wakenda",
+      "aliases": [],
+      "desc": "ghost town in Carroll County, Missouri",
+      "url": "https://en.wikipedia.org/wiki/Wakenda,_Missouri",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wellington",
+      "aliases": [],
+      "desc": "ghost town in King County, Washington, USA",
+      "url": "https://en.wikipedia.org/wiki/Wellington,_Washington",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ardmore",
+      "aliases": [],
+      "desc": "unincorporated community in Fall River County, South Dakota, United States",
+      "url": "https://en.wikipedia.org/wiki/Ardmore,_South_Dakota",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ballston",
+      "aliases": [],
+      "desc": "Ghost town in Polk County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Ballston,_Oregon",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bayhorse",
+      "aliases": [],
+      "desc": "human settlement in Idaho, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Bayhorse,_Idaho",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bellview",
+      "aliases": [],
+      "desc": "unincorporated community in Curry County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Bellview,_New_Mexico",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Belmont",
+      "aliases": [],
+      "desc": "ghost town and former county seat of Nye Ccunty, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Belmont,_Nevada",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ben Wheeler",
+      "aliases": [],
+      "desc": "ghost town in Van Zandt County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Ben_Wheeler,_Texas",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bennett",
+      "aliases": [],
+      "desc": "abandoned town in British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Bennett,_British_Columbia",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bridal Veil",
+      "aliases": [],
+      "desc": "virtual ghost town located in Multnomah County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Bridal_Veil,_Oregon",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Buncom",
+      "aliases": [],
+      "desc": "Ghost town in Jackson County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Buncom,_Oregon",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Burke",
+      "aliases": [],
+      "desc": "ghost town in Shoshone County, Idaho, United States",
+      "url": "https://en.wikipedia.org/wiki/Burke,_Idaho",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Candelaria",
+      "aliases": [],
+      "desc": "ghost town in Nevada",
+      "url": "https://en.wikipedia.org/wiki/Candelaria,_Nevada",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Champoeg",
+      "aliases": [],
+      "desc": "former town in Oregon, USA",
+      "url": "https://en.wikipedia.org/wiki/Champoeg,_Oregon",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cima",
+      "aliases": [],
+      "desc": "ghost town in San Bernardino County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Cima,_California",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cisco",
+      "aliases": [],
+      "desc": "ghost town in Grand County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Cisco,_Utah",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Council",
+      "aliases": [],
+      "desc": "human settlement in Alaska, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Council,_Alaska",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Custer",
+      "aliases": [],
+      "desc": "ghost town in Custer County, Idaho, United States",
+      "url": "https://en.wikipedia.org/wiki/Custer,_Idaho",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Denniston",
+      "aliases": [],
+      "desc": "New Zealand locality and industrial heritage site",
+      "url": "https://en.wikipedia.org/wiki/Denniston,_New_Zealand",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elberton",
+      "aliases": [],
+      "desc": "ghost town in Whitman County, Washington, USA",
+      "url": "https://en.wikipedia.org/wiki/Elberton,_Washington",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fairbank",
+      "aliases": [],
+      "desc": "ghost town in Cochise County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Fairbank,_Arizona",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Friend",
+      "aliases": [],
+      "desc": "community in Oregon, USA",
+      "url": "https://en.wikipedia.org/wiki/Friend,_Oregon",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fruita",
+      "aliases": [],
+      "desc": "ghost town in Wayne County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Fruita,_Utah",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gilman",
+      "aliases": [],
+      "desc": "ghost town in Eagle County, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Gilman,_Colorado",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Goffs",
+      "aliases": [],
+      "desc": "Ghost town in San Bernardino County, California",
+      "url": "https://en.wikipedia.org/wiki/Goffs,_California",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hext",
+      "aliases": [],
+      "desc": "human settlement in Beckham County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Hext,_Oklahoma",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jack Creek",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Jack_Creek,_Nevada",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kalište",
+      "aliases": [],
+      "desc": "defunct municipality in Slovakia",
+      "url": "https://en.wikipedia.org/wiki/Kali%C5%A1te_(Slovakia)",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leadfield",
+      "aliases": [],
+      "desc": "ghost town in Inyo County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Leadfield,_California",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Macetown",
+      "aliases": [],
+      "desc": "locality in New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Macetown",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Manchester",
+      "aliases": [],
+      "desc": "unincorporated community in South Dakota",
+      "url": "https://en.wikipedia.org/wiki/Manchester,_South_Dakota",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Midas",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Midas,_Nevada",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Molin",
+      "aliases": [],
+      "desc": "former village in Banat, Serbia",
+      "url": "https://en.wikipedia.org/wiki/Molin,_Banat",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Monte Cristo",
+      "aliases": [],
+      "desc": "ghost town in Washington, USA",
+      "url": "https://en.wikipedia.org/wiki/Monte_Cristo,_Washington",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Palmetto",
+      "aliases": [],
+      "desc": "ghost town in Esmeralda County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Palmetto,_Nevada",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Roy",
+      "aliases": [],
+      "desc": "unincorporated community in Washington County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Roy,_Oregon",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ruby Hill",
+      "aliases": [],
+      "desc": "human settlement in Nevada, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Ruby_Hill,_Nevada",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "San Jacinto",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/San_Jacinto,_Nevada",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "São Martinho dos Tigres",
+      "aliases": [],
+      "desc": "ghost town in southern Angola",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Martinho_dos_Tigres",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Slanica",
+      "aliases": [],
+      "desc": "place in Žilina Region, Slovakia",
+      "url": "https://en.wikipedia.org/wiki/Slanica",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stillwater",
+      "aliases": [],
+      "desc": "ghost town in Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Stillwater,_Nevada",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vandalia",
+      "aliases": [],
+      "desc": "unincorporated community in Valley County, Montana, USA",
+      "url": "https://en.wikipedia.org/wiki/Vandalia,_Montana",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vanderbilt",
+      "aliases": [],
+      "desc": "ghost town in Eureka County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Vanderbilt,_Nevada",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "White Cloud City",
+      "aliases": [],
+      "desc": "human settlement in Nevada, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Coppereid,_Nevada",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aaron",
+      "aliases": [],
+      "desc": "human settlement in Jackson County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Aaron,_Oklahoma",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Agua Fria",
+      "aliases": [],
+      "desc": "ghost town in Mariposa County, California",
+      "url": "https://en.wikipedia.org/wiki/Agua_Fria,_California",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aigleville",
+      "aliases": [],
+      "desc": "ghost town in Marengo County, Alabama",
+      "url": "https://en.wikipedia.org/wiki/Aigleville,_Alabama",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bagdad",
+      "aliases": [],
+      "desc": "ghost town in San Bernardino County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Bagdad,_California",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bourne",
+      "aliases": [],
+      "desc": "human settlement in Oregon, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Bourne,_Oregon",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Boyd",
+      "aliases": [],
+      "desc": "ghost town in Wasco County, United States",
+      "url": "https://en.wikipedia.org/wiki/Boyd,_Oregon",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brighton",
+      "aliases": [],
+      "desc": "human settlement in Tillamook County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Brighton,_Oregon",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brinkman",
+      "aliases": [],
+      "desc": "ghost town in Greer County, Oklahoma",
+      "url": "https://en.wikipedia.org/wiki/Brinkman,_Oklahoma",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Buena Vista",
+      "aliases": [],
+      "desc": "human settlement in Oregon, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Buena_Vista,_Oregon",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cherry",
+      "aliases": [],
+      "desc": "ghost town in Yavapai County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/Cherry,_Arizona",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cobre",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Cobre,_Nevada",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Douthat",
+      "aliases": [],
+      "desc": "human settlement in Ottawa County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Douthat,_Oklahoma",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dresser",
+      "aliases": [],
+      "desc": "ghost town in Warren County, Indiana",
+      "url": "https://en.wikipedia.org/wiki/Dresser,_Indiana",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Flamingo",
+      "aliases": [],
+      "desc": "ghost town",
+      "url": "https://en.wikipedia.org/wiki/Flamingo,_Florida",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fort Dallas",
+      "aliases": [],
+      "desc": "historic fort in Miami, Florida, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Fort_Dallas",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Galena",
+      "aliases": [],
+      "desc": "ghost town in Lander County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Galena,_Lander_County,_Nevada",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Garlock",
+      "aliases": [],
+      "desc": "ghost town in Kern County, California",
+      "url": "https://en.wikipedia.org/wiki/Garlock,_California",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gold Point",
+      "aliases": [],
+      "desc": "ghost town in Esmeralda County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Gold_Point,_Nevada",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Golden",
+      "aliases": [],
+      "desc": "ghost town in Oregon",
+      "url": "https://en.wikipedia.org/wiki/Golden,_Oregon",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hebron",
+      "aliases": [],
+      "desc": "former human settlement in Newfoundland and Labrador, Canada",
+      "url": "https://en.wikipedia.org/wiki/Hebron,_Newfoundland_and_Labrador",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hiawatha",
+      "aliases": [],
+      "desc": "ghost town on the Wasatch Plateau in Carbon and Emery counties in Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Hiawatha,_Utah",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Independence",
+      "aliases": [],
+      "desc": "unincorporated community in Washington County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Independence,_Texas",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Indianola",
+      "aliases": [],
+      "desc": "extinct town in Calhoun County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Indianola,_Texas",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ione",
+      "aliases": [],
+      "desc": "ghost town in Nye County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Ione,_Nevada",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kelso",
+      "aliases": [],
+      "desc": "Ghost town in San Bernardino County, California",
+      "url": "https://en.wikipedia.org/wiki/Kelso,_California",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kyubyume",
+      "aliases": [],
+      "desc": "human settlement in Oymyakonsky District, Sakha Republic, Russia",
+      "url": "https://en.wikipedia.org/wiki/Kyubeme",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lake Valley",
+      "aliases": [],
+      "desc": "ghost town in Sierra County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Lake_Valley,_Sierra_County,_New_Mexico",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lee's Ferry",
+      "aliases": [],
+      "desc": "ghost town in Coconino County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Lees_Ferry",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lester",
+      "aliases": [],
+      "desc": "human settlement in Washington, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Lester,_Washington",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lulu Town",
+      "aliases": [],
+      "desc": "former human settlement on Navassa Island",
+      "url": "https://en.wikipedia.org/wiki/Lulu_Town",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Millican",
+      "aliases": [],
+      "desc": "human settlement in Oregon, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Millican,_Oregon",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Needleton",
+      "aliases": [],
+      "desc": "ghost town in San Juan County, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Needleton,_Colorado",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "New Idria",
+      "aliases": [],
+      "desc": "ghost town in San Benito County, California",
+      "url": "https://en.wikipedia.org/wiki/New_Idria,_California",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ophir",
+      "aliases": [],
+      "desc": "ghost town in Alaska, USA",
+      "url": "https://en.wikipedia.org/wiki/Ophir,_Alaska",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Panamint City",
+      "aliases": [],
+      "desc": "ghost town in Inyo County, California",
+      "url": "https://en.wikipedia.org/wiki/Panamint_City,_California",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Patsville",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Patsville,_Nevada",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pinehurst",
+      "aliases": [],
+      "desc": "unincorporated community in Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Pinehurst,_Oregon",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pomona",
+      "aliases": [],
+      "desc": "ghost town in southern Namibia",
+      "url": "https://en.wikipedia.org/wiki/Pomona,_Namibia",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Port Nelson",
+      "aliases": [],
+      "desc": "town in Manitoba, Canada",
+      "url": "https://en.wikipedia.org/wiki/Port_Nelson,_Manitoba",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Prospect Creek",
+      "aliases": [],
+      "desc": "human settlement in Yukon–Koyukuk Census Area, Alaska, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Prospect_Creek,_Alaska",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rexville",
+      "aliases": [],
+      "desc": "ghost town in Austin County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Rexville,_Texas",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rosewood",
+      "aliases": [],
+      "desc": "human settlement in Florida, USA",
+      "url": "https://en.wikipedia.org/wiki/Rosewood,_Florida",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sego",
+      "aliases": [],
+      "desc": "ghost town in Grand County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Sego,_Utah",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Shafter",
+      "aliases": [],
+      "desc": "ghost town in Texas",
+      "url": "https://en.wikipedia.org/wiki/Shafter,_Texas",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Silver City",
+      "aliases": [],
+      "desc": "ghost town in Owyhee County, Idaho, United States",
+      "url": "https://en.wikipedia.org/wiki/Silver_City,_Idaho",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "South Pass City",
+      "aliases": [],
+      "desc": "unincorporated community in Fremont County, Wyoming, United States",
+      "url": "https://en.wikipedia.org/wiki/South_Pass_City,_Wyoming",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Steins",
+      "aliases": [],
+      "desc": "ghost town in Hidalgo County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Steins,_New_Mexico",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Unga",
+      "aliases": [],
+      "desc": "ghost town in Alaska, USA",
+      "url": "https://en.wikipedia.org/wiki/Unga,_Alaska",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Uravan",
+      "aliases": [],
+      "desc": "human settlement in Colorado, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Uravan,_Colorado",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Victor",
+      "aliases": [],
+      "desc": "ghost town Castle Valley Emery County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Victor,_Utah",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Vya",
+      "aliases": [],
+      "desc": "human settlement in Nevada, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Vya,_Nevada",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Waldo",
+      "aliases": [],
+      "desc": "Ghost town in Josephine County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Waldo,_Oregon",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "White Oaks",
+      "aliases": [],
+      "desc": "ghost town in Lincoln County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/White_Oaks,_New_Mexico",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Whitney",
+      "aliases": [],
+      "desc": "human settlement in Oregon, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Whitney,_Oregon",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Acala",
+      "aliases": [],
+      "desc": "ghost town in Hudspeth County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Acala,_Texas",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Achilles",
+      "aliases": [],
+      "desc": "human settlement in Rawlins County, Kansas, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Achilles,_Kansas",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Adamana",
+      "aliases": [],
+      "desc": "ghost town in Apache County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Adamana,_Arizona",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Adamson",
+      "aliases": [],
+      "desc": "human settlement in Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Adamson,_Oklahoma",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Albert",
+      "aliases": [],
+      "desc": "ghost town in Gillespie County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Albert,_Texas",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Allamoore",
+      "aliases": [],
+      "desc": "ghost town in Hudspeth County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Allamoore,_Texas",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Alma",
+      "aliases": [],
+      "desc": "ghost town in Santa Clara County, California",
+      "url": "https://en.wikipedia.org/wiki/Alma,_California",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Alpha",
+      "aliases": [],
+      "desc": "unincorporated community in Oklahoma, United States",
+      "url": "https://en.wikipedia.org/wiki/Alpha,_Oklahoma",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Anyox",
+      "aliases": [],
+      "desc": "human settlement in British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Anyox",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Argenta",
+      "aliases": [],
+      "desc": "ghost town in Lander County, Nevada, Untied States",
+      "url": "https://en.wikipedia.org/wiki/Argenta,_Nevada",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Arthur",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Arthur,_Nevada",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Auraria",
+      "aliases": [],
+      "desc": "human settlement in Georgia, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Auraria,_Georgia",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Bankhead",
+      "aliases": [],
+      "desc": "ghost town in Alberta, Canada",
+      "url": "https://en.wikipedia.org/wiki/Bankhead,_Alberta",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Bethel",
+      "aliases": [],
+      "desc": "unincorporated community",
+      "url": "https://en.wikipedia.org/wiki/Bethel,_Polk_County,_Oregon",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Bonanza",
+      "aliases": [],
+      "desc": "human settlement in Idaho, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Bonanza,_Idaho",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Bonanza City",
+      "aliases": [],
+      "desc": "ghost town in New Mexico, USA",
+      "url": "https://en.wikipedia.org/wiki/Bonanza_City,_New_Mexico",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Bonnie Claire",
+      "aliases": [],
+      "desc": "ghost town in Nye County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Bonnie_Claire,_Nevada",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Bullfrog",
+      "aliases": [],
+      "desc": "ghost town in Nye County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Bullfrog,_Nevada",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Bumble Bee",
+      "aliases": [],
+      "desc": "ghost town in Yavapai County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/Bumble_Bee,_Arizona",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Carrara",
+      "aliases": [],
+      "desc": "human settlement in Nevada, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Carrara,_Nevada",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Chalk Mountain",
+      "aliases": [],
+      "desc": "ghost town in Erath County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Chalk_Mountain,_Texas",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Chesaw",
+      "aliases": [],
+      "desc": "human settlement in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Chesaw,_Washington",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Chesterfield",
+      "aliases": [],
+      "desc": "ghost town and historic district in Caribou County, Idaho, United States",
+      "url": "https://en.wikipedia.org/wiki/Chesterfield,_Idaho",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Cleator",
+      "aliases": [],
+      "desc": "ghost town in Yavapai County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/Cleator,_Arizona",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Coaldale",
+      "aliases": [],
+      "desc": "human settlement in Nevada, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Coaldale,_Nevada",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Cossack",
+      "aliases": [],
+      "desc": "ghost town in Western Australia",
+      "url": "https://en.wikipedia.org/wiki/Cossack,_Western_Australia",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Crisp",
+      "aliases": [],
+      "desc": "ghost town in Ellis County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Crisp,_Texas",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Delano",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Delano,_Nevada",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Donnan",
+      "aliases": [],
+      "desc": "ghost town in Fayette County, Iowa",
+      "url": "https://en.wikipedia.org/wiki/Donnan,_Iowa",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Ebenezer",
+      "aliases": [],
+      "desc": "ghost town and historic district in Effingham County, Georgia, United States",
+      "url": "https://en.wikipedia.org/wiki/Ebenezer,_Georgia",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Eunice",
+      "aliases": [],
+      "desc": "human settlement in Arkansas, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Eunice,_Arkansas",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Fairview",
+      "aliases": [],
+      "desc": "ghost town in Churchill County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Fairview,_Nevada",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Fairy",
+      "aliases": [],
+      "desc": "ghost town in Hamilton County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Fairy,_Texas",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Fisk",
+      "aliases": [],
+      "desc": "human settlement in United States of America",
+      "url": "https://en.wikipedia.org/wiki/Fisk,_Iowa",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Fort Lonesome",
+      "aliases": [],
+      "desc": "ghost town in Hillsborough County, Florida, Unitee States",
+      "url": "https://en.wikipedia.org/wiki/Fort_Lonesome,_Florida",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Fort Ross",
+      "aliases": [],
+      "desc": "human settlement in Nunavut, Canada",
+      "url": "https://en.wikipedia.org/wiki/Fort_Ross,_Nunavut",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Frisco",
+      "aliases": [],
+      "desc": "ghost town in Beaver County, Utah",
+      "url": "https://en.wikipedia.org/wiki/Frisco,_Utah",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Garnet",
+      "aliases": [],
+      "desc": "human settlement in Montana, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Garnet,_Montana",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Gleeson",
+      "aliases": [],
+      "desc": "ghost town in Cochise County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/Gleeson,_Arizona",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Govan",
+      "aliases": [],
+      "desc": "unincorporated community and ghost town in Washington, United States",
+      "url": "https://en.wikipedia.org/wiki/Govan,_Washington",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Grafton",
+      "aliases": [],
+      "desc": "ghost town in Washington County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Grafton,_Utah",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Hardman",
+      "aliases": [],
+      "desc": "unincorporated community in Oregon, USA",
+      "url": "https://en.wikipedia.org/wiki/Hardman,_Oregon",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Horopito",
+      "aliases": [],
+      "desc": "human settlement in Manawatu-Whanganui area",
+      "url": "https://en.wikipedia.org/wiki/Horopito,_New_Zealand",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Jericho",
+      "aliases": [],
+      "desc": "ghost town in Juab County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Jericho,_Utah",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Justiceburg",
+      "aliases": [],
+      "desc": "ghost town in Garza County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Justiceburg,_Texas",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Kent",
+      "aliases": [],
+      "desc": "ghost town in Culberson County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Kent,_Texas",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Kernville",
+      "aliases": [],
+      "desc": "human settlement in Oregon, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Kernville,_Oregon",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Killiniq",
+      "aliases": [],
+      "desc": "human settlement in Qikiqtaaluk Region, Nunavut, Canada",
+      "url": "https://en.wikipedia.org/wiki/Killiniq,_Nunavut",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Kirwin",
+      "aliases": [],
+      "desc": "ghost town in Park County, Wyoming, United States",
+      "url": "https://en.wikipedia.org/wiki/Kirwin,_Wyoming",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Lancaster",
+      "aliases": [],
+      "desc": "Ghost town in Lane County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Lancaster,_Oregon",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Langtry",
+      "aliases": [],
+      "desc": "unincorporated community in Val Verde County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Langtry,_Texas",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Lenna",
+      "aliases": [],
+      "desc": "human settlement in McIntosh County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Lenna,_Oklahoma",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Livermore",
+      "aliases": [],
+      "desc": "township in Grafton County, New Hampshire",
+      "url": "https://en.wikipedia.org/wiki/Livermore,_New_Hampshire",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Logan",
+      "aliases": [],
+      "desc": "ghost town in Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Logan,_Nevada",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Long Point",
+      "aliases": [],
+      "desc": "village in the United States",
+      "url": "https://en.wikipedia.org/wiki/Long_Point_(Cape_Cod)",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Lund",
+      "aliases": [],
+      "desc": "ghost town in Iron County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Lund,_Utah",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Lyell",
+      "aliases": [],
+      "desc": "locality in Buller District, West Coast Region, New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Lyell,_New_Zealand",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Lytton Springs",
+      "aliases": [],
+      "desc": "human settlement in Texas, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Lytton_Springs,_Texas",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Manganese",
+      "aliases": [],
+      "desc": "abandoned village in Minnesota, United States",
+      "url": "https://en.wikipedia.org/wiki/Manganese,_Minnesota",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Mary Kathleen",
+      "aliases": [],
+      "desc": "former mining settlement in Queensland, Australia",
+      "url": "https://en.wikipedia.org/wiki/Mary_Kathleen,_Queensland",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Mavrochori",
+      "aliases": [],
+      "desc": "abandoned village in Greece",
+      "url": "https://en.wikipedia.org/wiki/Mavrochori,_Drama",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Metropolis",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Metropolis,_Nevada",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Minerva",
+      "aliases": [],
+      "desc": "unincorporated community in Lane County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Minerva,_Oregon",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Monte Ne",
+      "aliases": [],
+      "desc": "ghost town in Arkansas, United States",
+      "url": "https://en.wikipedia.org/wiki/Monte_Ne",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Moschochori",
+      "aliases": [],
+      "desc": "abandoned settlement in Florina, Greece",
+      "url": "https://en.wikipedia.org/wiki/Moschochori,_Florina",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Mount Idaho",
+      "aliases": [],
+      "desc": "human settlement in Idaho County, Idaho, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Mount_Idaho,_Idaho",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Muscogee",
+      "aliases": [],
+      "desc": "human settlement in Florida, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Muscogee,_Florida",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Nevada City",
+      "aliases": [],
+      "desc": "unincorporated community in Madison County, Montana, United States",
+      "url": "https://en.wikipedia.org/wiki/Nevada_City,_Montana",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "North Bloomfield",
+      "aliases": [],
+      "desc": "ghost town in Nevada County, California",
+      "url": "https://en.wikipedia.org/wiki/North_Bloomfield,_California",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Osceola",
+      "aliases": [],
+      "desc": "former unincorporated territory",
+      "url": "https://en.wikipedia.org/wiki/Osceola,_Washington",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Paradise",
+      "aliases": [],
+      "desc": "ghost town in Cochise County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/Paradise,_Arizona",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Pearce",
+      "aliases": [],
+      "desc": "human settlement in Cochise County, Arizona, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Pearce,_Arizona",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Pixos",
+      "aliases": [],
+      "desc": "abandoned settlement in Florina, Greece",
+      "url": "https://en.wikipedia.org/wiki/Pyxos",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Poimeniko",
+      "aliases": [],
+      "desc": "abandoned settlement of Greece, Western Macedonia",
+      "url": "https://en.wikipedia.org/wiki/Poimeniko,_Kastoria",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Portage",
+      "aliases": [],
+      "desc": "ghost town in Alaska",
+      "url": "https://en.wikipedia.org/wiki/Portage,_Anchorage,_Alaska",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Providence",
+      "aliases": [],
+      "desc": "ghost town in Lucas County, Ohio",
+      "url": "https://en.wikipedia.org/wiki/Providence,_Ohio",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Rawhide",
+      "aliases": [],
+      "desc": "ghost town in Nevada, USA",
+      "url": "https://en.wikipedia.org/wiki/Rawhide,_Nevada",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Ray",
+      "aliases": [],
+      "desc": "ghost town in Pinal County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Ray,_Arizona",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Rice",
+      "aliases": [],
+      "desc": "ghost town in San Bernardino County, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Rice,_California",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Rochester",
+      "aliases": [],
+      "desc": "town in Pershing County, Nevada, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Rochester,_Nevada",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Sandon",
+      "aliases": [],
+      "desc": "human settlement in British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Sandon,_British_Columbia",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Santa Claus",
+      "aliases": [],
+      "desc": "ghost town in Mohave County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Santa_Claus,_Arizona",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Shakespeare",
+      "aliases": [],
+      "desc": "ghost town and historic district in Hidalgo County, New Mexico, United States",
+      "url": "https://en.wikipedia.org/wiki/Shakespeare,_New_Mexico",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Sherman",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Sherman,_Nevada",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Skagit City",
+      "aliases": [],
+      "desc": "former settlement in Skagit County, Washington",
+      "url": "https://en.wikipedia.org/wiki/Skagit_City,_Washington",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Sneffels",
+      "aliases": [],
+      "desc": "ghost town in Ouray, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Sneffels,_Colorado",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Sprucemont",
+      "aliases": [],
+      "desc": "ghost town in southern Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Sprucemont,_Nevada",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Strawberry",
+      "aliases": [],
+      "desc": "ghost town in Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Strawberry,_Nevada",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Telico",
+      "aliases": [],
+      "desc": "human settlement in Ellis County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Telico,_Texas",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Thurber",
+      "aliases": [],
+      "desc": "unincorporated community in Erath County, Texas, United States (near the Palo Pinto county line), located 75 miles west of Fort...",
+      "url": "https://en.wikipedia.org/wiki/Thurber,_Texas",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Tocowa",
+      "aliases": [],
+      "desc": "ghost town in Panola County, Missouri",
+      "url": "https://en.wikipedia.org/wiki/Tocowa,_Mississippi",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Twin Mound",
+      "aliases": [],
+      "desc": "human settlement in Douglas County, Kansas, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Twin_Mound,_Kansas",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Val-Jalbert",
+      "aliases": [],
+      "desc": "administrative sector in Chambord, Quebec, Canada, former municipality",
+      "url": "https://en.wikipedia.org/wiki/Val-Jalbert",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Valsetz",
+      "aliases": [],
+      "desc": "ghost town in Oregon",
+      "url": "https://en.wikipedia.org/wiki/Valsetz,_Oregon",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Van Hook",
+      "aliases": [],
+      "desc": "human settlement in Mountrail County, North Dakota, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Van_Hook,_North_Dakota",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Vernon",
+      "aliases": [],
+      "desc": "human settlement in Nevada, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Vernon,_Nevada",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Virginia Dale",
+      "aliases": [],
+      "desc": "ghost town in Larimer County, Colorado",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Dale,_Colorado",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Voltage",
+      "aliases": [],
+      "desc": "unincorporated community in Harney County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Voltage,_Oregon",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Washoe City",
+      "aliases": [],
+      "desc": "ghost town in Washoe County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Washoe_City,_Nevada",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Washunga",
+      "aliases": [],
+      "desc": "human settlement in Kay County, Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Washunga,_Oklahoma",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Weaver",
+      "aliases": [],
+      "desc": "Ghost town in the US",
+      "url": "https://en.wikipedia.org/wiki/Weaver,_Arizona",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Woodside",
+      "aliases": [],
+      "desc": "ghost town in Emery County, Utah, United States",
+      "url": "https://en.wikipedia.org/wiki/Woodside,_Utah",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Zena",
+      "aliases": [],
+      "desc": "unincorporated community in Polk County, Oregon, USA",
+      "url": "https://en.wikipedia.org/wiki/Zena,_Oregon",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Acme",
+      "aliases": [],
+      "desc": "human settlement in Oklahoma, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Acme,_Oklahoma",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Adkins",
+      "aliases": [],
+      "desc": "human settlement in Bexar County, Texas, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Adkins,_Texas",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Adobe Walls",
+      "aliases": [],
+      "desc": "ghost town in Hutchinson County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Adobe_Walls,_Texas",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Afognak",
+      "aliases": [],
+      "desc": "human settlement in Afognak, Alaska, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Afognak,_Alaska",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Ajax",
+      "aliases": [],
+      "desc": "ghost town in Tooele County, Utah",
+      "url": "https://en.wikipedia.org/wiki/Ajax,_Utah",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "Alderdale",
+      "aliases": [],
+      "desc": "human settlement in Washington, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Alderdale,_Washington",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Aldridge",
+      "aliases": [],
+      "desc": "ghost town in Montana, USA",
+      "url": "https://en.wikipedia.org/wiki/Aldridge,_Montana",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Alexandra",
+      "aliases": [],
+      "desc": "ghost town in Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Alexandra,_Arizona",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Altman",
+      "aliases": [],
+      "desc": "ghost town in Teller County, Colorado",
+      "url": "https://en.wikipedia.org/wiki/Altman,_Colorado",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Andrews",
+      "aliases": [],
+      "desc": "Ghost town in Harney County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Andrews,_Oregon",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Animas Forks",
+      "aliases": [],
+      "desc": "ghost town in San Juan County, Colorado",
+      "url": "https://en.wikipedia.org/wiki/Animas_Forks,_Colorado",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Ankeny",
+      "aliases": [],
+      "desc": "human settlement in Washington, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Ankeny,_Washington",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Ash Creek",
+      "aliases": [],
+      "desc": "human settlement in Clinton Township, Minnesota, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Ash_Creek,_Minnesota",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Ashcroft",
+      "aliases": [],
+      "desc": "historic ghost town in Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Ashcroft,_Colorado",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Ashwood",
+      "aliases": [],
+      "desc": "Ghost town in Jefferson County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Ashwood,_Oregon",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Attalia",
+      "aliases": [],
+      "desc": "human settlement in Washington, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Attalia,_Washington",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Auburn",
+      "aliases": [],
+      "desc": "ghost town in Oregon, USA",
+      "url": "https://en.wikipedia.org/wiki/Auburn,_Oregon",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Aultsville",
+      "aliases": [],
+      "desc": "human settlement in Canada",
+      "url": "https://en.wikipedia.org/wiki/Aultsville,_Ontario",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Austin",
+      "aliases": [],
+      "desc": "unincorporated community in Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Austin,_Oregon",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Baltimore",
+      "aliases": [],
+      "desc": "ghost town in Warren County, Indiana, United States",
+      "url": "https://en.wikipedia.org/wiki/Baltimore,_Indiana",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Banner",
+      "aliases": [],
+      "desc": "ghost town in San Diego County, California",
+      "url": "https://en.wikipedia.org/wiki/Banner,_California",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Bauka",
+      "aliases": [],
+      "desc": "ghost town in Butte County, California",
+      "url": "https://en.wikipedia.org/wiki/Bauka,_California",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Bellefonte",
+      "aliases": [],
+      "desc": "ghost town in Jackson County, Alabama",
+      "url": "https://en.wikipedia.org/wiki/Bellefonte,_Alabama",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Big Bell",
+      "aliases": [],
+      "desc": "ghost town in Western Australia",
+      "url": "https://en.wikipedia.org/wiki/Big_Bell,_Western_Australia",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Blair",
+      "aliases": [],
+      "desc": "ghost town in Esmeralda County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Blair,_Nevada",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Blakeley",
+      "aliases": [],
+      "desc": "human settlement in Alabama, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Blakeley,_Alabama",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Blitzen",
+      "aliases": [],
+      "desc": "ghost town in Harney County, Oregon, United States",
+      "url": "https://en.wikipedia.org/wiki/Blitzen,_Oregon",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Blumenthal",
+      "aliases": [],
+      "desc": "unincorporated farming and ranching community in Texas",
+      "url": "https://en.wikipedia.org/wiki/Blumenthal,_Texas",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Boonville",
+      "aliases": [],
+      "desc": "first county seat of Brazos County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Boonville,_Texas",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Bourbonais",
+      "aliases": [],
+      "desc": "human settlement in Bureau County, Illinois, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Bourbonais,_Illinois",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Broken Hills",
+      "aliases": [],
+      "desc": "ghost town in Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Broken_Hills,_Nevada",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Bullendale",
+      "aliases": [],
+      "desc": "abandoned mining settlement in Otago, New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Bullendale",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Bullion",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Bullion,_Nevada",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Burrwood",
+      "aliases": [],
+      "desc": "human settlement in Louisiana, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Burrwood,_Louisiana",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Butedale",
+      "aliases": [],
+      "desc": "landing in British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Butedale",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Cactus Springs",
+      "aliases": [],
+      "desc": "ghost town in Nye County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Cactus_Springs,_Nye_County,_Nevada",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Canyon City",
+      "aliases": [],
+      "desc": "human settlement in Yukon, Canada",
+      "url": "https://en.wikipedia.org/wiki/Canyon_City,_Yukon",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Capitol City",
+      "aliases": [],
+      "desc": "ghost town in Hinsdale County, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Capitol_City,_Colorado",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Cassiar",
+      "aliases": [],
+      "desc": "human settlement in British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Cassiar,_British_Columbia",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Clairemont",
+      "aliases": [],
+      "desc": "ghost town in Kent County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Clairemont,_Texas",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Comet",
+      "aliases": [],
+      "desc": "ghost town in Montana, USA",
+      "url": "https://en.wikipedia.org/wiki/Comet,_Montana",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Cordes",
+      "aliases": [],
+      "desc": "ghost town in Yavapai County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/Cordes,_Arizona",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Cuyamaca",
+      "aliases": [],
+      "desc": "human settlement in California, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Cuyamaca,_California",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Deep Wells",
+      "aliases": [],
+      "desc": "ghost town in Nevada, USA",
+      "url": "https://en.wikipedia.org/wiki/Deep_Wells,_Nevada",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Dinner Station",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Dinner_Station,_Nevada",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Dixie Valley",
+      "aliases": [],
+      "desc": "ghost town in Churchill County, Nevada",
+      "url": "https://en.wikipedia.org/wiki/Dixie_Valley,_Nevada",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Dog Town",
+      "aliases": [],
+      "desc": "ghost town in Mono County, California",
+      "url": "https://en.wikipedia.org/wiki/Dog_Town,_California",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Dooley",
+      "aliases": [],
+      "desc": "ghost town in Montana, USA",
+      "url": "https://en.wikipedia.org/wiki/Dooley,_Montana",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Drawbridge",
+      "aliases": [],
+      "desc": "ghost town in the San Francisco Bay",
+      "url": "https://en.wikipedia.org/wiki/Drawbridge,_California",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Earp",
+      "aliases": [],
+      "desc": "Ghost town in San Bernardino County, California",
+      "url": "https://en.wikipedia.org/wiki/Earp,_California",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Ellendale",
+      "aliases": [],
+      "desc": "ghost town in Polk County, Oregon, US",
+      "url": "https://en.wikipedia.org/wiki/Ellendale,_Oregon",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Elm Point",
+      "aliases": [],
+      "desc": "human settlement in Bond County, Illinois, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Elm_Point,_Illinois",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Essex",
+      "aliases": [],
+      "desc": "ghost town on U.S. Route 66 in San Bernardino County, California",
+      "url": "https://en.wikipedia.org/wiki/Essex,_California",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Failetown",
+      "aliases": [],
+      "desc": "ghost town in Clarke County, Alabama",
+      "url": "https://en.wikipedia.org/wiki/Failetown,_Alabama",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Fairfax",
+      "aliases": [],
+      "desc": "ghost town in Washington, United States",
+      "url": "https://en.wikipedia.org/wiki/Fairfax,_Washington",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Flagstaff",
+      "aliases": [],
+      "desc": "human settlement in Maine, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Flagstaff,_Maine",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Florence",
+      "aliases": [],
+      "desc": "ghost town in Idaho",
+      "url": "https://en.wikipedia.org/wiki/Florence,_Idaho",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Fort Brooke",
+      "aliases": [],
+      "desc": "human settlement in Florida, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Fort_Brooke",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Fort Griffin",
+      "aliases": [],
+      "desc": "historic site in Albany (vicinity), Shackelford County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Fort_Griffin",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Fort McKavett",
+      "aliases": [],
+      "desc": "ghost town in Menard County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Fort_McKavett,_Texas",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Harmony Borax Works",
+      "aliases": [],
+      "desc": "former industrial facility in Death Valley, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Harmony_Borax_Works",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Hartland",
+      "aliases": [],
+      "desc": "ghost town in North Dakota, United States",
+      "url": "https://en.wikipedia.org/wiki/Hartland,_North_Dakota",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Helvetia",
+      "aliases": [],
+      "desc": "ghost town in Pima County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Helvetia,_Arizona",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Hunter",
+      "aliases": [],
+      "desc": "ghost town in Elko County, Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Hunter,_Nevada",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Hyder",
+      "aliases": [],
+      "desc": "ghost town in Yuma County, Arizona",
+      "url": "https://en.wikipedia.org/wiki/Hyder,_Arizona",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Ingomar",
+      "aliases": [],
+      "desc": "human settlement in Rosebud County, Montana, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Ingomar,_Montana",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Katalla",
+      "aliases": [],
+      "desc": "human settlement in Valdez–Cordova Census Area, Alaska, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Katalla,_Alaska",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Kinzua",
+      "aliases": [],
+      "desc": "Ghost town in Wheeler County, Oregon",
+      "url": "https://en.wikipedia.org/wiki/Kinzua,_Oregon",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Kokot",
+      "aliases": [],
+      "desc": "formerly a castle in present-day Slovakia",
+      "url": "https://en.wikipedia.org/wiki/Parkan_(castle)",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Lacon",
+      "aliases": [],
+      "desc": "human settlement in Alabama, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Lacon,_Alabama",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Lille",
+      "aliases": [],
+      "desc": "ghost town in Alberta",
+      "url": "https://en.wikipedia.org/wiki/Lille,_Alberta",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Livingston",
+      "aliases": [],
+      "desc": "ghost town in Floyd County, Georgia",
+      "url": "https://en.wikipedia.org/wiki/Livingston,_Georgia",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Martin",
+      "aliases": [],
+      "desc": "ghost town in Kittitas County, Washington, United States",
+      "url": "https://en.wikipedia.org/wiki/Martin,_Washington",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Masonic",
+      "aliases": [],
+      "desc": "ghost town in Mono County, California",
+      "url": "https://en.wikipedia.org/wiki/Masonic,_California",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Molson",
+      "aliases": [],
+      "desc": "human settlement in Okanogan County, Washington, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Molson,_Washington",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Mono Mills",
+      "aliases": [],
+      "desc": "ghost town in Mono County, California",
+      "url": "https://en.wikipedia.org/wiki/Mono_Mills,_California",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Moonville",
+      "aliases": [],
+      "desc": "human settlement in Ohio, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Moonville,_Ohio",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Nea Sparti",
+      "aliases": [],
+      "desc": "abandoned settlement in Kozani, Greece",
+      "url": "https://en.wikipedia.org/wiki/Nea_Sparti,_Kozani",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "New Sweden",
+      "aliases": [],
+      "desc": "community in Texas, USA",
+      "url": "https://en.wikipedia.org/wiki/New_Sweden,_Texas",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Old Iron Town",
+      "aliases": [],
+      "desc": "ghost town in Iron County, Utah, Unite States",
+      "url": "https://en.wikipedia.org/wiki/Old_Irontown,_Utah",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Peak Hill",
+      "aliases": [],
+      "desc": "ghost town in Western Australia",
+      "url": "https://en.wikipedia.org/wiki/Peak_Hill,_Western_Australia",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Pleasant Hill",
+      "aliases": [],
+      "desc": "ghost town in Polk County, Texas, United States",
+      "url": "https://en.wikipedia.org/wiki/Pleasant_Hill,_Houston_County,_Texas",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Poplin",
+      "aliases": [],
+      "desc": "human settlement in Missouri, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Poplin,_Missouri",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "Riparia",
+      "aliases": [],
+      "desc": "human settlement in Washington, United States of America",
+      "url": "https://en.wikipedia.org/wiki/Riparia,_Washington",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "Signal",
+      "aliases": [],
+      "desc": "ghost town in Mohave County, Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Signal,_Arizona",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

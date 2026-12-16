@@ -1,11 +1,14 @@
-import React from "react";
-import { getDeepestAnswer, getMostCommonAnswers } from "../lib/scoring";
-import { HoleLevel, LevelResult, Tier } from "../types/content";
+import React, { useCallback, useEffect, useRef } from "react";
+import { ANSWER_CARD_AUTO_ADVANCE_MS } from "../config";
+import { getMostCommonAnswers } from "../lib/scoring";
+import { PromptFile, PromptRunResult, Tier } from "../types/content";
 
 interface AnswerCardProps {
-  level: HoleLevel;
-  result: LevelResult;
+  promptFile: PromptFile;
+  result: PromptRunResult;
+  isPracticeMode?: boolean;
   onNext: () => void;
+  onExitPractice?: () => void;
 }
 
 const TIER_STYLES: Record<Tier, { label: string; bg: string; text: string }> = {
@@ -13,32 +16,63 @@ const TIER_STYLES: Record<Tier, { label: string; bg: string; text: string }> = {
   uncommon: { label: "UNCOMMON", bg: "bg-[#D9A441]", text: "text-[#1A1612]" },
   rare: { label: "RARE", bg: "bg-[#C0392B]", text: "text-[#F4EBD9]" },
   deep: { label: "DEEP", bg: "bg-[#1A1612]", text: "text-[#E6B85C]" },
+  gem: { label: "GEM", bg: "bg-[#1B4F72]", text: "text-[#F4EBD9]" },
 };
 
 export const AnswerCard: React.FC<AnswerCardProps> = ({
-  level,
+  promptFile,
   result,
+  isPracticeMode = false,
   onNext,
+  onExitPractice,
 }) => {
-  const totalAnswers = level.answers.length;
+  const advancedRef = useRef(false);
+  const onNextRef = useRef(onNext);
+
+  useEffect(() => {
+    onNextRef.current = onNext;
+  }, [onNext]);
+
+  const handleAdvance = useCallback(() => {
+    if (advancedRef.current) return;
+    advancedRef.current = true;
+    onNextRef.current();
+  }, []);
+
+  // Auto-advance after 2.5 seconds; tapping anywhere on the card moves on sooner
+  useEffect(() => {
+    advancedRef.current = false;
+    const timer = window.setTimeout(() => {
+      handleAdvance();
+    }, ANSWER_CARD_AUTO_ADVANCE_MS);
+    return () => window.clearTimeout(timer);
+  }, [handleAdvance, promptFile.id, result.playerInput]);
+
+  const totalAnswers = promptFile.answers.length;
   const matched = result.matchedAnswer;
 
   if (matched && result.tier !== "miss") {
     const tierStyle = TIER_STYLES[result.tier];
-    const deepest = getDeepestAnswer(level.answers);
+    const isGem = result.tier === "gem";
 
     return (
       <section
         aria-label="Answer card"
-        className="border-2 border-[#1A1612] bg-[#F4EBD9] p-4 text-[#1A1612] shadow-[4px_4px_0px_#1A1612] space-y-3"
+        data-answer-card="true"
+        onClick={handleAdvance}
+        className={`border-2 border-[#1A1612] ${
+          isGem ? "bg-[#FBF3DC]" : "bg-[#F4EBD9]"
+        } p-4 text-[#1A1612] shadow-[4px_4px_0px_#1A1612] space-y-2.5 cursor-pointer select-none`}
       >
         {/* Tier badge + feet */}
         <div className="flex items-center justify-between gap-2">
-          <span
-            className={`inline-block border-2 border-[#1A1612] px-2.5 py-1 font-pixel text-[10px] ${tierStyle.bg} ${tierStyle.text}`}
-          >
-            {tierStyle.label}
-          </span>
+          <div className="flex items-center gap-2">
+            <span
+              className={`inline-block border-2 border-[#1A1612] px-2.5 py-1 font-pixel text-[10px] ${tierStyle.bg} ${tierStyle.text}`}
+            >
+              {isGem ? "💎 GEM" : tierStyle.label}
+            </span>
+          </div>
           <span className="font-pixel text-sm text-[#1A1612] tabular-nums">
             +{result.feet} ft
           </span>
@@ -56,8 +90,21 @@ export const AnswerCard: React.FC<AnswerCardProps> = ({
           )}
         </div>
 
-        {/* Rank line + Source link */}
-        <div className="flex items-center justify-between gap-2 border-y border-[#D4C5A9] py-2 text-xs">
+        {/* Hand-written Gem fact stamp */}
+        {isGem && matched.fact && (
+          <div
+            data-gem-fact="true"
+            className="border-2 border-[#1B4F72] bg-[#EAF2F8] px-3 py-2 text-xs font-semibold text-[#154360] leading-snug"
+          >
+            <span className="font-pixel text-[9px] uppercase tracking-wide mr-1.5">
+              GEM FILE:
+            </span>
+            {matched.fact}
+          </div>
+        )}
+
+        {/* Rank line + ONLY Source is a link */}
+        <div className="flex items-center justify-between gap-2 border-t border-[#D4C5A9] pt-2 text-xs">
           <span className="font-bold text-[#5C3D24] tabular-nums">
             #{matched.rank} of {totalAnswers} in the files
           </span>
@@ -65,43 +112,46 @@ export const AnswerCard: React.FC<AnswerCardProps> = ({
             href={matched.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-bold text-[#96281B] underline hover:text-[#1A1612] whitespace-nowrap"
+            onClick={(e) => e.stopPropagation()}
+            className="font-bold text-[#96281B] underline hover:text-[#1A1612] whitespace-nowrap py-1"
           >
             Source
           </a>
         </div>
 
-        {/* Deepest answer plain-text line */}
-        {deepest && (
-          <p className="text-xs text-[#5C3D24] leading-snug">
-            <span className="font-bold">Deepest answer:</span> {deepest.name} (#
-            {deepest.rank} of {totalAnswers})
-          </p>
-        )}
-
-        {/* Next button */}
-        <button
-          type="button"
-          onClick={onNext}
-          className="w-full min-h-[46px] border-2 border-[#1A1612] bg-[#C0392B] px-5 py-2.5 font-pixel text-xs text-[#F4EBD9] shadow-[3px_3px_0px_#1A1612] hover:bg-[#A52F23] active:translate-y-0.5 cursor-pointer"
-        >
-          Next
-        </button>
+        <div className="flex items-center justify-between text-[11px] text-[#5C3D24]">
+          <span>Tap anywhere to continue</span>
+          {isPracticeMode && onExitPractice && (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                advancedRef.current = true;
+                onExitPractice();
+              }}
+              className="font-bold underline hover:text-[#1A1612] cursor-pointer"
+            >
+              End practice
+            </button>
+          )}
+        </div>
       </section>
     );
   }
 
-  // Miss / Give up card
-  const commonExamples = getMostCommonAnswers(level.answers, 3);
+  // Time-out or Skip card
+  const commonExamples = getMostCommonAnswers(promptFile.answers, 3);
 
   return (
     <section
       aria-label="Answer card"
-      className="border-2 border-[#1A1612] bg-[#F4EBD9] p-4 text-[#1A1612] shadow-[4px_4px_0px_#1A1612] space-y-3"
+      data-answer-card="true"
+      onClick={handleAdvance}
+      className="border-2 border-[#1A1612] bg-[#F4EBD9] p-4 text-[#1A1612] shadow-[4px_4px_0px_#1A1612] space-y-3 cursor-pointer select-none"
     >
       <div className="flex items-center justify-between gap-2">
         <span className="inline-block border-2 border-[#1A1612] bg-[#D4C5A9] px-2.5 py-1 font-pixel text-[10px] text-[#5C3D24]">
-          MISS
+          {result.skipped ? "SKIPPED" : "TIME'S UP"}
         </span>
         <span className="font-pixel text-sm text-[#5C3D24] tabular-nums">
           0 ft
@@ -109,20 +159,28 @@ export const AnswerCard: React.FC<AnswerCardProps> = ({
       </div>
 
       <p className="text-sm font-semibold text-[#1A1612] leading-relaxed">
-        The files had {totalAnswers} answers. People usually say:{" "}
+        Time&apos;s up. People usually say:{" "}
         <span className="font-extrabold">
           {commonExamples.map((a) => a.name).join(", ")}
         </span>
-        .
       </p>
 
-      <button
-        type="button"
-        onClick={onNext}
-        className="w-full min-h-[46px] border-2 border-[#1A1612] bg-[#C0392B] px-5 py-2.5 font-pixel text-xs text-[#F4EBD9] shadow-[3px_3px_0px_#1A1612] hover:bg-[#A52F23] active:translate-y-0.5 cursor-pointer"
-      >
-        Next
-      </button>
+      <div className="flex items-center justify-between border-t border-[#D4C5A9] pt-2 text-[11px] text-[#5C3D24]">
+        <span>Tap anywhere to continue</span>
+        {isPracticeMode && onExitPractice && (
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              advancedRef.current = true;
+              onExitPractice();
+            }}
+            className="font-bold underline hover:text-[#1A1612] cursor-pointer"
+          >
+            End practice
+          </button>
+        )}
+      </div>
     </section>
   );
 };

@@ -1,0 +1,3191 @@
+{
+  "id": "treaties",
+  "prompt": "Name a historic peace treaty",
+  "topic": "Secrets & Spies",
+  "answers": [
+    {
+      "name": "Treaty of Versailles",
+      "aliases": [],
+      "desc": "most important of the peace treaties of the First World War which ended the state of war between Germany and the Allied Powers",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Westph",
+      "aliases": [],
+      "desc": "peace treaty ending the Thirty and Eighty Years' Wars",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Lausanne",
+      "aliases": [],
+      "desc": "1923 peace treaty between Turkey and the Allies",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lausanne",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Brest-Litovsk",
+      "aliases": [],
+      "desc": "peace treaty between the Soviet Russia and the Central Powers (3 March 1918)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Brest-Litovsk",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Trianon",
+      "aliases": [],
+      "desc": "1920 peace agreement formally ending World War I between most of the Allies of World War I and the Kingdom of Hungary",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Trianon",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Sèvres",
+      "aliases": [],
+      "desc": "peace treaty between the Ottoman Empire and the Allied Powers at the end of World War I",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_S%C3%A8vres",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Utrecht",
+      "aliases": [],
+      "desc": "series of peace treaties ending the War of the Spanish Succession",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Utrecht",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Dayton Agreement",
+      "aliases": [],
+      "desc": "late-1995 treaty ending the Bosnian War",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Agreement",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Paris (1783)",
+      "aliases": [],
+      "desc": "agreement ending the American Revolutionary War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Shimonoseki",
+      "aliases": [],
+      "desc": "treaty signed at the Shunpanrō hall, Shimonoseki, Japan on April 17, 1895, between the Empire of Japan and the Qing Empire, end...",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Fourteen Points",
+      "aliases": [],
+      "desc": "statement of principles for peace that was to be used for peace negotiations in order to end World War I",
+      "url": "https://en.wikipedia.org/wiki/Fourteen_Points",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of San Stefano",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_San_Stefano",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Saint-Germain-en-Laye",
+      "aliases": [],
+      "desc": "treaty signed on 10 September 1919",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye_(1919)",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of San Francisco",
+      "aliases": [],
+      "desc": "peace treaty between Japan and the Allied Powers of World War II, officially ending the American-led Allied Occupation of Japan.",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_San_Francisco",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Amiens",
+      "aliases": [],
+      "desc": "1802 Treaty during the War of the Second Coalition",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Amiens",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Good Friday Agreement",
+      "aliases": [],
+      "desc": "1998 peace pacts between the British, Irish, and Northern Irish governments to end the Troubles",
+      "url": "https://en.wikipedia.org/wiki/Good_Friday_Agreement",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Augsburg",
+      "aliases": [],
+      "desc": "1555 peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Augsburg",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Nanjing",
+      "aliases": [],
+      "desc": "1842 treaty between Qing China and Britain which ceded Hong Kong and ended the First Opium War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Portsmouth",
+      "aliases": [],
+      "desc": "1905 peace treaty that ended the Russo-Japanese War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "treaty of Karlowitz",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Campo Formio",
+      "aliases": [],
+      "desc": "Closing treaty of the War of the First Coalition",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Paris",
+      "aliases": [],
+      "desc": "1856 treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1856)",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Camp David Accords",
+      "aliases": [],
+      "desc": "1978 political agreement between Egypt and Israel",
+      "url": "https://en.wikipedia.org/wiki/Camp_David_Accords",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Treaties of Tilsit",
+      "aliases": [],
+      "desc": "peace treaties between Napoleonic France and (a) Russia and (b) Prussia",
+      "url": "https://en.wikipedia.org/wiki/Treaties_of_Tilsit",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Gulistan",
+      "aliases": [],
+      "desc": "truce agreement signed on October 24, 1813, between the Russian Empire and the Khajar state",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Gulistan",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Turkmenchay",
+      "aliases": [],
+      "desc": "agreement between Qajar Iran and Imperial Russia that concluded the Russo-Persian War of 1826–28",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Turkmenchay",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Nystad",
+      "aliases": [],
+      "desc": "August 1721 peace treaty between Russia and Sweden",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Nystad",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Anglo-Irish Treaty",
+      "aliases": [],
+      "desc": "1921 agreement which ended the Irish War of Independence",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Irish_Treaty",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Küçük Kaynarca",
+      "aliases": [],
+      "desc": "1774 peace treaty ending the Russo-Turkish War of 1768–74",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_K%C3%BC%C3%A7%C3%BCk_Kaynarca",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Paris (1763)",
+      "aliases": [],
+      "desc": "treaty ending the Seven Years' War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Pressburg",
+      "aliases": [],
+      "desc": "1805 peace treaty closing the war of the third coalition",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Pressburg_(1805)",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Neuilly-sur-Seine",
+      "aliases": [],
+      "desc": "1919 peace treaty between Bulgarian and the Allies after World War I",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Neuilly-sur-Seine",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Paris Peace Treaties",
+      "aliases": [],
+      "desc": "treaties signed in Paris on 10 February 1947",
+      "url": "https://en.wikipedia.org/wiki/Paris_Peace_Treaties,_1947",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Riga",
+      "aliases": [],
+      "desc": "peace treaty between Soviet Russia, Ukraine and Poland, signed on March 18, 1921 in Riga",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Riga",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Aix-la-Chapelle",
+      "aliases": [],
+      "desc": "peace treaty which ended the War of the Austrian Succession",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_(1748)",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Bucharest",
+      "aliases": [],
+      "desc": "1913 peace treaty in the Second Balkan War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bucharest_(1913)",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Frankfurt",
+      "aliases": [],
+      "desc": "1871 peace treaty ending the Franco-Prussian War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Frankfurt_(1871)",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of London",
+      "aliases": [],
+      "desc": "signed on 30 May during the London Conference of 1913",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_London_(1913)",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Paris (1898)",
+      "aliases": [],
+      "desc": "December 1898 peace treaty of the Spanish-American War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898)",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "treaty of Adrianople",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Adrianople_(1829)",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Kiel",
+      "aliases": [],
+      "desc": "1814 peace treaty between the UK plus Sweden, and Denmark–Norway",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Kiel",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Berlin of 1878",
+      "aliases": [],
+      "desc": "1878 territorial settlement by the Congress of Berlin following the Russo-Turkish War of 1877–78",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Berlin_(1878)",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Guadalupe Hidalgo",
+      "aliases": [],
+      "desc": "peace treaty that concludes Mexican-American War of 1846-1848",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "treaty of Passarowitz",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Passarowitz",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Tartu",
+      "aliases": [],
+      "desc": "1920 peace treaty between Estonia and the Russian Soviet Federative Socialist Republic",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Tartu_(Estonia%E2%80%93Russia)",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Moscow Peace Treaty",
+      "aliases": [],
+      "desc": "peace treaty signed by Finland and the Soviet Union on 12 March 1940",
+      "url": "https://en.wikipedia.org/wiki/Moscow_Peace_Treaty",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of the Pyrenees",
+      "aliases": [],
+      "desc": "1659 border treaty between France and Spain",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_the_Pyrenees",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Schönbrunn",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Sch%C3%B6nbrunn",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Lunéville",
+      "aliases": [],
+      "desc": "1801 Treaty during the War of the Second Coalition",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lun%C3%A9ville",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Roskilde",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Roskilde",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Zaragoza",
+      "aliases": [],
+      "desc": "peace treaty between Spain and Portugal signed on 22 April 1529",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Zaragoza",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Japanese Instrument of Surrender",
+      "aliases": [],
+      "desc": "1945 agreement ending hostilities in WWII",
+      "url": "https://en.wikipedia.org/wiki/Japanese_Instrument_of_Surrender",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Oliva",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Oliva",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Paris Peace Accords",
+      "aliases": [],
+      "desc": "1973 peace treaty during the Vietnam War",
+      "url": "https://en.wikipedia.org/wiki/Paris_Peace_Accords",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Jassy",
+      "aliases": [],
+      "desc": "1792 treaty between Russia and the Ottoman Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Jassy",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Armistice of Cassibile",
+      "aliases": [],
+      "desc": "armistice between the Kingdom of Italy and the Allies of World War II",
+      "url": "https://en.wikipedia.org/wiki/Armistice_of_Cassibile",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Prague",
+      "aliases": [],
+      "desc": "peace treaty 1866",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Prague_(1866)",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Soviet–Japanese Neutrality Pact",
+      "aliases": [],
+      "desc": "1941 bilateral treaty",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_Neutrality_Pact",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Egypt–Israel Peace Treaty",
+      "aliases": [],
+      "desc": "1979 peace treaty between Egypt and Israel",
+      "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Israel_peace_treaty",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Belgrade",
+      "aliases": [],
+      "desc": "1739 treaty between Austria and the Ottomans",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Belgrade",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Ryswick",
+      "aliases": [],
+      "desc": "Series of treaties signed in late 1697 ending the Nine Years' War between France and the Grand Alliance",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Ryswick",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Stolbovo",
+      "aliases": [],
+      "desc": "1617 peace treaty that ended the Ingrian War between the Swedish and the Russian Empires",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Stolbovo",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Nicias",
+      "aliases": [],
+      "desc": "421 BC treaty between Athens and Sparta",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Nicias",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Simla Agreement",
+      "aliases": [],
+      "desc": "Diplomatic Agreement between India and Pakistan recognizing creation of Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Simla_Agreement",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Treaties of Nijmegen",
+      "aliases": [],
+      "desc": "Series of peace treaties signed in the Dutch city of Nijmegen between August 1678 and December 1679",
+      "url": "https://en.wikipedia.org/wiki/Treaties_of_Nijmegen",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Fredrikshamn",
+      "aliases": [],
+      "desc": "September 1809 peace treaty between Russia and Sweden",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Fredrikshamn",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Brioni Agreement",
+      "aliases": [],
+      "desc": "agreement which facilitated the cessation of hostilities between the JNA and Slovene forces in the Ten-Day War",
+      "url": "https://en.wikipedia.org/wiki/Brioni_Agreement",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Israel–Jordan Treaty of Peace",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Jordan_peace_treaty",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Basel",
+      "aliases": [],
+      "desc": "1795 set of treaties during the War of the First Coalition",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Basel",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Tashkent Declaration",
+      "aliases": [],
+      "desc": "peace agreement between India and Pakistan advocated by USSR",
+      "url": "https://en.wikipedia.org/wiki/Tashkent_Declaration",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Cateau-Cambrésis",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Cateau-Cambr%C3%A9sis",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Ghent",
+      "aliases": [],
+      "desc": "December 1814 Peace Treaty ending the War of 1812",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Ghent",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Nöteborg",
+      "aliases": [],
+      "desc": "1323 peace treaty between Kingdom of Sweden and the Novgorod Republic",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_N%C3%B6teborg",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Truce of Andrusovo",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Andrusovo",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Callias",
+      "aliases": [],
+      "desc": "possible Greco-Persian peace treaty (c. 449 BC)",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Callias",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Hubertusburg",
+      "aliases": [],
+      "desc": "1763 peace treaty ending the Third Silesian War, part of the Seven Years' War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Perpetual Peace",
+      "aliases": [],
+      "desc": "peace treaty signed between Moscovy and Poland-Lithuania",
+      "url": "https://en.wikipedia.org/wiki/Polish%E2%80%93Russian_Peace_Treaty_(1686)",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Egyptian–Hittite peace treaty",
+      "aliases": [],
+      "desc": "peace treaty concluded between Ancient Egypt and the Hittites",
+      "url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Antalcidas",
+      "aliases": [],
+      "desc": "Greek-Persian treaty of 387 BCE",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Antalcidas",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Peace of Münster",
+      "aliases": [],
+      "desc": "Peace treaty between the Dutch Republic and Spain signed on 30 January 1648, ratified on 15 May 1648",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_M%C3%BCnster",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Treaty of Apamea",
+      "aliases": [],
+      "desc": "Hellenistic peace treaty (188 BCE)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Apamea",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Minsk Protocol",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Minsk_Protocol",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moscow Armistice",
+      "aliases": [],
+      "desc": "peace treaty ending the Continuation War",
+      "url": "https://en.wikipedia.org/wiki/Moscow_Armistice",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ohrid Agreement",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Ohrid_Agreement_(2001)",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Amasya",
+      "aliases": [],
+      "desc": "1555 treaty between Shah Tahmasp of Safavid Iran and Sultan Suleiman the Magnificent of the Ottoman Empire",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Amasya",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Copenhagen",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Copenhagen_(1660)",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Zuhab",
+      "aliases": [],
+      "desc": "Ottoman-Iran treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Zuhab",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Washington Agreement",
+      "aliases": [],
+      "desc": "ceasefire agreement between the Republic of Bosnia and Herzegovina and the Croatian Republic of Herzeg-Bosnia",
+      "url": "https://en.wikipedia.org/wiki/Washington_Agreement",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Boxer Protocol",
+      "aliases": [],
+      "desc": "Diplomatic protocol, final agreement between China and eleven countries on compensation for the 1900 riots",
+      "url": "https://en.wikipedia.org/wiki/Boxer_Protocol",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Israel–United Arab Emirates normalization agreement",
+      "aliases": [],
+      "desc": "2020 agreement between Israel and the UAE",
+      "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93United_Arab_Emirates_normalization_agreement",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Thorn",
+      "aliases": [],
+      "desc": "peace treaty formally ending the Polish–Lithuanian–Teutonic War",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Thorn_(1411)",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Vasvár",
+      "aliases": [],
+      "desc": "1664 peace treaty ending the Austro-Turkish War",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Vasv%C3%A1r",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Zsitvatorok",
+      "aliases": [],
+      "desc": "1606 peace treaty ending the Long Turkish War",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Zsitvatorok",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Truce of Altmark",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Altmark",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Armenia-Azerbaijan peace agreement",
+      "aliases": [],
+      "desc": "agreement to end the Nagorno-Karabakh conflict",
+      "url": "https://en.wikipedia.org/wiki/Armenia%E2%80%93Azerbaijan_peace_agreement",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kumanovo Agreement",
+      "aliases": [],
+      "desc": "agreement that concluded the Kosovo war",
+      "url": "https://en.wikipedia.org/wiki/Kumanovo_Agreement",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Åbo",
+      "aliases": [],
+      "desc": "peace treaty signed between the Russian Empire and Sweden in Åbo (Turku) on 18 August [O.S. 7 August] 1743 in the end of the Ru...",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_%C3%85bo",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Breda",
+      "aliases": [],
+      "desc": "peace treaty which brought an end to the Second Anglo-Dutch War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "treaty of Cambrai",
+      "aliases": [],
+      "desc": "1529 peace treaty between France and Spain",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Cambrai",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Niš",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Ni%C5%A1_(1739)",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Sistova",
+      "aliases": [],
+      "desc": "peace treaty signed 1791",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Sistova",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Troyes",
+      "aliases": [],
+      "desc": "15th-century treaty between England and France",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Troyes",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Erdut Agreement",
+      "aliases": [],
+      "desc": "1995 treaty ending the Croatian War of Independence",
+      "url": "https://en.wikipedia.org/wiki/Erdut_Agreement",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Latvian–Soviet Peace Treaty (1920)",
+      "aliases": [],
+      "desc": "The peace Treaty between Soviet Russia and Latvia, signed on August 11, 1920 in Riga",
+      "url": "https://en.wikipedia.org/wiki/Latvian%E2%80%93Soviet_Peace_Treaty",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Alexandropol",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Alexandropol",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of the Pruth",
+      "aliases": [],
+      "desc": "1711 treaty between Russia and the Ottomans",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_the_Pruth",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Vienna",
+      "aliases": [],
+      "desc": "peace treaty of 1738",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1738)",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Constantinople",
+      "aliases": [],
+      "desc": "1700 treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1700)",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Perth",
+      "aliases": [],
+      "desc": "1266 treaty between Norway and Scotland",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Perth",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Minsk agreements",
+      "aliases": [],
+      "desc": "series of international agreements which sought to end the Donbas war",
+      "url": "https://en.wikipedia.org/wiki/Minsk_agreements",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Second Peace of Thorn (1466)",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Second_Peace_of_Thorn_(1466)",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Second Treaty of Brömsebro",
+      "aliases": [],
+      "desc": "peace treaty (1645)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Br%C3%B6msebro_(1645)",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sugauli Treaty",
+      "aliases": [],
+      "desc": "1816 treaty between East India Company and King of Nepal",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Sugauli",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Taif Agreement",
+      "aliases": [],
+      "desc": "1989 agreement intended to end the Lebanese civil war",
+      "url": "https://en.wikipedia.org/wiki/Taif_Agreement",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tanggu Truce",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Tanggu_Truce",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Alcáçovas",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Alc%C3%A1%C3%A7ovas",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Ankara",
+      "aliases": [],
+      "desc": "Treaty between the Grand National Assembly of Turkey and France",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Ankara_(1921)",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Saint Clair-sur-Epte",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Travendal",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Travendal",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Baden",
+      "aliases": [],
+      "desc": "treaty that ended formal hostilities between France and the Holy Roman Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Baden_(1714)",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Bakhchisarai",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bakhchisarai",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Teusina",
+      "aliases": [],
+      "desc": "1595 peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Teusina",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Altranstädt",
+      "aliases": [],
+      "desc": "peace treaty (24 September 1706)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Altranst%C3%A4dt_(1706)",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Lübeck",
+      "aliases": [],
+      "desc": "peace treaty in the thrirty years'war",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_L%C3%BCbeck",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Phoenice",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Phoenice",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Teschen",
+      "aliases": [],
+      "desc": "1779 peace treaty ending the War of the Bavarian Succession",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Teschen",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Truce of Yam-Zapolsky",
+      "aliases": [],
+      "desc": "peace treaty 1582 between Poland-Lithania and Russia",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Yam-Zapolsky",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pax Nicephori",
+      "aliases": [],
+      "desc": "also sometimes called Treaty of Aix-la-Chapelle of 812, Byzantine recognition of the Carolingian empire",
+      "url": "https://en.wikipedia.org/wiki/Pax_Nicephori",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Passau",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Passau",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Jaffa (1192)",
+      "aliases": [],
+      "desc": "Treaty between Richard I of England and Saladin",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Jaffa_(1192)",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Lodi",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lodi",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Vereeniging",
+      "aliases": [],
+      "desc": "peace treaty that ended the Second Anglo-Boer War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Vereeniging",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Zadar",
+      "aliases": [],
+      "desc": "1358 treaty between Venice and Hungary",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Zadar",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Truce of Deulino",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Deulino",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Addis Ababa Agreement",
+      "aliases": [],
+      "desc": "1972 treaty that ended First Sudanese Civil War",
+      "url": "https://en.wikipedia.org/wiki/Addis_Ababa_Agreement_(1972)",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Comprehensive Peace Agreement",
+      "aliases": [],
+      "desc": "2005 peace accord between the Sudan People's Liberation Movement and the Government of Sudan",
+      "url": "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Concordat of 1801",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Concordat_of_1801",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Khasavyurt Accord",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Khasavyurt_Accord",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Caltabellotta",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Caltabellotta",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Soviet–Lithuanian Peace Treaty",
+      "aliases": [],
+      "desc": "signed between Lithuania and Soviet Russia on 12 July 1920",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Lithuanian_Peace_Treaty",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Badajoz",
+      "aliases": [],
+      "desc": "peace treaty signed between Spain and the Kingdom of Portugal on 6 June 1801",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Badajoz_(1801)",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Basel",
+      "aliases": [],
+      "desc": "armistice following the Battle of Dornach",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Basel_(1499)",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Breslau",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Breslau",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Buchach",
+      "aliases": [],
+      "desc": "polish-ottoman treaty of 1672",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Buchach",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Granada",
+      "aliases": [],
+      "desc": "treaty that ended the Granada War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Granada_(1491)",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Peace with Italy",
+      "aliases": [],
+      "desc": "1947 treaty between Italy and the Allies",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_between_Italy_and_the_Allied_Powers",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "treaty of Wallingford",
+      "aliases": [],
+      "desc": "1153 agreement about the succession to the throne of England",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Wallingford",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Yandabo",
+      "aliases": [],
+      "desc": "Treaty of Peace between the East India Company and His Majesty the King of Ava",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Twelve Years' Truce",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Twelve_Years%27_Truce",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1991 Paris Peace Accords",
+      "aliases": [],
+      "desc": "1991 peace treaty between Cambodia and Vietnam",
+      "url": "https://en.wikipedia.org/wiki/1991_Paris_Peace_Agreements",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arusha Accords",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Arusha_Accords_(Rwanda)",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Congress of Arras",
+      "aliases": [],
+      "desc": "1435 diplomatic meeting during the Hundred Years' War",
+      "url": "https://en.wikipedia.org/wiki/Congress_of_Arras",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Convention of Moss",
+      "aliases": [],
+      "desc": "1814 ceasefire agreement between Sweden and Norway",
+      "url": "https://en.wikipedia.org/wiki/Convention_of_Moss",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eternal Peace",
+      "aliases": [],
+      "desc": "a peace treaty concluding the Iberian war between Byzantine and Sasanian empires",
+      "url": "https://en.wikipedia.org/wiki/Perpetual_Peace_(532)",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nvarsak Treaty",
+      "aliases": [],
+      "desc": "484 treaty between Armenia and the Sasanian Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Nvarsak",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaties of Stockholm",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaties_of_Stockholm_(Great_Northern_War)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Allahabad",
+      "aliases": [],
+      "desc": "treaty between the Mughal Emperor Shah Alam II and East India company",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Leoben",
+      "aliases": [],
+      "desc": "1797 treaty during the War of the First Coalition",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Leoben",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Venice",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Venice",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Xanten",
+      "aliases": [],
+      "desc": "1614 treaty ending the War of the Jülich Succession",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Xanten",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Saint-Germain-en-Laye",
+      "aliases": [],
+      "desc": "1570 treaty between France and the Huguenots",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Saint-Germain-en-Laye",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Soviet–Japanese Joint Declaration of 1956",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_Joint_Declaration_of_1956",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Berlin",
+      "aliases": [],
+      "desc": "1742 treaty between Austria and Prussia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Berlin_(1742)",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Cardis",
+      "aliases": [],
+      "desc": "Russia–Sweden peace treaty (1661)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Cardis",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Chaumont",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Chaumont",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Dresden",
+      "aliases": [],
+      "desc": "1745 treaty ending the Second Silesian War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Dresden",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Madrid",
+      "aliases": [],
+      "desc": "treaty adopted in 1526 by which the French king renounced claims in Italy, surrendered Burgundy to Spain, and abandoned soverei...",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(1526)",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Stettin",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Stettin_(1570)",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Żurawno",
+      "aliases": [],
+      "desc": "polish-ottoman treaty of 1676",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_%C5%BBurawno",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Bautzen",
+      "aliases": [],
+      "desc": "1018 peace treaty ending the German–Polish War",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Bautzen",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Constance",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Constance",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Vervins",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Vervins",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Plan of ayala",
+      "aliases": [],
+      "desc": "revolutionary proclamation",
+      "url": "https://en.wikipedia.org/wiki/Plan_of_Iguala",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thirty Years' Peace",
+      "aliases": [],
+      "desc": "peace treaty of 446/5 BCE",
+      "url": "https://en.wikipedia.org/wiki/Thirty_Years%27_Peace",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "treaty of Corbeil",
+      "aliases": [],
+      "desc": "1258 treaty between Aragon and France",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Corbeil_(1258)",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Frederiksborg",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Frederiksborg",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Lutatius",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lutatius",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Nymphaeum",
+      "aliases": [],
+      "desc": "1214 treaty between the Nicaean and Latin Empires",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Nymphaeum_(1214)",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Saint Petersburg",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1762)",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Taipei",
+      "aliases": [],
+      "desc": "peace treaty between Republic of China and Japan, officially ending the Second Sino-Japanese War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Taipei",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baqt",
+      "aliases": [],
+      "desc": "7th-century treaty between Makuria and Egypt",
+      "url": "https://en.wikipedia.org/wiki/Baqt",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Great Peace of Montreal",
+      "aliases": [],
+      "desc": "1701 peace treaty between New France and Indigenous nations",
+      "url": "https://en.wikipedia.org/wiki/Great_Peace_of_Montreal",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nkomati Accord",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Nkomati_Accord",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Addis Ababa",
+      "aliases": [],
+      "desc": "October 1896 treaty between Ethiopia and Italy",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Addis_Ababa",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Córdoba",
+      "aliases": [],
+      "desc": "treaty that established Mexican independence from Spain",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_C%C3%B3rdoba",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Fort Laramie",
+      "aliases": [],
+      "desc": "1868 treaty between the government and Native Americans which ended Red Cloud's War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Laramie_(1868)",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Khotyn",
+      "aliases": [],
+      "desc": "1621 treaty between Poland-Lithuania and the Ottoman Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Khotyn",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Knäred",
+      "aliases": [],
+      "desc": "1613 treaty ending the Kalmar War between Denmark-Norway and Sweden",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Kn%C3%A4red",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Melno",
+      "aliases": [],
+      "desc": "Peace treaty (1422) between the Teutonic Knights, the Kingdom of Poland and the Duchy of Lithuania",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Melno",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Polyanovka",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Polyanovka",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Preobrazhenskoye",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Preobrazhenskoye",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Saint Petersburg (1723)",
+      "aliases": [],
+      "desc": "Treaty between Iran and Russian Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1723)",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Stralsund",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Stralsund_(1370)",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Värälä",
+      "aliases": [],
+      "desc": "1790 peace treaty between Sweden and Russia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_V%C3%A4r%C3%A4l%C3%A4",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Treaty of Westminster",
+      "aliases": [],
+      "desc": "1674 peace treaty that ended the Third Anglo-Dutch War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Westminster_(1674)",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bahrain–Israel peace agreement",
+      "aliases": [],
+      "desc": "peace agreement between the countries of Bahrain and Israel",
+      "url": "https://en.wikipedia.org/wiki/Bahrain%E2%80%93Israel_normalization_agreement",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edict of Amboise",
+      "aliases": [],
+      "desc": "1563 armistice which ended the first French War of Religion",
+      "url": "https://en.wikipedia.org/wiki/Edict_of_Amboise",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Genuuva Accords",
+      "aliases": [],
+      "desc": "agreement that ended Afghan-Soviet war and Soviet troop withdrawal from Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Geneva_Accords_(1988)",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Alès",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Al%C3%A8s",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peace of Lund",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Lund",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Philocrates",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Philocrates",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Pretoria Convention",
+      "aliases": [],
+      "desc": "1881 treaty ending the First Boer War",
+      "url": "https://en.wikipedia.org/wiki/Pretoria_Convention",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Rio Protocol",
+      "aliases": [],
+      "desc": "1942 international agreement between Ecuador and Peru",
+      "url": "https://en.wikipedia.org/wiki/Rio_Protocol",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Rus'–Byzantine Treaty of 907",
+      "aliases": [],
+      "desc": "907 treaty between the Kievan Rus' and Byzantine Empire",
+      "url": "https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_Treaty_(907)",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Akhal",
+      "aliases": [],
+      "desc": "Agreement between Qajar Iran and Imperial Russia that officially recognized Khwarazm as part of the Russian Empire (21 Septembe...",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Akhal",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Amity and Cooperation in Southeast Asia",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Cooperation_in_Southeast_Asia",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Berlin (1921)",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/U.S.%E2%80%93German_Peace_Treaty_(1921)",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Lisbon",
+      "aliases": [],
+      "desc": "peace treaty (1668)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lisbon_(1668)",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Plussa",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Plussa",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Seville",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Seville",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of The Hague",
+      "aliases": [],
+      "desc": "1720 treaty ending the War of the Quadruple Alliance",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_The_Hague_(1720)",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Tolentino",
+      "aliases": [],
+      "desc": "1797 peace treaty between Revolutionary France and the Papal States",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Tolentino",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Truce of Ratisbon",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Ratisbon",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Chapultepec Peace Accords",
+      "aliases": [],
+      "desc": "peace treaty that ended the civil war in El Salvador",
+      "url": "https://en.wikipedia.org/wiki/Chapultepec_Peace_Accords",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Pakistani Instrument of Surrender",
+      "aliases": [],
+      "desc": "instrument of surrender in the Bangladesh Liberation War",
+      "url": "https://en.wikipedia.org/wiki/Pakistani_Instrument_of_Surrender",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Busza",
+      "aliases": [],
+      "desc": "1617 treaty between Poland-Lithuania and the Ottoman Empire",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Busza",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Nikolsburg",
+      "aliases": [],
+      "desc": "1621 peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Nikolsburg",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Shandong Problem",
+      "aliases": [],
+      "desc": "dispute over Shandong Peninsula after Treaty of Versailles",
+      "url": "https://en.wikipedia.org/wiki/Shandong_Problem",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Andelot",
+      "aliases": [],
+      "desc": "587 agreement between Guntram of Burgundy and Brunhilda of Austrasia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Andelot",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Füssen",
+      "aliases": [],
+      "desc": "peace treaty between Bavaria and Austria",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_F%C3%BCssen",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Limerick",
+      "aliases": [],
+      "desc": "1691 treaty ending war in Ireland",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Limerick",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Moscow",
+      "aliases": [],
+      "desc": "1920 treaty between Russia and Georgia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Moscow_(1920)",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Picquigny",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Picquigny",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Salbai",
+      "aliases": [],
+      "desc": "treaty between representatives of the Maratha Empire and the British East India Company",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Salbai",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Stuhmsdorf",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Stuhmsdorf",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of the Dardanelles",
+      "aliases": [],
+      "desc": "1809 treaty between the Ottoman Empire and Great Britain",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_the_Dardanelles",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Tientsin",
+      "aliases": [],
+      "desc": "treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Tianjin_(1885)",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Truce of Ulm",
+      "aliases": [],
+      "desc": "Peace treaty signed in Ulm (14 March 1647) between France, Sweden, and Bavaria",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Ulm_(1647)",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "US–Austrian Peace Treaty",
+      "aliases": [],
+      "desc": "1921 treaty between the United States and Austria",
+      "url": "https://en.wikipedia.org/wiki/U.S.%E2%80%93Austrian_Peace_Treaty_(1921)",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Article 231 of the Treaty of Versailles",
+      "aliases": [],
+      "desc": "opening article of the reparations section of the Treaty of Versailles; served as a legal basis to compel Germany to pay repara...",
+      "url": "https://en.wikipedia.org/wiki/Article_231_of_the_Treaty_of_Versailles",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Ethiopia–Tigray peace agreement",
+      "aliases": [],
+      "desc": "peace treaty signed in 2022",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia%E2%80%93Tigray_peace_agreement",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Fifty-Year Peace Treaty",
+      "aliases": [],
+      "desc": "562 treaty between the Byzantine and Sassanid Empires",
+      "url": "https://en.wikipedia.org/wiki/Fifty-Year_Peace_Treaty",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "German–Estonian Non-Aggression Pact",
+      "aliases": [],
+      "desc": "1939 treaty",
+      "url": "https://en.wikipedia.org/wiki/German%E2%80%93Estonian_Non-Aggression_Pact",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "German–Latvian Non-Aggression Pact",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/German%E2%80%93Latvian_Non-Aggression_Pact",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Israel–Sudan normalization agreement",
+      "aliases": [],
+      "desc": "2020 agreement between Israel and Sudan",
+      "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Sudan_normalization_agreement",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "May 17 Agreement",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/May_17_Agreement",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Nisibis",
+      "aliases": [],
+      "desc": "299 peace treaty between the Roman and Sasanian Empires",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Nisibis_(299)",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Paris (1783)",
+      "aliases": [],
+      "desc": "set of treaties which ended the American Revolutionary War",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Paris_(1783)",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Bila Tserkva",
+      "aliases": [],
+      "desc": "1651 peace treaty between Ukrainian Cossacks and Poland-Lithuania",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bila_Tserkva",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Montgomery",
+      "aliases": [],
+      "desc": "treaty signed 29 September 1267 between England and Wales",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Montgomery",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Novgorod",
+      "aliases": [],
+      "desc": "treaty signed in 1326",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Novgorod_(1326)",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Peace and Friendship between Japan and the People's Republic of China",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_between_Japan_and_China",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Valençay",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Valen%C3%A7ay",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Alvor Agreement",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Alvor_Agreement",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Anglo-Irish Agreement",
+      "aliases": [],
+      "desc": "treaty between Ireland and the United Kingdom seeking to end The Troubles in Northern Ireland",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Irish_Agreement",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Convention of Vergara",
+      "aliases": [],
+      "desc": "1839 treaty ending the major fighting in the First Carlist War",
+      "url": "https://en.wikipedia.org/wiki/Convention_of_Vergara",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "German–Turkish Treaty of Friendship",
+      "aliases": [],
+      "desc": "treaty between Germany and Turkey",
+      "url": "https://en.wikipedia.org/wiki/German%E2%80%93Turkish_Treaty_of_Friendship",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Lausanne Conference of 1932",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/1932_Lausanne_Conference",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Pact of Misenum",
+      "aliases": [],
+      "desc": "treaty which ended the naval blockade of the Italian Peninsula during the Sicilian revolt",
+      "url": "https://en.wikipedia.org/wiki/Pact_of_Misenum",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Raciąż",
+      "aliases": [],
+      "desc": "1404 treaty between Poland and the Teutonic Knights",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Raci%C4%85%C5%BCek",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Rus'–Byzantine Treaty",
+      "aliases": [],
+      "desc": "945 treaty between the Kievan Rus' and Byzantine Empire",
+      "url": "https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_Treaty_(945)",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Soviet–Lithuanian Non-Aggression Pact",
+      "aliases": [],
+      "desc": "1926 treaty between the Soviet Union and Lithuania",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Lithuanian_Non-Aggression_Pact",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaties of Örebro",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Treaties_of_%C3%96rebro",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Aberconwy",
+      "aliases": [],
+      "desc": "1277 treaty between England and Wales",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Aberconwy",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Jaffa (1229)",
+      "aliases": [],
+      "desc": "Truce ending the Sixth Crusade",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Jaffa_(1229)",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Kalisz",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Kalisz_(1343)",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Kurakchay",
+      "aliases": [],
+      "desc": "treaty between the Khan of Karabakh and Russian Empire on transfer of power over the khanate to Russia of May 14th 1805",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Kurakchay",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Narva",
+      "aliases": [],
+      "desc": "1704 treaty between Russia and Poland–Lithuania",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Narva",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Chanyuan Treaty",
+      "aliases": [],
+      "desc": "peace treaty between the Northern Song dynasty and the Liao dynasty in 1005",
+      "url": "https://en.wikipedia.org/wiki/Chanyuan_Treaty",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Cilicia Peace Treaty",
+      "aliases": [],
+      "desc": "1921 treaty ending the Franco-Turkish War",
+      "url": "https://en.wikipedia.org/wiki/Cilicia_Peace_Treaty",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Hassan–Muawiya treaty",
+      "aliases": [],
+      "desc": "peace treaty of Hasan with Muawiya",
+      "url": "https://en.wikipedia.org/wiki/Hasan%E2%80%93Mu%27awiya_treaty",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "London Convention",
+      "aliases": [],
+      "desc": "1884 treaty between the United Kingdom and the South African Republic after the First Boer War",
+      "url": "https://en.wikipedia.org/wiki/London_Convention_(1884)",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Lusaka Protocol",
+      "aliases": [],
+      "desc": "1994 attempt to end the Angolan Civil War",
+      "url": "https://en.wikipedia.org/wiki/Lusaka_Protocol",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Ottoman–Venetian maritime treaty",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Venetian_peace_treaty_(1419)",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Brześć Kujawski",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Brze%C5%9B%C4%87_Kujawski",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace Treaty of Wiener Neustadt",
+      "aliases": [],
+      "desc": "peace treaty of 1463 between Emperor Charles III and Mathias King of Hungary",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Wiener_Neustadt",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Plebiscites in the regions of East- and Westprussia",
+      "aliases": [],
+      "desc": "plebiscites on the territorial affiliation due to Treaty of Versailles",
+      "url": "https://en.wikipedia.org/wiki/1920_East_Prussian_plebiscite",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Protocol of Corfu",
+      "aliases": [],
+      "desc": "1914 agreement recognizing Northern Epirus",
+      "url": "https://en.wikipedia.org/wiki/Protocol_of_Corfu",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Anagni",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Anagni",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Christburg",
+      "aliases": [],
+      "desc": "1249 treaty between pagan Prussians and the Teutonic Knights",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Christburg",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Fort Stanwix",
+      "aliases": [],
+      "desc": "1768 treaty between Great Britain and Iroquois Six Nations",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Stanwix_(1768)",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Malmö",
+      "aliases": [],
+      "desc": "1524 treaty making Sweden independent of the Kalmar Union",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Malm%C3%B6",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Valiesar",
+      "aliases": [],
+      "desc": "17th century peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Valiesar",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Varkiza",
+      "aliases": [],
+      "desc": "1945 peace treaty in Greece",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Varkiza",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Warsaw",
+      "aliases": [],
+      "desc": "peace treaty (1705)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Warsaw_(1705)",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Windsor 1175",
+      "aliases": [],
+      "desc": "short-lived treated signed during the time of the Norman invasion of Ireland",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Windsor_(1175)",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Truce of Vilna",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Vilna",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Franco-Italian Armistice",
+      "aliases": [],
+      "desc": "1940 armistice between France and Italy",
+      "url": "https://en.wikipedia.org/wiki/Franco-Italian_Armistice",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Italo-Ethiopian Treaty of 1928",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Italo-Ethiopian_Treaty_of_1928",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Pact of Zanjón",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Pact_of_Zanj%C3%B3n",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Olomouc",
+      "aliases": [],
+      "desc": "1479 treaty between Hungary and Bohemia",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Olomouc",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Pretoria Accord",
+      "aliases": [],
+      "desc": "2002 peace agreement",
+      "url": "https://en.wikipedia.org/wiki/Pretoria_Accord",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Rome General Peace Accords",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Rome_General_Peace_Accords",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaties of Velasco",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaties_of_Velasco",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Almizra",
+      "aliases": [],
+      "desc": "1244 treaty between Aragon and Castile",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Almizra",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Shaoxing",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Shaoxing",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Tarascon",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Tarascon",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Bicesse Accords",
+      "aliases": [],
+      "desc": "1991 agreement to transition to democracy in Angola",
+      "url": "https://en.wikipedia.org/wiki/Bicesse_Accords",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Convention of London",
+      "aliases": [],
+      "desc": "British-Spanish treaty about Belize",
+      "url": "https://en.wikipedia.org/wiki/Convention_of_London_(1786)",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Iraqi–Kurdish Autonomy Agreement of 1970",
+      "aliases": [],
+      "desc": "peace Accord",
+      "url": "https://en.wikipedia.org/wiki/Iraqi%E2%80%93Kurdish_Autonomy_Agreement_of_1970",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Karachi Agreement",
+      "aliases": [],
+      "desc": "1949 UN-supervised agreement between India and Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Karachi_Agreement",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Lusaka Ceasefire Agreement",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Lusaka_Ceasefire_Agreement",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Reservatum ecclesiasticum",
+      "aliases": [],
+      "desc": "system attempting to create Protestant-Catholic peace",
+      "url": "https://en.wikipedia.org/wiki/Reservatum_ecclesiasticum",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Compiègne",
+      "aliases": [],
+      "desc": "peace treaty between France and the Low Counries, 1624",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Compi%C3%A8gne_(1624)",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Fontainebleau",
+      "aliases": [],
+      "desc": "1679 peace treaty between Denmark-Norway and the Swedish Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Fontainebleau_(1679)",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Greifswald",
+      "aliases": [],
+      "desc": "1715 treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Greifswald",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Lyubutsk",
+      "aliases": [],
+      "desc": "1372 peace treaty between Lithuania and Moscow",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lyubutsk",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Poznań",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Pozna%C5%84",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Schwedt",
+      "aliases": [],
+      "desc": "1713 treaty between Russia and Brandenburg",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Schwedt",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Thorn",
+      "aliases": [],
+      "desc": "1709 treaty between Poland-Lithuania and Russia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Thorn_(1709)",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Tudilén",
+      "aliases": [],
+      "desc": "1151 treaty between Castile and Barcelona",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Tudil%C3%A9n",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Wad Ras",
+      "aliases": [],
+      "desc": "1860 treaty between Morocco and Spain",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Wad_Ras",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Declaratio Ferdinandei",
+      "aliases": [],
+      "desc": "clause in the Peace of Augsburg which exempted knights and some cities under the jurisdiction of an ecclesiastical prince from...",
+      "url": "https://en.wikipedia.org/wiki/Declaratio_Ferdinandei",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Kuala Lumpur Peace Accord",
+      "aliases": [],
+      "desc": "2025 peace treaty between Cambodia and Thailand",
+      "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Peace_Accord",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace of Longjumeau",
+      "aliases": [],
+      "desc": "1568 treaty",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Longjumeau",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Sochi agreement",
+      "aliases": [],
+      "desc": "1992 treaty ending the South Ossetia War and Abkhazian War",
+      "url": "https://en.wikipedia.org/wiki/Sochi_agreement",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Barcelona",
+      "aliases": [],
+      "desc": "1493 treaty between France and Aragon",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Barcelona_(1493)",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Delft",
+      "aliases": [],
+      "desc": "1428 treaty between Bavaria and Burgandy",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Delft",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Florence",
+      "aliases": [],
+      "desc": "1801 Treaty during the War of the Second Coalition",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Florence",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Labiau",
+      "aliases": [],
+      "desc": "1656 treaty between Sweden and Brandenburg",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Labiau",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Lambeth",
+      "aliases": [],
+      "desc": "1217 peace treaty between Prince Louis of France and the regency of King Henry III of England",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lambeth",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Orihuela",
+      "aliases": [],
+      "desc": "713 treaty in Iberia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Orihuela",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Villafáfila",
+      "aliases": [],
+      "desc": "treaty signed in 1506",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Villaf%C3%A1fila",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Treaty of Yazhelbitsy",
+      "aliases": [],
+      "desc": "1456 treaty between Moscow and Novgorod",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yazhelbitsy",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "1997 Moscow memorandum",
+      "aliases": [],
+      "desc": "treaty",
+      "url": "https://en.wikipedia.org/wiki/1997_Moscow_memorandum",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Bled agreement",
+      "aliases": [],
+      "desc": "Peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Bled_agreement_(1938)",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Byzantine–Venetian treaty of 1277",
+      "aliases": [],
+      "desc": "1277 treaty between the Byzantine Empire and Venice",
+      "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Venetian_treaty_of_1277",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Convention of Artlenburg",
+      "aliases": [],
+      "desc": "1803 surrender of the Electorate of Hanover to Napoleonic France",
+      "url": "https://en.wikipedia.org/wiki/Convention_of_Artlenburg",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Lagos Accord",
+      "aliases": [],
+      "desc": "peace treaty of Chad",
+      "url": "https://en.wikipedia.org/wiki/Lagos_Accord",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Lomé Peace Accord",
+      "aliases": [],
+      "desc": "Peace treaty signed in 1999",
+      "url": "https://en.wikipedia.org/wiki/Lom%C3%A9_Peace_Agreement",
+      "rank": 320,
+      "tier": "deep"
+    },
+    {
+      "name": "Nepal–Britain Treaty of 1923",
+      "aliases": [],
+      "desc": "1923 treaty between Nepal and the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Nepal%E2%80%93Britain_Treaty_of_1923",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Peace of Etaples",
+      "aliases": [],
+      "desc": "treaty between England and France in 1492",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_%C3%89taples",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Peace of Rueil",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Rueil",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Peace of Tournai",
+      "aliases": [],
+      "desc": "1385 agreement between Burgandy and Ghent",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Tournai",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Perso-Roman Peace Treaty of 363",
+      "aliases": [],
+      "desc": "363 treaty between the Eastern Roman and Sasanian Empires",
+      "url": "https://en.wikipedia.org/wiki/Perso-Roman_Peace_Treaty_of_363",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Russian–Chechen Peace Treaty",
+      "aliases": [],
+      "desc": "1997 agreement ending the preceding war",
+      "url": "https://en.wikipedia.org/wiki/Russia%E2%80%93Chechnya_Peace_Treaty",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Tehran Communiqué",
+      "aliases": [],
+      "desc": "1992 in Armenia",
+      "url": "https://en.wikipedia.org/wiki/Tehran_Communiqu%C3%A9",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Amritsar in 1809",
+      "aliases": [],
+      "desc": "agreement between the British East India Company and Ranjit Singh",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Amritsar_(1809)",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Constance",
+      "aliases": [],
+      "desc": "1153 treaty between the Papacy and Holy Roman Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Constance_(1153)",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Guérande",
+      "aliases": [],
+      "desc": "1365 treaty ending the Breton War of Succession",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Gu%C3%A9rande_(1365)",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Hanover",
+      "aliases": [],
+      "desc": "1710 treaty between Russia and Brunswick",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Hanover_(1710)",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Peace and love",
+      "aliases": [],
+      "desc": "treaty between Chile and Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_(1904)",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Seringapatam",
+      "aliases": [],
+      "desc": "The Treaty of Seringapatnam ended the Third Anglo-Mysore War.",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Seringapatam",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Tempe",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Tempe",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Tui",
+      "aliases": [],
+      "desc": "a treaty signed in 1137 between Alfonso VII of León and Castile and Afonso I of Portugal",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Tuy",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Valparaiso",
+      "aliases": [],
+      "desc": "1884 treaty between Chile and Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Valparaiso",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Venlo (1543)",
+      "aliases": [],
+      "desc": "1543 treaty ending the Guelders Wars",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Venlo",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Truce of Espléchin",
+      "aliases": [],
+      "desc": "1340 truce during Hundred Years' War",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Espl%C3%A9chin",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Agreement between Armenia and Azerbaijan respecting the District of Zanghezour",
+      "aliases": [],
+      "desc": "agreement between Armenia and Azerbaijan during the Armenian–Azerbaijani war (1918–1920)",
+      "url": "https://en.wikipedia.org/wiki/Agreement_between_Armenia_and_Azerbaijan_respecting_the_District_of_Zanghezour",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Al-Azraq Treaty of 1245",
+      "aliases": [],
+      "desc": "1245 treaty between James I of Aragon and Al-Azraq",
+      "url": "https://en.wikipedia.org/wiki/Al-Azraq_Treaty_of_1245",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Brasilia Presidential Act",
+      "aliases": [],
+      "desc": "international treaty",
+      "url": "https://en.wikipedia.org/wiki/Bras%C3%ADlia_Presidential_Act",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Framework Agreement on the Bangsamoro",
+      "aliases": [],
+      "desc": "2012 preliminary peace agreement",
+      "url": "https://en.wikipedia.org/wiki/Framework_Agreement_on_the_Bangsamoro",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Peace of Constantinople (1879)",
+      "aliases": [],
+      "desc": "1879 treaty superseding the Treaty of San Stefano",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Constantinople_(1879)",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Peace of Cremona (1441)",
+      "aliases": [],
+      "desc": "1441 peace treaty between Venice and Milan",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Cremona_(1441)",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Sino-Tibetan Peace Treaty of 822",
+      "aliases": [],
+      "desc": "peace treaty signed between Tri Ralpachen, Emperor of the Tibet Empire (629 - 877), and Emperor Tang Muzong of the Tang Dynasty...",
+      "url": "https://en.wikipedia.org/wiki/Changqing_Treaty",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Bergerac",
+      "aliases": [],
+      "desc": "1577 treaty between France and the Huguenots",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bergerac",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Drohiczyn",
+      "aliases": [],
+      "desc": "1581 treaty between Poland-Lithuania and Riga",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Drohiczyn",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Eger",
+      "aliases": [],
+      "desc": "1459 treaty between Saxony and Bohemia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Eger",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of La Jaunaye",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_La_Jaunaye",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Lahore",
+      "aliases": [],
+      "desc": "peace treaty marking the end of the First Anglo-Sikh War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lahore",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Lircay",
+      "aliases": [],
+      "desc": "1814 truce during the Chilean War of Independence",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lircay",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Peace and Friendship of 1984 between Chile and Argentina",
+      "aliases": [],
+      "desc": "Argentina-Chile border treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_of_1984_between_Chile_and_Argentina",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Surat",
+      "aliases": [],
+      "desc": "1775 treaty between Great Britain and the Maratha Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Surat",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty on the Establishment of Peace throughout Christendom",
+      "aliases": [],
+      "desc": "1462–1464 unsuccessful peace initiative",
+      "url": "https://en.wikipedia.org/wiki/Treaty_on_the_Establishment_of_Peace_throughout_Christendom",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Truce of Mitawa",
+      "aliases": [],
+      "desc": "Truce ending the Polish–Swedish War (1620–1622)",
+      "url": "https://en.wikipedia.org/wiki/Truce_of_Mitawa",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Zheleznovodsk Communiqué",
+      "aliases": [],
+      "desc": "first Nagorno-Karabakh War",
+      "url": "https://en.wikipedia.org/wiki/Zheleznovodsk_Communiqu%C3%A9",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "2024 Ethiopia–Somalia peace treaty",
+      "aliases": [],
+      "desc": "peace treaty signed in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Ankara_Declaration",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Anglo-Thai Peace Treaty",
+      "aliases": [],
+      "desc": "1946 treaty between the United Kingdom and Thailand",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Thai_Peace_Treaty",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Armistice of Saint Jean d'Acre",
+      "aliases": [],
+      "desc": "1941 armistice ending the Syria-Lebanon Campaign",
+      "url": "https://en.wikipedia.org/wiki/Armistice_of_Saint_Jean_d%27Acre",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "British–Thai Non-Aggression Pact",
+      "aliases": [],
+      "desc": "1940 treaty",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Thai_Non-Aggression_Pact",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Darfur Peace Agreement",
+      "aliases": [],
+      "desc": "2006, 2011, and 2020 Sudanese agreements",
+      "url": "https://en.wikipedia.org/wiki/Darfur_Peace_Agreement",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Diplomacy in the American Revolutionary War",
+      "aliases": [],
+      "desc": "role of Diplomacy in American Independence",
+      "url": "https://en.wikipedia.org/wiki/Diplomacy_in_the_American_Revolutionary_War",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Esquipulas Peace Agreement",
+      "aliases": [],
+      "desc": "1987 Central American peace accords",
+      "url": "https://en.wikipedia.org/wiki/Esquipulas_Peace_Agreement",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Gbadolite Agreement",
+      "aliases": [],
+      "desc": "unsuccessfull attempt to end the Second Congo War",
+      "url": "https://en.wikipedia.org/wiki/Gbadolite_Agreement",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Greentree Agreement",
+      "aliases": [],
+      "desc": "Treaty signed between Cameroon and Nigeria on 12 June 2006",
+      "url": "https://en.wikipedia.org/wiki/Greentree_Agreement",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Mizo Accord",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Mizoram_Peace_Accord",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Molotov–Ribbentrop Pact negotiations",
+      "aliases": [],
+      "desc": "outline of negotiations of Nazi-Soviet non-aggression pact",
+      "url": "https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact_negotiations",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Nakuru Agreement",
+      "aliases": [],
+      "desc": "1975 truce in Angola",
+      "url": "https://en.wikipedia.org/wiki/Nakuru_Agreement",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Peace of Cremona (1270)",
+      "aliases": [],
+      "desc": "1270 peace treaty between Genoa and Venice",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Cremona_(1270)",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Peace Treaty on Korean Peninsula",
+      "aliases": [],
+      "desc": "proposed peace treaty for Korea",
+      "url": "https://en.wikipedia.org/wiki/Proposed_Peace_Treaty_on_the_Korean_Peninsula",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Perpetual Accord",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Perpetual_Accord",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Riyadh Agreement",
+      "aliases": [],
+      "desc": "2019 agreement to end hostilities between the Hadi government of Yemen and the Southern Transitional Council",
+      "url": "https://en.wikipedia.org/wiki/Riyadh_Agreement",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Rostock Peace Treaty",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Rostock_Peace_Treaty",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Soviet–Estonian Non-Aggression Pact",
+      "aliases": [],
+      "desc": "1932 treaty between the Soviet Union and Estonia",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Estonian_Non-Aggression_Pact",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Tratado de Puno",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Puno",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaties of Roskilde",
+      "aliases": [],
+      "desc": "1568 peace treaties between Denmark, Lübeck, and Sweden",
+      "url": "https://en.wikipedia.org/wiki/Treaties_of_Roskilde_(1568)",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Angra de Cintra",
+      "aliases": [],
+      "desc": "peace treaty between the kingdom of Spain and the kingdom of Morocco - 1958",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Angra_de_Cintra",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Aranjuez",
+      "aliases": [],
+      "desc": "which recognizes Austrian and Spanish interests in Italy",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Aranjuez_(1752)",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Bayonne",
+      "aliases": [],
+      "desc": "treaty of 1388",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bayonne_(1388)",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Ciudad Juárez",
+      "aliases": [],
+      "desc": "1911 treaty during the Mexican Revolution",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Ciudad_Ju%C3%A1rez",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Desmichels",
+      "aliases": [],
+      "desc": "1834 treaty between Algeria and France",
+      "url": "https://en.wikipedia.org/wiki/Desmichels_Treaty",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Elvas",
+      "aliases": [],
+      "desc": "1382 peace treaty between the Kingdom of Portugal and Crown of Castile",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Elvas",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Fleix",
+      "aliases": [],
+      "desc": "1580 treaty between France and the Huguenots",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Fleix",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Fribourg (1516)",
+      "aliases": [],
+      "desc": "peace treaty",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Fribourg_(1516)",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Lanhoso",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lanhoso",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Lödöse",
+      "aliases": [],
+      "desc": "Peace treaty between Norway and Sweden",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_L%C3%B6d%C3%B6se",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Madras",
+      "aliases": [],
+      "desc": "1769 peace agreement between Mysore and the British East India Company",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Madras",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Medina del Campo",
+      "aliases": [],
+      "desc": "1431 peace treaty between Castile and Portugal",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Medina_del_Campo_(1431)",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Mellifont",
+      "aliases": [],
+      "desc": "1603 treaty ending the Nine Years' War in Ireland",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Mellifont",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Melun",
+      "aliases": [],
+      "desc": "1226 treaty between France and Flanders",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Melun",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Monçon",
+      "aliases": [],
+      "desc": "1626 treaty ending the Valtellina War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Monz%C3%B3n",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Peace Between Japan and India",
+      "aliases": [],
+      "desc": "1952 treaty between Japan and India",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Peace_Between_Japan_and_India",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Pondicherry",
+      "aliases": [],
+      "desc": "1754 treaty ending the Second Carnatic War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Pondicherry",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Sahagún",
+      "aliases": [],
+      "desc": "treaty signed at Sahagún in the 12th century, between Castile and Portugal",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Sahag%C3%BAn_(1170)",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Treaty of Speyer",
+      "aliases": [],
+      "desc": "1544 treaty between Denmark-Norway and the Holy Roman Empire",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Speyer_(1544)",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Tripartite Accord",
+      "aliases": [],
+      "desc": "1988 treaty between Angola, Cuba and South Africa",
+      "url": "https://en.wikipedia.org/wiki/Tripartite_Accord_(1988)",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "US–Hungarian Peace Treaty",
+      "aliases": [],
+      "desc": "1921 treaty between the United States and Hungary",
+      "url": "https://en.wikipedia.org/wiki/U.S.%E2%80%93Hungarian_Peace_Treaty",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Vientiane Treaty",
+      "aliases": [],
+      "desc": "1973 cease-fire agreement in the Laotian Civil War",
+      "url": "https://en.wikipedia.org/wiki/Vientiane_Agreement",
+      "rank": 398,
+      "tier": "deep"
+    }
+  ]
+}

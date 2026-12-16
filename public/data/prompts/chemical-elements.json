@@ -1,0 +1,1320 @@
+{
+  "id": "chemical-elements",
+  "prompt": "Name a chemical element",
+  "topic": "Weird Science",
+  "answers": [
+    {
+      "name": "gold",
+      "aliases": [],
+      "desc": "chemical element with symbol Au and atomic number 79; a dense, malleable, and corrosion-resistant precious metal widely used as...",
+      "url": "https://en.wikipedia.org/wiki/Gold",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "iron",
+      "aliases": [],
+      "desc": "chemical element with symbol Fe and atomic number 26",
+      "url": "https://en.wikipedia.org/wiki/Iron",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "silver",
+      "aliases": [],
+      "desc": "chemical element with symbol Ag and atomic number 47",
+      "url": "https://en.wikipedia.org/wiki/Silver",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "hydrogen",
+      "aliases": [],
+      "desc": "chemical element with symbol H and atomic number 1",
+      "url": "https://en.wikipedia.org/wiki/Hydrogen",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "oxygen",
+      "aliases": [],
+      "desc": "chemical element with symbol O and atomic number 8",
+      "url": "https://en.wikipedia.org/wiki/Oxygen",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "copper",
+      "aliases": [],
+      "desc": "chemical element with symbol Cu and atomic number 29",
+      "url": "https://en.wikipedia.org/wiki/Copper",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "carbon",
+      "aliases": [],
+      "desc": "chemical element with symbol C and atomic number 6; common element of all known life",
+      "url": "https://en.wikipedia.org/wiki/Carbon",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "aluminium",
+      "aliases": [],
+      "desc": "metallic chemical element of silvery appearance with symbol Al and atomic number 13",
+      "url": "https://en.wikipedia.org/wiki/Aluminium",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "helium",
+      "aliases": [],
+      "desc": "chemical element with symbol He and atomic number 2; rare gas; noble gas",
+      "url": "https://en.wikipedia.org/wiki/Helium",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "nitrogen",
+      "aliases": [],
+      "desc": "chemical element, symbol N and atomic number 7; most abundant element in Earth atmosphere",
+      "url": "https://en.wikipedia.org/wiki/Nitrogen",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "sulfur",
+      "aliases": [],
+      "desc": "chemical element with symbol S and atomic number 16",
+      "url": "https://en.wikipedia.org/wiki/Sulfur",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "lithium",
+      "aliases": [],
+      "desc": "chemical element with symbol Li and atomic number 3",
+      "url": "https://en.wikipedia.org/wiki/Lithium",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "lead",
+      "aliases": [],
+      "desc": "chemical element with symbol Pb and atomic number 82",
+      "url": "https://en.wikipedia.org/wiki/Lead",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "tin",
+      "aliases": [],
+      "desc": "chemical element with symbol Sn and atomic number 50",
+      "url": "https://en.wikipedia.org/wiki/Tin",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "sodium",
+      "aliases": [],
+      "desc": "chemical element with symbol Na and atomic number 11",
+      "url": "https://en.wikipedia.org/wiki/Sodium",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "mercury",
+      "aliases": [],
+      "desc": "chemical element with symbol Hg and atomic number 80",
+      "url": "https://en.wikipedia.org/wiki/Mercury_(element)",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "calcium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ca and atomic number 20",
+      "url": "https://en.wikipedia.org/wiki/Calcium",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "beryllium",
+      "aliases": [],
+      "desc": "chemical element with symbol Be and atomic number 4",
+      "url": "https://en.wikipedia.org/wiki/Beryllium",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "neon",
+      "aliases": [],
+      "desc": "chemical element with symbol Ne and atomic number 10; rare gas that glows reddish-orange in a vacuum discharge tube",
+      "url": "https://en.wikipedia.org/wiki/Neon",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "zinc",
+      "aliases": [],
+      "desc": "chemical element with symbol Zn and atomic number 30",
+      "url": "https://en.wikipedia.org/wiki/Zinc",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "magnesium",
+      "aliases": [],
+      "desc": "chemical element, symbol Mg and atomic number 12",
+      "url": "https://en.wikipedia.org/wiki/Magnesium",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "silicon",
+      "aliases": [],
+      "desc": "chemical element with symbol Si and atomic number 14",
+      "url": "https://en.wikipedia.org/wiki/Silicon",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "potassium",
+      "aliases": [],
+      "desc": "chemical element with symbol K and atomic number 19",
+      "url": "https://en.wikipedia.org/wiki/Potassium",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "fluorine",
+      "aliases": [],
+      "desc": "chemical element with symbol F and atomic number 9",
+      "url": "https://en.wikipedia.org/wiki/Fluorine",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "phosphorus",
+      "aliases": [],
+      "desc": "chemical element with symbol P and atomic number 15",
+      "url": "https://en.wikipedia.org/wiki/Phosphorus",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "uranium",
+      "aliases": [],
+      "desc": "radioactive, metallic chemical element with symbol U and atomic number 92",
+      "url": "https://en.wikipedia.org/wiki/Uranium",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "chlorine",
+      "aliases": [],
+      "desc": "chemical element with symbol Cl and atomic number 17",
+      "url": "https://en.wikipedia.org/wiki/Chlorine",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "boron",
+      "aliases": [],
+      "desc": "chemical element with symbol B and atomic number 5",
+      "url": "https://en.wikipedia.org/wiki/Boron",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "argon",
+      "aliases": [],
+      "desc": "chemical element with symbol Ar and atomic number 18; rare gas",
+      "url": "https://en.wikipedia.org/wiki/Argon",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "titanium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ti and atomic number 22",
+      "url": "https://en.wikipedia.org/wiki/Titanium",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "chromium",
+      "aliases": [],
+      "desc": "chemical element with symbol Cr and atomic number 24",
+      "url": "https://en.wikipedia.org/wiki/Chromium",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "iodine",
+      "aliases": [],
+      "desc": "chemical element with symbol I and atomic number 53",
+      "url": "https://en.wikipedia.org/wiki/Iodine",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "arsenic",
+      "aliases": [],
+      "desc": "chemical element with symbol As and atomic number 33",
+      "url": "https://en.wikipedia.org/wiki/Arsenic",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "cobalt",
+      "aliases": [],
+      "desc": "chemical element with symbol Co and atomic number 27",
+      "url": "https://en.wikipedia.org/wiki/Cobalt",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "manganese",
+      "aliases": [],
+      "desc": "chemical element, symbol Mn and atomic number 25",
+      "url": "https://en.wikipedia.org/wiki/Manganese",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "nickel",
+      "aliases": [],
+      "desc": "chemical element with symbol Ni and atomic number 28",
+      "url": "https://en.wikipedia.org/wiki/Nickel",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "platinum",
+      "aliases": [],
+      "desc": "chemical element with symbol Pt and atomic number 78",
+      "url": "https://en.wikipedia.org/wiki/Platinum",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "krypton",
+      "aliases": [],
+      "desc": "chemical element with symbol Kr and atomic number 36; rare gas",
+      "url": "https://en.wikipedia.org/wiki/Krypton",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "gallium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ga and atomic number 31",
+      "url": "https://en.wikipedia.org/wiki/Gallium",
+      "rank": 39,
+      "tier": "gem",
+      "fact": "This silvery metal is solid at room temperature yet melts right in the palm of your hand."
+    },
+    {
+      "name": "vanadium",
+      "aliases": [],
+      "desc": "chemical element with symbol V and atomic number 23",
+      "url": "https://en.wikipedia.org/wiki/Vanadium",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "barium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ba and atomic number 56",
+      "url": "https://en.wikipedia.org/wiki/Barium",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "radium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ra and atomic number 88",
+      "url": "https://en.wikipedia.org/wiki/Radium",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "bromine",
+      "aliases": [],
+      "desc": "chemical element with symbol Br and atomic number 35",
+      "url": "https://en.wikipedia.org/wiki/Bromine",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "francium",
+      "aliases": [],
+      "desc": "chemical element with symbol Fr and atomic number 87",
+      "url": "https://en.wikipedia.org/wiki/Francium",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "radon",
+      "aliases": [],
+      "desc": "chemical element with symbol Rn and atomic number 86; rare gas",
+      "url": "https://en.wikipedia.org/wiki/Radon",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "selenium",
+      "aliases": [],
+      "desc": "chemical element with symbol Se and atomic number 34",
+      "url": "https://en.wikipedia.org/wiki/Selenium",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "cadmium",
+      "aliases": [],
+      "desc": "chemical element with symbol Cd and atomic number of 48",
+      "url": "https://en.wikipedia.org/wiki/Cadmium",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "scandium",
+      "aliases": [],
+      "desc": "chemical element with symbol Sc and atomic number 21",
+      "url": "https://en.wikipedia.org/wiki/Scandium",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "strontium",
+      "aliases": [],
+      "desc": "chemical element with symbol Sr and atomic number 38",
+      "url": "https://en.wikipedia.org/wiki/Strontium",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "antimony",
+      "aliases": [],
+      "desc": "chemical element with symbol Sb and atomic number of 51",
+      "url": "https://en.wikipedia.org/wiki/Antimony",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "caesium",
+      "aliases": [],
+      "desc": "chemical element with symbol Cs and atomic number 55",
+      "url": "https://en.wikipedia.org/wiki/Caesium",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "germanium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ge and atomic number 32",
+      "url": "https://en.wikipedia.org/wiki/Germanium",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "rubidium",
+      "aliases": [],
+      "desc": "chemical element with symbol Rb and atomic number 37",
+      "url": "https://en.wikipedia.org/wiki/Rubidium",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "xenon",
+      "aliases": [],
+      "desc": "chemical element with atomic number of 54 and heaviest stable noble gas",
+      "url": "https://en.wikipedia.org/wiki/Xenon",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "bismuth",
+      "aliases": [],
+      "desc": "Diamagnetic chemical element with symbol Bi and atomic number 83",
+      "url": "https://en.wikipedia.org/wiki/Bismuth",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "tungsten",
+      "aliases": [],
+      "desc": "chemical element with symbol W and atomic number 74",
+      "url": "https://en.wikipedia.org/wiki/Tungsten",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "iridium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ir and atomic number 77",
+      "url": "https://en.wikipedia.org/wiki/Iridium",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "niobium",
+      "aliases": [],
+      "desc": "chemical element with symbol Nb and atomic number 41",
+      "url": "https://en.wikipedia.org/wiki/Niobium",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "plutonium",
+      "aliases": [],
+      "desc": "radioactive chemical element with symbol Pu and atomic number 94",
+      "url": "https://en.wikipedia.org/wiki/Plutonium",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "polonium",
+      "aliases": [],
+      "desc": "chemical element with symbol Po and atomic number 84",
+      "url": "https://en.wikipedia.org/wiki/Polonium",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "palladium",
+      "aliases": [],
+      "desc": "chemical element with symbol Pd and atomic number 46",
+      "url": "https://en.wikipedia.org/wiki/Palladium",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "molybdenum",
+      "aliases": [],
+      "desc": "chemical element with symbol Mo and atomic number 42",
+      "url": "https://en.wikipedia.org/wiki/Molybdenum",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "osmium",
+      "aliases": [],
+      "desc": "chemical element with symbol Os and atomic number 76",
+      "url": "https://en.wikipedia.org/wiki/Osmium",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "hafnium",
+      "aliases": [],
+      "desc": "chemical element with symbol Hf and atomic number 72",
+      "url": "https://en.wikipedia.org/wiki/Hafnium",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "tantalum",
+      "aliases": [],
+      "desc": "chemical element with symbol Ta and atomic number 73",
+      "url": "https://en.wikipedia.org/wiki/Tantalum",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "tellurium",
+      "aliases": [],
+      "desc": "chemical element with symbol Te and atomic number 52",
+      "url": "https://en.wikipedia.org/wiki/Tellurium",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "yttrium",
+      "aliases": [],
+      "desc": "chemical element with symbol Y and atomic number 39",
+      "url": "https://en.wikipedia.org/wiki/Yttrium",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "astatine",
+      "aliases": [],
+      "desc": "chemical element with symbol At and atomic number 85",
+      "url": "https://en.wikipedia.org/wiki/Astatine",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "technetium",
+      "aliases": [],
+      "desc": "chemical element with symbol Tc and atomic number 43",
+      "url": "https://en.wikipedia.org/wiki/Technetium",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "indium",
+      "aliases": [],
+      "desc": "chemical element with symbol In and atomic number 49",
+      "url": "https://en.wikipedia.org/wiki/Indium",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "rhodium",
+      "aliases": [],
+      "desc": "chemical element with symbol Rh and atomic number 45",
+      "url": "https://en.wikipedia.org/wiki/Rhodium",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ruthenium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ru and atomic number 44",
+      "url": "https://en.wikipedia.org/wiki/Ruthenium",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "thorium",
+      "aliases": [],
+      "desc": "chemical element with symbol Th and atomic number 90",
+      "url": "https://en.wikipedia.org/wiki/Thorium",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "zirconium",
+      "aliases": [],
+      "desc": "chemical element with symbol Zr and atomic number 40",
+      "url": "https://en.wikipedia.org/wiki/Zirconium",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "actinium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ac and atomic number 89",
+      "url": "https://en.wikipedia.org/wiki/Actinium",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "neptunium",
+      "aliases": [],
+      "desc": "chemical element with symbol Np and atomic number 93",
+      "url": "https://en.wikipedia.org/wiki/Neptunium",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "lanthanum",
+      "aliases": [],
+      "desc": "chemical element with symbol La and atomic number 57",
+      "url": "https://en.wikipedia.org/wiki/Lanthanum",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "rhenium",
+      "aliases": [],
+      "desc": "chemical element with symbol Re and atomic number 75",
+      "url": "https://en.wikipedia.org/wiki/Rhenium",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "thallium",
+      "aliases": [],
+      "desc": "chemical element with symbol Tl and atomic number 81",
+      "url": "https://en.wikipedia.org/wiki/Thallium",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "europium",
+      "aliases": [],
+      "desc": "chemical element with symbol Eu and atomic number 63",
+      "url": "https://en.wikipedia.org/wiki/Europium",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "rutherfordium",
+      "aliases": [],
+      "desc": "chemical element with symbol Rf and atomic number 104",
+      "url": "https://en.wikipedia.org/wiki/Rutherfordium",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "cerium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ce and atomic number 58",
+      "url": "https://en.wikipedia.org/wiki/Cerium",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "hassium",
+      "aliases": [],
+      "desc": "chemical element with symbol Hs and atomic number 108",
+      "url": "https://en.wikipedia.org/wiki/Hassium",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "samarium",
+      "aliases": [],
+      "desc": "chemical element with symbol Sm and atomic number 62",
+      "url": "https://en.wikipedia.org/wiki/Samarium",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "seaborgium",
+      "aliases": [],
+      "desc": "chemical element with symbol Sg and atomic number 106",
+      "url": "https://en.wikipedia.org/wiki/Seaborgium",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "californium",
+      "aliases": [],
+      "desc": "chemical element with symbol Cf and atomic number 98",
+      "url": "https://en.wikipedia.org/wiki/Californium",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "dubnium",
+      "aliases": [],
+      "desc": "chemical element with symbol Db and atomic number 105",
+      "url": "https://en.wikipedia.org/wiki/Dubnium",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "einsteinium",
+      "aliases": [],
+      "desc": "chemical element with symbol Es and atomic number 99",
+      "url": "https://en.wikipedia.org/wiki/Einsteinium",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "lutetium",
+      "aliases": [],
+      "desc": "chemical element with symbol Lu and atomic number 71",
+      "url": "https://en.wikipedia.org/wiki/Lutetium",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "americium",
+      "aliases": [],
+      "desc": "chemical element with symbol Am and atomic number 95",
+      "url": "https://en.wikipedia.org/wiki/Americium",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "bohrium",
+      "aliases": [],
+      "desc": "chemical element with symbol Bh and atomic number 107",
+      "url": "https://en.wikipedia.org/wiki/Bohrium",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "gadolinium",
+      "aliases": [],
+      "desc": "chemical element with symbol H and atomic number 64",
+      "url": "https://en.wikipedia.org/wiki/Gadolinium",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "meitnerium",
+      "aliases": [],
+      "desc": "chemical element with symbol Mt and atomic number 109",
+      "url": "https://en.wikipedia.org/wiki/Meitnerium",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "promethium",
+      "aliases": [],
+      "desc": "chemical element with symbol Pm and atomic number 61",
+      "url": "https://en.wikipedia.org/wiki/Promethium",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "protactinium",
+      "aliases": [],
+      "desc": "element with symbol Pa and atomic number of 91",
+      "url": "https://en.wikipedia.org/wiki/Protactinium",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "curium",
+      "aliases": [],
+      "desc": "chemical element with symbol Cm and atomic number 96",
+      "url": "https://en.wikipedia.org/wiki/Curium",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "dysprosium",
+      "aliases": [],
+      "desc": "chemical element with symbol Dy and atomic number 66",
+      "url": "https://en.wikipedia.org/wiki/Dysprosium",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "fermium",
+      "aliases": [],
+      "desc": "chemical element with symbol Fm and atomic number 100",
+      "url": "https://en.wikipedia.org/wiki/Fermium",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "neodymium",
+      "aliases": [],
+      "desc": "chemical element with symbol Nd and atomic number 60",
+      "url": "https://en.wikipedia.org/wiki/Neodymium",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "nobelium",
+      "aliases": [],
+      "desc": "chemical element with symbol No and atomic number 102",
+      "url": "https://en.wikipedia.org/wiki/Nobelium",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "oganesson",
+      "aliases": [],
+      "desc": "chemical element with symbol Og and atomic number 118",
+      "url": "https://en.wikipedia.org/wiki/Oganesson",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "praseodymium",
+      "aliases": [],
+      "desc": "chemical element with symbol Pr and atomic number 59",
+      "url": "https://en.wikipedia.org/wiki/Praseodymium",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "berkelium",
+      "aliases": [],
+      "desc": "chemical element with symbol Bk and atomic number 97",
+      "url": "https://en.wikipedia.org/wiki/Berkelium",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "darmstadtium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ds and atomic number 110",
+      "url": "https://en.wikipedia.org/wiki/Darmstadtium",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "terbium",
+      "aliases": [],
+      "desc": "chemical element with symbol Tb and atomic number 65",
+      "url": "https://en.wikipedia.org/wiki/Terbium",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "erbium",
+      "aliases": [],
+      "desc": "chemical element with symbol Er and atomic number 68",
+      "url": "https://en.wikipedia.org/wiki/Erbium",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "lawrencium",
+      "aliases": [],
+      "desc": "chemical element with symbol Lr and atomic number 103",
+      "url": "https://en.wikipedia.org/wiki/Lawrencium",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "mendelevium",
+      "aliases": [],
+      "desc": "chemical element with symbol Md and atomic number 101",
+      "url": "https://en.wikipedia.org/wiki/Mendelevium",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "roentgenium",
+      "aliases": [],
+      "desc": "chemical element with symbol Rg and atomic number 111",
+      "url": "https://en.wikipedia.org/wiki/Roentgenium",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "holmium",
+      "aliases": [],
+      "desc": "chemical element with symbol Ho and atomic number 67",
+      "url": "https://en.wikipedia.org/wiki/Holmium",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "ytterbium",
+      "aliases": [],
+      "desc": "chemical element with symbol Yb and atomic number 70",
+      "url": "https://en.wikipedia.org/wiki/Ytterbium",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "copernicium",
+      "aliases": [],
+      "desc": "chemical element with symbol Cn and atomic number 112",
+      "url": "https://en.wikipedia.org/wiki/Copernicium",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "nihonium",
+      "aliases": [],
+      "desc": "chemical element with symbol Nh and atomic number 113",
+      "url": "https://en.wikipedia.org/wiki/Nihonium",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "moscovium",
+      "aliases": [],
+      "desc": "chemical element with symbol Mc and atomic number 115",
+      "url": "https://en.wikipedia.org/wiki/Moscovium",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "thulium",
+      "aliases": [],
+      "desc": "chemical element with symbol Tm and atomic number 69",
+      "url": "https://en.wikipedia.org/wiki/Thulium",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "livermorium",
+      "aliases": [],
+      "desc": "chemical element with symbol Lv and atomic number 116",
+      "url": "https://en.wikipedia.org/wiki/Livermorium",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "flerovium",
+      "aliases": [],
+      "desc": "chemical element with symbol Fl and atomic number 114",
+      "url": "https://en.wikipedia.org/wiki/Flerovium",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "tennessine",
+      "aliases": [],
+      "desc": "chemical element with symbol Ts and atomic number 117",
+      "url": "https://en.wikipedia.org/wiki/Tennessine",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "ununennium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 119",
+      "url": "https://en.wikipedia.org/wiki/Ununennium",
+      "rank": 119,
+      "tier": "rare"
+    },
+    {
+      "name": "unbinilium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 120",
+      "url": "https://en.wikipedia.org/wiki/Unbinilium",
+      "rank": 120,
+      "tier": "rare"
+    },
+    {
+      "name": "unbiunium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 121",
+      "url": "https://en.wikipedia.org/wiki/Unbiunium",
+      "rank": 121,
+      "tier": "rare"
+    },
+    {
+      "name": "unbibium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 122",
+      "url": "https://en.wikipedia.org/wiki/Unbibium",
+      "rank": 122,
+      "tier": "rare"
+    },
+    {
+      "name": "unbihexium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 126",
+      "url": "https://en.wikipedia.org/wiki/Unbihexium",
+      "rank": 123,
+      "tier": "rare"
+    },
+    {
+      "name": "unbiquadium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 124",
+      "url": "https://en.wikipedia.org/wiki/Unbiquadium",
+      "rank": 124,
+      "tier": "rare"
+    },
+    {
+      "name": "unbitrium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 123",
+      "url": "https://en.wikipedia.org/wiki/Unbitrium",
+      "rank": 125,
+      "tier": "rare"
+    },
+    {
+      "name": "unbipentium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 125",
+      "url": "https://en.wikipedia.org/wiki/Unbipentium",
+      "rank": 126,
+      "tier": "rare"
+    },
+    {
+      "name": "unbiseptium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 127",
+      "url": "https://en.wikipedia.org/wiki/Unbiseptium",
+      "rank": 127,
+      "tier": "rare"
+    },
+    {
+      "name": "unbioctium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 128",
+      "url": "https://en.wikipedia.org/wiki/Unbioctium",
+      "rank": 128,
+      "tier": "rare"
+    },
+    {
+      "name": "unbiennium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 129",
+      "url": "https://en.wikipedia.org/wiki/Unbiennium",
+      "rank": 129,
+      "tier": "rare"
+    },
+    {
+      "name": "untriseptium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 137",
+      "url": "https://en.wikipedia.org/wiki/Untriseptium",
+      "rank": 130,
+      "tier": "rare"
+    },
+    {
+      "name": "untrinilium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 130",
+      "url": "https://en.wikipedia.org/wiki/Untrinilium",
+      "rank": 131,
+      "tier": "rare"
+    },
+    {
+      "name": "untribium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 132",
+      "url": "https://en.wikipedia.org/wiki/Untribium",
+      "rank": 132,
+      "tier": "rare"
+    },
+    {
+      "name": "untriunium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 131",
+      "url": "https://en.wikipedia.org/wiki/Untriunium",
+      "rank": 133,
+      "tier": "deep"
+    },
+    {
+      "name": "untrioctium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 138",
+      "url": "https://en.wikipedia.org/wiki/Untrioctium",
+      "rank": 134,
+      "tier": "deep"
+    },
+    {
+      "name": "untriennium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 139",
+      "url": "https://en.wikipedia.org/wiki/Untriennium",
+      "rank": 135,
+      "tier": "deep"
+    },
+    {
+      "name": "untrihexium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 136",
+      "url": "https://en.wikipedia.org/wiki/Untrihexium",
+      "rank": 136,
+      "tier": "deep"
+    },
+    {
+      "name": "untriquadium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 134",
+      "url": "https://en.wikipedia.org/wiki/Untriquadium",
+      "rank": 137,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadnilium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 140",
+      "url": "https://en.wikipedia.org/wiki/Unquadnilium",
+      "rank": 138,
+      "tier": "deep"
+    },
+    {
+      "name": "untripentium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 135",
+      "url": "https://en.wikipedia.org/wiki/Untripentium",
+      "rank": 139,
+      "tier": "deep"
+    },
+    {
+      "name": "untritrium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 133",
+      "url": "https://en.wikipedia.org/wiki/Untritrium",
+      "rank": 140,
+      "tier": "deep"
+    },
+    {
+      "name": "unsepttrium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 173",
+      "url": "https://en.wikipedia.org/wiki/Unsepttrium",
+      "rank": 141,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadbium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 142",
+      "url": "https://en.wikipedia.org/wiki/Unquadbium",
+      "rank": 142,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadquadium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 144",
+      "url": "https://en.wikipedia.org/wiki/Unquadquadium",
+      "rank": 143,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadunium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 141",
+      "url": "https://en.wikipedia.org/wiki/Unquadunium",
+      "rank": 144,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadpentium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 145",
+      "url": "https://en.wikipedia.org/wiki/Unquadpentium",
+      "rank": 145,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadtrium",
+      "aliases": [],
+      "desc": "hypothetical superheavy chemical element and a placeholder name in the superactinide series with the atomic number 143",
+      "url": "https://en.wikipedia.org/wiki/Unquadtrium",
+      "rank": 146,
+      "tier": "deep"
+    },
+    {
+      "name": "unhexquadium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 164",
+      "url": "https://en.wikipedia.org/wiki/Unhexquadium",
+      "rank": 147,
+      "tier": "deep"
+    },
+    {
+      "name": "unpentbium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 152",
+      "url": "https://en.wikipedia.org/wiki/Unpentbium",
+      "rank": 148,
+      "tier": "deep"
+    },
+    {
+      "name": "unpentnilium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 150",
+      "url": "https://en.wikipedia.org/wiki/Unpentnilium",
+      "rank": 149,
+      "tier": "deep"
+    },
+    {
+      "name": "unpentpentium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 155",
+      "url": "https://en.wikipedia.org/wiki/Unpentpentium",
+      "rank": 150,
+      "tier": "deep"
+    },
+    {
+      "name": "unpenttrium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 153",
+      "url": "https://en.wikipedia.org/wiki/Unpenttrium",
+      "rank": 151,
+      "tier": "deep"
+    },
+    {
+      "name": "unpentunium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 151",
+      "url": "https://en.wikipedia.org/wiki/Unpentunium",
+      "rank": 152,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadennium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 149",
+      "url": "https://en.wikipedia.org/wiki/Unquadennium",
+      "rank": 153,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadhexium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 146",
+      "url": "https://en.wikipedia.org/wiki/Unquadhexium",
+      "rank": 154,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadoctium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 148",
+      "url": "https://en.wikipedia.org/wiki/Unquadoctium",
+      "rank": 155,
+      "tier": "deep"
+    },
+    {
+      "name": "unpentquadium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 154",
+      "url": "https://en.wikipedia.org/wiki/Unpentquadium",
+      "rank": 156,
+      "tier": "deep"
+    },
+    {
+      "name": "unquadseptium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 147",
+      "url": "https://en.wikipedia.org/wiki/Unquadseptium",
+      "rank": 157,
+      "tier": "deep"
+    },
+    {
+      "name": "unhexoctium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 168",
+      "url": "https://en.wikipedia.org/wiki/Unhexoctium",
+      "rank": 158,
+      "tier": "deep"
+    },
+    {
+      "name": "unseptbium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 172",
+      "url": "https://en.wikipedia.org/wiki/Unseptbium",
+      "rank": 159,
+      "tier": "deep"
+    },
+    {
+      "name": "unhexennium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 169",
+      "url": "https://en.wikipedia.org/wiki/Unhexennium",
+      "rank": 160,
+      "tier": "deep"
+    },
+    {
+      "name": "unhexpentium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 165",
+      "url": "https://en.wikipedia.org/wiki/Unhexpentium",
+      "rank": 161,
+      "tier": "deep"
+    },
+    {
+      "name": "unhexseptium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 167",
+      "url": "https://en.wikipedia.org/wiki/Unhexseptium",
+      "rank": 162,
+      "tier": "deep"
+    },
+    {
+      "name": "unoctquadium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with the atomic number 184",
+      "url": "https://en.wikipedia.org/wiki/Unoctquadium",
+      "rank": 163,
+      "tier": "deep"
+    },
+    {
+      "name": "unpenthexium",
+      "aliases": [],
+      "desc": "hypothetical chemical element with symbol Uph and atomic number 156",
+      "url": "https://en.wikipedia.org/wiki/Unpenthexium",
+      "rank": 164,
+      "tier": "deep"
+    }
+  ]
+}

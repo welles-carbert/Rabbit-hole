@@ -1,0 +1,880 @@
+{
+  "id": "urban-legends",
+  "prompt": "Name an urban legend",
+  "topic": "Myths & Lore",
+  "answers": [
+    {
+      "name": "Bermuda Triangle",
+      "aliases": [],
+      "desc": "region in the western part of the North Atlantic Ocean between Florida, Bermuda and Puerto Rico",
+      "url": "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "27 Club",
+      "aliases": [],
+      "desc": "musicians who died at age 27",
+      "url": "https://en.wikipedia.org/wiki/27_Club",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "The Backrooms",
+      "aliases": [],
+      "desc": "urban legend and creepypasta",
+      "url": "https://en.wikipedia.org/wiki/The_Backrooms",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "chemtrail",
+      "aliases": [],
+      "desc": "conspiracy theory about contrails",
+      "url": "https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Paul is dead",
+      "aliases": [],
+      "desc": "urban legend suggesting that Paul McCartney died and was replaced by a look-alike",
+      "url": "https://en.wikipedia.org/wiki/Paul_is_dead",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Kuchisake-onna",
+      "aliases": [],
+      "desc": "Japanese/korean urban legend",
+      "url": "https://en.wikipedia.org/wiki/Kuchisake-onna",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Philadelphia Experiment",
+      "aliases": [],
+      "desc": "urban legend about a supposed US Naval experiment in 1943",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Experiment",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "ten percent of brain myth",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Ten-percent-of-the-brain_myth",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "John Titor",
+      "aliases": [],
+      "desc": "alleged time-traveler; fictional human described on bulletin boards",
+      "url": "https://en.wikipedia.org/wiki/John_Titor",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Devil's Sea",
+      "aliases": [],
+      "desc": "region of the Pacific, south of Tokyo",
+      "url": "https://en.wikipedia.org/wiki/Devil%27s_Sea",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "fan death",
+      "aliases": [],
+      "desc": "South Korean misconception relating to the use of electric fans",
+      "url": "https://en.wikipedia.org/wiki/Fan_death",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "black-eyes children",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Black-eyed_children",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Bonsai Kitten",
+      "aliases": [],
+      "desc": "website",
+      "url": "https://en.wikipedia.org/wiki/Bonsai_Kitten",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Mandela effect",
+      "aliases": [],
+      "desc": "phenomenon in which a group of people share a collective false memory of a past event",
+      "url": "https://en.wikipedia.org/wiki/Mandela_effect",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Edward Mordake",
+      "aliases": [],
+      "desc": "British urban legend",
+      "url": "https://en.wikipedia.org/wiki/Edward_Mordake",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Momo challenge hoax",
+      "aliases": [],
+      "desc": "Internet hoax",
+      "url": "https://en.wikipedia.org/wiki/Momo_Challenge_hoax",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Teke Teke",
+      "aliases": [],
+      "desc": "Japanese urban legend",
+      "url": "https://en.wikipedia.org/wiki/Teke_Teke",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Aka Manto",
+      "aliases": [],
+      "desc": "Japanese urban legend",
+      "url": "https://en.wikipedia.org/wiki/Aka_Manto",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Lincoln–Kennedy coincidences urban legend",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Lincoln%E2%80%93Kennedy_coincidences_urban_legend",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "vanishing hitchhiker",
+      "aliases": [],
+      "desc": "urban legend in which people traveling by vehicle meet with a hitchhiker who vanishes without explanation, often from a moving...",
+      "url": "https://en.wikipedia.org/wiki/Vanishing_hitchhiker",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "1561 celestial phenomenon over Nuremberg",
+      "aliases": [],
+      "desc": "uncomprehended phenomenon observed over Nuremberg in 1561",
+      "url": "https://en.wikipedia.org/wiki/1561_celestial_phenomenon_over_Nuremberg",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Muhlenberg legend",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Muhlenberg_legend",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Nazi gold train",
+      "aliases": [],
+      "desc": "legend of Nazi train containing gold buried underground in Poland",
+      "url": "https://en.wikipedia.org/wiki/Nazi_gold_train",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "sewer alligator",
+      "aliases": [],
+      "desc": "urban legend about alligators permanently inhabiting sewers",
+      "url": "https://en.wikipedia.org/wiki/Sewer_alligator",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hanako-san",
+      "aliases": [],
+      "desc": "Japanese urban legend",
+      "url": "https://en.wikipedia.org/wiki/Hanako-san",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Polybius",
+      "aliases": [],
+      "desc": "urban legend; supposed arcade cabinet",
+      "url": "https://en.wikipedia.org/wiki/Polybius_(urban_legend)",
+      "rank": 26,
+      "tier": "gem",
+      "fact": "Supposedly tested in 1981 Portland arcades, the phantom cabinet inspired decades of lore."
+    },
+    {
+      "name": "Black Volga",
+      "aliases": [],
+      "desc": "Polish urban legend about a black Volga car that would abduct children",
+      "url": "https://en.wikipedia.org/wiki/Black_Volga",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bunny Man",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Bunny_Man",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Monkey-man of Delhi",
+      "aliases": [],
+      "desc": "Indian urban legend",
+      "url": "https://en.wikipedia.org/wiki/Monkey-man_of_Delhi",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "blood type personality theory",
+      "aliases": [],
+      "desc": "pseudoscientific theory that a person's ABO blood type is predictive of a person's personality, temperament, and compatibility...",
+      "url": "https://en.wikipedia.org/wiki/Blood_type_personality_theory",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cow tipping",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Cow_tipping",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Hands Resist Him",
+      "aliases": [],
+      "desc": "painting by Bill Stoneham",
+      "url": "https://en.wikipedia.org/wiki/The_Hands_Resist_Him",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Goatman",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Goatman_(urban_legend)",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nuclear Gandhi",
+      "aliases": [],
+      "desc": "urban legend software bug in the video game Civilization",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_Gandhi",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sad Satan",
+      "aliases": [],
+      "desc": "computer game",
+      "url": "https://en.wikipedia.org/wiki/Sad_Satan",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dark Side of the Rainbow",
+      "aliases": [],
+      "desc": "mashup pairing of Wizard of Oz movie and Dark Side of the Moon album",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Rainbow",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Progesterex",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Progesterex",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Varginha UFO incident",
+      "aliases": [],
+      "desc": "alleged capture of an extraterrestrial being in Brazil in 1996",
+      "url": "https://en.wikipedia.org/wiki/Varginha_UFO_incident",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bennington Triangle",
+      "aliases": [],
+      "desc": "Area in the U.S. state of Vermont",
+      "url": "https://en.wikipedia.org/wiki/Bennington_Triangle",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Curse of the Colonel",
+      "aliases": [],
+      "desc": "urban legend regarding a reputed curse placed on the Japanese Kansai-based Hanshin Tigers baseball team",
+      "url": "https://en.wikipedia.org/wiki/Curse_of_the_Colonel",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lighthouse and naval vessel urban legend",
+      "aliases": [],
+      "desc": "Maritime urban legend related to the dangers of hubris and inflexibility",
+      "url": "https://en.wikipedia.org/wiki/Lighthouse_and_naval_vessel_urban_legend",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ronald Opus",
+      "aliases": [],
+      "desc": "fictional gunshot victim used to illustrate law of death inquiry",
+      "url": "https://en.wikipedia.org/wiki/Ronald_Opus",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Well to Hell hoax",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Well_to_Hell",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mariko Aoki phenomenon",
+      "aliases": [],
+      "desc": "Japanese concept of the urge to defecate while visiting a bookstore",
+      "url": "https://en.wikipedia.org/wiki/Mariko_Aoki_phenomenon",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mars hoax",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Mars_hoax_email",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "psychic vampire",
+      "aliases": [],
+      "desc": "fictional creature said to feed off the life force of other living creatures",
+      "url": "https://en.wikipedia.org/wiki/Psychic_vampire",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "White Tights",
+      "aliases": [],
+      "desc": "urban legend about female snipers fighting against Russian forces",
+      "url": "https://en.wikipedia.org/wiki/White_Tights",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mel's Hole",
+      "aliases": [],
+      "desc": "Urban legend",
+      "url": "https://en.wikipedia.org/wiki/Mel%27s_Hole",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gerbilling",
+      "aliases": [],
+      "desc": "sexual practice",
+      "url": "https://en.wikipedia.org/wiki/Gerbilling",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pérák, the Spring Man of Prague",
+      "aliases": [],
+      "desc": "figure from Czechoslovakian folklore",
+      "url": "https://en.wikipedia.org/wiki/P%C3%A9r%C3%A1k,_the_Spring_Man_of_Prague",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Babysitter and the Man Upstairs",
+      "aliases": [],
+      "desc": "urban legend involving a babysitter and a man",
+      "url": "https://en.wikipedia.org/wiki/The_babysitter_and_the_man_upstairs",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lavinia Fisher",
+      "aliases": [],
+      "desc": "American murderer (1793–1820)",
+      "url": "https://en.wikipedia.org/wiki/Lavinia_Fisher",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oak Island mystery",
+      "aliases": [],
+      "desc": "Mystery associated with buried treasure and artifacts in Oak Island",
+      "url": "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pass by catastrophe",
+      "aliases": [],
+      "desc": "academic urban legend",
+      "url": "https://en.wikipedia.org/wiki/Pass_by_catastrophe",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sony timer",
+      "aliases": [],
+      "desc": "Japanese Urban Legend",
+      "url": "https://en.wikipedia.org/wiki/Sony_timer",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Licked Hand",
+      "aliases": [],
+      "desc": "Urban legend",
+      "url": "https://en.wikipedia.org/wiki/The_Licked_Hand",
+      "rank": 56,
+      "tier": "rare"
+    },
+    {
+      "name": "Aleshenka",
+      "aliases": [],
+      "desc": "putative premature baby corpse found in Russia in 1996",
+      "url": "https://en.wikipedia.org/wiki/Alyoshenka",
+      "rank": 57,
+      "tier": "rare"
+    },
+    {
+      "name": "Barometer question",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Barometer_question",
+      "rank": 58,
+      "tier": "rare"
+    },
+    {
+      "name": "brown note",
+      "aliases": [],
+      "desc": "hypothetical infrasonic frequency",
+      "url": "https://en.wikipedia.org/wiki/Brown_note",
+      "rank": 59,
+      "tier": "rare"
+    },
+    {
+      "name": "Highgate Vampire",
+      "aliases": [],
+      "desc": "supposed supernatural activity at Highgate Cemetery in London in the 1970s.",
+      "url": "https://en.wikipedia.org/wiki/Highgate_Vampire",
+      "rank": 60,
+      "tier": "rare"
+    },
+    {
+      "name": "Mull of Kintyre test",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Mull_of_Kintyre_test",
+      "rank": 61,
+      "tier": "rare"
+    },
+    {
+      "name": "poisoned candy myth",
+      "aliases": [],
+      "desc": "urban legend about malevolent strangers intentionally hiding poisons, drugs, or sharp objects in candy and distributing them wi...",
+      "url": "https://en.wikipedia.org/wiki/Poisoned_candy_myths",
+      "rank": 62,
+      "tier": "rare"
+    },
+    {
+      "name": "Blue star tattoo legend",
+      "aliases": [],
+      "desc": "urban myth about LSD being distributed to children",
+      "url": "https://en.wikipedia.org/wiki/Blue_star_tattoo_legend",
+      "rank": 63,
+      "tier": "rare"
+    },
+    {
+      "name": "Hasshaku-Sama",
+      "aliases": [],
+      "desc": "Japanese Urban Legend",
+      "url": "https://en.wikipedia.org/wiki/Hasshaku-sama",
+      "rank": 64,
+      "tier": "rare"
+    },
+    {
+      "name": "Kashima Reiko",
+      "aliases": [],
+      "desc": "Japanese urban legend",
+      "url": "https://en.wikipedia.org/wiki/Kashima_Reiko",
+      "rank": 65,
+      "tier": "rare"
+    },
+    {
+      "name": "Killer in the backseat",
+      "aliases": [],
+      "desc": "urban legend from United States",
+      "url": "https://en.wikipedia.org/wiki/Killer_in_the_backseat",
+      "rank": 66,
+      "tier": "rare"
+    },
+    {
+      "name": "Le Loyon",
+      "aliases": [],
+      "desc": "Swiss urban legend",
+      "url": "https://en.wikipedia.org/wiki/Le_Loyon",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "litter boxes in schools hoax",
+      "aliases": [],
+      "desc": "false claim that schools provide litter boxes for students identifying as cats",
+      "url": "https://en.wikipedia.org/wiki/Litter_boxes_in_schools_hoax",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Sawing off of Manhattan Island",
+      "aliases": [],
+      "desc": "purported 19th century hoax",
+      "url": "https://en.wikipedia.org/wiki/Sawing-off_of_Manhattan_Island",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "The Hook",
+      "aliases": [],
+      "desc": "Urban legend",
+      "url": "https://en.wikipedia.org/wiki/The_Hook",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "typoglycemia",
+      "aliases": [],
+      "desc": "neologism",
+      "url": "https://en.wikipedia.org/wiki/Typoglycemia",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "urine-indicator dye",
+      "aliases": [],
+      "desc": "Urban legend",
+      "url": "https://en.wikipedia.org/wiki/Urine-indicator_dye",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "white lighter myth",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/White_lighter_myth",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Winnie",
+      "aliases": [],
+      "desc": "supposed big cat sighted in the Veluwe region of the Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Winnie_(feline)",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "Black Aggie",
+      "aliases": [],
+      "desc": "Felix Agnus grave sculpture, subject of Maryland folklore; now located in Washington, DC",
+      "url": "https://en.wikipedia.org/wiki/Black_Aggie",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Chīsai-ojisan",
+      "aliases": [],
+      "desc": "Japanese cryptid",
+      "url": "https://en.wikipedia.org/wiki/Ch%C4%ABsai-ojisan",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Stone Zoe",
+      "aliases": [],
+      "desc": "Soviet urban legend",
+      "url": "https://en.wikipedia.org/wiki/Standing_of_Zoya",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "The deputy from Lehistan has not arrived yet",
+      "aliases": [],
+      "desc": "Turko-Polish urban legend",
+      "url": "https://en.wikipedia.org/wiki/The_deputy_from_Lehistan_has_not_arrived_yet",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Vanishing Hotel Room",
+      "aliases": [],
+      "desc": "is an urban legend which claims that during an international exposition in Paris, a daughter left her mother in a hotel room an...",
+      "url": "https://en.wikipedia.org/wiki/Vanishing_Hotel_Room",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "daruma woman",
+      "aliases": [],
+      "desc": "limbless woman in Japanese urban legend",
+      "url": "https://en.wikipedia.org/wiki/Daruma_On%27na",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Frank Tower",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Frank_Tower",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Headless Rider",
+      "aliases": [],
+      "desc": "Japanese urban legend",
+      "url": "https://en.wikipedia.org/wiki/Headless_Rider_urban_legend",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Inunaki Village",
+      "aliases": [],
+      "desc": "Japanese urban legend",
+      "url": "https://en.wikipedia.org/wiki/Inunaki_Village",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Kediri curse",
+      "aliases": [],
+      "desc": "Indonesian urban legend",
+      "url": "https://en.wikipedia.org/wiki/Kediri_curse",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Lake Michigan Triangle",
+      "aliases": [],
+      "desc": "region of Lake Michigan",
+      "url": "https://en.wikipedia.org/wiki/Lake_Michigan_Triangle",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Lichtenmoor Strangler",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Lichtenmoor_Strangler",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "rainbow party",
+      "aliases": [],
+      "desc": "Sexual urban legend",
+      "url": "https://en.wikipedia.org/wiki/Rainbow_party_(urban_legend)",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Richmond Vampire",
+      "aliases": [],
+      "desc": "Urban legend from Richmond, Virginia, USA",
+      "url": "https://en.wikipedia.org/wiki/Richmond_Vampire",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Women in Black of Wat Samian Nari",
+      "aliases": [],
+      "desc": "urban legend from Bangkok, Thailand",
+      "url": "https://en.wikipedia.org/wiki/Women_in_Black_of_Wat_Samian_Nari",
+      "rank": 89,
+      "tier": "deep"
+    },
+    {
+      "name": "Canterbury Panther",
+      "aliases": [],
+      "desc": "New Zealand urban legend",
+      "url": "https://en.wikipedia.org/wiki/Canterbury_Panther",
+      "rank": 90,
+      "tier": "deep"
+    },
+    {
+      "name": "Chimera House",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Chimera_House",
+      "rank": 91,
+      "tier": "deep"
+    },
+    {
+      "name": "Choking Doberman",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Choking_Doberman",
+      "rank": 92,
+      "tier": "deep"
+    },
+    {
+      "name": "Corner Game",
+      "aliases": [],
+      "desc": "urban legend game claimed to generate supernatural phonemena",
+      "url": "https://en.wikipedia.org/wiki/Corner_Game",
+      "rank": 93,
+      "tier": "deep"
+    },
+    {
+      "name": "Donkey show",
+      "aliases": [],
+      "desc": "sex show portraying bestiality",
+      "url": "https://en.wikipedia.org/wiki/Donkey_show",
+      "rank": 94,
+      "tier": "deep"
+    },
+    {
+      "name": "embarrassing cheque",
+      "aliases": [],
+      "desc": "confidence trick using cheques issued with embarrasing names",
+      "url": "https://en.wikipedia.org/wiki/Embarrassing_cheque",
+      "rank": 95,
+      "tier": "deep"
+    },
+    {
+      "name": "Flora and Fauna Act",
+      "aliases": [],
+      "desc": "non-existent law that is at the heart of an urban myth about the rights of Indigenous Australians",
+      "url": "https://en.wikipedia.org/wiki/Flora_and_Fauna_Act_myth",
+      "rank": 96,
+      "tier": "deep"
+    },
+    {
+      "name": "gasoline pill",
+      "aliases": [],
+      "desc": "urban legend about a gasoline pill that turns water into gasoline",
+      "url": "https://en.wikipedia.org/wiki/Gasoline_pill",
+      "rank": 97,
+      "tier": "deep"
+    },
+    {
+      "name": "Hellenic Quest",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Hellenic_Quest",
+      "rank": 98,
+      "tier": "deep"
+    },
+    {
+      "name": "Keshmar",
+      "aliases": [],
+      "desc": "an ancient city in Iran",
+      "url": "https://en.wikipedia.org/wiki/Keshmar",
+      "rank": 99,
+      "tier": "deep"
+    },
+    {
+      "name": "Moça do táxi",
+      "aliases": [],
+      "desc": "Brazilian urban legend",
+      "url": "https://en.wikipedia.org/wiki/Taxi_Girl_(urban_legend)",
+      "rank": 100,
+      "tier": "deep"
+    },
+    {
+      "name": "Phone repair with rice myth",
+      "aliases": [],
+      "desc": "supposed method for preventing water damage",
+      "url": "https://en.wikipedia.org/wiki/Phone_repair_with_rice",
+      "rank": 101,
+      "tier": "deep"
+    },
+    {
+      "name": "Pisces Jade Pendant",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Pisces_Jade_Pendant",
+      "rank": 102,
+      "tier": "deep"
+    },
+    {
+      "name": "Seven mysteries of Echigo",
+      "aliases": [],
+      "desc": "seven unusual events passed down through Echigo",
+      "url": "https://en.wikipedia.org/wiki/Seven_Wonders_of_Echigo",
+      "rank": 103,
+      "tier": "deep"
+    },
+    {
+      "name": "Silver Train",
+      "aliases": [],
+      "desc": "contemporary legend about a metro train in Stockholm, Sweden",
+      "url": "https://en.wikipedia.org/wiki/The_Silver_Train_of_Stockholm",
+      "rank": 104,
+      "tier": "deep"
+    },
+    {
+      "name": "Strawberry Quik meth myth",
+      "aliases": [],
+      "desc": "internet hoax",
+      "url": "https://en.wikipedia.org/wiki/Strawberry_Quik_meth",
+      "rank": 105,
+      "tier": "deep"
+    },
+    {
+      "name": "The Baby-Roast",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/The_Baby-Roast",
+      "rank": 106,
+      "tier": "deep"
+    },
+    {
+      "name": "The Ratman of Southend",
+      "aliases": [],
+      "desc": "English urban legend",
+      "url": "https://en.wikipedia.org/wiki/The_Ratman_of_Southend",
+      "rank": 107,
+      "tier": "deep"
+    },
+    {
+      "name": "The Spider Bite",
+      "aliases": [],
+      "desc": "modern urban legend",
+      "url": "https://en.wikipedia.org/wiki/The_Spider_Bite",
+      "rank": 108,
+      "tier": "deep"
+    },
+    {
+      "name": "Yojibaba",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Yojibaba",
+      "rank": 109,
+      "tier": "deep"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { SITE_URL } from "../config";
-import { HoleRunResult, Tier } from "../types/content";
+import { DigRunResult, Tier } from "../types/content";
 
 const TIER_EMOJI: Record<Tier | "miss", string> = {
   miss: "⬜",
@@ -7,6 +7,7 @@ const TIER_EMOJI: Record<Tier | "miss", string> = {
   uncommon: "🟨",
   rare: "🟥",
   deep: "⬛",
+  gem: "💎",
 };
 
 export function getEmojiForTier(tier: Tier | "miss"): string {
@@ -14,16 +15,16 @@ export function getEmojiForTier(tier: Tier | "miss"): string {
 }
 
 export function buildShareText(
-  result: HoleRunResult,
+  result: DigRunResult,
   siteUrl: string = SITE_URL
 ): string {
   const emojiRow = result.results
     .map((r) => getEmojiForTier(r.tier))
     .join("");
   return [
-    `🐇 Rabbit Hole #${result.holeNumber} · ${result.theme}`,
+    `🐇 Rabbit Hole #${result.digNumber}`,
     emojiRow,
-    `${result.totalFeet} ft`,
+    `${result.totalFeet} ft · ${result.finalLayer}`,
     siteUrl,
   ].join("\n");
 }
@@ -52,4 +53,3 @@ export async function copyTextToClipboard(text: string): Promise<boolean> {
     return false;
   }
 }
-

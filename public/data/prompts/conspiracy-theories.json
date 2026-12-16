@@ -1,0 +1,1040 @@
+{
+  "id": "conspiracy-theories",
+  "prompt": "Name a conspiracy theory",
+  "topic": "Mysteries",
+  "answers": [
+    {
+      "name": "QAnon",
+      "aliases": [],
+      "desc": "American far-right conspiracy theory and movement",
+      "url": "https://en.wikipedia.org/wiki/QAnon",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "COVID-19 misinformation",
+      "aliases": [],
+      "desc": "false information about the pandemic caused by coronavirus disease 2019",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_misinformation",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "New Swabia",
+      "aliases": [],
+      "desc": "an area of Antarctica between 20°E and 10°W in Queen Maud Land, first explored by Nazi Germany in early 1939",
+      "url": "https://en.wikipedia.org/wiki/New_Swabia",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "chemtrail",
+      "aliases": [],
+      "desc": "conspiracy theory about contrails",
+      "url": "https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "stab-in-the-back myth",
+      "aliases": [],
+      "desc": "belief that German soldiers were betrayed at the end of World War I",
+      "url": "https://en.wikipedia.org/wiki/Stab-in-the-back_myth",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "New World Order",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/New_World_Order_conspiracy_theory",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "climate change denial",
+      "aliases": [],
+      "desc": "denial, dismissal, or unwarranted doubt about the scientific consensus on the rate and extent of global warming",
+      "url": "https://en.wikipedia.org/wiki/Climate_change_denial",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "deep state",
+      "aliases": [],
+      "desc": "clandestine form of government of a state, operated through networks of covert power groups",
+      "url": "https://en.wikipedia.org/wiki/Deep_state",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Eurabia",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Eurabia_conspiracy_theory",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Great Replacement",
+      "aliases": [],
+      "desc": "conspiracy theory about demographic change",
+      "url": "https://en.wikipedia.org/wiki/Great_Replacement_conspiracy_theory",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "dead Internet theory",
+      "aliases": [],
+      "desc": "conspiracy theory about the World Wide Web",
+      "url": "https://en.wikipedia.org/wiki/Dead_Internet_theory",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Paul is dead",
+      "aliases": [],
+      "desc": "urban legend suggesting that Paul McCartney died and was replaced by a look-alike",
+      "url": "https://en.wikipedia.org/wiki/Paul_is_dead",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "ODESSA",
+      "aliases": [],
+      "desc": "fictitious postwar international Nazi organization",
+      "url": "https://en.wikipedia.org/wiki/ODESSA",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Cultural Marxism conspiracy theory",
+      "aliases": [],
+      "desc": "anti-semitic conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Cultural_Marxism_conspiracy_theory",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Black Knight satellite conspiracy theory",
+      "aliases": [],
+      "desc": "alleged Earth satellite of extraterrestrial origin",
+      "url": "https://en.wikipedia.org/wiki/Black_Knight_satellite_conspiracy_theory",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Pizzagate",
+      "aliases": [],
+      "desc": "US-american right-wing conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Zionist Occupation Government",
+      "aliases": [],
+      "desc": "conspiracy theory of secret Jewish control of governments or the world",
+      "url": "https://en.wikipedia.org/wiki/Zionist_Occupation_Government_conspiracy_theory",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "HIV/AIDS denialism",
+      "aliases": [],
+      "desc": "unsubstantiated denial of the scientific fact that HIV causes AIDS",
+      "url": "https://en.wikipedia.org/wiki/HIV/AIDS_denialism",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "white genocide conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory which contends white populations are being replaced, removed, or liquidated",
+      "url": "https://en.wikipedia.org/wiki/White_genocide_conspiracy_theory",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Kalergi Plan",
+      "aliases": [],
+      "desc": "Anti-semitic conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Kalergi_Plan",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Majestic 12",
+      "aliases": [],
+      "desc": "purported organization that appears in UFO conspiracy theories",
+      "url": "https://en.wikipedia.org/wiki/Majestic_12",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "New Chronology",
+      "aliases": [],
+      "desc": "pseudohistorical Russian conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/New_chronology_(Fomenko)",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "phantom time conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory that Otto Ⅲ and Pope Sylvester Ⅱ fabricated the Carolingian period (614–911)",
+      "url": "https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory",
+      "rank": 23,
+      "tier": "gem",
+      "fact": "A 1991 German theory claims the years 614 to 911 AD never happened and Charlemagne is fictional."
+    },
+    {
+      "name": "Aurora",
+      "aliases": [],
+      "desc": "rumored mid-1980s American reconnaissance aircraft",
+      "url": "https://en.wikipedia.org/wiki/Aurora_(aircraft)",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Mandela effect",
+      "aliases": [],
+      "desc": "phenomenon in which a group of people share a collective false memory of a past event",
+      "url": "https://en.wikipedia.org/wiki/Mandela_effect",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Love jihad conspiracy theory",
+      "aliases": [],
+      "desc": "Islamophobic conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Love_jihad_conspiracy_theory",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Judeo-Masonic conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory alleging a secret coalition of Jews and Freemasons controlling the world",
+      "url": "https://en.wikipedia.org/wiki/Judeo-Masonic_conspiracy_theory",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Montauk Project",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Montauk_Project",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Birds Aren't Real",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Birds_Aren%27t_Real",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Popish Plot",
+      "aliases": [],
+      "desc": "fictitious anti-Catholic conspiracy in England",
+      "url": "https://en.wikipedia.org/wiki/Popish_Plot",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "deep state in Turkey",
+      "aliases": [],
+      "desc": "alleged influence network within the apparatus of the Turkish state",
+      "url": "https://en.wikipedia.org/wiki/Deep_state_in_Turkey",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "gender ideology",
+      "aliases": [],
+      "desc": "pejorative term for transgender movements or gender studies",
+      "url": "https://en.wikipedia.org/wiki/Gender_ideology",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pallywood",
+      "aliases": [],
+      "desc": "claims of Palestinian manipulation of media",
+      "url": "https://en.wikipedia.org/wiki/Pallywood",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nazi gold",
+      "aliases": [],
+      "desc": "conspiracy theory regarding gold smuggled out of Nazi Germany at end of World War II",
+      "url": "https://en.wikipedia.org/wiki/Nazi_gold",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "sovereign citizen movement",
+      "aliases": [],
+      "desc": "anti-government conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Sovereign_citizen_movement",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Big Pharma conspiracy theory",
+      "aliases": [],
+      "desc": "Conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Big_Pharma_conspiracy_theories",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Free energy suppression conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory that technologically viable, pollution-free, no-cost energy sources are being suppressed by governments, corp...",
+      "url": "https://en.wikipedia.org/wiki/Free_energy_suppression_conspiracy_theory",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Golden billion",
+      "aliases": [],
+      "desc": "term, in the Russian-speaking world, referring to the relatively wealthy people in industrially developed nations, or the West",
+      "url": "https://en.wikipedia.org/wiki/Golden_billion",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lost Cosmonauts",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Lost_Cosmonauts",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "10 agorot controversy",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/10_agorot_controversy",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Barack Obama citizenship conspiracy theories",
+      "aliases": [],
+      "desc": "conspiracy theories asserting that Barack Obama is not a natural-born citizen of the United States",
+      "url": "https://en.wikipedia.org/wiki/Barack_Obama_citizenship_conspiracy_theories",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Epstein didn't kill himself",
+      "aliases": [],
+      "desc": "meme and conspiracy theory about Jeffrey Epstein",
+      "url": "https://en.wikipedia.org/wiki/Epstein_didn%27t_kill_himself",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "gay agenda",
+      "aliases": [],
+      "desc": "disparaging term used by opponents of gay rights activism",
+      "url": "https://en.wikipedia.org/wiki/Gay_agenda",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Andinia Plan",
+      "aliases": [],
+      "desc": "Jewish patagonia occupation",
+      "url": "https://en.wikipedia.org/wiki/Andinia_Plan",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "conspiracy theories about the death of Diana, Princess of Wales",
+      "aliases": [],
+      "desc": "conspiracy theories surrounding the death of Diana, Princess of Wales",
+      "url": "https://en.wikipedia.org/wiki/Conspiracy_theories_about_the_death_of_Diana,_Princess_of_Wales",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "RMS Titanic alternative theories",
+      "aliases": [],
+      "desc": "Pseudohistory of RMS Titanic",
+      "url": "https://en.wikipedia.org/wiki/Titanic_conspiracy_theories",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "War against Islam",
+      "aliases": [],
+      "desc": "Conspiracy theory narrative in Islamist discourse",
+      "url": "https://en.wikipedia.org/wiki/War_on_Islam_controversy",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yemenite Children Affair",
+      "aliases": [],
+      "desc": "Alleged disappearance of children in 1950s Israel",
+      "url": "https://en.wikipedia.org/wiki/Yemenite_Children_Affair",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Masonic conspiracy theories",
+      "aliases": [],
+      "desc": "conspiracy theories about Freemasons",
+      "url": "https://en.wikipedia.org/wiki/Masonic_conspiracy_theories",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ukraine bioweapons conspiracy theory",
+      "aliases": [],
+      "desc": "Russian fake news",
+      "url": "https://en.wikipedia.org/wiki/Ukraine_bioweapons_conspiracy_theory",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clinton body count conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory about politicians Bill and Hillary Clinton",
+      "url": "https://en.wikipedia.org/wiki/Clinton_body_count_conspiracy_theory",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Holodomor denial",
+      "aliases": [],
+      "desc": "claim that the 1932–1933 Holodomor, a man-made famine in Soviet Ukraine, was not a genocide, or diminishment of the scale or si...",
+      "url": "https://en.wikipedia.org/wiki/Holodomor_denial",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tartarian Empire",
+      "aliases": [],
+      "desc": "alleged lost empire",
+      "url": "https://en.wikipedia.org/wiki/Tartarian_Empire",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "discredited AIDS origins theories",
+      "aliases": [],
+      "desc": "rejected fringe AIDS origin hypotheses",
+      "url": "https://en.wikipedia.org/wiki/Discredited_HIV/AIDS_origins_theories",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "LGBT grooming conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory that alleges child grooming by LGBT people",
+      "url": "https://en.wikipedia.org/wiki/LGBTQ_grooming_conspiracy_theory",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Time travel urban legends",
+      "aliases": [],
+      "desc": "alleged reports of time traveling",
+      "url": "https://en.wikipedia.org/wiki/Time_travel_claims_and_urban_legends",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Avril Lavigne replacement conspiracy theory",
+      "aliases": [],
+      "desc": "hoax claiming musician Lavigne is dead",
+      "url": "https://en.wikipedia.org/wiki/Avril_Lavigne_replacement_conspiracy_theory",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "denial of the October 7 attacks",
+      "aliases": [],
+      "desc": "negationism of the 2023 Hamas attack on Israel",
+      "url": "https://en.wikipedia.org/wiki/Denial_of_the_October_7_attacks",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "George Soros conspiracy theories",
+      "aliases": [],
+      "desc": "various fringe theories that posit conspiracy involving George Soros",
+      "url": "https://en.wikipedia.org/wiki/George_Soros_conspiracy_theories",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pearl Harbor advance-knowledge conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory involving government foreknowledge of the Japanese attacks on Pearl Harbor",
+      "url": "https://en.wikipedia.org/wiki/Pearl_Harbor_advance-knowledge_conspiracy_theory",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sèvres syndrome",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A8vres_syndrome",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "well poisoning",
+      "aliases": [],
+      "desc": "malicious manipulation of potable water resources",
+      "url": "https://en.wikipedia.org/wiki/Well_poisoning",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Biden–Ukraine conspiracy",
+      "aliases": [],
+      "desc": "political conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Biden%E2%80%93Ukraine_conspiracy_theory",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "global warming conspiracy theory",
+      "aliases": [],
+      "desc": "denial of global warming",
+      "url": "https://en.wikipedia.org/wiki/Climate_change_conspiracy_theory",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jewish conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theories about Jews and/or Judaism",
+      "url": "https://en.wikipedia.org/wiki/Jewish_conspiracy_theory",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Republic of Texas",
+      "aliases": [],
+      "desc": "general term for several organizations",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Texas_(group)",
+      "rank": 66,
+      "tier": "rare"
+    },
+    {
+      "name": "Time Cube",
+      "aliases": [],
+      "desc": "American conspiracy website",
+      "url": "https://en.wikipedia.org/wiki/Time_Cube",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "Conspiracy theories about the Iranian Revolution",
+      "aliases": [],
+      "desc": "conspiracy theory about the Iranian Revolution",
+      "url": "https://en.wikipedia.org/wiki/Conspiracy_theories_about_the_Iranian_Revolution",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Gay fascism",
+      "aliases": [],
+      "desc": "discredited idea that homosexuals were numerous and prominent as a group in the Nazi Party",
+      "url": "https://en.wikipedia.org/wiki/Gay_Nazis_myth",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "GMO conspiracy theories",
+      "aliases": [],
+      "desc": "unfounded beliefs that genetic technology in food is intentionally used to harm",
+      "url": "https://en.wikipedia.org/wiki/GMO_conspiracy_theories",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "Illuminati",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Illuminati_modern_conspiracy_theories",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "Papal election of Giuseppe Siri theory",
+      "aliases": [],
+      "desc": "belief that Giuseppe Siri was elected Pope",
+      "url": "https://en.wikipedia.org/wiki/Giuseppe_Siri_conspiracy_theory",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "Springfield pet-eating hoax",
+      "aliases": [],
+      "desc": "part of a disinformation campaign against migrants in the United States in 2024",
+      "url": "https://en.wikipedia.org/wiki/Springfield_pet-eating_hoax",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Spygate",
+      "aliases": [],
+      "desc": "conspiracy theory by Donald Trump that the FBI improperly spied on him",
+      "url": "https://en.wikipedia.org/wiki/Spygate_(conspiracy_theory)",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "transvestigation",
+      "aliases": [],
+      "desc": "conspiracy theory regarding gender and sex",
+      "url": "https://en.wikipedia.org/wiki/Transvestigation",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Acre conspiracy",
+      "aliases": [],
+      "desc": "satirical conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Acre_conspiracy",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Black genocide",
+      "aliases": [],
+      "desc": "notion that discrimination against African Americans amounts to genocide",
+      "url": "https://en.wikipedia.org/wiki/Black_genocide_in_the_United_States",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Cohen Plan",
+      "aliases": [],
+      "desc": "1937 Brazilian military forged document",
+      "url": "https://en.wikipedia.org/wiki/Cohen_Plan",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Bible conspiracy theory",
+      "aliases": [],
+      "desc": "any conspiracy theory that posits that much of what is known about the Bible is a deception",
+      "url": "https://en.wikipedia.org/wiki/Biblical_conspiracy_theory",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "COVID-19 denial",
+      "aliases": [],
+      "desc": "rejection of the science on COVID-19",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_denialism",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Finland Plot",
+      "aliases": [],
+      "desc": "conspiracy theory, not to be confused with the parody conspiracy theory Finland does not exist",
+      "url": "https://en.wikipedia.org/wiki/Finland_Plot",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "gay recruitment",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Gay_recruitment",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Global War Party",
+      "aliases": [],
+      "desc": "Georgian Dream conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Global_War_Party",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Halal conspiracy theories",
+      "aliases": [],
+      "desc": "conspiracy theories about halal certification",
+      "url": "https://en.wikipedia.org/wiki/Halal_conspiracy_theories",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Homintern",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Homintern",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Jade Helm 15 conspiracy theories",
+      "aliases": [],
+      "desc": "conspiracy theories based on the eponymous US military training exercise, scheduled to take place in multiple U.S. states from...",
+      "url": "https://en.wikipedia.org/wiki/Jade_Helm_15_conspiracy_theories",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "litter boxes in schools hoax",
+      "aliases": [],
+      "desc": "false claim that schools provide litter boxes for students identifying as cats",
+      "url": "https://en.wikipedia.org/wiki/Litter_boxes_in_schools_hoax",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Malaysia Airlines Flight 370 disappearance theories",
+      "aliases": [],
+      "desc": "ideas about the plane's disappearance",
+      "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370_disappearance_theories",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Melania Trump replacement theory",
+      "aliases": [],
+      "desc": "body double conspiracy from 2017",
+      "url": "https://en.wikipedia.org/wiki/Melania_Trump_replacement_conspiracy_theory",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Oklahoma City bombing conspiracy theories",
+      "aliases": [],
+      "desc": "conspiracy theories surrounding the 1995 terrorist attack",
+      "url": "https://en.wikipedia.org/wiki/Oklahoma_City_bombing_conspiracy_theories",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Pre-Māori settlement of New Zealand theories",
+      "aliases": [],
+      "desc": "false conspiracy theories which deny the indigeneity of Māori people",
+      "url": "https://en.wikipedia.org/wiki/Pre-M%C4%81ori_settlement_of_New_Zealand_theories",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "Russia investigation origins conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory concerning the 2016 US elections",
+      "url": "https://en.wikipedia.org/wiki/Russia_investigation_origins_conspiracy_theory",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Stop the Steal",
+      "aliases": [],
+      "desc": "conspiracy theory related to the 2020 United States presidential election",
+      "url": "https://en.wikipedia.org/wiki/Stop_the_Steal",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "strawman theory",
+      "aliases": [],
+      "desc": "pseudolegal conspiracy theory associated with fringe movements",
+      "url": "https://en.wikipedia.org/wiki/Strawman_theory",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "turbo cancer",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Turbo_cancer",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Ebola misinformation",
+      "aliases": [],
+      "desc": "conspiracy theories about ebola viruses",
+      "url": "https://en.wikipedia.org/wiki/Ebola_misinformation",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Finger-pinching conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory in South Korea",
+      "url": "https://en.wikipedia.org/wiki/Finger_pinching_conspiracy_theory",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Korean Air Lines Flight 007 alternative theories",
+      "aliases": [],
+      "desc": "Conspiracy theories about the 1983 shootdown",
+      "url": "https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007_alternative_theories",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "Lilla Saltsjöbadsavtalet",
+      "aliases": [],
+      "desc": "far-right conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Lilla_Saltsj%C3%B6badsavtalet",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "October Surprise conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory alleging a plot to delay the release of American hostages in Iran to affect the 1980 U.S. presidential election",
+      "url": "https://en.wikipedia.org/wiki/1980_October_Surprise_theory",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "Pacte de Famine",
+      "aliases": [],
+      "desc": "18th-century conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Pacte_de_Famine",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "Pope in the White House",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Pope_in_the_White_House",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "voting pencil conspiracy theory",
+      "aliases": [],
+      "desc": "conspiracy theory that pencil votes are changed",
+      "url": "https://en.wikipedia.org/wiki/Voting_pencil_conspiracy_theory",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Where is Kate?",
+      "aliases": [],
+      "desc": "2024 controversy and speculation surrounding Catherine, Princess of Wales",
+      "url": "https://en.wikipedia.org/wiki/Where_is_Kate%3F",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Blue Coup",
+      "aliases": [],
+      "desc": "conspiracy accusation in Venezuela",
+      "url": "https://en.wikipedia.org/wiki/Golpe_Azul",
+      "rank": 105,
+      "tier": "deep"
+    },
+    {
+      "name": "California drought manipulation conspiracy theory",
+      "aliases": [],
+      "desc": "weather modification conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/California_drought_manipulation_conspiracy_theory",
+      "rank": 106,
+      "tier": "deep"
+    },
+    {
+      "name": "Hangar 18",
+      "aliases": [],
+      "desc": "UFO conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Hangar_18_(conspiracy_theory)",
+      "rank": 107,
+      "tier": "deep"
+    },
+    {
+      "name": "Interplanetary Phenomenon Unit",
+      "aliases": [],
+      "desc": "purported clandestine organization within the United States Military",
+      "url": "https://en.wikipedia.org/wiki/Interplanetary_Phenomenon_Unit",
+      "rank": 108,
+      "tier": "deep"
+    },
+    {
+      "name": "Italygate conspiracy theory",
+      "aliases": [],
+      "desc": "American conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Italygate",
+      "rank": 109,
+      "tier": "deep"
+    },
+    {
+      "name": "LGBTQ chemicals conspiracy theory",
+      "aliases": [],
+      "desc": "anti-LGBTQ conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/LGBTQ_chemicals_conspiracy_theory",
+      "rank": 110,
+      "tier": "deep"
+    },
+    {
+      "name": "LVU-kampanjen",
+      "aliases": [],
+      "desc": "disinformation campaign and conspiracy theory protest movement against the Swedish social services",
+      "url": "https://en.wikipedia.org/wiki/Alleged_state-sponsored_kidnappings_of_Muslims_in_Sweden",
+      "rank": 111,
+      "tier": "deep"
+    },
+    {
+      "name": "Matarife",
+      "aliases": [],
+      "desc": "Colombian - Australian web series",
+      "url": "https://en.wikipedia.org/wiki/Matarife",
+      "rank": 112,
+      "tier": "deep"
+    },
+    {
+      "name": "Missing scientists conspiracy theory",
+      "aliases": [],
+      "desc": "2026 conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Missing_scientists_conspiracy_theory",
+      "rank": 113,
+      "tier": "deep"
+    },
+    {
+      "name": "Obamagate",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Obamagate",
+      "rank": 114,
+      "tier": "deep"
+    },
+    {
+      "name": "Ratanabá",
+      "aliases": [],
+      "desc": "Brazilian conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Ratanab%C3%A1",
+      "rank": 115,
+      "tier": "deep"
+    },
+    {
+      "name": "URSAL",
+      "aliases": [],
+      "desc": "Union of Socialist Republics of Latin America",
+      "url": "https://en.wikipedia.org/wiki/URSAL",
+      "rank": 116,
+      "tier": "deep"
+    },
+    {
+      "name": "Voice to skull",
+      "aliases": [],
+      "desc": "Microwave auditory effect",
+      "url": "https://en.wikipedia.org/wiki/Voice_to_skull",
+      "rank": 117,
+      "tier": "deep"
+    },
+    {
+      "name": "Alaska payment conspiracy",
+      "aliases": [],
+      "desc": "conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Alaska_payment_conspiracy",
+      "rank": 118,
+      "tier": "deep"
+    },
+    {
+      "name": "Daktari Ranch affair",
+      "aliases": [],
+      "desc": "conspiracy accusation in Venezuela",
+      "url": "https://en.wikipedia.org/wiki/Daktari_Ranch_affair",
+      "rank": 119,
+      "tier": "deep"
+    },
+    {
+      "name": "Disinformation in Brazil's presidential election of 2018",
+      "aliases": [],
+      "desc": "propagation of fake news and conspiracy theories in Brazil during 2018",
+      "url": "https://en.wikipedia.org/wiki/Disinformation_in_the_2018_Brazilian_presidential_election",
+      "rank": 120,
+      "tier": "deep"
+    },
+    {
+      "name": "FEMA camps conspiracy theory",
+      "aliases": [],
+      "desc": "belief that US citizens will be imprisoned as a New World Order is established",
+      "url": "https://en.wikipedia.org/wiki/FEMA_camps_conspiracy_theory",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "Kissinger Plan in Lebanon",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Kissinger_Plan_in_Lebanon",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "Q33 NY",
+      "aliases": [],
+      "desc": "coincidence related to the 9/11 terrorist attacks",
+      "url": "https://en.wikipedia.org/wiki/Q33_NY",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "red-tagging in the Philippines",
+      "aliases": [],
+      "desc": "labelling a person or group communist/terrorist to incite harm",
+      "url": "https://en.wikipedia.org/wiki/Red-tagging_in_the_Philippines",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "Secret space program",
+      "aliases": [],
+      "desc": "Conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Secret_space_program",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "Tallano gold",
+      "aliases": [],
+      "desc": "conspiracy theory in the Philippines",
+      "url": "https://en.wikipedia.org/wiki/Tallano_gold",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "The Plan",
+      "aliases": [],
+      "desc": "a conspiracy theory in Washington, D.C.",
+      "url": "https://en.wikipedia.org/wiki/The_Plan_(conspiracy_theory)",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Two-tier policing conspiracy theory",
+      "aliases": [],
+      "desc": "British far-right term",
+      "url": "https://en.wikipedia.org/wiki/Two-tier_policing",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Uranium One controversy",
+      "aliases": [],
+      "desc": "uranium One Scandal",
+      "url": "https://en.wikipedia.org/wiki/Uranium_One_controversy",
+      "rank": 129,
+      "tier": "deep"
+    }
+  ]
+}

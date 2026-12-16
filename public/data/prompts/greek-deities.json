@@ -1,0 +1,1648 @@
+{
+  "id": "greek-deities",
+  "prompt": "Name a Greek god or goddess",
+  "topic": "Myths & Lore",
+  "answers": [
+    {
+      "name": "Zeus",
+      "aliases": [],
+      "desc": "Greek god of the sky and king of the gods",
+      "url": "https://en.wikipedia.org/wiki/Zeus",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Athena",
+      "aliases": [],
+      "desc": "goddess of wisdom and war in ancient Greek religion and mythology",
+      "url": "https://en.wikipedia.org/wiki/Athena",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Aphrodite",
+      "aliases": [],
+      "desc": "Greek goddess of love, beauty, pleasure, and procreation",
+      "url": "https://en.wikipedia.org/wiki/Aphrodite",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Apollo",
+      "aliases": [],
+      "desc": "god in Greek and later Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Apollo",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Artemis",
+      "aliases": [],
+      "desc": "goddess of the hunt and the wild in ancient Greek religion and mythology",
+      "url": "https://en.wikipedia.org/wiki/Artemis",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Poseidon",
+      "aliases": [],
+      "desc": "one of the twelve Olympians presiding over the sea, storms, earthquakes and horses",
+      "url": "https://en.wikipedia.org/wiki/Poseidon",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Hera",
+      "aliases": [],
+      "desc": "Greek goddess, wife and sister of Zeus",
+      "url": "https://en.wikipedia.org/wiki/Hera",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Ares",
+      "aliases": [],
+      "desc": "Greek god of war and combat",
+      "url": "https://en.wikipedia.org/wiki/Ares",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Dionysus",
+      "aliases": [],
+      "desc": "ancient Greek god of winemaking and wine",
+      "url": "https://en.wikipedia.org/wiki/Dionysus",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Hades",
+      "aliases": [],
+      "desc": "god of the underworld in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Hades",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Demeter",
+      "aliases": [],
+      "desc": "Greek goddess of the harvest, grains, and agriculture",
+      "url": "https://en.wikipedia.org/wiki/Demeter",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Hephaestus",
+      "aliases": [],
+      "desc": "Greek god of blacksmiths",
+      "url": "https://en.wikipedia.org/wiki/Hephaestus",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Hestia",
+      "aliases": [],
+      "desc": "Greek goddess of the hearth and the home",
+      "url": "https://en.wikipedia.org/wiki/Hestia",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Eros",
+      "aliases": [],
+      "desc": "Greek god of love and sex",
+      "url": "https://en.wikipedia.org/wiki/Eros",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Persephone",
+      "aliases": [],
+      "desc": "Greek goddess of the seasons and the queen of the underworld; married with Hades",
+      "url": "https://en.wikipedia.org/wiki/Persephone",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Asclepius",
+      "aliases": [],
+      "desc": "Greek god of medicine",
+      "url": "https://en.wikipedia.org/wiki/Asclepius",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Selene",
+      "aliases": [],
+      "desc": "ancient Greek goddess and personification of the Moon, daughter of Hyperion and Theia",
+      "url": "https://en.wikipedia.org/wiki/Selene",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Helios",
+      "aliases": [],
+      "desc": "Greek god and personification of the Sun",
+      "url": "https://en.wikipedia.org/wiki/Helios",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Eos",
+      "aliases": [],
+      "desc": "Greek goddess of the dawn",
+      "url": "https://en.wikipedia.org/wiki/Eos",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Nike",
+      "aliases": [],
+      "desc": "goddess of victory in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Nike_(mythology)",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Circe",
+      "aliases": [],
+      "desc": "enchantress-goddess in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Circe",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Hecate",
+      "aliases": [],
+      "desc": "Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Hecate",
+      "rank": 22,
+      "tier": "gem",
+      "fact": "Ancient Greeks left offerings at three-way crossroads for the goddess of magic and torches."
+    },
+    {
+      "name": "Adonis",
+      "aliases": [],
+      "desc": "Greek god of beauty and desire",
+      "url": "https://en.wikipedia.org/wiki/Adonis",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Orion",
+      "aliases": [],
+      "desc": "giant huntsman in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Orion_(mythology)",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Pan",
+      "aliases": [],
+      "desc": "Greek god of the mountain wilds, shepherds, flocks, rustic music, fertility, spring, and theatrical criticism, with the hindqua...",
+      "url": "https://en.wikipedia.org/wiki/Pan_(god)",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Charon",
+      "aliases": [],
+      "desc": "ferryman of Hades in Greek-Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Charon",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Hebe",
+      "aliases": [],
+      "desc": "ancient Greek goddess of youth",
+      "url": "https://en.wikipedia.org/wiki/Hebe_(mythology)",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Amphitrite",
+      "aliases": [],
+      "desc": "Oceanid or Nereid of Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Amphitrite",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Eris",
+      "aliases": [],
+      "desc": "Greek goddess of discord",
+      "url": "https://en.wikipedia.org/wiki/Eris_(mythology)",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Nemesis",
+      "aliases": [],
+      "desc": "goddess of Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Nemesis",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Echidna",
+      "aliases": [],
+      "desc": "ancient Greek mythological monster, the mother of monsters",
+      "url": "https://en.wikipedia.org/wiki/Echidna_(mythology)",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Iris",
+      "aliases": [],
+      "desc": "the personification of the rainbow in ancient Greek religion and mythology",
+      "url": "https://en.wikipedia.org/wiki/Iris_(mythology)",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Thanatos",
+      "aliases": [],
+      "desc": "personification of death in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Thanatos",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Cybele",
+      "aliases": [],
+      "desc": "Anatolian mother goddess",
+      "url": "https://en.wikipedia.org/wiki/Cybele",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Hemera",
+      "aliases": [],
+      "desc": "ancient Greek goddess of the day",
+      "url": "https://en.wikipedia.org/wiki/Hemera",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Harmonia",
+      "aliases": [],
+      "desc": "ancient Greek goddess of harmony and concord, spouse of Cadmus; her opposite is Eris",
+      "url": "https://en.wikipedia.org/wiki/Harmonia",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Hypnos",
+      "aliases": [],
+      "desc": "personification of sleep in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Hypnos",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Morpheus",
+      "aliases": [],
+      "desc": "Greek deity associated with sleep and dreams",
+      "url": "https://en.wikipedia.org/wiki/Morpheus",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Phobos",
+      "aliases": [],
+      "desc": "personification of fear in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Phobos_(mythology)",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Hermaphroditus",
+      "aliases": [],
+      "desc": "son of Aphrodite and Hermes in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Hermaphroditus",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Hygieia",
+      "aliases": [],
+      "desc": "goddess in Greek mythology, personification of health",
+      "url": "https://en.wikipedia.org/wiki/Hygieia",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Serapis",
+      "aliases": [],
+      "desc": "Graeco-Egyptian god",
+      "url": "https://en.wikipedia.org/wiki/Serapis",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Astarte",
+      "aliases": [],
+      "desc": "Middle Eastern goddess, worshipped from the Bronze Age through classical antiquity",
+      "url": "https://en.wikipedia.org/wiki/Astarte",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Psyche",
+      "aliases": [],
+      "desc": "mythical lover of Eros/Cupid",
+      "url": "https://en.wikipedia.org/wiki/Psyche_(mythology)",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aeolus",
+      "aliases": [],
+      "desc": "god of winds, son of Hippotes in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Aeolus_(son_of_Hippotes)",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eileithyia",
+      "aliases": [],
+      "desc": "Greek goddess of childbirth and midwifery",
+      "url": "https://en.wikipedia.org/wiki/Eileithyia",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Deimos",
+      "aliases": [],
+      "desc": "personal god of dread and terror in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Deimos_(deity)",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dike",
+      "aliases": [],
+      "desc": "greek goddess of law and justice, the spirit of moral order and fair judgment",
+      "url": "https://en.wikipedia.org/wiki/Dike_(mythology)",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Plutus",
+      "aliases": [],
+      "desc": "Greek god of wealth",
+      "url": "https://en.wikipedia.org/wiki/Plutus",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aristaeus",
+      "aliases": [],
+      "desc": "minor god in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Aristaeus",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hymen",
+      "aliases": [],
+      "desc": "Greek god of marriage ceremonies",
+      "url": "https://en.wikipedia.org/wiki/Hymen_(god)",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kratos",
+      "aliases": [],
+      "desc": "God from Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Kratos_(mythology)",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eirene",
+      "aliases": [],
+      "desc": "ancient Greek goddess of peace",
+      "url": "https://en.wikipedia.org/wiki/Eirene_(goddess)",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Enyo",
+      "aliases": [],
+      "desc": "Greek goddess of war and destruction",
+      "url": "https://en.wikipedia.org/wiki/Enyo",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aglaea",
+      "aliases": [],
+      "desc": "one of the Graces (Charites) in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Aglaia_(Grace)",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bia",
+      "aliases": [],
+      "desc": "ancient Greek goddess, personification of force and compulsion",
+      "url": "https://en.wikipedia.org/wiki/Bia_(mythology)",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Momus",
+      "aliases": [],
+      "desc": "the personification of satire and mockery in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Momus",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Astraea",
+      "aliases": [],
+      "desc": "ancient Greek religious figure",
+      "url": "https://en.wikipedia.org/wiki/Astraea",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zelus",
+      "aliases": [],
+      "desc": "ancient Greek personification of emulation/envy",
+      "url": "https://en.wikipedia.org/wiki/Zelus",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anteros",
+      "aliases": [],
+      "desc": "The God of Selfless Love in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Anteros",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Euphrosyne",
+      "aliases": [],
+      "desc": "deity, one of the Graces",
+      "url": "https://en.wikipedia.org/wiki/Euphrosyne",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Harpocrates",
+      "aliases": [],
+      "desc": "God-child in Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Harpocrates",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Panacea",
+      "aliases": [],
+      "desc": "Greek goddess of universal health",
+      "url": "https://en.wikipedia.org/wiki/Panacea",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Atropos",
+      "aliases": [],
+      "desc": "one of the Fates of Greek Mythology",
+      "url": "https://en.wikipedia.org/wiki/Atropos",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Britomartis",
+      "aliases": [],
+      "desc": "Minoan goddess of mountains and hunting",
+      "url": "https://en.wikipedia.org/wiki/Britomartis",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clotho",
+      "aliases": [],
+      "desc": "one of the Fates of Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Clotho",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eunomia",
+      "aliases": [],
+      "desc": "Greek goddess of good order",
+      "url": "https://en.wikipedia.org/wiki/Eunomia",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hesperus",
+      "aliases": [],
+      "desc": "personification of the planet Venus or its manifestation in the evening",
+      "url": "https://en.wikipedia.org/wiki/Hesperus",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thalia",
+      "aliases": [],
+      "desc": "one of the 3 Graces",
+      "url": "https://en.wikipedia.org/wiki/Thalia_(Grace)",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Despoina",
+      "aliases": [],
+      "desc": "Greek goddess of Arcadian mystery cults",
+      "url": "https://en.wikipedia.org/wiki/Despoina",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moros",
+      "aliases": [],
+      "desc": "Greek spirit of doom",
+      "url": "https://en.wikipedia.org/wiki/Moros",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sabazius",
+      "aliases": [],
+      "desc": "Greek-Roman deity, earlier worshipped by Phrygians and Thracians",
+      "url": "https://en.wikipedia.org/wiki/Sabazios",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lachesis",
+      "aliases": [],
+      "desc": "one of the Fates of Greek Mythology",
+      "url": "https://en.wikipedia.org/wiki/Lachesis",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pasithea",
+      "aliases": [],
+      "desc": "one of the Charities in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Pasithea",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pheme",
+      "aliases": [],
+      "desc": "Greek goddess of fame or rumor",
+      "url": "https://en.wikipedia.org/wiki/Pheme",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Agdistis",
+      "aliases": [],
+      "desc": "deity of Greek, Roman and Anatolian mythology",
+      "url": "https://en.wikipedia.org/wiki/Agdistis",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aion",
+      "aliases": [],
+      "desc": "deity in Hellenistic mythology",
+      "url": "https://en.wikipedia.org/wiki/Aion_(deity)",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Phosphorus",
+      "aliases": [],
+      "desc": "personification of the Morning Star in Greek and Roman mythology",
+      "url": "https://en.wikipedia.org/wiki/Phosphorus_(morning_star)",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zagreus",
+      "aliases": [],
+      "desc": "figure in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Zagreus",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Phantasos",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Phantasos",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Glycon",
+      "aliases": [],
+      "desc": "ancient Mediterranean snake god popular in the the Roman Empire in the 2nd century",
+      "url": "https://en.wikipedia.org/wiki/Glycon",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Himeros",
+      "aliases": [],
+      "desc": "son of Ares and Aphrodite, represents sexual desire",
+      "url": "https://en.wikipedia.org/wiki/Himeros",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Phobetor",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Phobetor",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arete",
+      "aliases": [],
+      "desc": "concept in Greek philosophy meaning \"excellence of any kind\" or \"moral virtue\", ultimately bound up, in its earliest appearance...",
+      "url": "https://en.wikipedia.org/wiki/Arete",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iacchus",
+      "aliases": [],
+      "desc": "minor deity in connection with the Eleusinian mysteries",
+      "url": "https://en.wikipedia.org/wiki/Iacchus",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bendis",
+      "aliases": [],
+      "desc": "Thracian deity also worshipped in Athens",
+      "url": "https://en.wikipedia.org/wiki/Bendis",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pandia",
+      "aliases": [],
+      "desc": "Greek goddess, daughter of Zeus and Selene",
+      "url": "https://en.wikipedia.org/wiki/Pandia",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aphaea",
+      "aliases": [],
+      "desc": "Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Aphaia",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Enipeus",
+      "aliases": [],
+      "desc": "Greek river god",
+      "url": "https://en.wikipedia.org/wiki/Enipeus_(deity)",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elpis",
+      "aliases": [],
+      "desc": "Greek mythological personification and spirit of hope",
+      "url": "https://en.wikipedia.org/wiki/Elpis_(mythology)",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lyssa",
+      "aliases": [],
+      "desc": "Greek spirit of mad rage and frenzy",
+      "url": "https://en.wikipedia.org/wiki/Lyssa",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Agathodaemon",
+      "aliases": [],
+      "desc": "mythological serpent",
+      "url": "https://en.wikipedia.org/wiki/Agathodaemon",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Benthesikyme",
+      "aliases": [],
+      "desc": "daughter of Poseidon and Amphitrite",
+      "url": "https://en.wikipedia.org/wiki/Benthesikyme",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ḫepat",
+      "aliases": [],
+      "desc": "mother goddess of the Hurrians",
+      "url": "https://en.wikipedia.org/wiki/%E1%B8%AAepat",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Melinoe",
+      "aliases": [],
+      "desc": "ancient Greek goddess of propitiation",
+      "url": "https://en.wikipedia.org/wiki/Melino%C3%AB",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paean (god)",
+      "aliases": [],
+      "desc": "Greek deity, physician of Olympian gods",
+      "url": "https://en.wikipedia.org/wiki/Paean_(god)",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Venus Anadyomene",
+      "aliases": [],
+      "desc": "one of the iconic representations of Aphrodite",
+      "url": "https://en.wikipedia.org/wiki/Venus_Anadyomene",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aceso",
+      "aliases": [],
+      "desc": "Greek goddess of healing",
+      "url": "https://en.wikipedia.org/wiki/Aceso",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Telesphorus",
+      "aliases": [],
+      "desc": "Greek and Celtic deity",
+      "url": "https://en.wikipedia.org/wiki/Telesphorus_(mythology)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adikia",
+      "aliases": [],
+      "desc": "personification of injustice and wrong doing; her parents might be either Nyx or Eris",
+      "url": "https://en.wikipedia.org/wiki/Adikia",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aphroditus",
+      "aliases": [],
+      "desc": "Greek deity",
+      "url": "https://en.wikipedia.org/wiki/Aphroditus",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Comus",
+      "aliases": [],
+      "desc": "in Greek mythology, the god of festivity and son of Bacchus",
+      "url": "https://en.wikipedia.org/wiki/Comus",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adranus",
+      "aliases": [],
+      "desc": "Sicilian fire deity",
+      "url": "https://en.wikipedia.org/wiki/Adranus",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aidos",
+      "aliases": [],
+      "desc": "Greek goddess of shame",
+      "url": "https://en.wikipedia.org/wiki/Aidos",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Antheia",
+      "aliases": [],
+      "desc": "one of the Charites, or Graces, of Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Antheia",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Cotys",
+      "aliases": [],
+      "desc": "Thracian/Greek divinity",
+      "url": "https://en.wikipedia.org/wiki/Kotys",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Limos",
+      "aliases": [],
+      "desc": "personification of famine in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Limos",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "Adephagia",
+      "aliases": [],
+      "desc": "Greek goddess and personification of gluttony",
+      "url": "https://en.wikipedia.org/wiki/Adephagia",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "Aergia",
+      "aliases": [],
+      "desc": "ancient Greek goddess, the personification of sloth and laziness",
+      "url": "https://en.wikipedia.org/wiki/Aergia",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "Penia",
+      "aliases": [],
+      "desc": "Greek goddess and personification of poverty",
+      "url": "https://en.wikipedia.org/wiki/Penia",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "Sophrosyne",
+      "aliases": [],
+      "desc": "ancient Greek concept of an ideal of excellence of character and soundness of mind",
+      "url": "https://en.wikipedia.org/wiki/Sophrosyne",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "Eleos",
+      "aliases": [],
+      "desc": "Greek deity of pity & compassion",
+      "url": "https://en.wikipedia.org/wiki/Eleos",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "Enyalius",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Enyalius",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "Poena",
+      "aliases": [],
+      "desc": "Greek divinity of punishment, often plural",
+      "url": "https://en.wikipedia.org/wiki/Poena",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "Thyia",
+      "aliases": [],
+      "desc": "water deity",
+      "url": "https://en.wikipedia.org/wiki/Thyia_(naiad)",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "Dolos",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Dolus",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "Neikea",
+      "aliases": [],
+      "desc": "personifications of querrels in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Neikea",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "Arke",
+      "aliases": [],
+      "desc": "Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Arke_(mythology)",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "Brizo",
+      "aliases": [],
+      "desc": "ancient Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Brizo",
+      "rank": 119,
+      "tier": "rare"
+    },
+    {
+      "name": "Praxidice",
+      "aliases": [],
+      "desc": "goddess of judicial punishment",
+      "url": "https://en.wikipedia.org/wiki/Praxidice",
+      "rank": 120,
+      "tier": "rare"
+    },
+    {
+      "name": "Angelos",
+      "aliases": [],
+      "desc": "deity in Greek mythology, daughter of Zeus and Hera",
+      "url": "https://en.wikipedia.org/wiki/Angelos_(mythology)",
+      "rank": 121,
+      "tier": "rare"
+    },
+    {
+      "name": "Crotus",
+      "aliases": [],
+      "desc": "mythical son of Pan and Eupheme",
+      "url": "https://en.wikipedia.org/wiki/Krotos",
+      "rank": 122,
+      "tier": "rare"
+    },
+    {
+      "name": "Eucleia",
+      "aliases": [],
+      "desc": "Greek mythological figure",
+      "url": "https://en.wikipedia.org/wiki/Eucleia",
+      "rank": 123,
+      "tier": "rare"
+    },
+    {
+      "name": "Philophrosyne",
+      "aliases": [],
+      "desc": "daimona in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Philophrosyne",
+      "rank": 124,
+      "tier": "rare"
+    },
+    {
+      "name": "Sardus",
+      "aliases": [],
+      "desc": "Sardinian deity",
+      "url": "https://en.wikipedia.org/wiki/Sardus",
+      "rank": 125,
+      "tier": "rare"
+    },
+    {
+      "name": "Adrasteia",
+      "aliases": [],
+      "desc": "mountain goddess in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Adrasteia",
+      "rank": 126,
+      "tier": "rare"
+    },
+    {
+      "name": "Algos",
+      "aliases": [],
+      "desc": "ancient Greek mythological personifications of pain",
+      "url": "https://en.wikipedia.org/wiki/Algea_(mythology)",
+      "rank": 127,
+      "tier": "rare"
+    },
+    {
+      "name": "Caerus",
+      "aliases": [],
+      "desc": "mythical son of Zeus, personification of Kairos, the opportune moment",
+      "url": "https://en.wikipedia.org/wiki/Caerus",
+      "rank": 128,
+      "tier": "rare"
+    },
+    {
+      "name": "Caystrus",
+      "aliases": [],
+      "desc": "river god of Asia Minor",
+      "url": "https://en.wikipedia.org/wiki/Cayster_(mythology)",
+      "rank": 129,
+      "tier": "rare"
+    },
+    {
+      "name": "Kakia",
+      "aliases": [],
+      "desc": "ancient Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Kakia",
+      "rank": 130,
+      "tier": "rare"
+    },
+    {
+      "name": "Philomelus",
+      "aliases": [],
+      "desc": "ancient Greek deity",
+      "url": "https://en.wikipedia.org/wiki/Philomelus",
+      "rank": 131,
+      "tier": "rare"
+    },
+    {
+      "name": "Epiphron",
+      "aliases": [],
+      "desc": "daimon in Greek mythodology",
+      "url": "https://en.wikipedia.org/wiki/Epiphron",
+      "rank": 132,
+      "tier": "rare"
+    },
+    {
+      "name": "Gelos",
+      "aliases": [],
+      "desc": "personification of laughter in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Gelos_(mythology)",
+      "rank": 133,
+      "tier": "rare"
+    },
+    {
+      "name": "Keltos",
+      "aliases": [],
+      "desc": "mythical son of Heracles and Celtine",
+      "url": "https://en.wikipedia.org/wiki/Celtus",
+      "rank": 134,
+      "tier": "rare"
+    },
+    {
+      "name": "Kourotrophos",
+      "aliases": [],
+      "desc": "Greek god and divine epithet",
+      "url": "https://en.wikipedia.org/wiki/Kourotrophos",
+      "rank": 135,
+      "tier": "rare"
+    },
+    {
+      "name": "Penthus",
+      "aliases": [],
+      "desc": "Greek god, personification of grief",
+      "url": "https://en.wikipedia.org/wiki/Penthus",
+      "rank": 136,
+      "tier": "rare"
+    },
+    {
+      "name": "Phthonus",
+      "aliases": [],
+      "desc": "ancient Greek deity personifying jealousy and envy",
+      "url": "https://en.wikipedia.org/wiki/Phthonus",
+      "rank": 137,
+      "tier": "rare"
+    },
+    {
+      "name": "Angelia",
+      "aliases": [],
+      "desc": "daughter of Hermes",
+      "url": "https://en.wikipedia.org/wiki/Angelia",
+      "rank": 138,
+      "tier": "rare"
+    },
+    {
+      "name": "Artemis of Ephesus",
+      "aliases": [],
+      "desc": "Greco-Roman deity venerated in Ephesus",
+      "url": "https://en.wikipedia.org/wiki/Artemis_of_Ephesus",
+      "rank": 139,
+      "tier": "rare"
+    },
+    {
+      "name": "Ekecheiria",
+      "aliases": [],
+      "desc": "spirit in Greek Mythology",
+      "url": "https://en.wikipedia.org/wiki/Ekecheiria",
+      "rank": 140,
+      "tier": "rare"
+    },
+    {
+      "name": "Epiales",
+      "aliases": [],
+      "desc": "spirit of nightmares in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Epiales",
+      "rank": 141,
+      "tier": "rare"
+    },
+    {
+      "name": "Homonoia",
+      "aliases": [],
+      "desc": "minor goddess of concord and unity of mind in Ancient Greek mythology,",
+      "url": "https://en.wikipedia.org/wiki/Homonoia_(mythology)",
+      "rank": 142,
+      "tier": "rare"
+    },
+    {
+      "name": "Hylates",
+      "aliases": [],
+      "desc": "divinity and aspect of Apollo worshiped on Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Hylates",
+      "rank": 143,
+      "tier": "rare"
+    },
+    {
+      "name": "Koalemos",
+      "aliases": [],
+      "desc": "mythological character",
+      "url": "https://en.wikipedia.org/wiki/Koalemos",
+      "rank": 144,
+      "tier": "rare"
+    },
+    {
+      "name": "Palioxis",
+      "aliases": [],
+      "desc": "Greek war divinity, Pursuit, mentioned by Hesiod",
+      "url": "https://en.wikipedia.org/wiki/Palioxis",
+      "rank": 145,
+      "tier": "rare"
+    },
+    {
+      "name": "Proioxis",
+      "aliases": [],
+      "desc": "Greek war deity",
+      "url": "https://en.wikipedia.org/wiki/Proioxis",
+      "rank": 146,
+      "tier": "rare"
+    },
+    {
+      "name": "Sosipolis",
+      "aliases": [],
+      "desc": "Greek god worshipped in Elis",
+      "url": "https://en.wikipedia.org/wiki/Sosipolis_(god)",
+      "rank": 147,
+      "tier": "rare"
+    },
+    {
+      "name": "Alcidemos",
+      "aliases": [],
+      "desc": "epithet of Athena, defender of the people",
+      "url": "https://en.wikipedia.org/wiki/Athena_Alkidemos",
+      "rank": 148,
+      "tier": "rare"
+    },
+    {
+      "name": "Alea",
+      "aliases": [],
+      "desc": "Ancient Greek mythological epithet",
+      "url": "https://en.wikipedia.org/wiki/Athena_Alea",
+      "rank": 149,
+      "tier": "rare"
+    },
+    {
+      "name": "Amechania",
+      "aliases": [],
+      "desc": "in Greek mythology the spirit of helplessness",
+      "url": "https://en.wikipedia.org/wiki/Amechania",
+      "rank": 150,
+      "tier": "rare"
+    },
+    {
+      "name": "Cleta",
+      "aliases": [],
+      "desc": "one of the Charites/Graces",
+      "url": "https://en.wikipedia.org/wiki/Cleta",
+      "rank": 151,
+      "tier": "rare"
+    },
+    {
+      "name": "Dyssebeia",
+      "aliases": [],
+      "desc": "Greek mythological figure",
+      "url": "https://en.wikipedia.org/wiki/Dyssebeia",
+      "rank": 152,
+      "tier": "rare"
+    },
+    {
+      "name": "Enodia",
+      "aliases": [],
+      "desc": "Greek divinity or epithet of Artemis",
+      "url": "https://en.wikipedia.org/wiki/Enodia",
+      "rank": 153,
+      "tier": "rare"
+    },
+    {
+      "name": "Eupraxia",
+      "aliases": [],
+      "desc": "Personification of well-being in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Eupraxia_(mythology)",
+      "rank": 154,
+      "tier": "rare"
+    },
+    {
+      "name": "Hedylogos",
+      "aliases": [],
+      "desc": "God of sweet-talk and flattery",
+      "url": "https://en.wikipedia.org/wiki/Hedylogos",
+      "rank": 155,
+      "tier": "rare"
+    },
+    {
+      "name": "Ioke",
+      "aliases": [],
+      "desc": "Greek deity",
+      "url": "https://en.wikipedia.org/wiki/Ioke_(mythology)",
+      "rank": 156,
+      "tier": "rare"
+    },
+    {
+      "name": "Neaera",
+      "aliases": [],
+      "desc": "nymph in Greek mythology, loved by Helios",
+      "url": "https://en.wikipedia.org/wiki/Neaera_(consort_of_Helios)",
+      "rank": 157,
+      "tier": "rare"
+    },
+    {
+      "name": "Nomos",
+      "aliases": [],
+      "desc": "daemon of laws, statutes, and ordinances in Ancient Greek religion",
+      "url": "https://en.wikipedia.org/wiki/Nomos_(mythology)",
+      "rank": 158,
+      "tier": "rare"
+    },
+    {
+      "name": "Opora",
+      "aliases": [],
+      "desc": "Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Opora_(mythology)",
+      "rank": 159,
+      "tier": "rare"
+    },
+    {
+      "name": "Orthanes",
+      "aliases": [],
+      "desc": "ithyphallic deity",
+      "url": "https://en.wikipedia.org/wiki/Orthanes",
+      "rank": 160,
+      "tier": "rare"
+    },
+    {
+      "name": "Phaenna",
+      "aliases": [],
+      "desc": "one of the Graces in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Phaenna",
+      "rank": 161,
+      "tier": "rare"
+    },
+    {
+      "name": "Ptocheia",
+      "aliases": [],
+      "desc": "ancient Greek female spirit of beggary",
+      "url": "https://en.wikipedia.org/wiki/Ptocheia",
+      "rank": 162,
+      "tier": "rare"
+    },
+    {
+      "name": "Adrestia",
+      "aliases": [],
+      "desc": "Greek Goddess of revolt, just retribution and sublime balance between good and evil",
+      "url": "https://en.wikipedia.org/wiki/Adrestia",
+      "rank": 163,
+      "tier": "rare"
+    },
+    {
+      "name": "Apheleia",
+      "aliases": [],
+      "desc": "in Greek mythology spirit and personification of ease, simplicity and primitivity in the good sense",
+      "url": "https://en.wikipedia.org/wiki/Apheleia",
+      "rank": 164,
+      "tier": "rare"
+    },
+    {
+      "name": "Caryatis",
+      "aliases": [],
+      "desc": "epithet of Artemis at Karyai",
+      "url": "https://en.wikipedia.org/wiki/Caryatis",
+      "rank": 165,
+      "tier": "deep"
+    },
+    {
+      "name": "Eleutheria",
+      "aliases": [],
+      "desc": "Greek personification of Liberty",
+      "url": "https://en.wikipedia.org/wiki/Eleutheria",
+      "rank": 166,
+      "tier": "deep"
+    },
+    {
+      "name": "Eunostus",
+      "aliases": [],
+      "desc": "ancient Greek goddess, patroness of mills",
+      "url": "https://en.wikipedia.org/wiki/Eunostus",
+      "rank": 167,
+      "tier": "deep"
+    },
+    {
+      "name": "Heimarmene",
+      "aliases": [],
+      "desc": "goddess in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Heimarmene",
+      "rank": 168,
+      "tier": "deep"
+    },
+    {
+      "name": "Homados",
+      "aliases": [],
+      "desc": "in Greek mythology, personification of battle noise",
+      "url": "https://en.wikipedia.org/wiki/Homados",
+      "rank": 169,
+      "tier": "deep"
+    },
+    {
+      "name": "Itonia",
+      "aliases": [],
+      "desc": "epithet of the goddess Athena",
+      "url": "https://en.wikipedia.org/wiki/Itonia",
+      "rank": 170,
+      "tier": "deep"
+    },
+    {
+      "name": "Keuthonymos",
+      "aliases": [],
+      "desc": "daimon in Ancient Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Ceuthonymus",
+      "rank": 171,
+      "tier": "deep"
+    },
+    {
+      "name": "Pandemos",
+      "aliases": [],
+      "desc": "divine epithet of Aphrodite, earthly or public",
+      "url": "https://en.wikipedia.org/wiki/Aphrodite_Pandemos",
+      "rank": 172,
+      "tier": "deep"
+    },
+    {
+      "name": "Peitharchia",
+      "aliases": [],
+      "desc": "personification of obedience in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Peitharchia",
+      "rank": 173,
+      "tier": "deep"
+    },
+    {
+      "name": "Prophasis",
+      "aliases": [],
+      "desc": "Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Prophasis",
+      "rank": 174,
+      "tier": "deep"
+    },
+    {
+      "name": "Theandrios",
+      "aliases": [],
+      "desc": "Ancient Greek deity worshipped in Syria",
+      "url": "https://en.wikipedia.org/wiki/Theandrios",
+      "rank": 175,
+      "tier": "deep"
+    },
+    {
+      "name": "Thrasos",
+      "aliases": [],
+      "desc": "figure in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Thrasos",
+      "rank": 176,
+      "tier": "deep"
+    },
+    {
+      "name": "Acmon",
+      "aliases": [],
+      "desc": "Greek deity, father of Uranos",
+      "url": "https://en.wikipedia.org/wiki/Acmon_(father_of_Uranus)",
+      "rank": 177,
+      "tier": "deep"
+    },
+    {
+      "name": "Eulabeia",
+      "aliases": [],
+      "desc": "Greek mythological spirit",
+      "url": "https://en.wikipedia.org/wiki/Eulabeia_(mythology)",
+      "rank": 178,
+      "tier": "deep"
+    },
+    {
+      "name": "Horme",
+      "aliases": [],
+      "desc": "Greek deity",
+      "url": "https://en.wikipedia.org/wiki/Horme",
+      "rank": 179,
+      "tier": "deep"
+    },
+    {
+      "name": "Menae",
+      "aliases": [],
+      "desc": "goddess presiding over the months",
+      "url": "https://en.wikipedia.org/wiki/Mene_(goddess)",
+      "rank": 180,
+      "tier": "deep"
+    },
+    {
+      "name": "Mese",
+      "aliases": [],
+      "desc": "Muse of Greek mythology, venerated at Delphi",
+      "url": "https://en.wikipedia.org/wiki/Mese_(mythology)",
+      "rank": 181,
+      "tier": "deep"
+    },
+    {
+      "name": "Paregoros",
+      "aliases": [],
+      "desc": "personnification of consolation",
+      "url": "https://en.wikipedia.org/wiki/Paregoros",
+      "rank": 182,
+      "tier": "deep"
+    },
+    {
+      "name": "Phrike",
+      "aliases": [],
+      "desc": "personification of Horror in Greek myth/drama",
+      "url": "https://en.wikipedia.org/wiki/Horror_(mythology)",
+      "rank": 183,
+      "tier": "deep"
+    },
+    {
+      "name": "Tychon",
+      "aliases": [],
+      "desc": "minor god in ancient Attica",
+      "url": "https://en.wikipedia.org/wiki/Tychon",
+      "rank": 184,
+      "tier": "deep"
+    },
+    {
+      "name": "Aphrodite of the Gardens",
+      "aliases": [],
+      "desc": "ancient Greek mythological epithet",
+      "url": "https://en.wikipedia.org/wiki/Aphrodite_of_the_Gardens",
+      "rank": 185,
+      "tier": "deep"
+    },
+    {
+      "name": "Athena Areia",
+      "aliases": [],
+      "desc": "ancient Greek mythological epithet",
+      "url": "https://en.wikipedia.org/wiki/Athena_Areia",
+      "rank": 186,
+      "tier": "deep"
+    },
+    {
+      "name": "Auxesia",
+      "aliases": [],
+      "desc": "Greek goddess",
+      "url": "https://en.wikipedia.org/wiki/Auxesia_(mythology)",
+      "rank": 187,
+      "tier": "deep"
+    },
+    {
+      "name": "Hypate",
+      "aliases": [],
+      "desc": "one of the Muses",
+      "url": "https://en.wikipedia.org/wiki/Hypate",
+      "rank": 188,
+      "tier": "deep"
+    },
+    {
+      "name": "Ichnaea",
+      "aliases": [],
+      "desc": "epithet of Themis",
+      "url": "https://en.wikipedia.org/wiki/Ichnaea",
+      "rank": 189,
+      "tier": "deep"
+    },
+    {
+      "name": "Meilichius",
+      "aliases": [],
+      "desc": "Epithet of Zeus and Dionysus, and/or Greek divinity",
+      "url": "https://en.wikipedia.org/wiki/Meilichios",
+      "rank": 190,
+      "tier": "deep"
+    },
+    {
+      "name": "Mise",
+      "aliases": [],
+      "desc": "Greek deity",
+      "url": "https://en.wikipedia.org/wiki/Mise_(mythology)",
+      "rank": 191,
+      "tier": "deep"
+    },
+    {
+      "name": "Nete",
+      "aliases": [],
+      "desc": "one of the three muses of the lyre that were worshipped at Delphi. Her sisters were Mese and Hypate",
+      "url": "https://en.wikipedia.org/wiki/Nete_(mythology)",
+      "rank": 192,
+      "tier": "deep"
+    },
+    {
+      "name": "Pseudea",
+      "aliases": [],
+      "desc": "personification of Lying in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Pseudea",
+      "rank": 193,
+      "tier": "deep"
+    },
+    {
+      "name": "Soter",
+      "aliases": [],
+      "desc": "Greek daimon of safety",
+      "url": "https://en.wikipedia.org/wiki/Soter_(daimon)",
+      "rank": 194,
+      "tier": "deep"
+    },
+    {
+      "name": "Staphylus",
+      "aliases": [],
+      "desc": "character from ancient Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Staphylus",
+      "rank": 195,
+      "tier": "deep"
+    },
+    {
+      "name": "Amphictyonis",
+      "aliases": [],
+      "desc": "epithet of Demeter at Thermopylae",
+      "url": "https://en.wikipedia.org/wiki/Amphictyonis",
+      "rank": 196,
+      "tier": "deep"
+    },
+    {
+      "name": "Apotropaei",
+      "aliases": [],
+      "desc": "Greek deities averting evil, and divine epithet",
+      "url": "https://en.wikipedia.org/wiki/Apotropaei",
+      "rank": 197,
+      "tier": "deep"
+    },
+    {
+      "name": "Artemis Tauropolos",
+      "aliases": [],
+      "desc": "local aspect and epithet of Artemis",
+      "url": "https://en.wikipedia.org/wiki/Artemis_Tauropolos",
+      "rank": 198,
+      "tier": "deep"
+    },
+    {
+      "name": "Atabyrius",
+      "aliases": [],
+      "desc": "divinity of Rhodes, epithet of Zeus",
+      "url": "https://en.wikipedia.org/wiki/Atabyrius",
+      "rank": 199,
+      "tier": "deep"
+    },
+    {
+      "name": "Genetyllides",
+      "aliases": [],
+      "desc": "ancient Athenian divinities",
+      "url": "https://en.wikipedia.org/wiki/Genetyllides",
+      "rank": 200,
+      "tier": "deep"
+    },
+    {
+      "name": "Hera Alexandros",
+      "aliases": [],
+      "desc": "ancient Greek mythological epithet",
+      "url": "https://en.wikipedia.org/wiki/Hera_Alexandros",
+      "rank": 201,
+      "tier": "deep"
+    },
+    {
+      "name": "Kallone",
+      "aliases": [],
+      "desc": "Figure in Plato's Symposium",
+      "url": "https://en.wikipedia.org/wiki/Kallone",
+      "rank": 202,
+      "tier": "deep"
+    },
+    {
+      "name": "Osiris-Dionysus",
+      "aliases": [],
+      "desc": "syncretism of the Egyptian god Osiris and the Greek god Dionysus",
+      "url": "https://en.wikipedia.org/wiki/Dionysus-Osiris",
+      "rank": 203,
+      "tier": "deep"
+    },
+    {
+      "name": "Pasikrata",
+      "aliases": [],
+      "desc": "Greek divinity worshipped in Thessaly",
+      "url": "https://en.wikipedia.org/wiki/Pasikrata",
+      "rank": 204,
+      "tier": "deep"
+    },
+    {
+      "name": "Pepromene",
+      "aliases": [],
+      "desc": "goddess for fate/destiny in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Pepromene",
+      "rank": 205,
+      "tier": "deep"
+    }
+  ]
+}

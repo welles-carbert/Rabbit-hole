@@ -1,0 +1,3207 @@
+{
+  "id": "arcade-games",
+  "prompt": "Name a classic arcade video game",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "Pac-Man",
+      "aliases": [],
+      "desc": "1980 video game",
+      "url": "https://en.wikipedia.org/wiki/Pac-Man",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Pong",
+      "aliases": [],
+      "desc": "1972 video game",
+      "url": "https://en.wikipedia.org/wiki/Pong",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Space Invaders",
+      "aliases": [],
+      "desc": "1978 video game",
+      "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Need for Speed: Underground",
+      "aliases": [],
+      "desc": "2003 racing video game",
+      "url": "https://en.wikipedia.org/wiki/Need_for_Speed:_Underground",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken 3",
+      "aliases": [],
+      "desc": "1997 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_3",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Mario Bros.",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Asteroids",
+      "aliases": [],
+      "desc": "1979 video game",
+      "url": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Contra",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Sonic the Hedgehog 2",
+      "aliases": [],
+      "desc": "1992 platform video game",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Mortal Kombat",
+      "aliases": [],
+      "desc": "1992 video game",
+      "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken 7",
+      "aliases": [],
+      "desc": "2015 3D fighting video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_7",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Street Fighter II",
+      "aliases": [],
+      "desc": "1991 video game developed by Capcom",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Tux Racer",
+      "aliases": [],
+      "desc": "open-source winter sports racing video game",
+      "url": "https://en.wikipedia.org/wiki/Tux_Racer",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Bubble Bobble",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Crazy Taxi",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Crazy_Taxi_(video_game)",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Excitebike",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Excitebike",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Ice Climber",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Doodle Jump",
+      "aliases": [],
+      "desc": "2009 video game",
+      "url": "https://en.wikipedia.org/wiki/Doodle_Jump",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Kantai Collection",
+      "aliases": [],
+      "desc": "2013 browser video game",
+      "url": "https://en.wikipedia.org/wiki/Kantai_Collection",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Ms._Pac-Man",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_(video_game)",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken 2",
+      "aliases": [],
+      "desc": "1995 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_2",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken 5",
+      "aliases": [],
+      "desc": "2004 video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_5",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Street Fighter",
+      "aliases": [],
+      "desc": "1987 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Street Fighter IV",
+      "aliases": [],
+      "desc": "2008 video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_IV",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Battle City",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Battle_City",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Breakout",
+      "aliases": [],
+      "desc": "1976 Atari arcade game",
+      "url": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Computer Space",
+      "aliases": [],
+      "desc": "space combat arcade game developed in 1971",
+      "url": "https://en.wikipedia.org/wiki/Computer_Space",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Mortal Kombat 3",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_3",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Mortal Kombat 4",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_4",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken 4",
+      "aliases": [],
+      "desc": "2001 video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_4",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Castlevania",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Final Fight",
+      "aliases": [],
+      "desc": "1989 beat-'em-up video game developed by Capcom",
+      "url": "https://en.wikipedia.org/wiki/Final_Fight_(video_game)",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Pokkén Tournament",
+      "aliases": [],
+      "desc": "2015 video game developed by Bandai Namco Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Pokk%C3%A9n_Tournament",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Balloon Fight",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Wrecking Crew",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Dinosaur King",
+      "aliases": [],
+      "desc": "2005 Japanese-Canadian card-based arcade game from Sega",
+      "url": "https://en.wikipedia.org/wiki/Dinosaur_King",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Double Dragon",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Streets of Rage 2",
+      "aliases": [],
+      "desc": "1992 video game",
+      "url": "https://en.wikipedia.org/wiki/Streets_of_Rage_2",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Defender",
+      "aliases": [],
+      "desc": "1981 video game",
+      "url": "https://en.wikipedia.org/wiki/Defender_(video_game)",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Donkey Kong 3",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Missile Command",
+      "aliases": [],
+      "desc": "1980 video game",
+      "url": "https://en.wikipedia.org/wiki/Missile_Command",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Q*bert",
+      "aliases": [],
+      "desc": "action puzzle arcade game first released in 1982",
+      "url": "https://en.wikipedia.org/wiki/Q*bert",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Super Contra",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Super_Contra",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken Tag Tournament",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_Tag_Tournament",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "10-Yard Fight",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "1943: The Battle of Midway",
+      "aliases": [],
+      "desc": "1987 arcade game",
+      "url": "https://en.wikipedia.org/wiki/1943:_The_Battle_of_Midway",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Daytona USA",
+      "aliases": [],
+      "desc": "1994 arcade racing video game",
+      "url": "https://en.wikipedia.org/wiki/Daytona_USA",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Soulcalibur II",
+      "aliases": [],
+      "desc": "2002 video game",
+      "url": "https://en.wikipedia.org/wiki/Soulcalibur_II",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Soulcalibur III",
+      "aliases": [],
+      "desc": "2005 video game",
+      "url": "https://en.wikipedia.org/wiki/Soulcalibur_III",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Street Fighter Alpha",
+      "aliases": [],
+      "desc": "1995 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Yie Ar Kung-Fu",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Yie_Ar_Kung-Fu",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Dead or Alive",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_(video_game)",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Metal Slug",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Metal_Slug_(1996_video_game)",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Out Run",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Out_Run",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "R-Type",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/R-Type",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Soul Edge",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Soul_Edge",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "The House of the Dead 2",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_2",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Xevious",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Xevious",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Zero Wing",
+      "aliases": [],
+      "desc": "1989 side-scrolling shoot 'em up arcade game",
+      "url": "https://en.wikipedia.org/wiki/Zero_Wing",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Altered Beast",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Altered_Beast",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Gradius",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Gradius_(video_game)",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Hang-On",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Hang-On",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Ridge Racer",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Ridge_Racer_(1993_video_game)",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Sonic the Fighters",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Sonic_the_Fighters",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Street Fighter III",
+      "aliases": [],
+      "desc": "1997 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_III",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Sunset Riders",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Sunset_Riders",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Super Street Fighter II: The New Challengers",
+      "aliases": [],
+      "desc": "1993 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Tekken 5: Dark Resurrection",
+      "aliases": [],
+      "desc": "2005 video game",
+      "url": "https://en.wikipedia.org/wiki/Tekken_5:_Dark_Resurrection",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "18 Wheeler: American Pro Trucker",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/18_Wheeler:_American_Pro_Trucker",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "After Burner",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/After_Burner",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Gauntlet",
+      "aliases": [],
+      "desc": "fantasy-themed hack and slash 1985 arcade game by Atari Games",
+      "url": "https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Mario & Sonic at the Rio 2016 Olympic Games",
+      "aliases": [],
+      "desc": "2016 video game",
+      "url": "https://en.wikipedia.org/wiki/Mario_%26_Sonic_at_the_Rio_2016_Olympic_Games",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Pinball",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Pinball_(1984_video_game)",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "The House of the Dead",
+      "aliases": [],
+      "desc": "1996 horror light gun shooter video game",
+      "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Track & Field",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "X-Men vs. Street Fighter",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/X-Men_vs._Street_Fighter",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Alex Kidd: The Lost Stars",
+      "aliases": [],
+      "desc": "1986 platform video game",
+      "url": "https://en.wikipedia.org/wiki/Alex_Kidd:_The_Lost_Stars",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Dead or Alive 2",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_2",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Galaxy Game",
+      "aliases": [],
+      "desc": "1971 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Galaxy_Game",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Killer Instinct",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Killer_Instinct_(1994_video_game)",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mario & Sonic at the Tokyo 2020 Olympic Games",
+      "aliases": [],
+      "desc": "2019 video game",
+      "url": "https://en.wikipedia.org/wiki/Mario_%26_Sonic_at_the_Olympic_Games_Tokyo_2020",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marvel vs. Capcom 2: New Age of Heroes",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom_2:_New_Age_of_Heroes",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moon Patrol",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Moon_Patrol",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Space Race",
+      "aliases": [],
+      "desc": "1973 arcade video game by Atari",
+      "url": "https://en.wikipedia.org/wiki/Space_Race_(video_game)",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Street Fighter Alpha 2",
+      "aliases": [],
+      "desc": "1996 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha_2",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "X-Men: Children of the Atom",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/X-Men:_Children_of_the_Atom_(video_game)",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ehrgeiz",
+      "aliases": [],
+      "desc": "fighting game",
+      "url": "https://en.wikipedia.org/wiki/Ehrgeiz",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Karate Champ",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lunar Lander",
+      "aliases": [],
+      "desc": "arcade game released by Atari, Inc. in 1979",
+      "url": "https://en.wikipedia.org/wiki/Lunar_Lander_(1979_video_game)",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "NBA Jam",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Raiden",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Raiden_(video_game)",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rally-X",
+      "aliases": [],
+      "desc": "1980 video game",
+      "url": "https://en.wikipedia.org/wiki/Rally-X",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sega Rally Championship",
+      "aliases": [],
+      "desc": "1995 racing video game",
+      "url": "https://en.wikipedia.org/wiki/Sega_Rally_Championship",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Snow Bros.: Nick and Tom",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Snow_Bros.",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "WWF WrestleMania: The Arcade Game",
+      "aliases": [],
+      "desc": "1995 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania:_The_Arcade_Game",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BlazBlue: Calamity Trigger",
+      "aliases": [],
+      "desc": "2008 fighting game",
+      "url": "https://en.wikipedia.org/wiki/BlazBlue:_Calamity_Trigger",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Captain Commando",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Captain_Commando_(video_game)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Columns",
+      "aliases": [],
+      "desc": "1990 match-three puzzle video game",
+      "url": "https://en.wikipedia.org/wiki/Columns_(video_game)",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crazy Climber",
+      "aliases": [],
+      "desc": "1980 video game",
+      "url": "https://en.wikipedia.org/wiki/Crazy_Climber",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dead or Alive 6",
+      "aliases": [],
+      "desc": "2019 video game",
+      "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_6",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Death Race",
+      "aliases": [],
+      "desc": "1976 arcade video game by Exidy",
+      "url": "https://en.wikipedia.org/wiki/Death_Race_(1976_video_game)",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Double Dragon 3: The Rosetta Stone",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fatal Fury: King of Fighters",
+      "aliases": [],
+      "desc": "1991 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ghouls 'n Ghosts",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Ghouls_%27n_Ghosts",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mach Rider",
+      "aliases": [],
+      "desc": "1985 racing game",
+      "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marvel Super Heroes vs. Street Fighter",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Super_Heroes_vs._Street_Fighter",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marvel vs. Capcom: Clash of Super Heroes",
+      "aliases": [],
+      "desc": "1998 crossover fighting video game developed by Capcom",
+      "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom:_Clash_of_Super_Heroes",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Metal Slug 2",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Metal_Slug_2",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pengo",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Pengo_(video_game)",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Samurai Shodown III",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Samurai_Shodown_III",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Samurai Shodown IV: Amakusa's Revenge",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Samurai_Shodown_IV",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Space Harrier",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Space_Harrier",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Star Wars",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars_(1983_video_game)",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Super Monkey Ball",
+      "aliases": [],
+      "desc": "2001 video game",
+      "url": "https://en.wikipedia.org/wiki/Super_Monkey_Ball_(video_game)",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Super Pac-Man",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Super_Pac-Man",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Turtles in Time",
+      "aliases": [],
+      "desc": "1991 Teenage Mutant Ninja Turtles video game",
+      "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles:_Turtles_in_Time",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Virtua Fighter 2",
+      "aliases": [],
+      "desc": "1994 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Virtua_Fighter_2",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zaxxon",
+      "aliases": [],
+      "desc": "1981 video game",
+      "url": "https://en.wikipedia.org/wiki/Zaxxon",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aero Fighters",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Aero_Fighters",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arabian",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Arabian_(video_game)",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dig Dug II",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Dig_Dug_II",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Flicky",
+      "aliases": [],
+      "desc": "1984 Sega arcade game",
+      "url": "https://en.wikipedia.org/wiki/Flicky",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gee Bee",
+      "aliases": [],
+      "desc": "1978 video game",
+      "url": "https://en.wikipedia.org/wiki/Gee_Bee_(video_game)",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gun Fight",
+      "aliases": [],
+      "desc": "1975 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Gun_Fight",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hyper Sports",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Hyper_Sports",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jungle Hunt",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Jungle_Hunt",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mad Dog McCree",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Mad_Dog_McCree",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marvel Super Heroes",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Super_Heroes_(video_game)",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mighty Bomb Jack",
+      "aliases": [],
+      "desc": "1986 platform video game",
+      "url": "https://en.wikipedia.org/wiki/Mighty_Bomb_Jack",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MotoRace USA",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/MotoRace_USA",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "aliases": [],
+      "desc": "1988 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(arcade_game)",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rampage",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Rampage_(video_game)",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Silent Hill: The Arcade",
+      "aliases": [],
+      "desc": "2007 video game",
+      "url": "https://en.wikipedia.org/wiki/Silent_Hill:_The_Arcade",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Street Fighter Alpha 3",
+      "aliases": [],
+      "desc": "1998 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Strider",
+      "aliases": [],
+      "desc": "1989 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Strider_(1989_arcade_game)",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tank",
+      "aliases": [],
+      "desc": "1974 two-player arcade game",
+      "url": "https://en.wikipedia.org/wiki/Tank_(video_game)",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Idolmaster",
+      "aliases": [],
+      "desc": "2005 simulation arcade video game",
+      "url": "https://en.wikipedia.org/wiki/The_Idolmaster_(video_game)",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The King of Fighters '95",
+      "aliases": [],
+      "desc": "1995 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters_%2795",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Time Crisis 4",
+      "aliases": [],
+      "desc": "2006 video game",
+      "url": "https://en.wikipedia.org/wiki/Time_Crisis_4",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tron",
+      "aliases": [],
+      "desc": "1982 coin-operated arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Tron_(video_game)",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Um Jammer Lammy",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Um_Jammer_Lammy",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wonder Boy",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Boy_(video_game)",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alien vs. Predator",
+      "aliases": [],
+      "desc": "1994 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Alien_vs._Predator_(arcade_game)",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Berzerk",
+      "aliases": [],
+      "desc": "1980 video game",
+      "url": "https://en.wikipedia.org/wiki/Berzerk_(video_game)",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cadillacs and Dinosaurs",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Cadillacs_and_Dinosaurs_(video_game)",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Captain America and The Avengers",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Captain_America_and_The_Avengers",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crazy Taxi 3: High Roller",
+      "aliases": [],
+      "desc": "2002 video game",
+      "url": "https://en.wikipedia.org/wiki/Crazy_Taxi_3:_High_Roller",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dissidia Final Fantasy NT",
+      "aliases": [],
+      "desc": "2015 fighting game with action role-playing elements",
+      "url": "https://en.wikipedia.org/wiki/Dissidia_Final_Fantasy_NT",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fatal Fury 3: Road to the Final Victory",
+      "aliases": [],
+      "desc": "1995 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/Fatal_Fury_3:_Road_to_the_Final_Victory",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fatal Fury Special",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Fatal_Fury_Special",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Field Combat",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Field_Combat",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gorf",
+      "aliases": [],
+      "desc": "1981 video game",
+      "url": "https://en.wikipedia.org/wiki/Gorf",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gran Trak 10",
+      "aliases": [],
+      "desc": "1974 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Gran_Trak_10",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Guilty Gear Strive",
+      "aliases": [],
+      "desc": "2021 fighting game developed by Arc System Works",
+      "url": "https://en.wikipedia.org/wiki/Guilty_Gear_Strive",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lethal Enforcers",
+      "aliases": [],
+      "desc": "1992 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Lethal_Enforcers",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Magic Sword: Heroic Fantasy",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Magic_Sword:_Heroic_Fantasy",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Puyo Puyo",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Puyo_Puyo_(video_game)",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stargate",
+      "aliases": [],
+      "desc": "1981 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Stargate_(1981_video_game)",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Street Fighter II Turbo",
+      "aliases": [],
+      "desc": "1992 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tapper",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Tapper_(video_game)",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The King of Fighters '96",
+      "aliases": [],
+      "desc": "1996 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters_%2796",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Punisher",
+      "aliases": [],
+      "desc": "1993 arcade game",
+      "url": "https://en.wikipedia.org/wiki/The_Punisher_(1993_video_game)",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Tower of Druaga",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/The_Tower_of_Druaga",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Typing of the Dead",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/The_Typing_of_the_Dead",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alien Storm",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Alien_Storm",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Athena",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bloody Roar 2",
+      "aliases": [],
+      "desc": "1999 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/Bloody_Roar_2",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chack'n Pop",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Chack%27n_Pop",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Counter-Strike Neo",
+      "aliases": [],
+      "desc": "first-person shooter video game by Valve Corporation",
+      "url": "https://en.wikipedia.org/wiki/Counter-Strike_Neo",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cruis'n USA",
+      "aliases": [],
+      "desc": "1994 racing video game",
+      "url": "https://en.wikipedia.org/wiki/Cruis%27n_USA",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dragon Ball Heroes",
+      "aliases": [],
+      "desc": "2010 Japanese video game",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Heroes",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "F355 Challenge",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/F355_Challenge",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "G-Darius",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/G-Darius",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gotcha",
+      "aliases": [],
+      "desc": "1973 video game",
+      "url": "https://en.wikipedia.org/wiki/Gotcha_(video_game)",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gradius III",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/Gradius_III",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Guilty Gear X",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Guilty_Gear_X",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hard Drivin'",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Hard_Drivin%27",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "I, Robot",
+      "aliases": [],
+      "desc": "1984 arcade game",
+      "url": "https://en.wikipedia.org/wiki/I,_Robot_(video_game)",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "JoJo's Bizarre Adventure",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure_(video_game)",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "King & Balloon",
+      "aliases": [],
+      "desc": "1980 video game",
+      "url": "https://en.wikipedia.org/wiki/King_%26_Balloon",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "OutRun 2",
+      "aliases": [],
+      "desc": "2003 video game",
+      "url": "https://en.wikipedia.org/wiki/OutRun_2",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Persona 4 Arena Ultimax",
+      "aliases": [],
+      "desc": "2013 fighting game",
+      "url": "https://en.wikipedia.org/wiki/Persona_4_Arena_Ultimax",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Primal Rage",
+      "aliases": [],
+      "desc": "1994 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Primal_Rage",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Real Bout Fatal Fury",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Real_Bout_Fatal_Fury",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ridge Racer 2",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Ridge_Racer_2",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ridge Racer V",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Ridge_Racer_V",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rival Schools: United by Fate",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Rival_Schools:_United_by_Fate",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sky Destroyer",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Sky_Destroyer",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Smash TV",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Smash_TV",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sonic Blast Man",
+      "aliases": [],
+      "desc": "1991 beat 'em up video game",
+      "url": "https://en.wikipedia.org/wiki/Sonic_Blast_Man",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Space Panic",
+      "aliases": [],
+      "desc": "1980 video game",
+      "url": "https://en.wikipedia.org/wiki/Space_Panic",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Street Fighter EX",
+      "aliases": [],
+      "desc": "1996 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_EX",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tatsunoko vs. Capcom: Ultimate All-Stars",
+      "aliases": [],
+      "desc": "2008 fighting game",
+      "url": "https://en.wikipedia.org/wiki/Tatsunoko_vs._Capcom",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Goonies",
+      "aliases": [],
+      "desc": "1986 platform video game",
+      "url": "https://en.wikipedia.org/wiki/The_Goonies_(Famicom_video_game)",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Time Pilot",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Time_Pilot",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1941: Counter Attack",
+      "aliases": [],
+      "desc": "arcade game made by Capcom in 1990",
+      "url": "https://en.wikipedia.org/wiki/1941:_Counter_Attack",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Air Buster",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Air_Buster",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Blockout",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/Blockout",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cabal",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Cabal_(video_game)",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Die Hard Arcade",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Die_Hard_Arcade",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Fantasy Zone",
+      "aliases": [],
+      "desc": "1986 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Fantasy_Zone",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Fate/unlimited codes",
+      "aliases": [],
+      "desc": "2008 video game",
+      "url": "https://en.wikipedia.org/wiki/Fate/Unlimited_Codes",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Final Fight Revenge",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Final_Fight_Revenge",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Gaplus",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Gaplus",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Golden Axe: The Revenge of Death Adder",
+      "aliases": [],
+      "desc": "1992 video game",
+      "url": "https://en.wikipedia.org/wiki/Golden_Axe:_The_Revenge_of_Death_Adder",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Half-Life 2: Survivor",
+      "aliases": [],
+      "desc": "2006 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Half-Life_2:_Survivor",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Heavy Barrel",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Heavy_Barrel",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "In the Hunt",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/In_the_Hunt",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Knights of the Round",
+      "aliases": [],
+      "desc": "1991 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Knights_of_the_Round_(video_game)",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Mushihimesama",
+      "aliases": [],
+      "desc": "2004 bullet hell shoot 'em up game",
+      "url": "https://en.wikipedia.org/wiki/Mushihimesama",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "NAM-1975",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/NAM-1975",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Night Slashers",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Night_Slashers",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Ninja-Kid",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Ninja-Kid",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "OutRunners",
+      "aliases": [],
+      "desc": "1992 racing video game",
+      "url": "https://en.wikipedia.org/wiki/OutRunners",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Punch-Out!!",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1984_video_game)",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "R.B.I. Baseball",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Pro_Baseball:_Family_Stadium",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Radiant Silvergun",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Radiant_Silvergun",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Real Bout Fatal Fury 2: The Newcomers",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Real_Bout_Fatal_Fury_2:_The_Newcomers",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Side Pocket",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Side_Pocket",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "The House of the Dead III",
+      "aliases": [],
+      "desc": "2002 video game",
+      "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_III",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "The King of Fighters 2002",
+      "aliases": [],
+      "desc": "2002 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters_2002",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Time Crisis",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Time_Crisis_(video_game)",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Toki",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/Toki_(video_game)",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Truxton",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Truxton_(video_game)",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Twinkle Star Sprites",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Twinkle_Star_Sprites",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Wonder Boy III: Monster Lair",
+      "aliases": [],
+      "desc": "1988 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Boy_III:_Monster_Lair",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Yōkai Dochuki",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Y%C5%8Dkai_Dochuki",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Zombie Revenge",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Zombie_Revenge",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Aero Fighters 3",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Aero_Fighters_3",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Alpha Mission",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Alpha_Mission",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Arch Rivals",
+      "aliases": [],
+      "desc": "1989 basketball video game",
+      "url": "https://en.wikipedia.org/wiki/Arch_Rivals",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "B-Wings",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/B-Wings",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Baraduke",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Baraduke",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Baseball Stars Professional",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Baseball_Stars_Professional",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Black Tiger",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Black_Tiger_(video_game)",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "BlazBlue: Continuum Shift",
+      "aliases": [],
+      "desc": "2009 fighting game",
+      "url": "https://en.wikipedia.org/wiki/BlazBlue:_Continuum_Shift",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "BlazBlue: Cross Tag Battle",
+      "aliases": [],
+      "desc": "2018 2D fighting game",
+      "url": "https://en.wikipedia.org/wiki/BlazBlue:_Cross_Tag_Battle",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Capcom vs. SNK: Millennium Fight 2000",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Capcom_vs._SNK:_Millennium_Fight_2000",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Crude Buster",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Two_Crude",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Cruis'n World",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Cruis%27n_World",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Darius II",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/Darius_II_(video_game)",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Darkstalkers: The Night Warriors",
+      "aliases": [],
+      "desc": "1996 2D fighting game",
+      "url": "https://en.wikipedia.org/wiki/Darkstalkers:_The_Night_Warriors",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Daytona USA 2",
+      "aliases": [],
+      "desc": "racing video game by Sega",
+      "url": "https://en.wikipedia.org/wiki/Daytona_USA_2",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Dead or Alive 5 Last Round",
+      "aliases": [],
+      "desc": "2015 fighting game",
+      "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_5_Last_Round",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Dead or Alive 5 Ultimate",
+      "aliases": [],
+      "desc": "2013 video game",
+      "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_5_Ultimate",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Dengeki Bunko Fighting Climax",
+      "aliases": [],
+      "desc": "2014 video game",
+      "url": "https://en.wikipedia.org/wiki/Dengeki_Bunko:_Fighting_Climax",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Exerion",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Exerion",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Fatal Fury: Wild Ambition",
+      "aliases": [],
+      "desc": "1999 fighting video game",
+      "url": "https://en.wikipedia.org/wiki/Fatal_Fury:_Wild_Ambition",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Formation Z",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Formation_Z",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Gauntlet Dark Legacy",
+      "aliases": [],
+      "desc": "2001 video game",
+      "url": "https://en.wikipedia.org/wiki/Gauntlet_Dark_Legacy",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Gauntlet Legends",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Gauntlet_Legends",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Giga Wing",
+      "aliases": [],
+      "desc": "1999 vertically scrolling shooter arcade game",
+      "url": "https://en.wikipedia.org/wiki/Giga_Wing",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Gradius II",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Gradius_II",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Ikki",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Ikki_(video_game)",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Kid Niki: Radical Ninja",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Kid_Niki:_Radical_Ninja",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Lethal Enforcers II: Gun Fighters",
+      "aliases": [],
+      "desc": "1994 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Lethal_Enforcers_II:_Gun_Fighters",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Mr. Driller",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Mr._Driller_(video_game)",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "NeoGeo Battle Coliseum",
+      "aliases": [],
+      "desc": "2005 video game",
+      "url": "https://en.wikipedia.org/wiki/Neo_Geo_Battle_Coliseum",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "New Rally-X",
+      "aliases": [],
+      "desc": "1981 video game",
+      "url": "https://en.wikipedia.org/wiki/New_Rally-X",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Power Stone",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Power_Stone_(video_game)",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Project Justice",
+      "aliases": [],
+      "desc": "Japanese fighting game by capcom. sequel to rival schools",
+      "url": "https://en.wikipedia.org/wiki/Project_Justice",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Puyo Puyo 2",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Puyo_Puyo_2",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Rave Racer",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Rave_Racer",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Real Bout Fatal Fury Special",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/Real_Bout_Fatal_Fury_Special",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "RoboCop",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/RoboCop_(1988_video_game)",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Rolling Thunder",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Rolling_Thunder_(video_game)",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Salamander 2",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Salamander_2",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Samurai Shodown V",
+      "aliases": [],
+      "desc": "2003 video game",
+      "url": "https://en.wikipedia.org/wiki/Samurai_Shodown_V",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Samurai Shodown V Special",
+      "aliases": [],
+      "desc": "2004 video game",
+      "url": "https://en.wikipedia.org/wiki/Samurai_Shodown_V_Special",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "San Francisco Rush 2049",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Rush_2049",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Sexy Parodius",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Sexy_Parodius",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Splatterhouse",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Splatterhouse",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Star Wars: Starfighter",
+      "aliases": [],
+      "desc": "2001 video game",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter_(video_game)",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Street Fighter EX2",
+      "aliases": [],
+      "desc": "1998 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_EX2",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Street Fighter II: Champion Edition",
+      "aliases": [],
+      "desc": "1992 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_II:_Champion_Edition",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Street Fighter III: 3rd Strike",
+      "aliases": [],
+      "desc": "1999 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_III:_3rd_Strike",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Street Fighter: The Movie",
+      "aliases": [],
+      "desc": "1995 arcade fighting game",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter:_The_Movie_(arcade_game)",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Super Puzzle Fighter II Turbo",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Super_Puzzle_Fighter_II_Turbo",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Tecmo Bowl",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "The King of Dragons",
+      "aliases": [],
+      "desc": "1991 arcade game",
+      "url": "https://en.wikipedia.org/wiki/The_King_of_Dragons",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "The Last Blade",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Blade",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Tiger-Heli",
+      "aliases": [],
+      "desc": "1985 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Time Crisis 3",
+      "aliases": [],
+      "desc": "2003 video game",
+      "url": "https://en.wikipedia.org/wiki/Time_Crisis_3",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Time Crisis II",
+      "aliases": [],
+      "desc": "2001 video game",
+      "url": "https://en.wikipedia.org/wiki/Time_Crisis_II",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Vampire Night",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Vampire_Night",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Vendetta",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Vendetta_(1991_video_game)",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Volfied",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/Volfied",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Waku Waku 7",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Waku_Waku_7",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Warriors of Fate",
+      "aliases": [],
+      "desc": "Japanese video game",
+      "url": "https://en.wikipedia.org/wiki/Warriors_of_Fate",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "X-Men",
+      "aliases": [],
+      "desc": "1992 video game",
+      "url": "https://en.wikipedia.org/wiki/X-Men_(1992_video_game)",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Zoo Keeper",
+      "aliases": [],
+      "desc": "2002 puzzle video game",
+      "url": "https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game)",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Aero Fighters 2",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Aero_Fighters_2",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Aggressors of Dark Kombat",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Aggressors_of_Dark_Kombat",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "APB",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/APB_(1987_video_game)",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Area 51",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Area_51_(1995_video_game)",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Bank Panic",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Bank_Panic",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Baseball Stars 2",
+      "aliases": [],
+      "desc": "1992 video game",
+      "url": "https://en.wikipedia.org/wiki/Baseball_Stars_2",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Batman Forever: The Arcade Game",
+      "aliases": [],
+      "desc": "1996 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Batman_Forever:_The_Arcade_Game",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Battle Circuit",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/Battle_Circuit",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Blockade",
+      "aliases": [],
+      "desc": "1976 video game",
+      "url": "https://en.wikipedia.org/wiki/Blockade_(video_game)",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Bosconian",
+      "aliases": [],
+      "desc": "1981 video game",
+      "url": "https://en.wikipedia.org/wiki/Bosconian",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Breakers",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Breakers_(1996_video_game)",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Bubble Memories",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Bubble_Memories",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Bubble Symphony",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Bubble_Symphony",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Burning Fight",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Burning_Fight",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Castlevania: The Arcade",
+      "aliases": [],
+      "desc": "2009 video game",
+      "url": "https://en.wikipedia.org/wiki/Castlevania:_The_Arcade",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Chelnov",
+      "aliases": [],
+      "desc": "1992 video game",
+      "url": "https://en.wikipedia.org/wiki/Atomic_Runner_Chelnov",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Cotton: Fantastic Night Dreams",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Cotton:_Fantastic_Night_Dreams",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Cruis'n Exotica",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Cruis%27n_Exotica",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Densha de Go! 2 Kōsoku-hen",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Densha_de_Go!_2_K%C5%8Dsoku-hen",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Don Doko Don",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/Don_Doko_Don",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Dungeons & Dragons: Tower of Doom",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons:_Tower_of_Doom",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Earth Defense Force",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Earth_Defense_Force_(video_game)",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Galaga '88",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Galaga_%2788",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Galaxian3: Project Dragoon",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Galaxian3:_Project_Dragoon",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Gokujo Parodius",
+      "aliases": [],
+      "desc": "1994 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Gokuj%C5%8D_Parodius",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Gradius IV",
+      "aliases": [],
+      "desc": "1999 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Gradius_IV",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Grobda",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Grobda",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "Gun.Smoke",
+      "aliases": [],
+      "desc": "1985 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Gunbird",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/Gunbird",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Guttang Gottong",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Guttang_Gottong",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Heavyweight Champ",
+      "aliases": [],
+      "desc": "1976 video game",
+      "url": "https://en.wikipedia.org/wiki/Heavyweight_Champ",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Hopping Mappy",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Hopping_Mappy",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Incoming",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Incoming_(1998_video_game)",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Jungler",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Jungler",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Kangaroo",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Kangaroo_(video_game)",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Kizuna Encounter: Super Tag Battle",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Kizuna_Encounter:_Super_Tag_Battle",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Legendary Wings",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Legendary_Wings",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Mario Kart Arcade GP DX",
+      "aliases": [],
+      "desc": "2013 racing video game",
+      "url": "https://en.wikipedia.org/wiki/Mario_Kart_Arcade_GP_DX",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Martial Champion",
+      "aliases": [],
+      "desc": "1993 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Martial_Champion",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Millipede",
+      "aliases": [],
+      "desc": "1982 video game",
+      "url": "https://en.wikipedia.org/wiki/Millipede_(video_game)",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "My Hero",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/My_Hero_(video_game)",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Mystery Tower",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Tower_of_Babel_(1986_video_game)",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Night Warriors: Darkstalkers' Revenge",
+      "aliases": [],
+      "desc": "1995 2D fighting game",
+      "url": "https://en.wikipedia.org/wiki/Night_Warriors:_Darkstalkers%27_Revenge",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Ninja Baseball Bat Man",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Ninja_Baseball_Bat_Man",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Ninja Master's - Haō ninpō chō",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Ninja_Master%27s",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Pac & Pal",
+      "aliases": [],
+      "desc": "1983 video game",
+      "url": "https://en.wikipedia.org/wiki/Pac_%26_Pal",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Parodius! From Myth to Laughter",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Parodius_(1990_video_game)",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "PriPara",
+      "aliases": [],
+      "desc": "2014 video game",
+      "url": "https://en.wikipedia.org/wiki/PriPara",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Puyo Puyo Sun",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/Puyo_Puyo_Sun",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Puzzle Bobble 4",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/Puzzle_Bobble_4",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Raiden II",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Raiden_II",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "RoadBlasters",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/RoadBlasters",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Samurai Shodown 64",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/Samurai_Shodown_64",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Saturday Night Slam Masters",
+      "aliases": [],
+      "desc": "1993 arcade game",
+      "url": "https://en.wikipedia.org/wiki/Saturday_Night_Slam_Masters",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Scud Race",
+      "aliases": [],
+      "desc": "arcade racing game released by Sega in 1996",
+      "url": "https://en.wikipedia.org/wiki/Scud_Race",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Sheriff",
+      "aliases": [],
+      "desc": "1979 video game",
+      "url": "https://en.wikipedia.org/wiki/Sheriff_(video_game)",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Sky Kid",
+      "aliases": [],
+      "desc": "1985 video game",
+      "url": "https://en.wikipedia.org/wiki/Sky_Kid",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "SNK Heroines: Tag Team Frenzy",
+      "aliases": [],
+      "desc": "2018 fighting game",
+      "url": "https://en.wikipedia.org/wiki/SNK_Heroines:_Tag_Team_Frenzy",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "SonSon",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/SonSon",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Super Gem Fighter Mini Mix",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/Super_Gem_Fighter_Mini_Mix",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Super Punch-Out!!",
+      "aliases": [],
+      "desc": "1984 video game",
+      "url": "https://en.wikipedia.org/wiki/Super_Punch-Out!!_(1984_video_game)",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "The Astyanax",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/The_Astyanax",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "The House of the Dead 4",
+      "aliases": [],
+      "desc": "2005 video game",
+      "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_4",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Trojan",
+      "aliases": [],
+      "desc": "1986 arcade video game",
+      "url": "https://en.wikipedia.org/wiki/Trojan_(video_game)",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Tumblepop",
+      "aliases": [],
+      "desc": "1992 video game",
+      "url": "https://en.wikipedia.org/wiki/Tumblepop",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "War Gods",
+      "aliases": [],
+      "desc": "1997 video game",
+      "url": "https://en.wikipedia.org/wiki/War_Gods_(video_game)",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Xexex",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Xexex",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "1944: The Loop Master",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/1944:_The_Loop_Master",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "2 on 2 Open Ice Challenge",
+      "aliases": [],
+      "desc": "1995 ice hockey video game",
+      "url": "https://en.wikipedia.org/wiki/NHL_Open_Ice",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "3 Count Bout",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/3_Count_Bout",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "After Burner III",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Strike_Fighter",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Alien 3: The Gun",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Alien_3:_The_Gun",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Ballistics",
+      "aliases": [],
+      "desc": "2001 video game",
+      "url": "https://en.wikipedia.org/wiki/Ballistics_(video_game)",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Batsugun",
+      "aliases": [],
+      "desc": "1993 video game",
+      "url": "https://en.wikipedia.org/wiki/Batsugun",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Beach Spikers",
+      "aliases": [],
+      "desc": "2002 video game",
+      "url": "https://en.wikipedia.org/wiki/Beach_Spikers",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Blue's Journey",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Blue%27s_Journey",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Border Break",
+      "aliases": [],
+      "desc": "2009 video game",
+      "url": "https://en.wikipedia.org/wiki/Border_Break",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Cadash",
+      "aliases": [],
+      "desc": "1991 video game",
+      "url": "https://en.wikipedia.org/wiki/Cadash",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Cannon Spike",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Cannon_Spike",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Chiller",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Chiller_(video_game)",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Circus",
+      "aliases": [],
+      "desc": "1977 video game",
+      "url": "https://en.wikipedia.org/wiki/Circus_(video_game)",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Cisco Heat",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Cisco_Heat",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Crisis Zone",
+      "aliases": [],
+      "desc": "2004 video game",
+      "url": "https://en.wikipedia.org/wiki/Crisis_Zone",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Deathsmiles",
+      "aliases": [],
+      "desc": "2007 video game",
+      "url": "https://en.wikipedia.org/wiki/Deathsmiles",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Demon's World",
+      "aliases": [],
+      "desc": "1989 video game",
+      "url": "https://en.wikipedia.org/wiki/Demon%27s_World",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "DonPachi",
+      "aliases": [],
+      "desc": "1995 video game",
+      "url": "https://en.wikipedia.org/wiki/DonPachi",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Dungeons & Dragons: Shadow over Mystara",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons:_Shadow_over_Mystara",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Elevator Action Returns",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Elevator_Action_Returns",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Empire City: 1931",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Empire_City:_1931",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "F-Zero AX",
+      "aliases": [],
+      "desc": "2003 arcade video game, based on GameCube version",
+      "url": "https://en.wikipedia.org/wiki/F-Zero_AX",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Fight Fever",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Fight_Fever",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Fighting Vipers",
+      "aliases": [],
+      "desc": "1996 video game",
+      "url": "https://en.wikipedia.org/wiki/Fighting_Vipers",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Final Lap",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Final_Lap",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Flying Shark",
+      "aliases": [],
+      "desc": "1987 video game",
+      "url": "https://en.wikipedia.org/wiki/Flying_Shark",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Giga Wing 2",
+      "aliases": [],
+      "desc": "2001 video game",
+      "url": "https://en.wikipedia.org/wiki/Giga_Wing_2",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Hat Trick Hero",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Hat_Trick_Hero",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Hydro Thunder",
+      "aliases": [],
+      "desc": "1999 video game",
+      "url": "https://en.wikipedia.org/wiki/Hydro_Thunder",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Image Fight",
+      "aliases": [],
+      "desc": "1990 video game",
+      "url": "https://en.wikipedia.org/wiki/Image_Fight",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Jail Break",
+      "aliases": [],
+      "desc": "1986 video game",
+      "url": "https://en.wikipedia.org/wiki/Jail_Break_(video_game)",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Jr. Pac-Man",
+      "aliases": [],
+      "desc": "1983 Retro/Arcade Game",
+      "url": "https://en.wikipedia.org/wiki/Jr._Pac-Man",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Kickle Cubicle",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Kickle_Cubicle",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Konami '88",
+      "aliases": [],
+      "desc": "1988 video game",
+      "url": "https://en.wikipedia.org/wiki/Konami_%2788",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Lady Bug",
+      "aliases": [],
+      "desc": "1981 video game",
+      "url": "https://en.wikipedia.org/wiki/Lady_Bug_(video_game)",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Libero Grande",
+      "aliases": [],
+      "desc": "1998 video game",
+      "url": "https://en.wikipedia.org/wiki/LiberoGrande",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Mad Dog II: The Lost Gold",
+      "aliases": [],
+      "desc": "2003 video game",
+      "url": "https://en.wikipedia.org/wiki/Mad_Dog_II:_The_Lost_Gold",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "Make Trax",
+      "aliases": [],
+      "desc": "1981 video game",
+      "url": "https://en.wikipedia.org/wiki/Make_Trax",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "Mars Matrix",
+      "aliases": [],
+      "desc": "2000 video game",
+      "url": "https://en.wikipedia.org/wiki/Mars_Matrix",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

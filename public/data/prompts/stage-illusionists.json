@@ -1,0 +1,3208 @@
+{
+  "id": "stage-illusionists",
+  "prompt": "Name a famous magician or escape artist",
+  "topic": "Crime & Capers",
+  "answers": [
+    {
+      "name": "Orson Welles",
+      "aliases": [],
+      "desc": "American actor and filmmaker (1915–1985)",
+      "url": "https://en.wikipedia.org/wiki/Orson_Welles",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Harry Houdini",
+      "aliases": [],
+      "desc": "Hungarian-born American illusionist, escapologist, and stunt performer (1874–1926)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Houdini",
+      "rank": 2,
+      "tier": "gem",
+      "fact": "Born Erik Weisz in Budapest, he spent his final years exposing fraudulent spirit mediums."
+    },
+    {
+      "name": "Georges Méliès",
+      "aliases": [],
+      "desc": "French filmmaker and illusionist (1861–1938)",
+      "url": "https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "David Copperfield",
+      "aliases": [],
+      "desc": "American illusionist",
+      "url": "https://en.wikipedia.org/wiki/David_Copperfield_(illusionist)",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Neil Patrick Harris",
+      "aliases": [],
+      "desc": "American actor (born 1973)",
+      "url": "https://en.wikipedia.org/wiki/Neil_Patrick_Harris",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "James Randi",
+      "aliases": [],
+      "desc": "Canadian-American stage magician and skeptical movement adherent",
+      "url": "https://en.wikipedia.org/wiki/James_Randi",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Jason Alexander",
+      "aliases": [],
+      "desc": "American actor, comedian, director and television host",
+      "url": "https://en.wikipedia.org/wiki/Jason_Alexander",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Johnny Carson",
+      "aliases": [],
+      "desc": "American talk show host and comedian (1925–2005)",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Carson",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Martin Gardner",
+      "aliases": [],
+      "desc": "American mathematics and science writer (1914–2010)",
+      "url": "https://en.wikipedia.org/wiki/Martin_Gardner",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Criss Angel",
+      "aliases": [],
+      "desc": "American illusionist (born 1967)",
+      "url": "https://en.wikipedia.org/wiki/Criss_Angel",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Uri Geller",
+      "aliases": [],
+      "desc": "Israeli illusionist",
+      "url": "https://en.wikipedia.org/wiki/Uri_Geller",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "David Blaine",
+      "aliases": [],
+      "desc": "American illusionist and extreme performer",
+      "url": "https://en.wikipedia.org/wiki/David_Blaine",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Raymond Smullyan",
+      "aliases": [],
+      "desc": "American mathematician (1919–2017)",
+      "url": "https://en.wikipedia.org/wiki/Raymond_Smullyan",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Jean Eugène Robert-Houdin",
+      "aliases": [],
+      "desc": "French magician (1805-1871)",
+      "url": "https://en.wikipedia.org/wiki/Jean-Eug%C3%A8ne_Robert-Houdin",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Dynamo",
+      "aliases": [],
+      "desc": "British illusionist",
+      "url": "https://en.wikipedia.org/wiki/Steven_Frayne",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Derren Brown",
+      "aliases": [],
+      "desc": "British illusionist and writer",
+      "url": "https://en.wikipedia.org/wiki/Derren_Brown",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Joe Ranft",
+      "aliases": [],
+      "desc": "American screenwriter (1960–2005)",
+      "url": "https://en.wikipedia.org/wiki/Joe_Ranft",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Penn Jillette",
+      "aliases": [],
+      "desc": "American magician and actor (born 1955)",
+      "url": "https://en.wikipedia.org/wiki/Penn_Jillette",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Alfred Carlton Gilbert",
+      "aliases": [],
+      "desc": "American athlete, inventor, and businessman (1884-1961)",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Carlton_Gilbert",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Tommy Cooper",
+      "aliases": [],
+      "desc": "Welsh prop comedian and magician (1921-1984)",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Cooper",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Harry Anderson",
+      "aliases": [],
+      "desc": "American actor and magician (1952–2018)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Anderson",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Sebastian Croft",
+      "aliases": [],
+      "desc": "British actor",
+      "url": "https://en.wikipedia.org/wiki/Sebastian_Croft",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "David Lovering",
+      "aliases": [],
+      "desc": "American musician",
+      "url": "https://en.wikipedia.org/wiki/David_Lovering",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Steve Valentine",
+      "aliases": [],
+      "desc": "Scottish actor",
+      "url": "https://en.wikipedia.org/wiki/Steve_Valentine",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Val Valentino",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Val_Valentino",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Erik Jan Hanussen",
+      "aliases": [],
+      "desc": "Austrian publicist and clairvoyant performer (1889–1933)",
+      "url": "https://en.wikipedia.org/wiki/Erik_Jan_Hanussen",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Étienne-Gaspard Robert",
+      "aliases": [],
+      "desc": "Belgian stage magician and influential developer of phantasmagoria (1763-1837)",
+      "url": "https://en.wikipedia.org/wiki/%C3%89tienne-Gaspard_Robert",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Richard Wiseman",
+      "aliases": [],
+      "desc": "British psychologist",
+      "url": "https://en.wikipedia.org/wiki/Richard_Wiseman",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "W. W. Rouse Ball",
+      "aliases": [],
+      "desc": "English mathematician and lawyer (1850–1925)",
+      "url": "https://en.wikipedia.org/wiki/W._W._Rouse_Ball",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Andy Nyman",
+      "aliases": [],
+      "desc": "British actor",
+      "url": "https://en.wikipedia.org/wiki/Andy_Nyman",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Carleton Carpenter",
+      "aliases": [],
+      "desc": "actor, magician, dancer, writer",
+      "url": "https://en.wikipedia.org/wiki/Carleton_Carpenter",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Juan Tamariz",
+      "aliases": [],
+      "desc": "Spanish magician",
+      "url": "https://en.wikipedia.org/wiki/Juan_Tamariz",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Persi Diaconis",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Persi_Diaconis",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Teller",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Teller_(magician)",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Antonio Esfandiari",
+      "aliases": [],
+      "desc": "American magician and poker player",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Esfandiari",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Dai Vernon",
+      "aliases": [],
+      "desc": "Canadian magician (1894-1992)",
+      "url": "https://en.wikipedia.org/wiki/Dai_Vernon",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "William Ellsworth Robinson",
+      "aliases": [],
+      "desc": "American magician (1861–1918)",
+      "url": "https://en.wikipedia.org/wiki/Chung_Ling_Soo",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Adam Wylie",
+      "aliases": [],
+      "desc": "American actor",
+      "url": "https://en.wikipedia.org/wiki/Adam_Wylie",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Aldo Nova",
+      "aliases": [],
+      "desc": "Canadian musician",
+      "url": "https://en.wikipedia.org/wiki/Aldo_Nova",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "John Nevil Maskelyne",
+      "aliases": [],
+      "desc": "English inventor and stage magician (1839–1917)",
+      "url": "https://en.wikipedia.org/wiki/John_Nevil_Maskelyne",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Magnus Krepper",
+      "aliases": [],
+      "desc": "Swedish actor, dancer",
+      "url": "https://en.wikipedia.org/wiki/Magnus_Krepper",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Paul Daniels",
+      "aliases": [],
+      "desc": "Magician and TV Personality (1938–2016)",
+      "url": "https://en.wikipedia.org/wiki/Paul_Daniels",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Arthur T. Benjamin",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Arthur_T._Benjamin",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Carl Ballantine",
+      "aliases": [],
+      "desc": "American entertainer (1917-2009)",
+      "url": "https://en.wikipedia.org/wiki/Carl_Ballantine",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Daniel P. Mannix",
+      "aliases": [],
+      "desc": "animal collector and author (1911–1997)",
+      "url": "https://en.wikipedia.org/wiki/Daniel_P._Mannix",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Harry Kellar",
+      "aliases": [],
+      "desc": "American magician (1849–1922)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Kellar",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Joe Nickell",
+      "aliases": [],
+      "desc": "American skeptical investigator and college professor from Kentucky (born 1944)",
+      "url": "https://en.wikipedia.org/wiki/Joe_Nickell",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Larry Fong",
+      "aliases": [],
+      "desc": "American cinematographer",
+      "url": "https://en.wikipedia.org/wiki/Larry_Fong",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Michael Carbonaro",
+      "aliases": [],
+      "desc": "American actor, magician, and improv artist",
+      "url": "https://en.wikipedia.org/wiki/Michael_Carbonaro",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Norbert Ferré",
+      "aliases": [],
+      "desc": "magician | illusionist | manager",
+      "url": "https://en.wikipedia.org/wiki/Norbert_Ferr%C3%A9",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "David Stone",
+      "aliases": [],
+      "desc": "French magician",
+      "url": "https://en.wikipedia.org/wiki/David_Stone_(magician)",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Jasper Maskelyne",
+      "aliases": [],
+      "desc": "British stage magician (1902–1973)",
+      "url": "https://en.wikipedia.org/wiki/Jasper_Maskelyne",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Jerry Andrus",
+      "aliases": [],
+      "desc": "magician (1918-2007)",
+      "url": "https://en.wikipedia.org/wiki/Jerry_Andrus",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Larry Anderson",
+      "aliases": [],
+      "desc": "American actor and magician",
+      "url": "https://en.wikipedia.org/wiki/Larry_Anderson_(actor)",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Shin Lim",
+      "aliases": [],
+      "desc": "Canadian-American magician",
+      "url": "https://en.wikipedia.org/wiki/Shin_Lim",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Adelaide Herrmann",
+      "aliases": [],
+      "desc": "British illusionista, magician and actress (1853-1932)",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Herrmann",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Banachek",
+      "aliases": [],
+      "desc": "British mentalist",
+      "url": "https://en.wikipedia.org/wiki/Banachek",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Christian Fechner",
+      "aliases": [],
+      "desc": "French film producer, screenwriter and film director (1944–2008)",
+      "url": "https://en.wikipedia.org/wiki/Christian_Fechner",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Deddy Corbuzier",
+      "aliases": [],
+      "desc": "Indonesian magician, actor, and YouTuber",
+      "url": "https://en.wikipedia.org/wiki/Deddy_Corbuzier",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Doug Henning",
+      "aliases": [],
+      "desc": "Canadian illusionist (1947–2000)",
+      "url": "https://en.wikipedia.org/wiki/Doug_Henning",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Matthias Buchinger",
+      "aliases": [],
+      "desc": "German magician (1674-1739)",
+      "url": "https://en.wikipedia.org/wiki/Matthias_Buchinger",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "P. C. Sorcar",
+      "aliases": [],
+      "desc": "Indian magician (1913–1971)",
+      "url": "https://en.wikipedia.org/wiki/P._C._Sorcar",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Ray Hyman",
+      "aliases": [],
+      "desc": "American professor of psychology",
+      "url": "https://en.wikipedia.org/wiki/Ray_Hyman",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Wizard of New Zealand",
+      "aliases": [],
+      "desc": "New Zealand educator, comedian, magician, and politician (born 1932)",
+      "url": "https://en.wikipedia.org/wiki/The_Wizard_of_New_Zealand",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Alexander Herrmann",
+      "aliases": [],
+      "desc": "French magician (1844-1896)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Herrmann",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Amayak Akopyan",
+      "aliases": [],
+      "desc": "Soviet and Russian actor and circus performer",
+      "url": "https://en.wikipedia.org/wiki/Amayak_Akopyan",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Channing Pollock",
+      "aliases": [],
+      "desc": "American actor and magician (1926-2006)",
+      "url": "https://en.wikipedia.org/wiki/Channing_Pollock_(magician)",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Ching Ling Foo",
+      "aliases": [],
+      "desc": "Chinese magician (1854–1922)",
+      "url": "https://en.wikipedia.org/wiki/Ching_Ling_Foo",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "George Voorhis",
+      "aliases": [],
+      "desc": "American actor",
+      "url": "https://en.wikipedia.org/wiki/George_Voorhis",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Hans Klok",
+      "aliases": [],
+      "desc": "Dutch illusionist",
+      "url": "https://en.wikipedia.org/wiki/Hans_Klok",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Jim Steranko",
+      "aliases": [],
+      "desc": "American artist (born 1938)",
+      "url": "https://en.wikipedia.org/wiki/Jim_Steranko",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Lance Burton",
+      "aliases": [],
+      "desc": "American stage magician",
+      "url": "https://en.wikipedia.org/wiki/Lance_Burton",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Rob Zabrecky",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Rob_Zabrecky",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Tommy Wonder",
+      "aliases": [],
+      "desc": "Dutch magician (1953–2006)",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Wonder_(magician)",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Ursula Martinez",
+      "aliases": [],
+      "desc": "British entertainer",
+      "url": "https://en.wikipedia.org/wiki/Ursula_Martinez",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Arturo Brachetti",
+      "aliases": [],
+      "desc": "Italian magician",
+      "url": "https://en.wikipedia.org/wiki/Arturo_Brachetti",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Bartolomeo Bosco",
+      "aliases": [],
+      "desc": "Italian magician (1793–1863)",
+      "url": "https://en.wikipedia.org/wiki/Bartolomeo_Bosco",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Christopher Hart",
+      "aliases": [],
+      "desc": "American actor",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Hart_(actor)",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Cyril Takayama",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Cyril_Takayama",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Keith Barry",
+      "aliases": [],
+      "desc": "Irish mentalist, hypnotist, magician and activist",
+      "url": "https://en.wikipedia.org/wiki/Keith_Barry",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Simo Aalto",
+      "aliases": [],
+      "desc": "Finnish magician",
+      "url": "https://en.wikipedia.org/wiki/Simo_Aalto",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Theodore Annemann",
+      "aliases": [],
+      "desc": "American professional magician (1907-1942)",
+      "url": "https://en.wikipedia.org/wiki/Theodore_Annemann",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alexis Conran",
+      "aliases": [],
+      "desc": "British actor, writer and musician",
+      "url": "https://en.wikipedia.org/wiki/Alexis_Conran",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brendan Patricks",
+      "aliases": [],
+      "desc": "British actor",
+      "url": "https://en.wikipedia.org/wiki/Brendan_Patricks",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Buatier De Kolta",
+      "aliases": [],
+      "desc": "French magician (1847–1903)",
+      "url": "https://en.wikipedia.org/wiki/Buatier_De_Kolta",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clayton Rawson",
+      "aliases": [],
+      "desc": "American mystery writer (1906–1970)",
+      "url": "https://en.wikipedia.org/wiki/Clayton_Rawson",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Emil Kio",
+      "aliases": [],
+      "desc": "Soviet magician (1894–1965)",
+      "url": "https://en.wikipedia.org/wiki/Emil_Kio",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fred Kaps",
+      "aliases": [],
+      "desc": "Dutch magician (1926–1980)",
+      "url": "https://en.wikipedia.org/wiki/Fred_Kaps",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fred Keating",
+      "aliases": [],
+      "desc": "American magician (1897-1961)",
+      "url": "https://en.wikipedia.org/wiki/Fred_Keating_(magician)",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gloria Dea",
+      "aliases": [],
+      "desc": "American actress (1922–2023)",
+      "url": "https://en.wikipedia.org/wiki/Gloria_Dea",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Harry August Jansen",
+      "aliases": [],
+      "desc": "American magician (1883–1955)",
+      "url": "https://en.wikipedia.org/wiki/Harry_August_Jansen",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Harry Lorayne",
+      "aliases": [],
+      "desc": "American mnemonist, magician, and author (1926–2023)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Lorayne",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Igor Kio",
+      "aliases": [],
+      "desc": "Soviet and Russian magician (1944–2006)",
+      "url": "https://en.wikipedia.org/wiki/Igor_Kio",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Calvert",
+      "aliases": [],
+      "desc": "American magician (1911-2013)",
+      "url": "https://en.wikipedia.org/wiki/John_Calvert_(magician)",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Henry Anderson",
+      "aliases": [],
+      "desc": "Scottish magician (1814–1874)",
+      "url": "https://en.wikipedia.org/wiki/John_Henry_Anderson",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Michael Greer",
+      "aliases": [],
+      "desc": "American essayist, independent scholar, blogger, religious leader and writer",
+      "url": "https://en.wikipedia.org/wiki/John_Michael_Greer",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kenneth J. Gray",
+      "aliases": [],
+      "desc": "American politician (1924-2014)",
+      "url": "https://en.wikipedia.org/wiki/Kenneth_J._Gray",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kevin James",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Kevin_James_(magician)",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lu Chen",
+      "aliases": [],
+      "desc": "Taiwanese magician",
+      "url": "https://en.wikipedia.org/wiki/Lu_Chen_(magician)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nevil Maskelyne",
+      "aliases": [],
+      "desc": "British magician and inventor (1863–1924)",
+      "url": "https://en.wikipedia.org/wiki/Nevil_Maskelyne_(magician)",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stephen Mulhern",
+      "aliases": [],
+      "desc": "British entertainer",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Mulhern",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stevie Starr",
+      "aliases": [],
+      "desc": "British entertainer",
+      "url": "https://en.wikipedia.org/wiki/Stevie_Starr",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tenkatsu Shōkyokusai",
+      "aliases": [],
+      "desc": "Japanese stage magician (1886-1944)",
+      "url": "https://en.wikipedia.org/wiki/Tenkatsu_Shokyokusai",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Viktor Ponrepo",
+      "aliases": [],
+      "desc": "Czech film director (1858–1926)",
+      "url": "https://en.wikipedia.org/wiki/Viktor_Ponrepo",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alex Elmsley",
+      "aliases": [],
+      "desc": "Magician famous for the Elmsley Count (1929–2006)",
+      "url": "https://en.wikipedia.org/wiki/Alex_Elmsley",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Apollo Robbins",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Apollo_Robbins",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aref Ghafouri",
+      "aliases": [],
+      "desc": "Turkish illusionist (born 1989)",
+      "url": "https://en.wikipedia.org/wiki/Aref_Ghafouri",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Carl-Einar Häckner",
+      "aliases": [],
+      "desc": "Swedish magician and comedian",
+      "url": "https://en.wikipedia.org/wiki/Carl-Einar_H%C3%A4ckner",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eckart von Hirschhausen",
+      "aliases": [],
+      "desc": "German comedian (born 1967)",
+      "url": "https://en.wikipedia.org/wiki/Eckart_von_Hirschhausen",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Félicien Trewey",
+      "aliases": [],
+      "desc": "French magician (1848–1920)",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9licien_Trewey",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gennady Vetrov",
+      "aliases": [],
+      "desc": "Russian comic, humorist and singer",
+      "url": "https://en.wikipedia.org/wiki/Gennady_Vetrov",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Howard Thurston",
+      "aliases": [],
+      "desc": "American magician (1869–1936)",
+      "url": "https://en.wikipedia.org/wiki/Howard_Thurston",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jeff McBride",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Jeff_McBride",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Johann Nepomuk Hofzinser",
+      "aliases": [],
+      "desc": "Austrian magician (1806–1875)",
+      "url": "https://en.wikipedia.org/wiki/Johann_Nepomuk_Hofzinser",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John MacGregor, Baron MacGregor of Pulham Market",
+      "aliases": [],
+      "desc": "British politician (born 1937)",
+      "url": "https://en.wikipedia.org/wiki/John_MacGregor,_Baron_MacGregor_of_Pulham_Market",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joseph Dunninger",
+      "aliases": [],
+      "desc": "American mentalist and magician (1892–1975)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Dunninger",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Justin Willman",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Justin_Willman",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kreskin",
+      "aliases": [],
+      "desc": "American mentalist (1935–2024)",
+      "url": "https://en.wikipedia.org/wiki/The_Amazing_Kreskin",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lennart Green",
+      "aliases": [],
+      "desc": "Swedish magician",
+      "url": "https://en.wikipedia.org/wiki/Lennart_Green",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Luis de Matos",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_de_Matos",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mark Wilson",
+      "aliases": [],
+      "desc": "American magician (1929-2021)",
+      "url": "https://en.wikipedia.org/wiki/Mark_Wilson_(magician)",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Max Maven",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Max_Maven",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Michael Ammar",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Michael_Ammar",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Michel Velleman",
+      "aliases": [],
+      "desc": "Dutch magician (1895-1943)",
+      "url": "https://en.wikipedia.org/wiki/Michel_Velleman",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "P. T. Selbit",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/P._T._Selbit",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Richard Valentine Pitchford",
+      "aliases": [],
+      "desc": "British magician (1895-1973)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Valentine_Pitchford",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Orben",
+      "aliases": [],
+      "desc": "American writer and magician (1927–2023)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Orben",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Silvan",
+      "aliases": [],
+      "desc": "Italian magician",
+      "url": "https://en.wikipedia.org/wiki/Silvan_(illusionist)",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Avner the Eccentric",
+      "aliases": [],
+      "desc": "American performer",
+      "url": "https://en.wikipedia.org/wiki/Avner_the_Eccentric",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bess Houdini",
+      "aliases": [],
+      "desc": "stage assistant and wife of Harry Houdini (1876-1943)",
+      "url": "https://en.wikipedia.org/wiki/Bess_Houdini",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brian Brushwood",
+      "aliases": [],
+      "desc": "American magician, podcaster, author and comedian",
+      "url": "https://en.wikipedia.org/wiki/Brian_Brushwood",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charles Reynolds",
+      "aliases": [],
+      "desc": "American magician and journalist",
+      "url": "https://en.wikipedia.org/wiki/Charles_Reynolds_(magician)",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clémentine de Vère",
+      "aliases": [],
+      "desc": "British illusionist and actor (1888-1973)",
+      "url": "https://en.wikipedia.org/wiki/Clementine_de_Vere",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Compars Herrmann",
+      "aliases": [],
+      "desc": "German magician (1816–1887)",
+      "url": "https://en.wikipedia.org/wiki/Compars_Herrmann",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Daryl",
+      "aliases": [],
+      "desc": "American magician (1955-2017)",
+      "url": "https://en.wikipedia.org/wiki/Daryl_(magician)",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "David Bamberg",
+      "aliases": [],
+      "desc": "British magician and actor",
+      "url": "https://en.wikipedia.org/wiki/David_Bamberg",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "David Berglas",
+      "aliases": [],
+      "desc": "British magician (1926-2023)",
+      "url": "https://en.wikipedia.org/wiki/David_Berglas",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Debbie McGee",
+      "aliases": [],
+      "desc": "English television, radio and stage performer",
+      "url": "https://en.wikipedia.org/wiki/Debbie_McGee",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eugene Burger",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Eugene_Burger",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "François Pelletier",
+      "aliases": [],
+      "desc": "French magician",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Pelletier",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gershon Legman",
+      "aliases": [],
+      "desc": "American journalist (1917–1999)",
+      "url": "https://en.wikipedia.org/wiki/Gershon_Legman",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gopinath Muthukad",
+      "aliases": [],
+      "desc": "Indian magician, escapologist, life coach, and motivational speaker",
+      "url": "https://en.wikipedia.org/wiki/Gopinath_Muthukad",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Harry Blackstone, Sr.",
+      "aliases": [],
+      "desc": "American magician and illusionist",
+      "url": "https://en.wikipedia.org/wiki/Harry_Blackstone_Sr.",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jerry Sadowitz",
+      "aliases": [],
+      "desc": "Scottish comedian",
+      "url": "https://en.wikipedia.org/wiki/Jerry_Sadowitz",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jewel Aich",
+      "aliases": [],
+      "desc": "Bangladeshi magician",
+      "url": "https://en.wikipedia.org/wiki/Jewel_Aich",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jon Dorenbos",
+      "aliases": [],
+      "desc": "American former football player, and magician",
+      "url": "https://en.wikipedia.org/wiki/Jon_Dorenbos",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Katō Danzō",
+      "aliases": [],
+      "desc": "16th century ninja",
+      "url": "https://en.wikipedia.org/wiki/Kat%C5%8D_Danz%C5%8D",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Koji Kashin",
+      "aliases": [],
+      "desc": "Japanese folkloric/legendary character",
+      "url": "https://en.wikipedia.org/wiki/Koji_Kashin",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Madeline Montalban",
+      "aliases": [],
+      "desc": "English occultist (1910–1982)",
+      "url": "https://en.wikipedia.org/wiki/Madeline_Montalban",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marco Tempest",
+      "aliases": [],
+      "desc": "Swiss magician",
+      "url": "https://en.wikipedia.org/wiki/Marco_Tempest",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Milbourne Christopher",
+      "aliases": [],
+      "desc": "American magician and author (1914–1984)",
+      "url": "https://en.wikipedia.org/wiki/Milbourne_Christopher",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Misty Lee",
+      "aliases": [],
+      "desc": "American magician, voice actress, comedian",
+      "url": "https://en.wikipedia.org/wiki/Misty_Lee",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nancy Marcus",
+      "aliases": [],
+      "desc": "American biologist and college administrator",
+      "url": "https://en.wikipedia.org/wiki/Nancy_Marcus",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ramana Reddy",
+      "aliases": [],
+      "desc": "Indian actor (1921–1974)",
+      "url": "https://en.wikipedia.org/wiki/Ramana_Reddy",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Harbin",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Robert_Harbin",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Heller",
+      "aliases": [],
+      "desc": "British magician (1826–1878)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Heller_(magician)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Simon Pierro",
+      "aliases": [],
+      "desc": "German magician",
+      "url": "https://en.wikipedia.org/wiki/Simon_Pierro",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Suhani Shah",
+      "aliases": [],
+      "desc": "Indian mentalist (born 1990)",
+      "url": "https://en.wikipedia.org/wiki/Suhani_Shah",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Theodore Hardeen",
+      "aliases": [],
+      "desc": "Hungarian-American magician (1876–1945)",
+      "url": "https://en.wikipedia.org/wiki/Theodore_Hardeen",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Walter B. Gibson",
+      "aliases": [],
+      "desc": "American pulp writer and magician (1897–1985)",
+      "url": "https://en.wikipedia.org/wiki/Walter_B._Gibson",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zati Sungur",
+      "aliases": [],
+      "desc": "Turkish ventriloquist (1898–1984)",
+      "url": "https://en.wikipedia.org/wiki/Zati_Sungur",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adolf Althoff",
+      "aliases": [],
+      "desc": "German ringmaster (1913-1998)",
+      "url": "https://en.wikipedia.org/wiki/Adolf_Althoff",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Al Baker",
+      "aliases": [],
+      "desc": "American magician (1874–1951)",
+      "url": "https://en.wikipedia.org/wiki/Al_Baker_(magician)",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Al Koran",
+      "aliases": [],
+      "desc": "British professional magician and mentalist",
+      "url": "https://en.wikipedia.org/wiki/Al_Koran",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alexander",
+      "aliases": [],
+      "desc": "magician (1880-1954)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_(magician)",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ali Bongo",
+      "aliases": [],
+      "desc": "English comedy magician and former president of The Magic Circle (1929–2009)",
+      "url": "https://en.wikipedia.org/wiki/Ali_Bongo_(magician)",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Carisa Hendrix",
+      "aliases": [],
+      "desc": "Canadian stunt performer, magician, and character comedienne",
+      "url": "https://en.wikipedia.org/wiki/Carisa_Hendrix",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charles Joseph Carter",
+      "aliases": [],
+      "desc": "American magician (1874-1936)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Joseph_Carter",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Collins Key",
+      "aliases": [],
+      "desc": "American YouTuber and magician",
+      "url": "https://en.wikipedia.org/wiki/Collins_Key",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Darwin Ortiz",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Darwin_Ortiz",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "David Abbott",
+      "aliases": [],
+      "desc": "American magician and writer",
+      "url": "https://en.wikipedia.org/wiki/David_Abbott_(magician)",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ed Alonzo",
+      "aliases": [],
+      "desc": "American comedian, actor, and magician",
+      "url": "https://en.wikipedia.org/wiki/Ed_Alonzo",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ed Marlo",
+      "aliases": [],
+      "desc": "American magician (1913-1991)",
+      "url": "https://en.wikipedia.org/wiki/Ed_Marlo",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gérard Majax",
+      "aliases": [],
+      "desc": "French illusionist",
+      "url": "https://en.wikipedia.org/wiki/G%C3%A9rard_Majax",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gustavus Katterfelto",
+      "aliases": [],
+      "desc": "Prussian magician and quack",
+      "url": "https://en.wikipedia.org/wiki/Gustavus_Katterfelto",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Guy Bavli",
+      "aliases": [],
+      "desc": "Israeli mentalist and illusionist",
+      "url": "https://en.wikipedia.org/wiki/Guy_Bavli",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Henri Kassagi",
+      "aliases": [],
+      "desc": "French film actor and writer",
+      "url": "https://en.wikipedia.org/wiki/Henri_Kassagi",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Henry R. Evans",
+      "aliases": [],
+      "desc": "American magician and journalist",
+      "url": "https://en.wikipedia.org/wiki/Henry_R._Evans",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Henry Slade",
+      "aliases": [],
+      "desc": "American spiritualist (1835–1905)",
+      "url": "https://en.wikipedia.org/wiki/Henry_Slade_(medium)",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "James Swain",
+      "aliases": [],
+      "desc": "American writer",
+      "url": "https://en.wikipedia.org/wiki/James_Swain",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joe Abreu",
+      "aliases": [],
+      "desc": "baseball player",
+      "url": "https://en.wikipedia.org/wiki/Joe_Abreu",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Johann Georg Schröpfer",
+      "aliases": [],
+      "desc": "German magician",
+      "url": "https://en.wikipedia.org/wiki/Johann_Georg_Schr%C3%B6pfer",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Johnny Fox",
+      "aliases": [],
+      "desc": "American sword swallower and sleight of hand expert",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Fox_(performer)",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joseph Pinetti",
+      "aliases": [],
+      "desc": "Italian magician",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Pinetti",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joshua Jay",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Jay",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Long Tack Sam",
+      "aliases": [],
+      "desc": "American entertainer",
+      "url": "https://en.wikipedia.org/wiki/Long_Tack_Sam",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Max Malini",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Max_Malini",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Murray SawChuck",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Murray_SawChuck",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nicolas-Philippe Ledru",
+      "aliases": [],
+      "desc": "French scientist and magician",
+      "url": "https://en.wikipedia.org/wiki/Nicolas-Philippe_Ledru",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oskar Wetzell",
+      "aliases": [],
+      "desc": "Finnish diver (1888–1928)",
+      "url": "https://en.wikipedia.org/wiki/Oskar_Wetzell",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paul Curry",
+      "aliases": [],
+      "desc": "American magician and businessman",
+      "url": "https://en.wikipedia.org/wiki/Paul_Curry_(magician)",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pepe Carroll",
+      "aliases": [],
+      "desc": "Spanish television presenter (1957-2004)",
+      "url": "https://en.wikipedia.org/wiki/Pepe_Carrol",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Princess Tenko",
+      "aliases": [],
+      "desc": "Japanese female magician",
+      "url": "https://en.wikipedia.org/wiki/Princess_Tenko",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Prodip Chandra Sorcar",
+      "aliases": [],
+      "desc": "Indian magician",
+      "url": "https://en.wikipedia.org/wiki/P._C._Sorcar_Jr.",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Raul Cremona",
+      "aliases": [],
+      "desc": "Italian comedian and actor (born 1956)",
+      "url": "https://en.wikipedia.org/wiki/Raul_Cremona",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Richard Turner",
+      "aliases": [],
+      "desc": "American card manipulation expert",
+      "url": "https://en.wikipedia.org/wiki/Richard_Turner_(magician)",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Roberta Brown",
+      "aliases": [],
+      "desc": "American swordmaster and actor",
+      "url": "https://en.wikipedia.org/wiki/Roberta_Brown_(swordmaster)",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Roberto Giobbi",
+      "aliases": [],
+      "desc": "Swiss stage magician",
+      "url": "https://en.wikipedia.org/wiki/Roberto_Giobbi",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "S. W. Erdnase",
+      "aliases": [],
+      "desc": "American magician and writer",
+      "url": "https://en.wikipedia.org/wiki/S._W._Erdnase",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sermet Erkin",
+      "aliases": [],
+      "desc": "Turkish magician and journalist (born 1957)",
+      "url": "https://en.wikipedia.org/wiki/Sermet_Erkin",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shawn Farquhar",
+      "aliases": [],
+      "desc": "Canadian magician",
+      "url": "https://en.wikipedia.org/wiki/Shawn_Farquhar",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Simon Drake",
+      "aliases": [],
+      "desc": "English magician",
+      "url": "https://en.wikipedia.org/wiki/Simon_Drake",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "T. Nelson Downs",
+      "aliases": [],
+      "desc": "American magician (1867-1938)",
+      "url": "https://en.wikipedia.org/wiki/T._Nelson_Downs",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Terje Lømo",
+      "aliases": [],
+      "desc": "Norwegian physician and professor",
+      "url": "https://en.wikipedia.org/wiki/Terje_L%C3%B8mo",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "The Amazing Johnathan",
+      "aliases": [],
+      "desc": "American stand-up comedian and magician",
+      "url": "https://en.wikipedia.org/wiki/The_Amazing_Johnathan",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Tobias Bamberg",
+      "aliases": [],
+      "desc": "magician (1875–1963)",
+      "url": "https://en.wikipedia.org/wiki/Tobias_Bamberg",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Tom Mullica",
+      "aliases": [],
+      "desc": "American magician/comedian (1948–2016)",
+      "url": "https://en.wikipedia.org/wiki/Tom_Mullica",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Tony Andruzzi",
+      "aliases": [],
+      "desc": "Professional magician (1925–1991)",
+      "url": "https://en.wikipedia.org/wiki/Tony_Andruzzi",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Tony Slydini",
+      "aliases": [],
+      "desc": "Italian magician (1901-1991)",
+      "url": "https://en.wikipedia.org/wiki/Tony_Slydini",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Alan Watson",
+      "aliases": [],
+      "desc": "New Zealand professional magician",
+      "url": "https://en.wikipedia.org/wiki/Alan_Watson_(magician)",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Aldo Colombini",
+      "aliases": [],
+      "desc": "American magician (1951-2014)",
+      "url": "https://en.wikipedia.org/wiki/Aldo_Colombini",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexis Arts",
+      "aliases": [],
+      "desc": "Italian illusionist/escapologist/actor/dancer/creative director theatre",
+      "url": "https://en.wikipedia.org/wiki/Alexis_Arts",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Ali Cook",
+      "aliases": [],
+      "desc": "English magician and actor",
+      "url": "https://en.wikipedia.org/wiki/Ali_Cook",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Anders Gernandt",
+      "aliases": [],
+      "desc": "Swedish politician (1916-2008)",
+      "url": "https://en.wikipedia.org/wiki/Anders_Gernandt_(politician)",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Andrew Mayne",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Mayne",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Anikó Ungár",
+      "aliases": [],
+      "desc": "magician from Hungary (1949–)",
+      "url": "https://en.wikipedia.org/wiki/Anik%C3%B3_Ung%C3%A1r",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Arise Evans",
+      "aliases": [],
+      "desc": "Welsh prophet",
+      "url": "https://en.wikipedia.org/wiki/Arise_Evans",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Arnouphis",
+      "aliases": [],
+      "desc": "Egyptian philosopher",
+      "url": "https://en.wikipedia.org/wiki/Arnouphis",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Arturo de Ascanio",
+      "aliases": [],
+      "desc": "magician (1929–1997)",
+      "url": "https://en.wikipedia.org/wiki/Arturo_de_Ascanio",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Ben Seidman",
+      "aliases": [],
+      "desc": "American entertainer",
+      "url": "https://en.wikipedia.org/wiki/Ben_Seidman",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Charles Cameron",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Charles_Cameron_(magician)",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Christen Gerhart",
+      "aliases": [],
+      "desc": "American stage magician",
+      "url": "https://en.wikipedia.org/wiki/Christen_Gerhart",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Christian Farla",
+      "aliases": [],
+      "desc": "Dutch magician",
+      "url": "https://en.wikipedia.org/wiki/Christian_Farla",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "David Devant",
+      "aliases": [],
+      "desc": "British magician (1868–1941)",
+      "url": "https://en.wikipedia.org/wiki/David_Devant",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "David Kwong",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/David_Kwong",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "David Roth",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/David_Roth_(magician)",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Dorothy Dietrich",
+      "aliases": [],
+      "desc": "American magician and escapologist",
+      "url": "https://en.wikipedia.org/wiki/Dorothy_Dietrich",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Florian Zimmer",
+      "aliases": [],
+      "desc": "German magician",
+      "url": "https://en.wikipedia.org/wiki/Florian_Zimmer",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "George Pickingill",
+      "aliases": [],
+      "desc": "English farm labourer; cunning man (c. 1816 - 1909)",
+      "url": "https://en.wikipedia.org/wiki/George_Pickingill",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "George Schindler",
+      "aliases": [],
+      "desc": "Magician and entertainer",
+      "url": "https://en.wikipedia.org/wiki/George_Schindler",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Harlan Eugene Tarbell",
+      "aliases": [],
+      "desc": "American magician (1890–1960)",
+      "url": "https://en.wikipedia.org/wiki/Harlan_Tarbell",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Harry Blackstone, Jr.",
+      "aliases": [],
+      "desc": "American magician (1934–1997)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Blackstone_Jr.",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Henri Robin",
+      "aliases": [],
+      "desc": "French magician and illusionist (1811–1874)",
+      "url": "https://en.wikipedia.org/wiki/Henri_Robin",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Herbert L. Becker",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Herbert_L._Becker",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "İlkay Özdemir",
+      "aliases": [],
+      "desc": "Turkish ventriloquist (born 1981)",
+      "url": "https://en.wikipedia.org/wiki/%C4%B0lkay_%C3%96zdemir",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Jay Marshall",
+      "aliases": [],
+      "desc": "Magician, Ventriloquist, Writer (1919–2005)",
+      "url": "https://en.wikipedia.org/wiki/Jay_Marshall_(magician)",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Jean Hugard",
+      "aliases": [],
+      "desc": "Australian magician (1871–1959)",
+      "url": "https://en.wikipedia.org/wiki/Jean_Hugard",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Jeon Woo-Chi",
+      "aliases": [],
+      "desc": "Korean Taoist scholar",
+      "url": "https://en.wikipedia.org/wiki/Ch%C5%8Fn_Uch%27i",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Joanie Spina",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Joanie_Spina",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "John Cassidy",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/John_Cassidy_(magician)",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "John Mulholland",
+      "aliases": [],
+      "desc": "American stage magician (1898–1970)",
+      "url": "https://en.wikipedia.org/wiki/John_Mulholland_(magician)",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "John Scarne",
+      "aliases": [],
+      "desc": "American magician (1903–1985)",
+      "url": "https://en.wikipedia.org/wiki/John_Scarne",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Jonathan Levit",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Levit",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Joshua Seth",
+      "aliases": [],
+      "desc": "American voice actor and magician",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Seth",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "K Lal",
+      "aliases": [],
+      "desc": "Indian magician",
+      "url": "https://en.wikipedia.org/wiki/K_Lal",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Larry Grey",
+      "aliases": [],
+      "desc": "Comedy magician (1894-1951)",
+      "url": "https://en.wikipedia.org/wiki/Larry_Grey",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Larry Jennings",
+      "aliases": [],
+      "desc": "American magician (1933-1997)",
+      "url": "https://en.wikipedia.org/wiki/Larry_Jennings",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Lee Eun-gyeol",
+      "aliases": [],
+      "desc": "South Korean magician",
+      "url": "https://en.wikipedia.org/wiki/Lee_Eun-gyeol",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Leon Mandrake",
+      "aliases": [],
+      "desc": "Italian-American magician",
+      "url": "https://en.wikipedia.org/wiki/Leon_Mandrake",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Léon-François-Antoine Aurifeuille",
+      "aliases": [],
+      "desc": "French mathematician",
+      "url": "https://en.wikipedia.org/wiki/L%C3%A9on-Fran%C3%A7ois-Antoine_Aurifeuille",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Louis Comte",
+      "aliases": [],
+      "desc": "magician (1788-1859)",
+      "url": "https://en.wikipedia.org/wiki/Louis_Comte",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Louis Courtois",
+      "aliases": [],
+      "desc": "juggler, physicist, and illusionist",
+      "url": "https://en.wikipedia.org/wiki/Louis_Courtois_(illusionist)",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Lulu Hurst",
+      "aliases": [],
+      "desc": "American stage magician",
+      "url": "https://en.wikipedia.org/wiki/Lulu_Hurst",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Maneka Sorcar",
+      "aliases": [],
+      "desc": "Indian magician",
+      "url": "https://en.wikipedia.org/wiki/Maneka_Sorcar",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Mark Edward",
+      "aliases": [],
+      "desc": "American mentalist, magician, author, and skeptic",
+      "url": "https://en.wikipedia.org/wiki/Mark_Edward",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Martin Auer",
+      "aliases": [],
+      "desc": "Austrian writer",
+      "url": "https://en.wikipedia.org/wiki/Martin_Auer",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Matt Wayne",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Matt_Wayne_(magician)",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Michael Skinner",
+      "aliases": [],
+      "desc": "USA magician",
+      "url": "https://en.wikipedia.org/wiki/Michael_Skinner_(magician)",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Mina Crandon",
+      "aliases": [],
+      "desc": "American spiritualist (1888–1941)",
+      "url": "https://en.wikipedia.org/wiki/Mina_Crandon",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Moein Al Bastaki",
+      "aliases": [],
+      "desc": "magician, mentalist and illusionist from Dubai, UAE",
+      "url": "https://en.wikipedia.org/wiki/Moein_Al_Bastaki",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Moi-Yo Miller",
+      "aliases": [],
+      "desc": "Australian magician's assistant (1914-2018)",
+      "url": "https://en.wikipedia.org/wiki/Moi-Yo_Miller",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Nelson le Follet",
+      "aliases": [],
+      "desc": "Kingdom of Italy actor",
+      "url": "https://en.wikipedia.org/wiki/Nelson_le_Follet",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Ning Cai",
+      "aliases": [],
+      "desc": "Singaporean magician, mentalist and writer",
+      "url": "https://en.wikipedia.org/wiki/Ning_Cai_(magician)",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Ottokar Fischer",
+      "aliases": [],
+      "desc": "Austrian magician (1873-1940)",
+      "url": "https://en.wikipedia.org/wiki/Ottokar_Fischer",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Paul W. Draper",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Paul_W._Draper",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Paul Zenon",
+      "aliases": [],
+      "desc": "English magician",
+      "url": "https://en.wikipedia.org/wiki/Paul_Zenon",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Paulette Frankl",
+      "aliases": [],
+      "desc": "American artist and writer",
+      "url": "https://en.wikipedia.org/wiki/Paulette_Frankl",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Pauline Schmidt",
+      "aliases": [],
+      "desc": "professional Danish magician and photographer (1865–1944)",
+      "url": "https://en.wikipedia.org/wiki/Pauline_Schmidt",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Peter Marvey",
+      "aliases": [],
+      "desc": "Swiss magician",
+      "url": "https://en.wikipedia.org/wiki/Peter_Marvey",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Piff the Magic Dragon",
+      "aliases": [],
+      "desc": "British magician and comedian",
+      "url": "https://en.wikipedia.org/wiki/Piff_the_Magic_Dragon",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Professor Peller",
+      "aliases": [],
+      "desc": "Nigerian actor and magician",
+      "url": "https://en.wikipedia.org/wiki/Professor_Peller",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Rich Ferguson",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Rich_Ferguson_(magician)",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Richard Jones",
+      "aliases": [],
+      "desc": "British magician (1990-)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Jones_(magician)",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Roger Squires",
+      "aliases": [],
+      "desc": "British crossword compiler",
+      "url": "https://en.wikipedia.org/wiki/Roger_Squires",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Siegfried Fischbacher",
+      "aliases": [],
+      "desc": "animal trainer, one half of Siegfried & Roy (1939-2021)",
+      "url": "https://en.wikipedia.org/wiki/Siegfried_Fischbacher",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Steve Cohen",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(magician)",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Tom London",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Webb_(artist,_born_1991)",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Tom Stone",
+      "aliases": [],
+      "desc": "Swedish magician",
+      "url": "https://en.wikipedia.org/wiki/Tom_Stone_(magician)",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Tony Corinda",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Tony_Corinda",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Washington Irving Bishop",
+      "aliases": [],
+      "desc": "American magician (1855-1889)",
+      "url": "https://en.wikipedia.org/wiki/Washington_Irving_Bishop",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Will Goldston",
+      "aliases": [],
+      "desc": "English stage magician (1877-1948)",
+      "url": "https://en.wikipedia.org/wiki/Will_Goldston",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Aaron Smith",
+      "aliases": [],
+      "desc": "American writer, illustrator, and inventor of magic tricks",
+      "url": "https://en.wikipedia.org/wiki/Aaron_Smith_(magician)",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Al Cohen",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Al_Cohen_(magician)",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Alain Nu",
+      "aliases": [],
+      "desc": "American mentalist and personality (born 1965)",
+      "url": "https://en.wikipedia.org/wiki/Alain_Nu",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Alan Alan",
+      "aliases": [],
+      "desc": "escapologist",
+      "url": "https://en.wikipedia.org/wiki/Alan_Alan",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Alan Shaxon",
+      "aliases": [],
+      "desc": "English magician (1933-2012)",
+      "url": "https://en.wikipedia.org/wiki/Alan_Shaxon",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "André Kole",
+      "aliases": [],
+      "desc": "American magician (1936–2022)",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Kole",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Andrew Van Buren",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Van_Buren",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Arnold de Biere",
+      "aliases": [],
+      "desc": "German magician",
+      "url": "https://en.wikipedia.org/wiki/Arnold_de_Biere",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Arthur Kurzweil",
+      "aliases": [],
+      "desc": "American writer",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Kurzweil",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "August Roterberg",
+      "aliases": [],
+      "desc": "German magician",
+      "url": "https://en.wikipedia.org/wiki/August_Roterberg",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Baron Hartwig Seeman",
+      "aliases": [],
+      "desc": "Swedish magician",
+      "url": "https://en.wikipedia.org/wiki/Baron_Hartwig_Seeman",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Black Herman",
+      "aliases": [],
+      "desc": "American stage actor",
+      "url": "https://en.wikipedia.org/wiki/Black_Herman",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Boris Cherniak",
+      "aliases": [],
+      "desc": "Canadian magician",
+      "url": "https://en.wikipedia.org/wiki/Boris_Cherniak",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Carl Zamloch",
+      "aliases": [],
+      "desc": "20th century American baseball player and sports coach",
+      "url": "https://en.wikipedia.org/wiki/Carl_Zamloch",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Chan Canasta",
+      "aliases": [],
+      "desc": "magician, painter (1920-1999)",
+      "url": "https://en.wikipedia.org/wiki/Chan_Canasta",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Charles Bertram",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Charles_Bertram_(magician)",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Charles Kraus",
+      "aliases": [],
+      "desc": "American magician and clown",
+      "url": "https://en.wikipedia.org/wiki/Charles_Kraus_(clown)",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Charlie Caper",
+      "aliases": [],
+      "desc": "Swedish magician",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Caper",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Curtis Adams",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Curtis_Adams_(magician)",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Curtis Lovell II",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Curtis_Lovell_II",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Dai Andrews",
+      "aliases": [],
+      "desc": "American performance and visual artist (born 1977)",
+      "url": "https://en.wikipedia.org/wiki/Dai_Andrews",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Dakota Jackson",
+      "aliases": [],
+      "desc": "American designer",
+      "url": "https://en.wikipedia.org/wiki/Dakota_Jackson",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Daniel Ketchedjian",
+      "aliases": [],
+      "desc": "Uruguayan magician, speaker and television personality",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Ketchedjian",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Danny Orleans",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Danny_Orleans",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "David Acer",
+      "aliases": [],
+      "desc": "Canadian comedian and magician",
+      "url": "https://en.wikipedia.org/wiki/David_Acer",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "David Ben",
+      "aliases": [],
+      "desc": "Canadian magician",
+      "url": "https://en.wikipedia.org/wiki/David_Ben",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "David Williamson",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/David_Williamson_(magician)",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Dick Williams",
+      "aliases": [],
+      "desc": "American magician (1927-2020)",
+      "url": "https://en.wikipedia.org/wiki/Dick_Williams_(magician)",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Dick Zimmerman",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Dick_Zimmerman",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Dinardi",
+      "aliases": [],
+      "desc": "German magician (1911–1996)",
+      "url": "https://en.wikipedia.org/wiki/Dinardi",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Doc Eason",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Doc_Eason",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Doug McKenzie",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Doug_McKenzie_(magician)",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Drummond Money-Coutts",
+      "aliases": [],
+      "desc": "English magician, nobleman",
+      "url": "https://en.wikipedia.org/wiki/Drummond_Money-Coutts",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Ellis Stanyon",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Ellis_Stanyon",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Fakir of Ava",
+      "aliases": [],
+      "desc": "Illusionist",
+      "url": "https://en.wikipedia.org/wiki/Fakir_of_Ava",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Fantasio",
+      "aliases": [],
+      "desc": "Argentine magician",
+      "url": "https://en.wikipedia.org/wiki/Fantasio_(magician)",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Fergus Anckorn",
+      "aliases": [],
+      "desc": "British Army soldier",
+      "url": "https://en.wikipedia.org/wiki/Fergus_Anckorn",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Frances Willard",
+      "aliases": [],
+      "desc": "American magician (born 1940)",
+      "url": "https://en.wikipedia.org/wiki/Frances_Willard_(magician)",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Frank Garcia",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Frank_Garcia_(magician)",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "Geoffrey Durham",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Durham",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Gerry McCambridge",
+      "aliases": [],
+      "desc": "American stage mentalist",
+      "url": "https://en.wikipedia.org/wiki/Gerry_McCambridge",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Giucas Casella",
+      "aliases": [],
+      "desc": "Italian hypnotist (born 1949)",
+      "url": "https://en.wikipedia.org/wiki/Giucas_Casella",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "H. J. Burlingame",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/H._J._Burlingame",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Hake Talbot",
+      "aliases": [],
+      "desc": "American magician and writer (1900–1986)",
+      "url": "https://en.wikipedia.org/wiki/Hake_Talbot",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Hans Moretti",
+      "aliases": [],
+      "desc": "Magician and escapologist (1928-2013)",
+      "url": "https://en.wikipedia.org/wiki/Hans_Moretti",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Harold Rice",
+      "aliases": [],
+      "desc": "American magician (1912-1987)",
+      "url": "https://en.wikipedia.org/wiki/Harold_Rice",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Hayashi",
+      "aliases": [],
+      "desc": "Canadian stage magician",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Hayashi",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Henri Descremps",
+      "aliases": [],
+      "desc": "French magician",
+      "url": "https://en.wikipedia.org/wiki/Henri_Descremps",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Henry Hay",
+      "aliases": [],
+      "desc": "American journalist and translator (1910-1985)",
+      "url": "https://en.wikipedia.org/wiki/Henry_Hay_(writer)",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Horace Goldin",
+      "aliases": [],
+      "desc": "British magician (1873–1939)",
+      "url": "https://en.wikipedia.org/wiki/Horace_Goldin",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Iiro Seppänen",
+      "aliases": [],
+      "desc": "Finnish filmmaker and writer",
+      "url": "https://en.wikipedia.org/wiki/Iiro_Sepp%C3%A4nen",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "J.B. Bobo",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/J._B._Bobo",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Jack Gwynne",
+      "aliases": [],
+      "desc": "illusionist and Vaudeville magician (1895-1969)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Gwynne",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "James Hydrick",
+      "aliases": [],
+      "desc": "American fraudster",
+      "url": "https://en.wikipedia.org/wiki/James_Hydrick",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Jamy Ian Swiss",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Jamy_Ian_Swiss",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Jan Rouven",
+      "aliases": [],
+      "desc": "German magician and artist (born 1977)",
+      "url": "https://en.wikipedia.org/wiki/Jan_Rouven",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Janos Bartl",
+      "aliases": [],
+      "desc": "German author",
+      "url": "https://en.wikipedia.org/wiki/J%C3%A1nos_Bartl",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Jason Latimer",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Jason_Latimer",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Jay Alexander",
+      "aliases": [],
+      "desc": "American magician and comedian",
+      "url": "https://en.wikipedia.org/wiki/Jay_Alexander",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Jay Sankey",
+      "aliases": [],
+      "desc": "Canadian magician",
+      "url": "https://en.wikipedia.org/wiki/Jay_Sankey",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Jean de Morigny",
+      "aliases": [],
+      "desc": "French Benedictine monk",
+      "url": "https://en.wikipedia.org/wiki/John_of_Morigny",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Jeff Sheridan",
+      "aliases": [],
+      "desc": "American magician (1948 - 2025)",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Sheridan",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Joey Bond",
+      "aliases": [],
+      "desc": "Romanian Canadian tai chi master, presenter, author, mentalist",
+      "url": "https://en.wikipedia.org/wiki/Joey_Bond",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "John Carney",
+      "aliases": [],
+      "desc": "American sleight of hand artist, author and comic actor",
+      "url": "https://en.wikipedia.org/wiki/John_Carney_(magician)",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Jorge Luengo",
+      "aliases": [],
+      "desc": "Spanish magician and illusionist",
+      "url": "https://en.wikipedia.org/wiki/Jorge_Luengo",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Judy Carter",
+      "aliases": [],
+      "desc": "American comedian",
+      "url": "https://en.wikipedia.org/wiki/Judy_Carter",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Justin Flom",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Justin_Flom",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Kamel the Magician",
+      "aliases": [],
+      "desc": "French magician",
+      "url": "https://en.wikipedia.org/wiki/Kamel_the_Magician",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Karl Germain",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Karl_Germain",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Katherine Mills",
+      "aliases": [],
+      "desc": "English magician and mentalist",
+      "url": "https://en.wikipedia.org/wiki/Katherine_Mills",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Kuda Bux",
+      "aliases": [],
+      "desc": "Pakistani magician (1905-1981)",
+      "url": "https://en.wikipedia.org/wiki/Kuda_Bux",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Laurie Brokenshire",
+      "aliases": [],
+      "desc": "Royal Naval officer (1952–2017)",
+      "url": "https://en.wikipedia.org/wiki/Laurie_Brokenshire",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Lawrence Khong",
+      "aliases": [],
+      "desc": "Singaporean magician and Baptist leader",
+      "url": "https://en.wikipedia.org/wiki/Lawrence_Khong",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Léa Kyle",
+      "aliases": [],
+      "desc": "quick-change artist",
+      "url": "https://en.wikipedia.org/wiki/L%C3%A9a_Kyle",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Leslie George Cole",
+      "aliases": [],
+      "desc": "Australian magician",
+      "url": "https://en.wikipedia.org/wiki/Leslie_George_Cole",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Lisa Menna",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Lisa_Menna",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Luke Jermay",
+      "aliases": [],
+      "desc": "British magician and mentalist",
+      "url": "https://en.wikipedia.org/wiki/Luke_Jermay",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Mac King",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Mac_King",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Magic Christian",
+      "aliases": [],
+      "desc": "Austrian magician",
+      "url": "https://en.wikipedia.org/wiki/Magic_Christian_(magician)",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Mahdi Gilbert",
+      "aliases": [],
+      "desc": "Canadian magician",
+      "url": "https://en.wikipedia.org/wiki/Mahdi_Gilbert",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Mahdi Moammer",
+      "aliases": [],
+      "desc": "Iranian-Malaysian magician & Illusionist",
+      "url": "https://en.wikipedia.org/wiki/Mahdi_Moudini",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Mandrake",
+      "aliases": [],
+      "desc": "Turkish ventriloquist (1940–2014)",
+      "url": "https://en.wikipedia.org/wiki/Ertu%C4%9Frul_I%C5%9F%C4%B1nbark",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Marius Cazeneuve",
+      "aliases": [],
+      "desc": "French adventurer and stage magician (1839–1913)",
+      "url": "https://en.wikipedia.org/wiki/Marius_Cazeneuve",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Mat Franco",
+      "aliases": [],
+      "desc": "American magician (born 1988)",
+      "url": "https://en.wikipedia.org/wiki/Mat_Franco",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Mattie Lee Price",
+      "aliases": [],
+      "desc": "(1869-1899)",
+      "url": "https://en.wikipedia.org/wiki/Mattie_Lee_Price",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Meelis Kubo",
+      "aliases": [],
+      "desc": "Estonian magician and television personality (born 1982)",
+      "url": "https://en.wikipedia.org/wiki/Meelis_Kubo",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Melika Razavi",
+      "aliases": [],
+      "desc": "Iranian-South African beauty queen, magician and poker player",
+      "url": "https://en.wikipedia.org/wiki/Melika_Razavi",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Melvin Burkhart",
+      "aliases": [],
+      "desc": "American stage magician",
+      "url": "https://en.wikipedia.org/wiki/Melvin_Burkhart",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Michael Finney",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Michael_Finney_(magician)",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Michael Griffin",
+      "aliases": [],
+      "desc": "American escape artist, magician and illusionist",
+      "url": "https://en.wikipedia.org/wiki/Michael_Griffin_(escape_artist)",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Mick Peck",
+      "aliases": [],
+      "desc": "New Zealand magician",
+      "url": "https://en.wikipedia.org/wiki/Mick_Peck",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Mimosa",
+      "aliases": [],
+      "desc": "magician (1960–2023)",
+      "url": "https://en.wikipedia.org/wiki/Mimosa_(magician)",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Minnette Gersh Lenier",
+      "aliases": [],
+      "desc": "teacher, magician",
+      "url": "https://en.wikipedia.org/wiki/Minnette_Gersh_Lenier",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Noora Karma",
+      "aliases": [],
+      "desc": "Finnish musician",
+      "url": "https://en.wikipedia.org/wiki/Noora_Karma",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Pat Page",
+      "aliases": [],
+      "desc": "Scottish magician",
+      "url": "https://en.wikipedia.org/wiki/Pat_Page_(magician)",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Paul Gertner",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Paul_Gertner",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Paul Harris",
+      "aliases": [],
+      "desc": "American inventor, magician, and writer",
+      "url": "https://en.wikipedia.org/wiki/Paul_Harris_(magician)",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Peter Kane",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Peter_Kane_(magician)",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Peter Killworth",
+      "aliases": [],
+      "desc": "British oceanographer and social networks researcher (1946–2008)",
+      "url": "https://en.wikipedia.org/wiki/Peter_Killworth",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Peter Reveen",
+      "aliases": [],
+      "desc": "Canadian magician (1935-2013)",
+      "url": "https://en.wikipedia.org/wiki/Peter_Reveen",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Prahlad Acharya",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Prahlad_Acharya",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Richard De Vere",
+      "aliases": [],
+      "desc": "magician",
+      "url": "https://en.wikipedia.org/wiki/Richard_De_Vere",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Roy Benson",
+      "aliases": [],
+      "desc": "American magician (1914-1977)",
+      "url": "https://en.wikipedia.org/wiki/Roy_Benson",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Roy Walton",
+      "aliases": [],
+      "desc": "English magician",
+      "url": "https://en.wikipedia.org/wiki/Roy_Walton",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Rudy Coby",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Rudy_Coby",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Samri Baldwin",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Samri_Baldwin",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Servais Le Roy",
+      "aliases": [],
+      "desc": "Belgian magician",
+      "url": "https://en.wikipedia.org/wiki/Servais_Le_Roy",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Shoot Ogawa",
+      "aliases": [],
+      "desc": "Japanese magician",
+      "url": "https://en.wikipedia.org/wiki/Shoot_Ogawa",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Silvio Mantelli",
+      "aliases": [],
+      "desc": "Italian priest and magician",
+      "url": "https://en.wikipedia.org/wiki/Silvio_Mantelli",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Simon Lovell",
+      "aliases": [],
+      "desc": "British magician",
+      "url": "https://en.wikipedia.org/wiki/Simon_Lovell",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Sticky Vicky",
+      "aliases": [],
+      "desc": "retired dancer and illusionist known for her vaginal magic show",
+      "url": "https://en.wikipedia.org/wiki/Sticky_Vicky",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Sue-Anne Webster",
+      "aliases": [],
+      "desc": "Australian magician",
+      "url": "https://en.wikipedia.org/wiki/Sue-Anne_Webster",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Sylvester the Jester",
+      "aliases": [],
+      "desc": "American magician",
+      "url": "https://en.wikipedia.org/wiki/Sylvester_the_Jester",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "T. A. Waters",
+      "aliases": [],
+      "desc": "US magician & SF author (1938–1998)",
+      "url": "https://en.wikipedia.org/wiki/T._A._Waters",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Talma",
+      "aliases": [],
+      "desc": "English magician (1861–1944)",
+      "url": "https://en.wikipedia.org/wiki/Talma_(magician)",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Thomas Solomon",
+      "aliases": [],
+      "desc": "American escapologist",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Solomon_(magician)",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Tim Ellis",
+      "aliases": [],
+      "desc": "Australian magician",
+      "url": "https://en.wikipedia.org/wiki/Tim_Ellis_(magician)",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "Timothy Hyde",
+      "aliases": [],
+      "desc": "Australian magician",
+      "url": "https://en.wikipedia.org/wiki/Timothy_Hyde",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "Tobbe Blom",
+      "aliases": [],
+      "desc": "Swedish television host and illustionist",
+      "url": "https://en.wikipedia.org/wiki/Tobbe_Blom",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

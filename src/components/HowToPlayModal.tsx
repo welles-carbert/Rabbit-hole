@@ -1,4 +1,5 @@
 import React from "react";
+import { PROMPT_DURATION_SECONDS, ROUND_SIZE } from "../config";
 import { DEPTH_LAYERS } from "../lib/scoring";
 
 interface HowToPlayModalProps {
@@ -41,12 +42,17 @@ export const HowToPlayModal: React.FC<HowToPlayModalProps> = ({
           </button>
         </div>
 
-        {/* 4 short lines explaining v2 rules */}
+        {/* 4 short lines explaining Daily Dig rules */}
         <ol className="space-y-2 text-sm leading-snug mb-4 list-decimal list-inside font-medium">
-          <li>One themed hole a day: 5 levels from broad to narrow.</li>
-          <li>3 tries per prompt, no timer. Your first real answer locks in.</li>
           <li>
-            Rarer answers drop your rabbit deeper (Common +10 ft to Deep +100 ft).
+            {ROUND_SIZE} rabbit-hole prompts a day, ordered easier to harder.
+          </li>
+          <li>
+            You get {PROMPT_DURATION_SECONDS} seconds and unlimited guesses —
+            your first real answer locks in.
+          </li>
+          <li>
+            Rarer answers drop your rabbit deeper, and hidden Gems pay +100 ft.
           </li>
           <li>
             Every answer comes from Wikipedia and Wikidata, ranked by how widely
@@ -88,15 +94,19 @@ export const HowToPlayModal: React.FC<HowToPlayModalProps> = ({
             </div>
             <div className="border border-[#1A1612] bg-[#FFFDF9] px-2.5 py-1.5 flex justify-between">
               <span className="font-bold">Deep</span>
+              <span className="font-pixel text-[9px]">+85 ft</span>
+            </div>
+            <div className="col-span-2 border border-[#1B4F72] bg-[#EAF2F8] px-2.5 py-1.5 flex justify-between text-[#154360]">
+              <span className="font-bold">💎 Gem (hand-picked classic)</span>
               <span className="font-pixel text-[9px]">+100 ft</span>
             </div>
           </div>
         </div>
 
-        {/* 5 Depth Levels */}
+        {/* 6 Depth Layers */}
         <div className="mb-5">
           <h3 className="font-pixel text-[10px] text-[#5C3D24] mb-1.5 uppercase">
-            5 Levels
+            6 Depth Layers
           </h3>
           <div className="flex flex-wrap gap-1.5 text-xs">
             {DEPTH_LAYERS.map((layer) => (

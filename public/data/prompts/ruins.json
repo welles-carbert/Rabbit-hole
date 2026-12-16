@@ -1,0 +1,3095 @@
+{
+  "id": "ruins",
+  "prompt": "Name a famous archaeological ruin",
+  "topic": "Lost Places",
+  "answers": [
+    {
+      "name": "Palmyra",
+      "aliases": [],
+      "desc": "ancient city in Homs Governorate, Syria",
+      "url": "https://en.wikipedia.org/wiki/Palmyra",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Angkor",
+      "aliases": [],
+      "desc": "former capital city; region of Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Angkor",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Mausoleum at Halicarnassus",
+      "aliases": [],
+      "desc": "one of the Seven Wonders of the Ancient World",
+      "url": "https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Great Zimbabwe",
+      "aliases": [],
+      "desc": "ruined city in the south-eastern hills of Zimbabwe near Lake Mutirikwe and the town of Masvingo, was once the capital of the Ki...",
+      "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Konark Sun Temple",
+      "aliases": [],
+      "desc": "13th century Surya Temple and UNESCO world heritage site in Odisha, India",
+      "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Nan Madol",
+      "aliases": [],
+      "desc": "ruined city of Federated States of Micronesesia",
+      "url": "https://en.wikipedia.org/wiki/Nan_Madol",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Erechtheion",
+      "aliases": [],
+      "desc": "ancient Greek temple on the north side of the Acropolis of Athens",
+      "url": "https://en.wikipedia.org/wiki/Erechtheion",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Edfu",
+      "aliases": [],
+      "desc": "ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Vat Phou",
+      "aliases": [],
+      "desc": "Hindu temples complex and ruins in Laos (UNESCO site)",
+      "url": "https://en.wikipedia.org/wiki/Vat_Phou",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Apollonia",
+      "aliases": [],
+      "desc": "ancient city in modern Albania",
+      "url": "https://en.wikipedia.org/wiki/Apollonia_(Illyria)",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Garni Temple",
+      "aliases": [],
+      "desc": "sacred architecture",
+      "url": "https://en.wikipedia.org/wiki/Garni_Temple",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Zwinger",
+      "aliases": [],
+      "desc": "palace in Dresden, eastern Germany",
+      "url": "https://en.wikipedia.org/wiki/Zwinger_(Dresden)",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Vyšehrad",
+      "aliases": [],
+      "desc": "historic fort in Prague",
+      "url": "https://en.wikipedia.org/wiki/Vy%C5%A1ehrad",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Zvartnots Cathedral",
+      "aliases": [],
+      "desc": "cathedral in Armenia",
+      "url": "https://en.wikipedia.org/wiki/Zvartnots_Cathedral",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Arch of Septimius Severus (Roman Forum)",
+      "aliases": [],
+      "desc": "Celebratory monument/triumphal arch in the Roman Forum",
+      "url": "https://en.wikipedia.org/wiki/Arch_of_Septimius_Severus",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Olympian Zeus",
+      "aliases": [],
+      "desc": "ancient Greek temple in Athens",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Chufut-Kale",
+      "aliases": [],
+      "desc": "historic fortress in Crimea",
+      "url": "https://en.wikipedia.org/wiki/Chufut-Kale",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Old Summer Palace",
+      "aliases": [],
+      "desc": "razed Qing-era complex of palaces and gardens in Beijing which were made up of three gardens",
+      "url": "https://en.wikipedia.org/wiki/Old_Summer_Palace",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Castor and Pollux",
+      "aliases": [],
+      "desc": "ancient temple in the Roman Forum, Rome, central Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Castor_and_Pollux",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Bel",
+      "aliases": [],
+      "desc": "ruins of a temple to Bel located in Palmyra, Syria",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bel",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Dendera Temple complex",
+      "aliases": [],
+      "desc": "ancient Egyptian temple complex",
+      "url": "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "San Ignacio Miní",
+      "aliases": [],
+      "desc": "UNESCO World Heritage Site in Misiones Province, Argentina",
+      "url": "https://en.wikipedia.org/wiki/San_Ignacio_Min%C3%AD",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Patara",
+      "aliases": [],
+      "desc": "Lycian settlement on the Mediterranean coast of Turkey",
+      "url": "https://en.wikipedia.org/wiki/Patara_(Lycia)",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Tintagel Castle",
+      "aliases": [],
+      "desc": "castle in Cornwall, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Tintagel_Castle",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Kom Ombo",
+      "aliases": [],
+      "desc": "building in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Trajan's Market",
+      "aliases": [],
+      "desc": "ruins",
+      "url": "https://en.wikipedia.org/wiki/Trajan%27s_Market",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "La Santísima Trinidad del Paraná",
+      "aliases": [],
+      "desc": "historic Jesuit mission in Itapúa Department, Paraguay",
+      "url": "https://en.wikipedia.org/wiki/La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Baalshamin",
+      "aliases": [],
+      "desc": "Temple in Palmyra, Syria",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Baalshamin",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Tusculum",
+      "aliases": [],
+      "desc": "ancient Latin and Roman city and archeological site in the Alban Hills of Latium, Italy",
+      "url": "https://en.wikipedia.org/wiki/Tusculum",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Jesús de Tavarangüé",
+      "aliases": [],
+      "desc": "historic Jesuit mission in Itapúa Department, Paraguay",
+      "url": "https://en.wikipedia.org/wiki/Ruins_of_Jes%C3%BAs_de_Tavarangue",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Apollo at Bassae",
+      "aliases": [],
+      "desc": "ancient temple in Peloponnese, Greece",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_at_Bassae",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Apollo in Delphi",
+      "aliases": [],
+      "desc": "ancient Greek temple at Delphi, Greece",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Delphi)",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Urquhart Castle",
+      "aliases": [],
+      "desc": "castle that sits beside Loch Ness",
+      "url": "https://en.wikipedia.org/wiki/Urquhart_Castle",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Valongo Wharf",
+      "aliases": [],
+      "desc": "former wharf in Rio de Janeiro",
+      "url": "https://en.wikipedia.org/wiki/Valongo_Wharf",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Pyramid of Djedefre",
+      "aliases": [],
+      "desc": "smooth-sided pyramid",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djedefre",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Tropaeum Alpium",
+      "aliases": [],
+      "desc": "Trophy of the Alps, in modern France",
+      "url": "https://en.wikipedia.org/wiki/Tropaeum_Alpium",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Church of Saint Simeon Stylites",
+      "aliases": [],
+      "desc": "historical church building located to the northwest of Aleppo, Syria",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Simeon_Stylites",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Holyrood Abbey",
+      "aliases": [],
+      "desc": "monastery ruins in Holyrood, City of Edinburgh, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Holyrood_Abbey",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Khara-Khoto",
+      "aliases": [],
+      "desc": "ruins of a medieval city in western Inner Mongolia",
+      "url": "https://en.wikipedia.org/wiki/Khara-Khoto",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Nuestra Señora de Loreto",
+      "aliases": [],
+      "desc": "historic Jesuit mission in Misiones Province, Argentina",
+      "url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Loreto",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Santa María la Mayor",
+      "aliases": [],
+      "desc": "historic Jesuit mission in Misiones Province, Argentina",
+      "url": "https://en.wikipedia.org/wiki/Reducci%C3%B3n_de_Santa_Mar%C3%ADa_la_Mayor,_Argentina",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "São Miguel das Missões",
+      "aliases": [],
+      "desc": "historic Jesuit mission in Rio Grande do Sul, Brazil",
+      "url": "https://en.wikipedia.org/wiki/Ruins_of_S%C3%A3o_Miguel_das_Miss%C3%B5es",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "tomb of Bibi Jawindi",
+      "aliases": [],
+      "desc": "ruined tomb in Punjab, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Tomb_of_Bibi_Jawindi",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Amberd",
+      "aliases": [],
+      "desc": "fortress ruins in the province of Aragatsotn, Armenia",
+      "url": "https://en.wikipedia.org/wiki/Amberd",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Aphaea",
+      "aliases": [],
+      "desc": "ancient Greek temple on Aigina",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Aphaia",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Tushpa",
+      "aliases": [],
+      "desc": "ruined capital city of Urartu",
+      "url": "https://en.wikipedia.org/wiki/Tushpa",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Brattahlíð",
+      "aliases": [],
+      "desc": "Erik the Red's estate in the Eastern Settlement Viking colony",
+      "url": "https://en.wikipedia.org/wiki/Brattahl%C3%AD%C3%B0",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Cathedral of Ani",
+      "aliases": [],
+      "desc": "Armenian cathedral",
+      "url": "https://en.wikipedia.org/wiki/Cathedral_of_Ani",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Dair Mar Elia",
+      "aliases": [],
+      "desc": "abandoned Christian monastery in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Elijah",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Nuestra Señora de Santa Ana",
+      "aliases": [],
+      "desc": "historic Jesuit mission in Misiones Province, Argentina",
+      "url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Santa_Ana",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Hadrian",
+      "aliases": [],
+      "desc": "building in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hadrian",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Venus Genetrix",
+      "aliases": [],
+      "desc": "the main temple in the Forum of Julius Caesar at Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Venus_Genetrix",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Borgholm Castle",
+      "aliases": [],
+      "desc": "historic fortress in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Borgholm_Castle",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Haji Piyada Mosque",
+      "aliases": [],
+      "desc": "ruined mosque in Balkh Province, Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Haji_Piyada_Mosque",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Navahrudak Castle",
+      "aliases": [],
+      "desc": "former castle in Navahrudak, Belarus",
+      "url": "https://en.wikipedia.org/wiki/Novogrudok_Castle",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Apollo Palatinus",
+      "aliases": [],
+      "desc": "ancient Roman temple on the Palatine Hill, Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_Palatinus",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Concordia",
+      "aliases": [],
+      "desc": "ancient temple in Agrigento, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Concordia,_Agrigento",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "The Stone of Million",
+      "aliases": [],
+      "desc": "Byzantine mile-marker monument in Constantinople",
+      "url": "https://en.wikipedia.org/wiki/Milion",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Wat Phra Sri Sanphet",
+      "aliases": [],
+      "desc": "ruins of Buddhist temple in Ayutthaya historical park, Thailand",
+      "url": "https://en.wikipedia.org/wiki/Wat_Phra_Si_Sanphet",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Aten",
+      "aliases": [],
+      "desc": "archeological site",
+      "url": "https://en.wikipedia.org/wiki/Aten_(city)",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "House of the Faun",
+      "aliases": [],
+      "desc": "Roman domus in Pompeii, perhaps the largest in the city at the time of its destruction",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Faun",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Augustus",
+      "aliases": [],
+      "desc": "Roman temple in Pula, Croatia",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus,_Pula",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Christ Church Cathedral",
+      "aliases": [],
+      "desc": "Ruins of the former Christ Church Cathedral, New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Christ_Church_Cathedral,_Christchurch",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Geguti",
+      "aliases": [],
+      "desc": "cultural heritage monument in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Geguti",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Yarkhoto",
+      "aliases": [],
+      "desc": "abandoned city along the Silk Road in western China",
+      "url": "https://en.wikipedia.org/wiki/Jiaohe_ruins",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Asen's Fortress",
+      "aliases": [],
+      "desc": "medieval fortress in the Bulgarian Rhodope Mountains above Asenovgrad",
+      "url": "https://en.wikipedia.org/wiki/Asen%27s_Fortress",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Ganzak",
+      "aliases": [],
+      "desc": "ancient town founded in northwestern Iran located south of Lake Urmia",
+      "url": "https://en.wikipedia.org/wiki/Ganzak",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Philippeion",
+      "aliases": [],
+      "desc": "circular monument at Ancient Olympia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Philippeion",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Varnhem Abbey",
+      "aliases": [],
+      "desc": "Swedish church and cloister ruins",
+      "url": "https://en.wikipedia.org/wiki/Varnhem_Abbey",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Christian Building, Dura-Europos",
+      "aliases": [],
+      "desc": "structure located in block M8 at Dura-Europos (Syria), converted from house to Christian worship space",
+      "url": "https://en.wikipedia.org/wiki/Dura-Europos_church",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Saint Karapet Monastery, Muş",
+      "aliases": [],
+      "desc": "former Armenian monastery in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Surb_Karapet_Monastery",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Apollo",
+      "aliases": [],
+      "desc": "temple in Pompei",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Pompeii)",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Isis in Philae",
+      "aliases": [],
+      "desc": "Temple of Isis in Philae now located on Agilkia island",
+      "url": "https://en.wikipedia.org/wiki/Philae_temple_complex",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Halidzor Fortress",
+      "aliases": [],
+      "desc": "fortress in Syunik Province of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Halidzor_Fortress",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Halton Castle",
+      "aliases": [],
+      "desc": "ruins of castle with later buildings in Halton, Cheshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Halton_Castle",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "House of the Vettii",
+      "aliases": [],
+      "desc": "building in Pompei, Italy",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Vettii",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Ktuts monastery",
+      "aliases": [],
+      "desc": "former Armenian monastery on an island in Lake Van, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Ktuts_Monastery",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Landskron Castle",
+      "aliases": [],
+      "desc": "Ruined castle (German: Burgruine Landskron, Slovene: Grad Vajškra) northeast of Villach in the state of Carinthia, Austria",
+      "url": "https://en.wikipedia.org/wiki/Landskron_Castle_(Carinthia)",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Qalb Loze",
+      "aliases": [],
+      "desc": "Druze village in northwestern Syria",
+      "url": "https://en.wikipedia.org/wiki/Qalb_Loze",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ratnagiri",
+      "aliases": [],
+      "desc": "Buddhist monastery in Odisha",
+      "url": "https://en.wikipedia.org/wiki/Ratnagiri,_Odisha",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Hercules",
+      "aliases": [],
+      "desc": "historic site in Amman, Jordan",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hercules_(Amman)",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Hibis",
+      "aliases": [],
+      "desc": "building in Africa",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hibis",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ruins of San Domingos Convent",
+      "aliases": [],
+      "desc": "ruins of a gothic convent in Pontevedra, Spain",
+      "url": "https://en.wikipedia.org/wiki/Ruins_of_San_Domingos",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sharada Peeth",
+      "aliases": [],
+      "desc": "ruined temple and ancient centre of learning in Pakistan Occupied Kashmir, India",
+      "url": "https://en.wikipedia.org/wiki/Sharada_Peeth",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Athena Alea (Tegea)",
+      "aliases": [],
+      "desc": "ancient temple in Greece",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Athena_Alea",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Bacchus",
+      "aliases": [],
+      "desc": "ruins of the Greco-Roman period",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bacchus",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Bellona",
+      "aliases": [],
+      "desc": "archaeological site in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bellona,_Rome",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Isis",
+      "aliases": [],
+      "desc": "a Roman temple dedicated to the Egyptian goddess Isis. This small and almost intact temple was one of the first discoveries dur...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Isis_(Pompeii)",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter, Damascus",
+      "aliases": [],
+      "desc": "Roman temple of Damascus",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter,_Damascus",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arch of Septimius Severus (Forum Boarium)",
+      "aliases": [],
+      "desc": "commemorative arch dedicated in the Velabrum at Rome in 204 CE",
+      "url": "https://en.wikipedia.org/wiki/Arcus_Argentariorum",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aulne Abbey",
+      "aliases": [],
+      "desc": "Cistercian monastery in Belgium",
+      "url": "https://en.wikipedia.org/wiki/Aulne_Abbey",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dambadeniya",
+      "aliases": [],
+      "desc": "ancient city in Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Dambadeniya",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "House of the Tragic Poet",
+      "aliases": [],
+      "desc": "building in Pompei, Italy",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Tragic_Poet",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "pyramid of Khentkaus II",
+      "aliases": [],
+      "desc": "smooth-sided pyramid",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Soba",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Soba_(city)",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Isis and Serapis",
+      "aliases": [],
+      "desc": "double temple in Rome dedicated to the Egyptian deities Isis and Serapis",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Isis_and_Serapis",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Jupiter",
+      "aliases": [],
+      "desc": "ruined Roman temple in Baalbek",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Baalbek)",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Varagavank",
+      "aliases": [],
+      "desc": "monastery in Bakraçlı, İpekyolu, Van, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Varagavank",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arakelots Monastery",
+      "aliases": [],
+      "desc": "Armenian monastery in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Arakelots_Monastery",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Casa del Menandro",
+      "aliases": [],
+      "desc": "building in Pompei, Italy",
+      "url": "https://en.wikipedia.org/wiki/House_of_Menander",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "House of Julia Felix",
+      "aliases": [],
+      "desc": "large Roman villa in Pompeii",
+      "url": "https://en.wikipedia.org/wiki/House_of_Julia_Felix",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kajaani Castle",
+      "aliases": [],
+      "desc": "castle in Kajaani, Finland",
+      "url": "https://en.wikipedia.org/wiki/Kajaani_Castle",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Krol Ko",
+      "aliases": [],
+      "desc": "Buddhist temple",
+      "url": "https://en.wikipedia.org/wiki/Krol_Ko",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Narekavank",
+      "aliases": [],
+      "desc": "former monastery in Gevaş, Van, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Narekavank",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Precinct of Mut",
+      "aliases": [],
+      "desc": "temple in Karnak, near Thebes, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Precinct_of_Mut",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rabati Malik Caravanserai",
+      "aliases": [],
+      "desc": "caravanserai in Navoiy, Uzbekistan",
+      "url": "https://en.wikipedia.org/wiki/Rabati_Malik",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Saint Bartholomew Monastery",
+      "aliases": [],
+      "desc": "Medieval Armenian monestery in present-day Başkale, Van, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Saint_Bartholomew_Monastery",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shumen Fortress",
+      "aliases": [],
+      "desc": "archaeological site overlooking the city of Shumen in Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Shumen_Fortress",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vreta Abbey",
+      "aliases": [],
+      "desc": "was founded between 1105 and 1100, by the King Inge the Elder and Queen Helena, on the request of the Pope Paschal II, and is t...",
+      "url": "https://en.wikipedia.org/wiki/Vreta_Abbey",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Castle Rising Castle",
+      "aliases": [],
+      "desc": "castle in Castle Rising, Norfolk, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Castle_Rising_Castle",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dürnstein castle ruins",
+      "aliases": [],
+      "desc": "Castle ruins in the Wachau, Lower Austria",
+      "url": "https://en.wikipedia.org/wiki/D%C3%BCrnstein_Castle",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dvigrad",
+      "aliases": [],
+      "desc": "abandoned town in Croatia",
+      "url": "https://en.wikipedia.org/wiki/Dvigrad",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Farnese Gardens",
+      "aliases": [],
+      "desc": "Renaissance gardens on the Palatine Hill, Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Farnese_Gardens",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gleno Dam",
+      "aliases": [],
+      "desc": "architectural structure",
+      "url": "https://en.wikipedia.org/wiki/Gleno_Dam",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kuştul Monastery",
+      "aliases": [],
+      "desc": "monastery in Maçka, Trabzon, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Ku%C5%9Ftul_Monastery",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Norham Castle",
+      "aliases": [],
+      "desc": "partly ruined castle in Northumberland, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Norham_Castle",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rabdentse",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Rabdentse",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tacoma Narrows Bridge",
+      "aliases": [],
+      "desc": "suspension bridge that collapsed in 1940",
+      "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Claudius",
+      "aliases": [],
+      "desc": "large ancient Roman temple in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Claudius",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "temple of Diana",
+      "aliases": [],
+      "desc": "temple in Nîmes, France",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Diana_(N%C3%AEmes)",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of the Nymphs",
+      "aliases": [],
+      "desc": "temple in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_Nymphs",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zähringen castle",
+      "aliases": [],
+      "desc": "castle in Baden-Württemberg, Germany",
+      "url": "https://en.wikipedia.org/wiki/Z%C3%A4hringen_Castle",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Berkhamsted Castle",
+      "aliases": [],
+      "desc": "castle in Berkhamsted, Hertfordshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Berkhamsted_Castle",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brahehus",
+      "aliases": [],
+      "desc": "building in Jönköping Municipality, Jönköping County, Sweden",
+      "url": "https://en.wikipedia.org/wiki/Brahehus",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Etal Castle",
+      "aliases": [],
+      "desc": "Grade I listed castle in Ford, Northumberland, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Etal_Castle",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kaymaklı Monastery",
+      "aliases": [],
+      "desc": "a ruined Armenian Apostolic monastery",
+      "url": "https://en.wikipedia.org/wiki/Kaymakl%C4%B1_Monastery",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lepsius-I Pyramid",
+      "aliases": [],
+      "desc": "smooth-sided pyramid",
+      "url": "https://en.wikipedia.org/wiki/Lepsius_I_Pyramid",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Macellum of Pompeii",
+      "aliases": [],
+      "desc": "mall at the forum of Pompeii",
+      "url": "https://en.wikipedia.org/wiki/Macellum_of_Pompeii",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "New Slains Castle",
+      "aliases": [],
+      "desc": "ruined castle in Aberdeenshire, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/New_Slains_Castle",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ranigat",
+      "aliases": [],
+      "desc": "Buddhist ruins",
+      "url": "https://en.wikipedia.org/wiki/Ranigat",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Saint Nicholas Church",
+      "aliases": [],
+      "desc": "mosque and former church in Lezha, Albania",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Lezh%C3%AB",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sdok Kok Thom",
+      "aliases": [],
+      "desc": "geographical object",
+      "url": "https://en.wikipedia.org/wiki/Sdok_Kok_Thom",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Second Temple of Hera in Paestum",
+      "aliases": [],
+      "desc": "ancient Greek temple",
+      "url": "https://en.wikipedia.org/wiki/Second_Temple_of_Hera_(Paestum)",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ta Nei",
+      "aliases": [],
+      "desc": "Buddhist temple in Siem Reap, Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Ta_Nei",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Ares",
+      "aliases": [],
+      "desc": "temple in the ancient agora of Athens",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Ares",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Heracles",
+      "aliases": [],
+      "desc": "ancient temple in Agrigento, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Heracles,_Agrigento",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vazelon Monastery",
+      "aliases": [],
+      "desc": "monastery in Maçka, Trabzon, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Vazelon_Monastery",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alsnö hus",
+      "aliases": [],
+      "desc": "building in Ekerö Municipality, Stockholm County, Sweden",
+      "url": "https://en.wikipedia.org/wiki/Alsn%C3%B6_hus",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ascension Convent",
+      "aliases": [],
+      "desc": "monastery in Moscow",
+      "url": "https://en.wikipedia.org/wiki/Ascension_Convent",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bhismaknagar ruins",
+      "aliases": [],
+      "desc": "archeological site in Arunachal Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Bhismaknagar",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Burgruine Rauhenstein",
+      "aliases": [],
+      "desc": "Castle ruins in Baden, Lower Austria",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Rauhenstein",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Drususstein",
+      "aliases": [],
+      "desc": "an ancient marble building in Germany",
+      "url": "https://en.wikipedia.org/wiki/Drususstein",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eldena Abbey",
+      "aliases": [],
+      "desc": "former Cistercian monastery in Mecklenburg-Vorpommern, Germany, in ruins",
+      "url": "https://en.wikipedia.org/wiki/Eldena_Abbey",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Faras Cathedral",
+      "aliases": [],
+      "desc": "cathedral in the Lower Nubian city of Faras (Sudan)",
+      "url": "https://en.wikipedia.org/wiki/Faras_Cathedral",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hadleigh Castle",
+      "aliases": [],
+      "desc": "Grade I listed castle in Castle Point, Essex, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Hadleigh_Castle",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "House of Sallust",
+      "aliases": [],
+      "desc": "building in Pompei, Italy",
+      "url": "https://en.wikipedia.org/wiki/House_of_Sallust",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jaulian",
+      "aliases": [],
+      "desc": "Ruin in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Jaulian",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kafir Kot",
+      "aliases": [],
+      "desc": "ruined ancient Hindu temple complex in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Kafir_Kot",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Khornabuji Castle",
+      "aliases": [],
+      "desc": "castle in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Khornabuji_Castle",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kiosk of Qertassi",
+      "aliases": [],
+      "desc": "Egyptian temple",
+      "url": "https://en.wikipedia.org/wiki/Kiosk_of_Qertassi",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kirby Muxloe Castle",
+      "aliases": [],
+      "desc": "unfinished 15th century fortified manor house in Kirby Muxloe, Leicestershire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Kirby_Muxloe_Castle",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leluh",
+      "aliases": [],
+      "desc": "ruined city in Kosrae, Federated States of Micronesia",
+      "url": "https://en.wikipedia.org/wiki/Leluh_archaeological_site",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nava Vihara",
+      "aliases": [],
+      "desc": "Buddhist stupa or monastery near the ancient city of Balkh",
+      "url": "https://en.wikipedia.org/wiki/Naw_Bahar",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shimao",
+      "aliases": [],
+      "desc": "Chinese archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Shimao",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St. Mary’s Church with St. Luke’s Belltower",
+      "aliases": [],
+      "desc": "church and belltower ruins in Bosnia",
+      "url": "https://en.wikipedia.org/wiki/Saint_Mary%27s_Church,_Jajce",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple E at Selinunte",
+      "aliases": [],
+      "desc": "Greek temple of the Doric order",
+      "url": "https://en.wikipedia.org/wiki/Temple_E_(Selinus)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Athena",
+      "aliases": [],
+      "desc": "ancient Greek temple in Syracuse",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Athena_(Syracuse)",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Juno",
+      "aliases": [],
+      "desc": "ancient temple in Agrigento, Sicily, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hera,_Agrigento",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bråborg Castle",
+      "aliases": [],
+      "desc": "Swedish castle ruins",
+      "url": "https://en.wikipedia.org/wiki/Br%C3%A5borg_Castle",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Drisht Castle",
+      "aliases": [],
+      "desc": "cultural heritage monument of Albania",
+      "url": "https://en.wikipedia.org/wiki/Drisht_Castle",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fort Mosque",
+      "aliases": [],
+      "desc": "mosque",
+      "url": "https://en.wikipedia.org/wiki/Castle_Mosque,_Lezh%C3%AB",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ghantai temple",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Ghantai_temple",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Grenfell Tower",
+      "aliases": [],
+      "desc": "residential tower in London known for the 14 June 2017 fire",
+      "url": "https://en.wikipedia.org/wiki/Grenfell_Tower",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kayan Berd",
+      "aliases": [],
+      "desc": "cultural heritage monument of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Kayan_Berd",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Khirbat Umm Burj",
+      "aliases": [],
+      "desc": "village in Mandatory Palestine",
+      "url": "https://en.wikipedia.org/wiki/Khirbat_Umm_Burj",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leonidaion",
+      "aliases": [],
+      "desc": "ancient building in Olympian Zeus sanctuary, Ancient Olympia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Leonidaion",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moyland Castle",
+      "aliases": [],
+      "desc": "castle in Bedburg-Hau, Germany",
+      "url": "https://en.wikipedia.org/wiki/Moyland_Castle",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Palace of Valsain",
+      "aliases": [],
+      "desc": "cultural property in Real Sitio de San Ildefonso, Spain",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Valsain",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Palaestra at Olympia",
+      "aliases": [],
+      "desc": "ancient edifice in Olympia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Palaestra_at_Olympia",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rötteln Castle",
+      "aliases": [],
+      "desc": "castle ruins in Lörrach, Germany",
+      "url": "https://en.wikipedia.org/wiki/R%C3%B6tteln_Castle",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sansana",
+      "aliases": [],
+      "desc": "Israeli settlement in the occupied West Bank",
+      "url": "https://en.wikipedia.org/wiki/Sansana",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Scylletium",
+      "aliases": [],
+      "desc": "human settlement in Borgia, Calabria, Province of Catanzaro, Calabria, Italy",
+      "url": "https://en.wikipedia.org/wiki/Scylletium",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Someries Castle",
+      "aliases": [],
+      "desc": "fortified manor house in Hyde, Bedfordshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Someries_Castle",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stoa Basileios",
+      "aliases": [],
+      "desc": "ancient stoa in Athens",
+      "url": "https://en.wikipedia.org/wiki/Stoa_Basileios",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sutro Baths",
+      "aliases": [],
+      "desc": "large defunct saltwater swimming pool complex in San Francisco",
+      "url": "https://en.wikipedia.org/wiki/Sutro_Baths",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Takwa",
+      "aliases": [],
+      "desc": "ruins of a town on Manda Island in Kenya",
+      "url": "https://en.wikipedia.org/wiki/Takwa",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Athena Pronaia",
+      "aliases": [],
+      "desc": "ancient Greek temple at Delphi, Greece",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Athena_Pronaia",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Älvsborg Fortress",
+      "aliases": [],
+      "desc": "Swedish fortress",
+      "url": "https://en.wikipedia.org/wiki/Old_%C3%84lvsborg",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arch of Septimius Severus (Leptis Magna)",
+      "aliases": [],
+      "desc": "Celebratory monument/triumphal arch in Leptis Magna, Libya",
+      "url": "https://en.wikipedia.org/wiki/Arch_of_Septimius_Severus_(Leptis_Magna)",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ashby de la Zouch Castle",
+      "aliases": [],
+      "desc": "Grade I listed ruins in Ashby-de-la-Zouch, United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Ashby_de_la_Zouch_Castle",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Basra",
+      "aliases": [],
+      "desc": "Archaeological site in Morocco",
+      "url": "https://en.wikipedia.org/wiki/Basra,_Morocco",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bouleuterion of Ancient Olympia",
+      "aliases": [],
+      "desc": "a building inside the archaeological site of Olympia.",
+      "url": "https://en.wikipedia.org/wiki/Bouleuterion_of_Ancient_Olympia",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Burgruine Griffen",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Griffen",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Burgruine Ortenburg",
+      "aliases": [],
+      "desc": "fortification",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Ortenburg",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Burgruine Petersberg",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Petersberg",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bury St Edmunds Abbey",
+      "aliases": [],
+      "desc": "partly ruined abbey in Bury St Edmunds, Suffolk, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Bury_St_Edmunds_Abbey",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Castle of Châteauneuf-du-Pape",
+      "aliases": [],
+      "desc": "castle in France",
+      "url": "https://en.wikipedia.org/wiki/Castle_of_Ch%C3%A2teauneuf-du-Pape",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Castle Sween",
+      "aliases": [],
+      "desc": "stone castle on the eastern shore of Loch Sween, Knapdale",
+      "url": "https://en.wikipedia.org/wiki/Castle_Sween",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Castrum Anderitum",
+      "aliases": [],
+      "desc": "3rd century Roman fort in the province of Britannia",
+      "url": "https://en.wikipedia.org/wiki/Anderitum",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Church of the Holy Apostles of Ani",
+      "aliases": [],
+      "desc": "Armenian Church in Ani",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Apostles_(Ani)",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dalaborg",
+      "aliases": [],
+      "desc": "building in Mellerud Municipality, Västra Götaland County, Sweden",
+      "url": "https://en.wikipedia.org/wiki/Dalaborg",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dillenburger Schloss",
+      "aliases": [],
+      "desc": "former castle and site of Wilhelmsturm in Dillenburg",
+      "url": "https://en.wikipedia.org/wiki/Dillenburg_Castle",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eghegnamor monastery",
+      "aliases": [],
+      "desc": "church building in Çengilli, Kağızman, Kars, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Eghegnamor_Monastery",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "El Caracol, Chichen Itza",
+      "aliases": [],
+      "desc": "Maya observatory in Chichen Itza, Mexico",
+      "url": "https://en.wikipedia.org/wiki/El_Caracol,_Chichen_Itza",
+      "rank": 194,
+      "tier": "rare"
+    },
+    {
+      "name": "Elephant Rock",
+      "aliases": [],
+      "desc": "boulder in Castelsardo",
+      "url": "https://en.wikipedia.org/wiki/Elephant_Rock_(Italy)",
+      "rank": 195,
+      "tier": "rare"
+    },
+    {
+      "name": "Gidleigh Castle",
+      "aliases": [],
+      "desc": "Grade I listed castle in Gidleigh, Devon, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Gidleigh_Castle",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "House of Octavius Quartio",
+      "aliases": [],
+      "desc": "Ancient Roman building in Pompei, Italy",
+      "url": "https://en.wikipedia.org/wiki/House_of_Loreius_Tiburtinus",
+      "rank": 197,
+      "tier": "rare"
+    },
+    {
+      "name": "House of the Centenary",
+      "aliases": [],
+      "desc": "building in Pompei, Italy",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Centenary",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "House of the Prince of Naples",
+      "aliases": [],
+      "desc": "Roman townhouse in Pompeii",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Prince_of_Naples",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "House of the Silver Wedding",
+      "aliases": [],
+      "desc": "archaeological remains of a Roman house in Pompeii",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Silver_Wedding",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "House of the surgeon",
+      "aliases": [],
+      "desc": "building in Pompei, Italy",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Surgeon",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Jarmers Tower",
+      "aliases": [],
+      "desc": "ancient monument in Copenhagen Municipality (96207)",
+      "url": "https://en.wikipedia.org/wiki/Jarmers_Tower",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Karmravank",
+      "aliases": [],
+      "desc": "monastery in Gevaş, Van, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Karmravank",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Katharinenkirche, Nuremberg",
+      "aliases": [],
+      "desc": "church building in Nuremberg, Middle Franconia, Germany",
+      "url": "https://en.wikipedia.org/wiki/Katharinenkirche,_Nuremberg",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Lindholmen Castle",
+      "aliases": [],
+      "desc": "building in Svedala Municipality, Skåne County, Sweden",
+      "url": "https://en.wikipedia.org/wiki/Lindholmen_Castle",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Lipowiec Castle",
+      "aliases": [],
+      "desc": "Kraków Bishops castle in the Polish Jura, southern Poland",
+      "url": "https://en.wikipedia.org/wiki/Lipowiec_Castle",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Näs Castle",
+      "aliases": [],
+      "desc": "building in Jönköping Municipality, Jönköping County, Sweden",
+      "url": "https://en.wikipedia.org/wiki/N%C3%A4s_Castle",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Nydala Abbey",
+      "aliases": [],
+      "desc": "building in Värnamo Municipality, Jönköping County, Sweden",
+      "url": "https://en.wikipedia.org/wiki/Nydala_Abbey",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Pelopion",
+      "aliases": [],
+      "desc": "shrine of Pelops at Olympia",
+      "url": "https://en.wikipedia.org/wiki/Pelopion",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Šabac Fortress",
+      "aliases": [],
+      "desc": "fortress next to Šabac",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0abac_Fortress",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Sandown Castle",
+      "aliases": [],
+      "desc": "former artillery fort constructed by Henry VIII in Sandown, Kent, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Sandown_Castle,_Kent",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Sardis Synagogue",
+      "aliases": [],
+      "desc": "former synagogue in Manisa Province, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Sardis_Synagogue",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Sialkot Fort",
+      "aliases": [],
+      "desc": "ruined fort in Punjab, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Sialkot_Fort",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Sommeregg Castle",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Burg_Sommeregg",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Stegeborg Castle",
+      "aliases": [],
+      "desc": "castle in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Stegeborg_Castle",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Apollo Zoster",
+      "aliases": [],
+      "desc": "ancient Greek temple in Vari-Voula-Vouliagmeni Municipality, Greece",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_Zoster",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "tomb of Baha'al-Halim",
+      "aliases": [],
+      "desc": "ruined tomb in Punjab, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Shrine_of_Baha%27al-Halim",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Wat Lokaya Sutharam",
+      "aliases": [],
+      "desc": "temple ruins in Ayutthaya province, Thailand",
+      "url": "https://en.wikipedia.org/wiki/Wat_Lokayasutharam",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Æbelholt Abbey",
+      "aliases": [],
+      "desc": "former Augustinian monastery in north Zealand, Denmark",
+      "url": "https://en.wikipedia.org/wiki/%C3%86belholt_Abbey",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Aegidienkirche",
+      "aliases": [],
+      "desc": "church ruin in Hannover, Germany",
+      "url": "https://en.wikipedia.org/wiki/Aegidienkirche,_Hanover",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Ardencaple Castle",
+      "aliases": [],
+      "desc": "former castle near Helensburgh",
+      "url": "https://en.wikipedia.org/wiki/Ardencaple_Castle",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Aya Tekla Church",
+      "aliases": [],
+      "desc": "rock church in Silifke, Mersin Province, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Aya_Tekla_Church",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Barabati Fort",
+      "aliases": [],
+      "desc": "Indian fort",
+      "url": "https://en.wikipedia.org/wiki/Barabati_fort",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Borsh Fortress",
+      "aliases": [],
+      "desc": "castle in Albania",
+      "url": "https://en.wikipedia.org/wiki/Borsh_Castle",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Burg Deutschlandsberg",
+      "aliases": [],
+      "desc": "building in Deutschlandsberg, Austria",
+      "url": "https://en.wikipedia.org/wiki/Burg_Deutschlandsberg",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Taggenbrunn",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Taggenbrunn",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Cheonghaejin",
+      "aliases": [],
+      "desc": "historic site (ruins of a garrison)",
+      "url": "https://en.wikipedia.org/wiki/Cheonghaejin",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Chester Roman Amphitheatre",
+      "aliases": [],
+      "desc": "Roman amphitheatre in Chester, Cheshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Chester_Roman_Amphitheatre",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Dartlo church",
+      "aliases": [],
+      "desc": "church building in Akhmeta, Georgia",
+      "url": "https://en.wikipedia.org/wiki/Dartlo_church",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Eirene Residence",
+      "aliases": [],
+      "desc": "ancient building in Plovdiv, Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Domus_Eirene",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Glambæk",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Glamb%C3%A6k",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Hatadage",
+      "aliases": [],
+      "desc": "Relic shrine",
+      "url": "https://en.wikipedia.org/wiki/Hatadage",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Kondapalli Fort",
+      "aliases": [],
+      "desc": "fort in Kondapalli village of Krishna district in Andhra Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Kondapalli_Fort",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Laudegg Castle",
+      "aliases": [],
+      "desc": "Restored castle ruin in Austria",
+      "url": "https://en.wikipedia.org/wiki/Laudegg_Castle",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Monasterio de San Francisco",
+      "aliases": [],
+      "desc": "16th century monastery in Santo Domingo, Dominican Republic",
+      "url": "https://en.wikipedia.org/wiki/Monastery_of_San_Francisco,_Santo_Domingo",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Nymphaeon of Olympia",
+      "aliases": [],
+      "desc": "ruins in Ancient Olympia Municipality, Greece",
+      "url": "https://en.wikipedia.org/wiki/Nymphaeum_(Olympia)",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Obere Burg",
+      "aliases": [],
+      "desc": "castle in Liechtenstein",
+      "url": "https://en.wikipedia.org/wiki/Obere_Burg",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Pettingen Castle",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Pettingen_Castle",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Phra That Phu Pek",
+      "aliases": [],
+      "desc": "wat",
+      "url": "https://en.wikipedia.org/wiki/Phra_That_Phu_Pek",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Prasiae",
+      "aliases": [],
+      "desc": "ruined Spartan port town in Laconia in ancient Greece that was sacked by Athens",
+      "url": "https://en.wikipedia.org/wiki/Prasiae",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Schalun Castle",
+      "aliases": [],
+      "desc": "castle ruin located in the municipality of Vaduz, Liechtenstein",
+      "url": "https://en.wikipedia.org/wiki/Schalun_Castle",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Stabian Baths",
+      "aliases": [],
+      "desc": "public baths at Pompeii located at the intersection of the Via Stabiana and the Via dell'Abbondanza.",
+      "url": "https://en.wikipedia.org/wiki/Stabian_Baths",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Tamdoult",
+      "aliases": [],
+      "desc": "site of Medieval town in Guelmim-Ouad noun, Morocco",
+      "url": "https://en.wikipedia.org/wiki/Tamdoult",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple C",
+      "aliases": [],
+      "desc": "Greek temple at Selinus",
+      "url": "https://en.wikipedia.org/wiki/Temple_C_(Selinus)",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Antas",
+      "aliases": [],
+      "desc": "ancient Carthaginian-Roman temple in the commune of Fluminimaggiore, southern Sardinia, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Antas",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Hercules Gaditanus",
+      "aliases": [],
+      "desc": "Roman temple in Cádiz",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Hercules_Gaditanus",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Juno Caelestis",
+      "aliases": [],
+      "desc": "ancient Roman temple of Dougga",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis_(Dougga)",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Tombs of the Kings of Pontus",
+      "aliases": [],
+      "desc": "tombs in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Tombs_of_the_kings_of_Pontus",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Xhemahallë complex",
+      "aliases": [],
+      "desc": "cultural Monument in Albania",
+      "url": "https://en.wikipedia.org/wiki/Xhemahall%C3%AB_complex",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Aichelberg Castle",
+      "aliases": [],
+      "desc": "building in Wernberg, Austria",
+      "url": "https://en.wikipedia.org/wiki/Aichelberg_Castle",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Amouda",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Amouda",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Anavatos",
+      "aliases": [],
+      "desc": "village in Greece",
+      "url": "https://en.wikipedia.org/wiki/Anavatos",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Aphroditopolis",
+      "aliases": [],
+      "desc": "ancient city of Middle Egypt",
+      "url": "https://en.wikipedia.org/wiki/Busiris_(Aphroditopolis)",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Bagnayr monastery",
+      "aliases": [],
+      "desc": "ruins of Armenian monastery in Kars, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Bagnayr_Monastery",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Balkerne Gate",
+      "aliases": [],
+      "desc": "1st-century Roman gateway in Colchester",
+      "url": "https://en.wikipedia.org/wiki/Balkerne_Gate",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Beit Eshel",
+      "aliases": [],
+      "desc": "defunct Jewish settlement in Mandatory Palestine",
+      "url": "https://en.wikipedia.org/wiki/Beit_Eshel",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Berneck Castle",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Berneck_Castle",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Federaun",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Federaun",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Finkenstein",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Finkenstein",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Senftenberg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Senftenberg",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Canal d'Entreroches",
+      "aliases": [],
+      "desc": "defunct North Sea–Meditteranean Sea waterway",
+      "url": "https://en.wikipedia.org/wiki/Canal_d%27Entreroches",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Cape St George Lighthouse",
+      "aliases": [],
+      "desc": "lighthouse in Jervis Bay Territory, Australia",
+      "url": "https://en.wikipedia.org/wiki/Cape_St_George_Lighthouse",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Echo Stoa",
+      "aliases": [],
+      "desc": "The Echo colonnade was the eastern boundary of the Sacred Altis (precinct) of Olympia",
+      "url": "https://en.wikipedia.org/wiki/Echo_Stoa",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Eskilsø Monastery",
+      "aliases": [],
+      "desc": "ancient monument in Frederikssund Municipality (93289)",
+      "url": "https://en.wikipedia.org/wiki/Eskils%C3%B8_Monastery",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Falkenstein Castle",
+      "aliases": [],
+      "desc": "castle in Lower Austria",
+      "url": "https://en.wikipedia.org/wiki/Falkenstein_Castle_(Lower_Austria)",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Fort Senneville",
+      "aliases": [],
+      "desc": "fort and trading post in Senneville, Quebec, Canada",
+      "url": "https://en.wikipedia.org/wiki/Fort_Senneville",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Grosnez Castle",
+      "aliases": [],
+      "desc": "ruined 14th century castle in Saint Ouen in Jersey",
+      "url": "https://en.wikipedia.org/wiki/Grosnez_Castle",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Habsburg Mansion, Alcsút",
+      "aliases": [],
+      "desc": "Historic house in Alcsút, Hungary",
+      "url": "https://en.wikipedia.org/wiki/Alcs%C3%BAt_Palace",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Haimburg Castle",
+      "aliases": [],
+      "desc": "castle ruin in Carinthia",
+      "url": "https://en.wikipedia.org/wiki/Burg_Haimburg",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Hardenstein Castle",
+      "aliases": [],
+      "desc": "ruined castle in North Rhine-Westphalia, Germany",
+      "url": "https://en.wikipedia.org/wiki/Hardenstein_Castle",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Kaja Castle Ruins",
+      "aliases": [],
+      "desc": "rocca",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Kaja",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Koshoy Korgon",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Koshoy_Korgon",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Lewes Priory",
+      "aliases": [],
+      "desc": "Grade I listed ruins in Lewes, East Sussex, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Lewes_Priory",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Mahmud Ghaznavi Mosque",
+      "aliases": [],
+      "desc": "mosque in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Mahmud_Ghaznavi_Mosque",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Misión El Descanso",
+      "aliases": [],
+      "desc": "Spanish mission in Baja California, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Misi%C3%B3n_El_Descanso",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Old Exe Bridge",
+      "aliases": [],
+      "desc": "ruined medieval bridge in Exeter, Devon, England",
+      "url": "https://en.wikipedia.org/wiki/Old_Exe_Bridge",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Øm Abbey",
+      "aliases": [],
+      "desc": "Cistercian abbey which was in Søhøjlandet, in Denmark",
+      "url": "https://en.wikipedia.org/wiki/%C3%98m_Abbey",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Ouren Castle",
+      "aliases": [],
+      "desc": "ruined castle in Ouren, Belgium",
+      "url": "https://en.wikipedia.org/wiki/Ouren_Castle",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Palace of Sultan Mas'ud III",
+      "aliases": [],
+      "desc": "palace ruins in Ghazni, Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Sultan_Mas%27ud_III",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Prasat Hin Phanom Wan",
+      "aliases": [],
+      "desc": "Khmer Hindu temple",
+      "url": "https://en.wikipedia.org/wiki/Prasat_Phanom_Wan",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Prasat Hin Thanon Hak",
+      "aliases": [],
+      "desc": "Hindu temple in Nakhon Ratchasima, Thailand",
+      "url": "https://en.wikipedia.org/wiki/Prasat_Ban_Thanon_Hak",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Prasat Khao Noi",
+      "aliases": [],
+      "desc": "khmer Hindu temple",
+      "url": "https://en.wikipedia.org/wiki/Prasat_Kao_Noi",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Saint Paul's College, Goa",
+      "aliases": [],
+      "desc": "defunct Jesuit school in Portuguese Goa",
+      "url": "https://en.wikipedia.org/wiki/Saint_Paul%27s_College,_Goa",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Seongjusa",
+      "aliases": [],
+      "desc": "temple site",
+      "url": "https://en.wikipedia.org/wiki/S%C5%8Fngjusa",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Smallpox Hospital",
+      "aliases": [],
+      "desc": "former hospital in New York, United States",
+      "url": "https://en.wikipedia.org/wiki/Smallpox_Hospital",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Stolpe Abbey",
+      "aliases": [],
+      "desc": "monastery",
+      "url": "https://en.wikipedia.org/wiki/Stolpe_Abbey",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Tbeti Monastery",
+      "aliases": [],
+      "desc": "former Georgian Orthodox monastery in Artvin Province, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Tbeti_Monastery",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Tinnahinch Castle",
+      "aliases": [],
+      "desc": "Ruined tower house in County Carlow, Ireland",
+      "url": "https://en.wikipedia.org/wiki/Tinnahinch_Castle",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Tomburg Castle",
+      "aliases": [],
+      "desc": "Castle near Rheinbach, Germany",
+      "url": "https://en.wikipedia.org/wiki/Tomburg_Castle",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Tongoni Ruins",
+      "aliases": [],
+      "desc": "ruins in Tongoni, Tanzania",
+      "url": "https://en.wikipedia.org/wiki/Tongoni_Ruins",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Tvis Abbey",
+      "aliases": [],
+      "desc": "former Cistercian monastery in Denmark",
+      "url": "https://en.wikipedia.org/wiki/Tvis_Abbey",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Weoley Castle",
+      "aliases": [],
+      "desc": "remains of a fortified manor house, in Birmingham, West Midlands, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Weoley_Castle_(house)",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Acuera",
+      "aliases": [],
+      "desc": "town and a province or region in central Florida during the 16th and 17th centuries",
+      "url": "https://en.wikipedia.org/wiki/Acuera",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Agios Sergios",
+      "aliases": [],
+      "desc": "Greek Orthodox monastery near Tirilye, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Medikion_Monastery",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Altar on Mount Ebal",
+      "aliases": [],
+      "desc": "archaeological site in the West Bank",
+      "url": "https://en.wikipedia.org/wiki/Mount_Ebal_site",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Armenian Evangelical Church",
+      "aliases": [],
+      "desc": "church building in Elazığ Province, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Armenian_Evangelical_Church,_El%C3%A2z%C4%B1%C4%9F",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Balquhain Castle",
+      "aliases": [],
+      "desc": "ruined tower house in Aberdeenshire, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Balquhain_Castle",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Bardney Abbey",
+      "aliases": [],
+      "desc": "abbey in Bardney, West Lindsey, Lincolnshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Bardney_Abbey",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Bayraklı Mosque",
+      "aliases": [],
+      "desc": "building in Chios, North Aegean Region, Greece",
+      "url": "https://en.wikipedia.org/wiki/Bayrakli_Mosque,_Chios",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Blaauboschkraal stone ruins",
+      "aliases": [],
+      "desc": "Archaeological site in South Africa",
+      "url": "https://en.wikipedia.org/wiki/Blaauboschkraal_stone_ruins",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Arnulfsfeste",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Moosburg/Arnulfsfeste",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Eppenstein",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Eppenstein",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Gallenstein",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Gallenstein",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Gradenegg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Gradenegg",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Hardegg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Hardegg",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Kollmitz",
+      "aliases": [],
+      "desc": "spur castle",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Kollmitz",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Liebenfels",
+      "aliases": [],
+      "desc": "castle",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Liebenfels",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Reifnitz",
+      "aliases": [],
+      "desc": "Castle in Carinthia, Austria",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Reifnitz",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Starhemberg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Starhemberg",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Burgruine Steinschloß",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Steinschlo%C3%9F",
+      "rank": 310,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Waisenberg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Waisenberg",
+      "rank": 311,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Weidenburg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Weidenburg",
+      "rank": 312,
+      "tier": "deep"
+    },
+    {
+      "name": "Casa degli Epigrammi Greci",
+      "aliases": [],
+      "desc": "Roman townhouse in Pompeii",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Greek_Epigrams",
+      "rank": 313,
+      "tier": "deep"
+    },
+    {
+      "name": "Coupar Angus Abbey",
+      "aliases": [],
+      "desc": "former Cistercian monastery in Scotland",
+      "url": "https://en.wikipedia.org/wiki/Coupar_Angus_Abbey",
+      "rank": 314,
+      "tier": "deep"
+    },
+    {
+      "name": "Da Parbatia",
+      "aliases": [],
+      "desc": "building in India",
+      "url": "https://en.wikipedia.org/wiki/Dah_Parvatiya",
+      "rank": 315,
+      "tier": "deep"
+    },
+    {
+      "name": "Deopahar",
+      "aliases": [],
+      "desc": "Archaeological site in Assam India",
+      "url": "https://en.wikipedia.org/wiki/Deopahar",
+      "rank": 316,
+      "tier": "deep"
+    },
+    {
+      "name": "Dilkusha Kothi",
+      "aliases": [],
+      "desc": "building in Lucknow, India",
+      "url": "https://en.wikipedia.org/wiki/Dilkusha_Kothi",
+      "rank": 317,
+      "tier": "deep"
+    },
+    {
+      "name": "Drégely Castle",
+      "aliases": [],
+      "desc": "Drégely siege",
+      "url": "https://en.wikipedia.org/wiki/Dr%C3%A9gely_Castle",
+      "rank": 318,
+      "tier": "deep"
+    },
+    {
+      "name": "Eglinton Castle",
+      "aliases": [],
+      "desc": "mansion in North Ayrshire, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Eglinton_Castle",
+      "rank": 319,
+      "tier": "deep"
+    },
+    {
+      "name": "Elevador de Aguas de Gordejuela",
+      "aliases": [],
+      "desc": "Pumping station in Canary Islands, Spain",
+      "url": "https://en.wikipedia.org/wiki/Elevador_de_Aguas_de_Gordejuela",
+      "rank": 320,
+      "tier": "deep"
+    },
+    {
+      "name": "Fort Komenda",
+      "aliases": [],
+      "desc": "material cultural heritage site in Ghana",
+      "url": "https://en.wikipedia.org/wiki/Fort_Komenda",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Frauenstein Castle",
+      "aliases": [],
+      "desc": "castle ruin in Saxony, Germany",
+      "url": "https://en.wikipedia.org/wiki/Frauenstein_Castle_(Ore_Mountains)",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Fulfinum",
+      "aliases": [],
+      "desc": "Roman settlement on the island of Krk in Croatia",
+      "url": "https://en.wikipedia.org/wiki/Fulfinum",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Grand Mosque Banbhore",
+      "aliases": [],
+      "desc": "remains of a mosque in Sindh, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Jamia_Masjid,_Banbhore",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Gyeongju Chunyang Bridge and Woljeong Bridge",
+      "aliases": [],
+      "desc": "Korean cultural heritage item (two bridges)",
+      "url": "https://en.wikipedia.org/wiki/Woljeonggyo",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Hospital San Nicolás de Bari",
+      "aliases": [],
+      "desc": "hospital in the Dominican Republic",
+      "url": "https://en.wikipedia.org/wiki/Hospital_San_Nicol%C3%A1s_de_Bari",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "House of the Orchard",
+      "aliases": [],
+      "desc": "house in Pompeii",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Orchard",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Iron Bridge",
+      "aliases": [],
+      "desc": "former bridge that crossed the Daugava river in Riga, the capital of Latvia",
+      "url": "https://en.wikipedia.org/wiki/Iron_Bridge,_Riga",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Kamieniec Castle",
+      "aliases": [],
+      "desc": "castle in Odrzykoń, Poland",
+      "url": "https://en.wikipedia.org/wiki/Kamieniec_Castle",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Karavul castle",
+      "aliases": [],
+      "desc": "defunct castle in Moldova",
+      "url": "https://en.wikipedia.org/wiki/Kalaur_Castle",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Kfar Bar'am",
+      "aliases": [],
+      "desc": "archaeological site in Israel",
+      "url": "https://en.wikipedia.org/wiki/Kfar_Bar%27am_synagogue",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "King Narai's Palace",
+      "aliases": [],
+      "desc": "17th-century palace in Thailand",
+      "url": "https://en.wikipedia.org/wiki/King_Narai%27s_Palace",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Kwiambana",
+      "aliases": [],
+      "desc": "Nigerian Forest Reserve and UNESCO Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Kwiambana",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Machara Castle",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Machara_Castle",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Mariager Abbey",
+      "aliases": [],
+      "desc": "former Bridgettine abbey in Denmark",
+      "url": "https://en.wikipedia.org/wiki/Mariager_Abbey",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Migdal Synagogue",
+      "aliases": [],
+      "desc": "Archaeology site in Israel of ancient Magdala,",
+      "url": "https://en.wikipedia.org/wiki/Migdal_Synagogue",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Ming Zuling",
+      "aliases": [],
+      "desc": "grave mound and tomb complex for the grandfather, great-grandfather, and great-great-grandfather of the Hongwu Emperor of the M...",
+      "url": "https://en.wikipedia.org/wiki/Ming_Ancestors_Mausoleum",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Mithraeum, Dura-Europos",
+      "aliases": [],
+      "desc": "temple to Mithras discovered in the ruins at Dura-Europos Syria",
+      "url": "https://en.wikipedia.org/wiki/Mithraeum_of_Dura-Europos",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Monastery of St. Simeon Stylites the Younger",
+      "aliases": [],
+      "desc": "Monastery in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Simeon_Stylites_the_Younger",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Montaigle Castle",
+      "aliases": [],
+      "desc": "castle in Wallonia",
+      "url": "https://en.wikipedia.org/wiki/Montaigle_Castle",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Nikolai Chapel",
+      "aliases": [],
+      "desc": "church ruin in Hanover, Germany",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas%27_Chapel,_Hanover",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Nissanka Latha Mandapaya",
+      "aliases": [],
+      "desc": "structure in Polonnaruwa, Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Nissanka_Latha_Mandapaya",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Paramonov Warehouses",
+      "aliases": [],
+      "desc": "an architectural monument in Rostov-on-Don",
+      "url": "https://en.wikipedia.org/wiki/Paramonov_Warehouses",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Polonnaruwa Vatadage",
+      "aliases": [],
+      "desc": "Ancient structure in Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Polonnaruwa_Vatadage",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Potosí",
+      "aliases": [],
+      "desc": "ruins in Tachira, Venezuela",
+      "url": "https://en.wikipedia.org/wiki/Potosi,_Venezuela",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Pungnaptoseong",
+      "aliases": [],
+      "desc": "remains (wall) of a fortress in Seoul",
+      "url": "https://en.wikipedia.org/wiki/P%27ungnapt%27os%C5%8Fng",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Rabenstein Castle",
+      "aliases": [],
+      "desc": "castle in Carinthia",
+      "url": "https://en.wikipedia.org/wiki/Rabenstein_Castle_(Carinthia)",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Saaleck Castle",
+      "aliases": [],
+      "desc": "castle ruin in Saxony-Anhalt, Germany",
+      "url": "https://en.wikipedia.org/wiki/Saaleck_Castle",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "San Martín de Albelda",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/San_Mart%C3%ADn_de_Albelda",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Sher Garhi Palace",
+      "aliases": [],
+      "desc": "former palace in Srinagar, India",
+      "url": "https://en.wikipedia.org/wiki/Sher_Garhi_Palace",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Sirsukh",
+      "aliases": [],
+      "desc": "ruins of ancient city, at Taxila",
+      "url": "https://en.wikipedia.org/wiki/Sirsukh",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Slot Heemstede",
+      "aliases": [],
+      "desc": "castle in the Netherlands, now demolished",
+      "url": "https://en.wikipedia.org/wiki/Heemstede_Castle",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Stenberga Castle",
+      "aliases": [],
+      "desc": "castle ruins in Masku, Finland",
+      "url": "https://en.wikipedia.org/wiki/Stenberga_Castle",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Sumatar Harabesi",
+      "aliases": [],
+      "desc": "ruins",
+      "url": "https://en.wikipedia.org/wiki/Sumatar_Harabesi",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Synagogue in the Agora of Athens",
+      "aliases": [],
+      "desc": "synagogue in Athens Municipality, Greece",
+      "url": "https://en.wikipedia.org/wiki/Synagogue_in_the_Agora_of_Athens",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Tarset Castle",
+      "aliases": [],
+      "desc": "ruin near Tarset in Northumberland, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Tarset_Castle",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Téléscaphe",
+      "aliases": [],
+      "desc": "Underwater cable way in France",
+      "url": "https://en.wikipedia.org/wiki/T%C3%A9l%C3%A9scaphe",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple F",
+      "aliases": [],
+      "desc": "Doric order temple at Selinunte likely dating to the sixth century BC",
+      "url": "https://en.wikipedia.org/wiki/Temple_F_(Selinus)",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Atargatis",
+      "aliases": [],
+      "desc": "temple located in block H2 at Dura-Europos, situated next to the Temple of Artemis",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Atargatis",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of the Emperors (Ephesus)",
+      "aliases": [],
+      "desc": "temple constructed on two-storied substructions to the west of the State Agora in Ephesus",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_Sebastoi",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of the Obelisks",
+      "aliases": [],
+      "desc": "temple in Byblos",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_Obelisks",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "The Egg, Beirut",
+      "aliases": [],
+      "desc": "unfinished cinema structure in Beirut, Lebanon",
+      "url": "https://en.wikipedia.org/wiki/The_Egg,_Beirut",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Theobalds House",
+      "aliases": [],
+      "desc": "ruined stately home and palace near Cheshunt in Hertfordshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Theobalds_House",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Üçayak",
+      "aliases": [],
+      "desc": "church building in Taburoğlu, Turkey",
+      "url": "https://en.wikipedia.org/wiki/%C3%9C%C3%A7ayak_Byzantine_Church",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Wat Chang Kham",
+      "aliases": [],
+      "desc": "Buddhist temple ruins in Chiang Mai province, Thailand",
+      "url": "https://en.wikipedia.org/wiki/Wat_Chang_Kham",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Wat Phra Ram",
+      "aliases": [],
+      "desc": "Buddhist temple ruins in Ayutthaya province, Thailand",
+      "url": "https://en.wikipedia.org/wiki/Wat_Phra_Ram",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Wingfield Manor",
+      "aliases": [],
+      "desc": "ruined manor house in Derbyshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Wingfield_Manor",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Altenstein Castle",
+      "aliases": [],
+      "desc": "castle ruin in Maroldsweisach, Bavaria",
+      "url": "https://en.wikipedia.org/wiki/Altenstein_Castle_(Lower_Franconia)",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Gutrat",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Gutrat",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Hartneidstein",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Hartneidstein",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Hieburg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Hieburg",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Liemberg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Liemberg",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Prägrad",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Pr%C3%A4grad_Castle",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Rundersburg",
+      "aliases": [],
+      "desc": "rocca",
+      "url": "https://en.wikipedia.org/wiki/Rundersburg_Castle",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Burgruine Steuerberg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Steuerberg",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Cambusnethan House",
+      "aliases": [],
+      "desc": "country house in North Lanarkshire, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Cambusnethan_House",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Cameria",
+      "aliases": [],
+      "desc": "ancient city in Italy",
+      "url": "https://en.wikipedia.org/wiki/Cameria",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Frauenburg",
+      "aliases": [],
+      "desc": "castle ruin",
+      "url": "https://en.wikipedia.org/wiki/Frauenburg_(castle)",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Kuwabara Castle",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Kuwabara_Castle",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Montquintin Castle",
+      "aliases": [],
+      "desc": "castle in Wallonia",
+      "url": "https://en.wikipedia.org/wiki/Montquintin_Castle",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Poilvache Castle",
+      "aliases": [],
+      "desc": "castle in Wallonia",
+      "url": "https://en.wikipedia.org/wiki/Poilvache_Castle",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Ruine Klöch",
+      "aliases": [],
+      "desc": "Castle in Austria",
+      "url": "https://en.wikipedia.org/wiki/Ruine_Kl%C3%B6ch",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Solberga Abbey",
+      "aliases": [],
+      "desc": "Cistercian nunnery in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Solberga_Abbey",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Tempelherrenhaus",
+      "aliases": [],
+      "desc": "venue in Park an der Ilm, Weimar, Germany",
+      "url": "https://en.wikipedia.org/wiki/Tempelherrenhaus,_Weimar",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Warden's House",
+      "aliases": [],
+      "desc": "building",
+      "url": "https://en.wikipedia.org/wiki/Warden%27s_House_(Alcatraz_Island)",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Winchester Palace",
+      "aliases": [],
+      "desc": "twelfth-century palace in London",
+      "url": "https://en.wikipedia.org/wiki/Winchester_Palace",
+      "rank": 386,
+      "tier": "deep"
+    }
+  ]
+}

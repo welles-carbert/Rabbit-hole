@@ -1,0 +1,1192 @@
+{
+  "id": "paradoxes",
+  "prompt": "Name a famous paradox",
+  "topic": "Weird Science",
+  "answers": [
+    {
+      "name": "Schrödinger's cat",
+      "aliases": [],
+      "desc": "thought experiment",
+      "url": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Fermi paradox",
+      "aliases": [],
+      "desc": "apparent contradiction between the lack of evidence and high probability estimates for the existence of extraterrestrial civili...",
+      "url": "https://en.wikipedia.org/wiki/Fermi_paradox",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "twin paradox",
+      "aliases": [],
+      "desc": "thought experiment in special relativity",
+      "url": "https://en.wikipedia.org/wiki/Twin_paradox",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Russell's paradox",
+      "aliases": [],
+      "desc": "paradox in set theory concerning the set of all sets not containing themselves",
+      "url": "https://en.wikipedia.org/wiki/Russell%27s_paradox",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Zeno's paradoxes",
+      "aliases": [],
+      "desc": "set of philosophical problems",
+      "url": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Ship of Theseus",
+      "aliases": [],
+      "desc": "thought experiment concerning the continuity of identity of an item which has all its parts replaced",
+      "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+      "rank": 6,
+      "tier": "gem",
+      "fact": "Plutarch asked whether a ship with every single plank replaced is still the same ship."
+    },
+    {
+      "name": "Buridan's ass",
+      "aliases": [],
+      "desc": "philosophical paradox regarding free will",
+      "url": "https://en.wikipedia.org/wiki/Buridan%27s_ass",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "The Peter Principle",
+      "aliases": [],
+      "desc": "book and concept by Laurence J. Peter that states that people in a hierarchy tend to rise to \"a level of respective incompetence\"",
+      "url": "https://en.wikipedia.org/wiki/Peter_principle",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Giffen good",
+      "aliases": [],
+      "desc": "product that people consume more of as the price rises",
+      "url": "https://en.wikipedia.org/wiki/Giffen_good",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "liar paradox",
+      "aliases": [],
+      "desc": "statement of a liar who states that they are lying: for instance, declaring that \"I am lying\" or \"everything I say is false\"",
+      "url": "https://en.wikipedia.org/wiki/Liar_paradox",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Jevons paradox",
+      "aliases": [],
+      "desc": "economical theory that increased efficiency in use of a resource also tends to increase consumption of that resource",
+      "url": "https://en.wikipedia.org/wiki/Jevons_paradox",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "omnipotence paradox",
+      "aliases": [],
+      "desc": "a family of paradoxes that arise with some understandings of the term omnipotent",
+      "url": "https://en.wikipedia.org/wiki/Omnipotence_paradox",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Hilbert's paradox of the Grand Hotel",
+      "aliases": [],
+      "desc": "thought experiment proposed by David Hilbert",
+      "url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "resource curse",
+      "aliases": [],
+      "desc": "economic theory that wealth of resources slows national growth",
+      "url": "https://en.wikipedia.org/wiki/Resource_curse",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Simpson's paradox",
+      "aliases": [],
+      "desc": "phenomenon in probability and statistics, in which a trend appears in several different groups of data but disappears or revers...",
+      "url": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "sorites paradox",
+      "aliases": [],
+      "desc": "paradox that a heap of sand and a heap of sand minus one grain is also a heap, then one grain of sand is a heap",
+      "url": "https://en.wikipedia.org/wiki/Sorites_paradox",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "black hole information paradox",
+      "aliases": [],
+      "desc": "scientific question of whether information can disappear in a black hole",
+      "url": "https://en.wikipedia.org/wiki/Black_hole_information_paradox",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Braess's paradox",
+      "aliases": [],
+      "desc": "proposed explanation for how trying to improve traffic flow actually has the reverse effect",
+      "url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "buttered cat paradox",
+      "aliases": [],
+      "desc": "joke",
+      "url": "https://en.wikipedia.org/wiki/Buttered_cat_paradox",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "raven paradox",
+      "aliases": [],
+      "desc": "philosophical paradox: why is it that observing a black raven is evidence for “all ravens are black”, but observing a nonblack...",
+      "url": "https://en.wikipedia.org/wiki/Raven_paradox",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Veblen effect",
+      "aliases": [],
+      "desc": "Luxury good for which the demand increases as the price increases",
+      "url": "https://en.wikipedia.org/wiki/Veblen_good",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "missing square puzzle",
+      "aliases": [],
+      "desc": "optical illusion used in mathematics",
+      "url": "https://en.wikipedia.org/wiki/Missing_square_puzzle",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Arrow's impossibility theorem",
+      "aliases": [],
+      "desc": "Result that no ranked-choice system is spoilerproof",
+      "url": "https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "coastline paradox",
+      "aliases": [],
+      "desc": "counterintuitive observation that the coastline of a landmass does not have a well-defined length",
+      "url": "https://en.wikipedia.org/wiki/Coastline_paradox",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "temporal paradox",
+      "aliases": [],
+      "desc": "theoretical paradox resulting from time travel",
+      "url": "https://en.wikipedia.org/wiki/Temporal_paradox",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "voting paradox (Condorcet)",
+      "aliases": [],
+      "desc": "Marquis de Condorcet's observation regarding times when voters' collective preferences are cyclic, even when voters' individual...",
+      "url": "https://en.wikipedia.org/wiki/Condorcet_paradox",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "St. Petersburg paradox",
+      "aliases": [],
+      "desc": "paradox involving a game with repeated coin flipping",
+      "url": "https://en.wikipedia.org/wiki/St._Petersburg_paradox",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "faint young Sun paradox",
+      "aliases": [],
+      "desc": "apparent mystery that the early Earth seems to have had liquid water, even though the young Sun was less bright, thus presumabl...",
+      "url": "https://en.wikipedia.org/wiki/Faint_young_Sun_paradox",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "unexpected hanging paradox",
+      "aliases": [],
+      "desc": "paradox about a person's expectations about the timing of a future event which they are told will occur at an unexpected time",
+      "url": "https://en.wikipedia.org/wiki/Unexpected_hanging_paradox",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "French paradox",
+      "aliases": [],
+      "desc": "catchphrase for the apparent paradox that French people have a low incidence of heart disease while consuming many saturated fats",
+      "url": "https://en.wikipedia.org/wiki/French_paradox",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "paradox of Achilles and the tortoise",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Achilles_and_the_Tortoise",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Abilene paradox",
+      "aliases": [],
+      "desc": "social phenomenon in which a group of people collectively decide on a course of action that is counter to the preferences of ma...",
+      "url": "https://en.wikipedia.org/wiki/Abilene_paradox",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "barber paradox",
+      "aliases": [],
+      "desc": "colloquial version of Russell’s paradox: does a barber, who shaves all those — and those only — who do not shave themselves, sh...",
+      "url": "https://en.wikipedia.org/wiki/Barber_paradox",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "hydrostatic paradox",
+      "aliases": [],
+      "desc": "observation that the pressure depends only on the depth and not on the quantity of liquid",
+      "url": "https://en.wikipedia.org/wiki/Hydrostatic_paradox",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "paradox of value",
+      "aliases": [],
+      "desc": "the value of a good is determined by the value of its most important use to someone",
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_value",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bertrand paradox",
+      "aliases": [],
+      "desc": "problem within the classical interpretation of probability theory: what is the probability that a randomly chosen chord on a ci...",
+      "url": "https://en.wikipedia.org/wiki/Bertrand_paradox_(probability)",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Epimenides paradox",
+      "aliases": [],
+      "desc": "logical paradox involving self-reference",
+      "url": "https://en.wikipedia.org/wiki/Epimenides_paradox",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cantor's paradox",
+      "aliases": [],
+      "desc": "paradox in naïve set theory that there is no set of all cardinal numbers",
+      "url": "https://en.wikipedia.org/wiki/Cantor%27s_paradox",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "paradox of thrift",
+      "aliases": [],
+      "desc": "economic paradox that an increase in autonomous saving decreases aggregate demand and thus gross output, which will in turn low...",
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "catch-22",
+      "aliases": [],
+      "desc": "situation in which an individual cannot or is incapable of avoiding a problem because of contradictory constraints or rules",
+      "url": "https://en.wikipedia.org/wiki/Catch-22_(logic)",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Newcomb's problem",
+      "aliases": [],
+      "desc": "thought experiment about a game involving a reliable predictor of the player’s actions",
+      "url": "https://en.wikipedia.org/wiki/Newcomb%27s_problem",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Curry's paradox",
+      "aliases": [],
+      "desc": "a paradox in which an arbitrary claim F is proved from the mere existence of a sentence C that says of itself “If C, then F”",
+      "url": "https://en.wikipedia.org/wiki/Curry%27s_paradox",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leontief paradox",
+      "aliases": [],
+      "desc": "econometric finding",
+      "url": "https://en.wikipedia.org/wiki/Leontief_paradox",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Triffin dilemma",
+      "aliases": [],
+      "desc": "conflict of economic interests that arises between short-term domestic and long-term international objectives for countries who...",
+      "url": "https://en.wikipedia.org/wiki/Triffin_dilemma",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "interesting number paradox",
+      "aliases": [],
+      "desc": "logical contradiction in which every possible solution to the problem is exempt: if there were some uninteresting natural numbe...",
+      "url": "https://en.wikipedia.org/wiki/Interesting_number_paradox",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ladder paradox",
+      "aliases": [],
+      "desc": "thought experiment in special relativity",
+      "url": "https://en.wikipedia.org/wiki/Ladder_paradox",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peto's paradox",
+      "aliases": [],
+      "desc": "biological observation of cancer rate not correlating with number of cells in an organism",
+      "url": "https://en.wikipedia.org/wiki/Peto%27s_paradox",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "all horses are the same color",
+      "aliases": [],
+      "desc": "paradox arising from an incorrect proof by mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/All_horses_are_the_same_color",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Burali-Forti paradox",
+      "aliases": [],
+      "desc": "paradox demonstrating that the class of all ordinal numbers Ω cannot be a set, since if it were, it would be an ordinal, thus a...",
+      "url": "https://en.wikipedia.org/wiki/Burali-Forti_paradox",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Levinthal's paradox",
+      "aliases": [],
+      "desc": "paradox that the number of possible protein-folding configurations is too large, so that it is impossible that the lowest-energ...",
+      "url": "https://en.wikipedia.org/wiki/Levinthal%27s_paradox",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "potato paradox",
+      "aliases": [],
+      "desc": "veridical paradox",
+      "url": "https://en.wikipedia.org/wiki/Potato_paradox",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "d'Alembert's paradox",
+      "aliases": [],
+      "desc": "hydrodynamic theorem",
+      "url": "https://en.wikipedia.org/wiki/D%27Alembert%27s_paradox",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Grelling–Nelson paradox",
+      "aliases": [],
+      "desc": "self-referential paradox: is the word “heterological” (defined as referring to a word that does not describe itself) heterologi...",
+      "url": "https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "paradox of the Court",
+      "aliases": [],
+      "desc": "paradox originating in ancient Greece, often cited for humorous purposes to signal the \"race of speciosity\" between forensic an...",
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_the_Court",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Allais paradox",
+      "aliases": [],
+      "desc": "apparent violation of the predictions of expected utility theory",
+      "url": "https://en.wikipedia.org/wiki/Allais_paradox",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "productivity paradox",
+      "aliases": [],
+      "desc": "paradox",
+      "url": "https://en.wikipedia.org/wiki/Productivity_paradox",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bentley's paradox",
+      "aliases": [],
+      "desc": "cosmological paradox involving gravity",
+      "url": "https://en.wikipedia.org/wiki/Bentley%27s_paradox",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Berry paradox",
+      "aliases": [],
+      "desc": "self-referential paradox",
+      "url": "https://en.wikipedia.org/wiki/Berry_paradox",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ehrenfest paradox",
+      "aliases": [],
+      "desc": "paradox involving the impossibility of a rotating rigid disk in special relativity",
+      "url": "https://en.wikipedia.org/wiki/Ehrenfest_paradox",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Berkson's paradox",
+      "aliases": [],
+      "desc": "tendency to misinterpret statistical experiments involving conditional probabilities",
+      "url": "https://en.wikipedia.org/wiki/Berkson%27s_paradox",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Easterlin paradox",
+      "aliases": [],
+      "desc": "empirical paradox that point in time happiness varies with income but over time happiness does not",
+      "url": "https://en.wikipedia.org/wiki/Easterlin_paradox",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ellsberg paradox",
+      "aliases": [],
+      "desc": "paradox in decision theory",
+      "url": "https://en.wikipedia.org/wiki/Ellsberg_paradox",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Galileo's paradox",
+      "aliases": [],
+      "desc": "not all numbers are squares, so all the numbers, including both squares and non-squares, must be more numerous than just the sq...",
+      "url": "https://en.wikipedia.org/wiki/Galileo%27s_paradox",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Loschmidt's paradox",
+      "aliases": [],
+      "desc": "in physics, the apparent contradiction that time-irreversible macrophysics arises from time-symmetric microphysics",
+      "url": "https://en.wikipedia.org/wiki/Loschmidt%27s_paradox",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yablo's paradox",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Yablo%27s_paradox",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aristotle's wheel paradox",
+      "aliases": [],
+      "desc": "paradox",
+      "url": "https://en.wikipedia.org/wiki/Aristotle%27s_wheel_paradox",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "coin rotation paradox",
+      "aliases": [],
+      "desc": "apparent absurdity in rolling a coin along its edge",
+      "url": "https://en.wikipedia.org/wiki/Coin_rotation_paradox",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "gender-equality paradox",
+      "aliases": [],
+      "desc": "concept in psychology and sociology",
+      "url": "https://en.wikipedia.org/wiki/Gender-equality_paradox",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lucas paradox",
+      "aliases": [],
+      "desc": "observation on flow of capital",
+      "url": "https://en.wikipedia.org/wiki/Lucas_paradox",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pinocchio paradox",
+      "aliases": [],
+      "desc": "liar Paradox",
+      "url": "https://en.wikipedia.org/wiki/Pinocchio_paradox",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Klein paradox",
+      "aliases": [],
+      "desc": "Quantum phenomena",
+      "url": "https://en.wikipedia.org/wiki/Klein_paradox",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Observer's paradox",
+      "aliases": [],
+      "desc": "phenomenon influenced by observer's presence",
+      "url": "https://en.wikipedia.org/wiki/Observer%27s_paradox",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "paradox of hedonism",
+      "aliases": [],
+      "desc": "philosophical paradox, problem of the utilitarianism",
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_hedonism",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Parrondo's paradox",
+      "aliases": [],
+      "desc": "paradox in game theory in which a combination of losing strategies becomes a winning strategy",
+      "url": "https://en.wikipedia.org/wiki/Parrondo%27s_paradox",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Skolem's paradox",
+      "aliases": [],
+      "desc": "the paradox that there are countable models of theories that assert the existence of uncountable sets",
+      "url": "https://en.wikipedia.org/wiki/Skolem%27s_paradox",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "When a white horse is not a horse",
+      "aliases": [],
+      "desc": "paradox in Chinese philosophy",
+      "url": "https://en.wikipedia.org/wiki/White_Horse_Dialogue",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Alabama paradox",
+      "aliases": [],
+      "desc": "apportionment paradox",
+      "url": "https://en.wikipedia.org/wiki/Alabama_paradox",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Algol paradox",
+      "aliases": [],
+      "desc": "a paradoxical situation when elements of a binary star seem to evolve in discord with the established theories of stellar evolu...",
+      "url": "https://en.wikipedia.org/wiki/Algol_paradox",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Bertrand's box paradox",
+      "aliases": [],
+      "desc": "mathematical paradox",
+      "url": "https://en.wikipedia.org/wiki/Bertrand%27s_box_paradox",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "ignore all rules",
+      "aliases": [],
+      "desc": "Wikipedia rule to set aside other rules",
+      "url": "https://en.wikipedia.org/wiki/Ignore_all_rules",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Moore's paradox",
+      "aliases": [],
+      "desc": "philosophical paradox concerning the apparent absurdity involved in asserting a sentence like \"It is raining, but I do not beli...",
+      "url": "https://en.wikipedia.org/wiki/Moore%27s_paradox",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "new riddle of induction",
+      "aliases": [],
+      "desc": "philosophical paradox of induction: defining “grue” to mean “green till 2030, blue afterward”, past observations seem to valida...",
+      "url": "https://en.wikipedia.org/wiki/New_riddle_of_induction",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "rebound effect",
+      "aliases": [],
+      "desc": "increase in consumption following energy or resource savings",
+      "url": "https://en.wikipedia.org/wiki/Rebound_effect_(conservation)",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Downs' paradox of voting",
+      "aliases": [],
+      "desc": "the paradox that larger the electorate, the less each vote matters",
+      "url": "https://en.wikipedia.org/wiki/Downs%27_paradox_of_voting",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Inventor's paradox",
+      "aliases": [],
+      "desc": "Solving a problem by solving a larger problem",
+      "url": "https://en.wikipedia.org/wiki/Inventor%27s_paradox",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Buridan's bridge",
+      "aliases": [],
+      "desc": "Logical paradox",
+      "url": "https://en.wikipedia.org/wiki/Buridan%27s_bridge",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "Hydra effect",
+      "aliases": [],
+      "desc": "paradox originating from the Greek legend of the Lernaean Hydra",
+      "url": "https://en.wikipedia.org/wiki/Hydra_effect",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "liberal paradox",
+      "aliases": [],
+      "desc": "in economic theory, the claim that no social system can simultaneously ① be committed to at least a minimal sense of freedom, ②...",
+      "url": "https://en.wikipedia.org/wiki/Liberal_paradox",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "barbershop paradox",
+      "aliases": [],
+      "desc": "logical paradox",
+      "url": "https://en.wikipedia.org/wiki/Barbershop_paradox",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Cramer's paradox",
+      "aliases": [],
+      "desc": "the statement that the number of points of intersection of two planar higher-order curves can be greater than the number of arb...",
+      "url": "https://en.wikipedia.org/wiki/Cramer%27s_paradox",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "heat death paradox",
+      "aliases": [],
+      "desc": "paradox relating to fate of universe",
+      "url": "https://en.wikipedia.org/wiki/Heat_death_paradox",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "lottery paradox",
+      "aliases": [],
+      "desc": "paradox that, while it is reasonable to believe that any particular lottery ticket won’t win, it is unreasonable to believe tha...",
+      "url": "https://en.wikipedia.org/wiki/Lottery_paradox",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "paradox of analysis",
+      "aliases": [],
+      "desc": "Philosophical paradox by G. E. Moore",
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_analysis",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "sad clown paradox",
+      "aliases": [],
+      "desc": "association between comedy and mental disorders such as depression and anxiety",
+      "url": "https://en.wikipedia.org/wiki/Sad_clown_paradox",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "card paradox",
+      "aliases": [],
+      "desc": "a variant of the liar paradox constructed by Philip Jourdain",
+      "url": "https://en.wikipedia.org/wiki/Card_paradox",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Grossman-Stiglitz Paradox",
+      "aliases": [],
+      "desc": "economic paradox on market efficiency",
+      "url": "https://en.wikipedia.org/wiki/Grossman%E2%80%93Stiglitz_paradox",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Irresistible force paradox",
+      "aliases": [],
+      "desc": "what happens when an unstoppable force meets an immovable object?",
+      "url": "https://en.wikipedia.org/wiki/Irresistible_force_paradox",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Penney's game",
+      "aliases": [],
+      "desc": "coin game",
+      "url": "https://en.wikipedia.org/wiki/Penney%27s_game",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "teletransportation paradox",
+      "aliases": [],
+      "desc": "a thought experiment on the philosophy of identity",
+      "url": "https://en.wikipedia.org/wiki/Teletransportation_paradox",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "Bonini's paradox",
+      "aliases": [],
+      "desc": "paradox that the more complete a model of a complex system becomes, the more incomprehensible it is, and vice versa",
+      "url": "https://en.wikipedia.org/wiki/Bonini%27s_paradox",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "chain store paradox",
+      "aliases": [],
+      "desc": "apparent game theory paradox involving the chain store game, where a \"deterrence strategy\" appears optimal instead of the backw...",
+      "url": "https://en.wikipedia.org/wiki/Chainstore_paradox",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "Cuomo's paradox",
+      "aliases": [],
+      "desc": "observation of factors associated with disease prevention which have the opposite association with disease survival",
+      "url": "https://en.wikipedia.org/wiki/Cuomo%27s_paradox",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "drinker paradox",
+      "aliases": [],
+      "desc": "apparent logical paradox",
+      "url": "https://en.wikipedia.org/wiki/Drinker_paradox",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Fitch's paradox of knowability",
+      "aliases": [],
+      "desc": "modal logic paradox where the following propositions are contradictory: (A) knowledge implies truth, (B) knowing a conjunction...",
+      "url": "https://en.wikipedia.org/wiki/Fitch%27s_paradox_of_knowability",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Gray's paradox",
+      "aliases": [],
+      "desc": "paradox about the speed versus muscle mass of dolphins",
+      "url": "https://en.wikipedia.org/wiki/Gray%27s_paradox",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Icarus paradox",
+      "aliases": [],
+      "desc": "neologism in economics",
+      "url": "https://en.wikipedia.org/wiki/Icarus_paradox",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Kleene–Rosser paradox",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Kleene%E2%80%93Rosser_paradox",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "Plato's beard",
+      "aliases": [],
+      "desc": "paradox that \"nonbeing must in some sense be, otherwise what is it that there is not?\"; so named by W. V. O. Quine because \"it...",
+      "url": "https://en.wikipedia.org/wiki/Plato%27s_beard",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "proton radius puzzle",
+      "aliases": [],
+      "desc": "unanswered problem in physics",
+      "url": "https://en.wikipedia.org/wiki/Proton_radius_puzzle",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "Stein's example",
+      "aliases": [],
+      "desc": "phenomenon of joint estimation sometimes being strictly better than serial estimation across parameters",
+      "url": "https://en.wikipedia.org/wiki/Stein%27s_example",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "Andromeda paradox",
+      "aliases": [],
+      "desc": "philosophical paradox resulting from special relativity theory",
+      "url": "https://en.wikipedia.org/wiki/Andromeda_paradox",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "cool tropics paradox",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Cool_tropics_paradox",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "discursive dilemma",
+      "aliases": [],
+      "desc": "paradox in social choice theory",
+      "url": "https://en.wikipedia.org/wiki/Doctrinal_paradox",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "Hooper's paradox",
+      "aliases": [],
+      "desc": "Optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Hooper%27s_paradox",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "Lindley's paradox",
+      "aliases": [],
+      "desc": "Statistical paradox",
+      "url": "https://en.wikipedia.org/wiki/Lindley%27s_paradox",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "Lombard's paradox",
+      "aliases": [],
+      "desc": "paradoxical muscular contraction in humans",
+      "url": "https://en.wikipedia.org/wiki/Lombard%27s_paradox",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "Mandeville's paradox",
+      "aliases": [],
+      "desc": "paradoxical Philosophy",
+      "url": "https://en.wikipedia.org/wiki/Mandeville%27s_paradox",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "obesity paradox",
+      "aliases": [],
+      "desc": "medical hypothesis which holds that obesity may be protective and associated with greater survival in certain groups of people",
+      "url": "https://en.wikipedia.org/wiki/Obesity_paradox",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "paradox of competition",
+      "aliases": [],
+      "desc": "economics concept",
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_competition",
+      "rank": 119,
+      "tier": "rare"
+    },
+    {
+      "name": "paradox of fiction",
+      "aliases": [],
+      "desc": "paradox",
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_fiction",
+      "rank": 120,
+      "tier": "deep"
+    },
+    {
+      "name": "Quine's paradox",
+      "aliases": [],
+      "desc": "logical paradox concerning truth values",
+      "url": "https://en.wikipedia.org/wiki/Quine%27s_paradox",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "Siegel's Paradox",
+      "aliases": [],
+      "desc": "financial phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Siegel%27s_paradox",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "Tristram Shandy paradox",
+      "aliases": [],
+      "desc": "paradox by Bertrand Russell",
+      "url": "https://en.wikipedia.org/wiki/Tristram_Shandy_paradox",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "Willpower paradox",
+      "aliases": [],
+      "desc": "idea of receiving better results through less direct focus",
+      "url": "https://en.wikipedia.org/wiki/Willpower_paradox",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "apportionment paradox",
+      "aliases": [],
+      "desc": "Pathological behavior by an apportionment rule",
+      "url": "https://en.wikipedia.org/wiki/Apportionment_paradox",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "Borel–Kolmogorov paradox",
+      "aliases": [],
+      "desc": "Conditional probability paradox",
+      "url": "https://en.wikipedia.org/wiki/Borel%E2%80%93Kolmogorov_paradox",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "chessboard paradox",
+      "aliases": [],
+      "desc": "mathematical paradox and logic puzzle",
+      "url": "https://en.wikipedia.org/wiki/Chessboard_paradox",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Lerner paradox",
+      "aliases": [],
+      "desc": "economical paradox",
+      "url": "https://en.wikipedia.org/wiki/Lerner_paradox",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Metabasis paradox",
+      "aliases": [],
+      "desc": "apparent contradiction in Aristotle's Poetics",
+      "url": "https://en.wikipedia.org/wiki/Metabasis_paradox",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "Metzler paradox",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Metzler_paradox",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Mossman-Pacey paradox",
+      "aliases": [],
+      "desc": "paradox about attractiveness and fertility",
+      "url": "https://en.wikipedia.org/wiki/Mossman%E2%80%93Pacey_paradox",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "Ostrogorski's paradox",
+      "aliases": [],
+      "desc": "Voting paradox",
+      "url": "https://en.wikipedia.org/wiki/Ostrogorski%27s_paradox",
+      "rank": 132,
+      "tier": "deep"
+    },
+    {
+      "name": "quantum Cheshire cat",
+      "aliases": [],
+      "desc": "quantum paradox",
+      "url": "https://en.wikipedia.org/wiki/Quantum_Cheshire_cat",
+      "rank": 133,
+      "tier": "deep"
+    },
+    {
+      "name": "Ross–Littlewood paradox",
+      "aliases": [],
+      "desc": "abstract mathematics problem",
+      "url": "https://en.wikipedia.org/wiki/Ross%E2%80%93Littlewood_paradox",
+      "rank": 134,
+      "tier": "deep"
+    },
+    {
+      "name": "temperature paradox",
+      "aliases": [],
+      "desc": "logical paradox: “the temperature is 90; the temperature is rising; thus, 90 is rising”",
+      "url": "https://en.wikipedia.org/wiki/Temperature_paradox",
+      "rank": 135,
+      "tier": "deep"
+    },
+    {
+      "name": "throw away paradox",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Throw_away_paradox",
+      "rank": 136,
+      "tier": "deep"
+    },
+    {
+      "name": "Denny's paradox",
+      "aliases": [],
+      "desc": "Question of animal locomotion on water",
+      "url": "https://en.wikipedia.org/wiki/Denny%27s_paradox",
+      "rank": 137,
+      "tier": "deep"
+    },
+    {
+      "name": "Fredkin's paradox",
+      "aliases": [],
+      "desc": "unable to correlate the difference between two options, and find it difficult deciding between them.",
+      "url": "https://en.wikipedia.org/wiki/Fredkin%27s_paradox",
+      "rank": 138,
+      "tier": "deep"
+    },
+    {
+      "name": "Gender paradox",
+      "aliases": [],
+      "desc": "Attested sociolinguistic relationship between gender and language change",
+      "url": "https://en.wikipedia.org/wiki/Gender_paradox_(sociolinguistics)",
+      "rank": 139,
+      "tier": "deep"
+    },
+    {
+      "name": "Grim Reaper paradox",
+      "aliases": [],
+      "desc": "paradox involving infinity",
+      "url": "https://en.wikipedia.org/wiki/Grim_Reaper_paradox",
+      "rank": 140,
+      "tier": "deep"
+    },
+    {
+      "name": "movement paradox",
+      "aliases": [],
+      "desc": "grammar",
+      "url": "https://en.wikipedia.org/wiki/Movement_paradox",
+      "rank": 141,
+      "tier": "deep"
+    },
+    {
+      "name": "No-no paradox",
+      "aliases": [],
+      "desc": "Semantic paradox",
+      "url": "https://en.wikipedia.org/wiki/No%E2%80%93no_paradox",
+      "rank": 142,
+      "tier": "deep"
+    },
+    {
+      "name": "Painlevé paradox",
+      "aliases": [],
+      "desc": "Paradox from inconsistencies in friction models",
+      "url": "https://en.wikipedia.org/wiki/Painlev%C3%A9_paradox",
+      "rank": 143,
+      "tier": "deep"
+    },
+    {
+      "name": "Polanyi’s paradox",
+      "aliases": [],
+      "desc": "philosophical theory",
+      "url": "https://en.wikipedia.org/wiki/Polanyi%27s_paradox",
+      "rank": 144,
+      "tier": "deep"
+    },
+    {
+      "name": "Proebsting's paradox",
+      "aliases": [],
+      "desc": "gambling paradox",
+      "url": "https://en.wikipedia.org/wiki/Proebsting%27s_paradox",
+      "rank": 145,
+      "tier": "deep"
+    },
+    {
+      "name": "Satisfaction paradox",
+      "aliases": [],
+      "desc": "Phenomenon where negative circumstances have little impact on well-being",
+      "url": "https://en.wikipedia.org/wiki/Satisfaction_paradox",
+      "rank": 146,
+      "tier": "deep"
+    },
+    {
+      "name": "Sayre's paradox",
+      "aliases": [],
+      "desc": "problem in handwriting recognition",
+      "url": "https://en.wikipedia.org/wiki/Sayre%27s_paradox",
+      "rank": 147,
+      "tier": "deep"
+    },
+    {
+      "name": "Taeuber Paradox",
+      "aliases": [],
+      "desc": "paradox in demography",
+      "url": "https://en.wikipedia.org/wiki/Taeuber_Paradox",
+      "rank": 148,
+      "tier": "deep"
+    }
+  ]
+}

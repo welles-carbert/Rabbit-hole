@@ -1,0 +1,215 @@
+{
+  "id": "game-consoles",
+  "prompt": "Name a video game console",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "Xbox Series X and Series S",
+      "aliases": [],
+      "desc": "home video game consoles developed by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Atari 5200",
+      "aliases": [],
+      "desc": "home video game console",
+      "url": "https://en.wikipedia.org/wiki/Atari_5200",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Atari 7800",
+      "aliases": [],
+      "desc": "home video game console",
+      "url": "https://en.wikipedia.org/wiki/Atari_7800",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "ColecoVision",
+      "aliases": [],
+      "desc": "1982 second generation home video-game console",
+      "url": "https://en.wikipedia.org/wiki/ColecoVision",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Apple Pippin",
+      "aliases": [],
+      "desc": "multimedia electronics platform by Apple",
+      "url": "https://en.wikipedia.org/wiki/Apple_Pippin",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Magnavox Odyssey 2",
+      "aliases": [],
+      "desc": "home video game console developed by Philips",
+      "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey_2",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "PC-FX",
+      "aliases": [],
+      "desc": "home video game console released by NEC in 1994",
+      "url": "https://en.wikipedia.org/wiki/PC-FX",
+      "rank": 7,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Super Game Boy",
+      "aliases": [],
+      "desc": "add-on for the Super NES video game console",
+      "url": "https://en.wikipedia.org/wiki/Super_Game_Boy",
+      "rank": 8,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cassette Vision",
+      "aliases": [],
+      "desc": "second-generation home video game console released by Epoch Co. in 1981",
+      "url": "https://en.wikipedia.org/wiki/Cassette_Vision",
+      "rank": 9,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Entex Adventure Vision",
+      "aliases": [],
+      "desc": "tabletop game console",
+      "url": "https://en.wikipedia.org/wiki/Entex_Adventure_Vision",
+      "rank": 10,
+      "tier": "uncommon"
+    },
+    {
+      "name": "New Nintendo 2DS XL",
+      "aliases": [],
+      "desc": "handheld video game console",
+      "url": "https://en.wikipedia.org/wiki/New_Nintendo_2DS_XL",
+      "rank": 11,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tomy Tutor",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/Tomy_Tutor",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "V.Flash",
+      "aliases": [],
+      "desc": "educational home video game console",
+      "url": "https://en.wikipedia.org/wiki/V.Flash",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "V.Smile",
+      "aliases": [],
+      "desc": "educational home video game console released by VTech in 2004",
+      "url": "https://en.wikipedia.org/wiki/V.Smile",
+      "rank": 14,
+      "tier": "rare"
+    },
+    {
+      "name": "VTech CreatiVision",
+      "aliases": [],
+      "desc": "home video game console",
+      "url": "https://en.wikipedia.org/wiki/VTech_CreatiVision",
+      "rank": 15,
+      "tier": "rare"
+    },
+    {
+      "name": "VTech Socrates",
+      "aliases": [],
+      "desc": "educational home video game console",
+      "url": "https://en.wikipedia.org/wiki/VTech_Socrates",
+      "rank": 16,
+      "tier": "rare"
+    },
+    {
+      "name": "Cybiko",
+      "aliases": [],
+      "desc": "Handheld game console and PDA",
+      "url": "https://en.wikipedia.org/wiki/Cybiko",
+      "rank": 17,
+      "tier": "rare"
+    },
+    {
+      "name": "Ping-O-Tronic",
+      "aliases": [],
+      "desc": "Pong home console",
+      "url": "https://en.wikipedia.org/wiki/Ping-O-Tronic",
+      "rank": 18,
+      "tier": "rare"
+    },
+    {
+      "name": "ZX Spectrum Vega",
+      "aliases": [],
+      "desc": "home game console based on the ZX Spectrum home computer",
+      "url": "https://en.wikipedia.org/wiki/ZX_Spectrum_Vega",
+      "rank": 19,
+      "tier": "rare"
+    },
+    {
+      "name": "Brick Game",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Brick_Game",
+      "rank": 20,
+      "tier": "rare"
+    },
+    {
+      "name": "Bandai RX-78",
+      "aliases": [],
+      "desc": "computational model",
+      "url": "https://en.wikipedia.org/wiki/Bandai_RX-78",
+      "rank": 21,
+      "tier": "rare"
+    },
+    {
+      "name": "Famicom Data Recorder",
+      "aliases": [],
+      "desc": "data cassette recorder",
+      "url": "https://en.wikipedia.org/wiki/Famicom_Data_Recorder",
+      "rank": 22,
+      "tier": "deep"
+    },
+    {
+      "name": "Nex Playground",
+      "aliases": [],
+      "desc": "Video game console",
+      "url": "https://en.wikipedia.org/wiki/Nex_Playground",
+      "rank": 23,
+      "tier": "deep"
+    },
+    {
+      "name": "Xbox 360 S",
+      "aliases": [],
+      "desc": "model of Xbox 360",
+      "url": "https://en.wikipedia.org/wiki/Xbox_360_s",
+      "rank": 24,
+      "tier": "deep"
+    },
+    {
+      "name": "Retro Duo",
+      "aliases": [],
+      "desc": "home game console",
+      "url": "https://en.wikipedia.org/wiki/Retro_Duo",
+      "rank": 25,
+      "tier": "deep"
+    },
+    {
+      "name": "Super Game Boy 2",
+      "aliases": [],
+      "desc": "add-on for the Super NES video game console",
+      "url": "https://en.wikipedia.org/wiki/Super_Game_Boy_2",
+      "rank": 26,
+      "tier": "deep"
+    }
+  ]
+}

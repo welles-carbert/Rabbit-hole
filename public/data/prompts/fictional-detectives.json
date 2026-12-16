@@ -1,0 +1,776 @@
+{
+  "id": "fictional-detectives",
+  "prompt": "Name a fictional detective",
+  "topic": "Crime & Capers",
+  "answers": [
+    {
+      "name": "Batman",
+      "aliases": [],
+      "desc": "fictional character in DC Comics",
+      "url": "https://en.wikipedia.org/wiki/Batman",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Hercule Poirot",
+      "aliases": [],
+      "desc": "fictional Belgian detective by Agatha Christie",
+      "url": "https://en.wikipedia.org/wiki/Hercule_Poirot",
+      "rank": 2,
+      "tier": "gem",
+      "fact": "He is the only fictional character to receive a front-page obituary in The New York Times."
+    },
+    {
+      "name": "Miss Marple",
+      "aliases": [],
+      "desc": "fictional character appearing in Agatha Christie's crime novels",
+      "url": "https://en.wikipedia.org/wiki/Miss_Marple",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "C. Auguste Dupin",
+      "aliases": [],
+      "desc": "fictional French crime-solver created by Edgar Allan Poe",
+      "url": "https://en.wikipedia.org/wiki/C._Auguste_Dupin",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Light Yagami",
+      "aliases": [],
+      "desc": "main character of the anime and manga Death Note",
+      "url": "https://en.wikipedia.org/wiki/Light_Yagami",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Father Brown",
+      "aliases": [],
+      "desc": "fictional priest-detective created by British writer G.K. Chesterton",
+      "url": "https://en.wikipedia.org/wiki/Father_Brown",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Inspector Lestrade",
+      "aliases": [],
+      "desc": "fictional character in Sherlock Holmes stories",
+      "url": "https://en.wikipedia.org/wiki/Inspector_Lestrade",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Shinichi Kudo",
+      "aliases": [],
+      "desc": "fictional character from Case Closed",
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Kudo",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Nancy Drew",
+      "aliases": [],
+      "desc": "fictional character in a juvenile mystery series created by the Stratemeyer Syndicate publisher under the collective pseudonym...",
+      "url": "https://en.wikipedia.org/wiki/Nancy_Drew",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Velma Dinkley",
+      "aliases": [],
+      "desc": "fictional character from the Scooby-Doo universe",
+      "url": "https://en.wikipedia.org/wiki/Velma_Dinkley",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Inspector Japp",
+      "aliases": [],
+      "desc": "fictional character from the Hercule Poirot novels by Agatha Christie",
+      "url": "https://en.wikipedia.org/wiki/Inspector_Japp",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Jason Todd",
+      "aliases": [],
+      "desc": "fictional character in DC Comics",
+      "url": "https://en.wikipedia.org/wiki/Jason_Todd",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Kurt Wallander",
+      "aliases": [],
+      "desc": "fictional character created by Swedish crime writer Henning Mankell",
+      "url": "https://en.wikipedia.org/wiki/Kurt_Wallander",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "The Shadow",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/The_Shadow",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Harry Callahan",
+      "aliases": [],
+      "desc": "fictional character in the Dirty Harry film series",
+      "url": "https://en.wikipedia.org/wiki/Dirty_Harry_(character)",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Harry Hole",
+      "aliases": [],
+      "desc": "main character in a series of crime novels written by Norwegian author Jo Nesbø",
+      "url": "https://en.wikipedia.org/wiki/Harry_Hole",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Mello",
+      "aliases": [],
+      "desc": "fictional character from Death Note",
+      "url": "https://en.wikipedia.org/wiki/Mello_(Death_Note)",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Question",
+      "aliases": [],
+      "desc": "fictional superhero",
+      "url": "https://en.wikipedia.org/wiki/Question_(character)",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Erast Fandorin",
+      "aliases": [],
+      "desc": "fictional Russian detective created by Boris Akunin",
+      "url": "https://en.wikipedia.org/wiki/Erast_Fandorin",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Green Hornet",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Green_Hornet",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Parker Pyne",
+      "aliases": [],
+      "desc": "fictional human",
+      "url": "https://en.wikipedia.org/wiki/Parker_Pyne",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Patrick Jane",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Jane",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Near",
+      "aliases": [],
+      "desc": "fictional character from Death Note",
+      "url": "https://en.wikipedia.org/wiki/Near_(Death_Note)",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Spirit",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/The_Spirit_(character)",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bruce Wayne",
+      "aliases": [],
+      "desc": "Character in The Dark Knight trilogy",
+      "url": "https://en.wikipedia.org/wiki/Bruce_Wayne_(Dark_Knight_trilogy)",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Terry McGinnis",
+      "aliases": [],
+      "desc": "DC animated character",
+      "url": "https://en.wikipedia.org/wiki/Batman_(Terry_McGinnis)",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Doc Savage",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Doc_Savage",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salvo Montalbano",
+      "aliases": [],
+      "desc": "fictional character by Andrea Camilleri",
+      "url": "https://en.wikipedia.org/wiki/Salvo_Montalbano",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mr. Harley Quin",
+      "aliases": [],
+      "desc": "fictional human",
+      "url": "https://en.wikipedia.org/wiki/Mr._Harley_Quin",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Misty Knight",
+      "aliases": [],
+      "desc": "fictional character in Marvel Comics",
+      "url": "https://en.wikipedia.org/wiki/Misty_Knight",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paul Temple",
+      "aliases": [],
+      "desc": "character",
+      "url": "https://en.wikipedia.org/wiki/Paul_Temple",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ratonhnaké꞉ton",
+      "aliases": [],
+      "desc": "character in Assassin's Creed",
+      "url": "https://en.wikipedia.org/wiki/Connor_(Assassin%27s_Creed)",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Watson Amelia",
+      "aliases": [],
+      "desc": "English-language virtual YouTuber",
+      "url": "https://en.wikipedia.org/wiki/Amelia_Watson_(streamer)",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alex Cross",
+      "aliases": [],
+      "desc": "fictional character created by James Patterson",
+      "url": "https://en.wikipedia.org/wiki/Alex_Cross_(character)",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arno Dorian",
+      "aliases": [],
+      "desc": "Assassin’s Creed character",
+      "url": "https://en.wikipedia.org/wiki/Arno_Dorian",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Inspector Morse",
+      "aliases": [],
+      "desc": "fictional character in crime novels by Colin Dexter",
+      "url": "https://en.wikipedia.org/wiki/Inspector_Morse",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lew Archer",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Lew_Archer",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Donald Cragen",
+      "aliases": [],
+      "desc": "character in the TV series Law & Order",
+      "url": "https://en.wikipedia.org/wiki/Donald_Cragen",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Horst Schimanski",
+      "aliases": [],
+      "desc": "character in the German television series Tatort",
+      "url": "https://en.wikipedia.org/wiki/Horst_Schimanski",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kathy Kane",
+      "aliases": [],
+      "desc": "character appearing in DC Comics",
+      "url": "https://en.wikipedia.org/wiki/Kathy_Kane",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dick Gumshoe",
+      "aliases": [],
+      "desc": "Ace Attorney character",
+      "url": "https://en.wikipedia.org/wiki/Dick_Gumshoe",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mr. A",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Mr._A",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sandman",
+      "aliases": [],
+      "desc": "Fictional DC Comics character",
+      "url": "https://en.wikipedia.org/wiki/Sandman_(Wesley_Dodds)",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sexton Blake",
+      "aliases": [],
+      "desc": "character who appeared in numerous penny dreadfuls",
+      "url": "https://en.wikipedia.org/wiki/Sexton_Blake",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tom Barnaby",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Tom_Barnaby",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Avenger",
+      "aliases": [],
+      "desc": "fictional pulp-magazine character",
+      "url": "https://en.wikipedia.org/wiki/Avenger_(pulp-magazine_character)",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bernie Rhodenbarr",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Bernie_Rhodenbarr",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chief Inspector Armand Gamache",
+      "aliases": [],
+      "desc": "main character in mystery novel series",
+      "url": "https://en.wikipedia.org/wiki/Chief_Inspector_Armand_Gamache",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crimson Avenger",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Crimson_Avenger_(Lee_Travis)",
+      "rank": 49,
+      "tier": "rare"
+    },
+    {
+      "name": "Dr. Thorndyke",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Dr._Thorndyke",
+      "rank": 50,
+      "tier": "rare"
+    },
+    {
+      "name": "Drury Lane",
+      "aliases": [],
+      "desc": "fictional detective, retired actor",
+      "url": "https://en.wikipedia.org/wiki/Drury_Lane_(character)",
+      "rank": 51,
+      "tier": "rare"
+    },
+    {
+      "name": "Elliot Stabler",
+      "aliases": [],
+      "desc": "Fictional character on Law and order",
+      "url": "https://en.wikipedia.org/wiki/Elliot_Stabler",
+      "rank": 52,
+      "tier": "rare"
+    },
+    {
+      "name": "Flambeau",
+      "aliases": [],
+      "desc": "character created by G. K. Chesterton",
+      "url": "https://en.wikipedia.org/wiki/Flambeau_(character)",
+      "rank": 53,
+      "tier": "rare"
+    },
+    {
+      "name": "Goro Akechi",
+      "aliases": [],
+      "desc": "fictional character from Persona 5",
+      "url": "https://en.wikipedia.org/wiki/Goro_Akechi",
+      "rank": 54,
+      "tier": "rare"
+    },
+    {
+      "name": "Kalinda Sharma",
+      "aliases": [],
+      "desc": "fictional character from the television series The Good Wife",
+      "url": "https://en.wikipedia.org/wiki/Kalinda_Sharma",
+      "rank": 55,
+      "tier": "rare"
+    },
+    {
+      "name": "Kyoko Kirigiri",
+      "aliases": [],
+      "desc": "main character from the Danganronpa video game series",
+      "url": "https://en.wikipedia.org/wiki/Kyoko_Kirigiri",
+      "rank": 56,
+      "tier": "rare"
+    },
+    {
+      "name": "Mike Logan",
+      "aliases": [],
+      "desc": "character in the TV series Law & Order",
+      "url": "https://en.wikipedia.org/wiki/Mike_Logan_(Law_%26_Order)",
+      "rank": 57,
+      "tier": "rare"
+    },
+    {
+      "name": "Naoto Shirogane",
+      "aliases": [],
+      "desc": "fictional character from Persona 4",
+      "url": "https://en.wikipedia.org/wiki/Naoto_Shirogane",
+      "rank": 58,
+      "tier": "rare"
+    },
+    {
+      "name": "Roderick Alleyn",
+      "aliases": [],
+      "desc": "fictional detective",
+      "url": "https://en.wikipedia.org/wiki/Roderick_Alleyn",
+      "rank": 59,
+      "tier": "rare"
+    },
+    {
+      "name": "Takeshi Kovacs",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Takeshi_Kovacs",
+      "rank": 60,
+      "tier": "rare"
+    },
+    {
+      "name": "Yusaku Kudo",
+      "aliases": [],
+      "desc": "fictional character from Case Closed",
+      "url": "https://en.wikipedia.org/wiki/Yusaku_Kudo",
+      "rank": 61,
+      "tier": "rare"
+    },
+    {
+      "name": "Yusuke Urameshi",
+      "aliases": [],
+      "desc": "Yu Yu Hakusho character",
+      "url": "https://en.wikipedia.org/wiki/Yusuke_Urameshi",
+      "rank": 62,
+      "tier": "rare"
+    },
+    {
+      "name": "Alonzo Harris",
+      "aliases": [],
+      "desc": "character in the film Training Day",
+      "url": "https://en.wikipedia.org/wiki/Alonzo_Harris_(character)",
+      "rank": 63,
+      "tier": "rare"
+    },
+    {
+      "name": "Anthony Gethryn",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Gethryn",
+      "rank": 64,
+      "tier": "rare"
+    },
+    {
+      "name": "Aveline de Grandpré",
+      "aliases": [],
+      "desc": "Assassin’s Creed character",
+      "url": "https://en.wikipedia.org/wiki/Aveline_de_Grandpr%C3%A9",
+      "rank": 65,
+      "tier": "rare"
+    },
+    {
+      "name": "Bony",
+      "aliases": [],
+      "desc": "the main character in Arthur Upfield's novels (spelt \"Boney\" in the 1971 television series)",
+      "url": "https://en.wikipedia.org/wiki/Bony_(character)",
+      "rank": 66,
+      "tier": "rare"
+    },
+    {
+      "name": "Dan Turpin",
+      "aliases": [],
+      "desc": "comics character",
+      "url": "https://en.wikipedia.org/wiki/Dan_Turpin",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "Harrison Wells",
+      "aliases": [],
+      "desc": "fictional character from the television series The Flash",
+      "url": "https://en.wikipedia.org/wiki/Harrison_Wells",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Humphrey Goodman",
+      "aliases": [],
+      "desc": "fictional police detective from the television series Death in Paradise and Beyond Paradise",
+      "url": "https://en.wikipedia.org/wiki/Humphrey_Goodman",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "Judex",
+      "aliases": [],
+      "desc": "comics character",
+      "url": "https://en.wikipedia.org/wiki/Judex",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "Leon Clifton",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Leon_Clifton",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "Lord Darcy",
+      "aliases": [],
+      "desc": "fictional detective",
+      "url": "https://en.wikipedia.org/wiki/Lord_Darcy_(character)",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "Phantom Lady",
+      "aliases": [],
+      "desc": "fictional superheroine",
+      "url": "https://en.wikipedia.org/wiki/Phantom_Lady",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Rock",
+      "aliases": [],
+      "desc": "manga character",
+      "url": "https://en.wikipedia.org/wiki/Rock_(manga)",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "Takayuki Yagami",
+      "aliases": [],
+      "desc": "Protagonist of the 2018 video game Judgment",
+      "url": "https://en.wikipedia.org/wiki/Takayuki_Yagami",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Arnold Flass",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Arnold_John_Flass",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Brett Mahoney",
+      "aliases": [],
+      "desc": "Fictional Comic Book Character",
+      "url": "https://en.wikipedia.org/wiki/Brett_Mahoney",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Carmen Sandiego",
+      "aliases": [],
+      "desc": "fictional human",
+      "url": "https://en.wikipedia.org/wiki/Carmen_Sandiego_(character)",
+      "rank": 78,
+      "tier": "deep"
+    },
+    {
+      "name": "Ed Traxler",
+      "aliases": [],
+      "desc": "fictional character from The Terminator",
+      "url": "https://en.wikipedia.org/wiki/Ed_Traxler",
+      "rank": 79,
+      "tier": "deep"
+    },
+    {
+      "name": "Elsbeth Tascioni",
+      "aliases": [],
+      "desc": "fictional character from the television series The Good Wife",
+      "url": "https://en.wikipedia.org/wiki/Elsbeth_Tascioni",
+      "rank": 80,
+      "tier": "deep"
+    },
+    {
+      "name": "Eve Dallas",
+      "aliases": [],
+      "desc": "fictional character from In Death",
+      "url": "https://en.wikipedia.org/wiki/Eve_Dallas",
+      "rank": 81,
+      "tier": "deep"
+    },
+    {
+      "name": "Greyshirt",
+      "aliases": [],
+      "desc": "comic book character",
+      "url": "https://en.wikipedia.org/wiki/Greyshirt",
+      "rank": 82,
+      "tier": "deep"
+    },
+    {
+      "name": "Honey West",
+      "aliases": [],
+      "desc": "fictional private detective from novels by Gloria and Forest Fickling",
+      "url": "https://en.wikipedia.org/wiki/Honey_West",
+      "rank": 83,
+      "tier": "deep"
+    },
+    {
+      "name": "Mark Shaw",
+      "aliases": [],
+      "desc": "comics character",
+      "url": "https://en.wikipedia.org/wiki/Manhunter_(Mark_Shaw)",
+      "rank": 84,
+      "tier": "deep"
+    },
+    {
+      "name": "Max Carrados",
+      "aliases": [],
+      "desc": "fictional character in works by Ernest Bramah",
+      "url": "https://en.wikipedia.org/wiki/Max_Carrados",
+      "rank": 85,
+      "tier": "deep"
+    },
+    {
+      "name": "Max Greevey",
+      "aliases": [],
+      "desc": "character in the TV series Law & Order",
+      "url": "https://en.wikipedia.org/wiki/Max_Greevey",
+      "rank": 86,
+      "tier": "deep"
+    },
+    {
+      "name": "Melchior Wakenstede",
+      "aliases": [],
+      "desc": "fictional character created by Indrek Hargla",
+      "url": "https://en.wikipedia.org/wiki/Melchior_Wakenstede",
+      "rank": 87,
+      "tier": "deep"
+    },
+    {
+      "name": "Pan Samochodzik",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Pan_Samochodzik",
+      "rank": 88,
+      "tier": "deep"
+    },
+    {
+      "name": "Phil Cerreta",
+      "aliases": [],
+      "desc": "character in the TV series Law & Order",
+      "url": "https://en.wikipedia.org/wiki/Phil_Cerreta",
+      "rank": 89,
+      "tier": "deep"
+    },
+    {
+      "name": "Rose Psychic",
+      "aliases": [],
+      "desc": "fictional character in DC Comics",
+      "url": "https://en.wikipedia.org/wiki/Rose_Psychic",
+      "rank": 90,
+      "tier": "deep"
+    },
+    {
+      "name": "Shabor Dasgupta",
+      "aliases": [],
+      "desc": "fictional detective",
+      "url": "https://en.wikipedia.org/wiki/Shabor_Dasgupta",
+      "rank": 91,
+      "tier": "deep"
+    },
+    {
+      "name": "Space Ranger",
+      "aliases": [],
+      "desc": "Fictional comic book character",
+      "url": "https://en.wikipedia.org/wiki/Space_Ranger",
+      "rank": 92,
+      "tier": "deep"
+    },
+    {
+      "name": "Speed Saunders",
+      "aliases": [],
+      "desc": "DC Comics character",
+      "url": "https://en.wikipedia.org/wiki/Speed_Saunders",
+      "rank": 93,
+      "tier": "deep"
+    },
+    {
+      "name": "Tenida",
+      "aliases": [],
+      "desc": "fictitious character of Bengali liturature",
+      "url": "https://en.wikipedia.org/wiki/Tenida",
+      "rank": 94,
+      "tier": "deep"
+    },
+    {
+      "name": "Togusa",
+      "aliases": [],
+      "desc": "fictional character from Ghost in the Shell",
+      "url": "https://en.wikipedia.org/wiki/Togusa",
+      "rank": 95,
+      "tier": "deep"
+    },
+    {
+      "name": "Willoughby Kipling",
+      "aliases": [],
+      "desc": "DC Comics / Vertigo Comics fictional character",
+      "url": "https://en.wikipedia.org/wiki/Willoughby_Kipling",
+      "rank": 96,
+      "tier": "deep"
+    }
+  ]
+}

@@ -1,16 +1,10 @@
-import { HoleAnswer } from "../types/content";
+import { PromptAnswer } from "../types/content";
 
 export type MatchOutcome =
-  | { status: "exact"; answer: HoleAnswer }
-  | { status: "fuzzy"; answer: HoleAnswer }
+  | { status: "exact"; answer: PromptAnswer }
+  | { status: "fuzzy"; answer: PromptAnswer }
   | { status: "none" };
 
-/**
- * Normalize both input and candidates:
- * lowercase -> strip accents -> replace & with "and" -> remove all characters
- * except letters, digits and spaces -> collapse spaces -> trim ->
- * remove a leading "the ", "a " or "an ".
- */
 export function normalizeText(raw: string): string {
   return raw
     .toLowerCase()
@@ -52,15 +46,16 @@ export function allowedFuzzyDistance(candidateLength: number): number {
   return 2;
 }
 
-export function matchAnswer(input: string, answers: HoleAnswer[]): MatchOutcome {
+export function matchAnswer(
+  input: string,
+  answers: PromptAnswer[]
+): MatchOutcome {
   const normInput = normalizeText(input);
 
-  // Reject empty or single-character inputs; allow 2-char exact matches (e.g. "Io", "Up", "U2")
   if (normInput.length < 2) {
     return { status: "none" };
   }
 
-  // Rule 1: Exact match against normalized name or any normalized alias
   for (const answer of answers) {
     const candidates = [answer.name, ...(answer.aliases ?? [])];
     for (const candidate of candidates) {
@@ -71,15 +66,12 @@ export function matchAnswer(input: string, answers: HoleAnswer[]): MatchOutcome 
     }
   }
 
-  // Inputs shorter than 3 characters never fuzzy match
   if (normInput.length < 3) {
     return { status: "none" };
   }
 
-  // Rule 2: Fuzzy match via Levenshtein distance against name and aliases
-  // Pick the unique closest fuzzy match (if tied on best distance among multiple answers, do not guess)
   let bestDistance = Infinity;
-  let bestMatches: HoleAnswer[] = [];
+  let bestMatches: PromptAnswer[] = [];
 
   for (const answer of answers) {
     const candidates = [answer.name, ...(answer.aliases ?? [])];

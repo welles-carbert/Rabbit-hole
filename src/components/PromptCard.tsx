@@ -1,244 +1,222 @@
 import React, { useEffect, useRef, useState } from "react";
-import { MAX_GUESSES_PER_PROMPT, ROUND_SIZE } from "../config";
+import { PROMPT_DURATION_SECONDS, ROUND_SIZE } from "../config";
 import { matchAnswer } from "../lib/match";
-import { maskMostCommonClue } from "../lib/scoring";
-import { HoleAnswer, HoleLevel } from "../types/content";
+import { PromptAnswer, PromptFile } from "../types/content";
 
 interface PromptCardProps {
-  level: HoleLevel;
-  levelIndex: number;
+  promptFile: PromptFile;
+  promptIndex: number;
+  isPracticeMode?: boolean;
   onResolved: (payload: {
     playerInput: string;
-    matchedAnswer: HoleAnswer | null;
-    outOfGuesses: boolean;
+    matchedAnswer: PromptAnswer | null;
+    timedOut: boolean;
+    skipped: boolean;
   }) => void;
 }
 
+const DURATION_MS = PROMPT_DURATION_SECONDS * 1000;
+
 export const PromptCard: React.FC<PromptCardProps> = ({
-  level,
-  levelIndex,
+  promptFile,
+  promptIndex,
+  isPracticeMode = false,
   onResolved,
 }) => {
   const [input, setInput] = useState("");
-  const [triesLeft, setTriesLeft] = useState(MAX_GUESSES_PER_PROMPT);
   const [missNotice, setMissNotice] = useState(false);
   const [shaking, setShaking] = useState(false);
-  const [fuzzyCandidate, setFuzzyCandidate] = useState<HoleAnswer | null>(null);
-  const [fuzzyInputSnapshot, setFuzzyInputSnapshot] = useState("");
+  const [remainingFraction, setRemainingFraction] = useState(1);
+
   const inputRef = useRef<HTMLInputElement>(null);
+  const latestInputRef = useRef("");
+  const resolvedRef = useRef(false);
+  const onResolvedRef = useRef(onResolved);
 
   useEffect(() => {
+    onResolvedRef.current = onResolved;
+  }, [onResolved]);
+
+  // Focus input when prompt mounts
+  useEffect(() => {
     inputRef.current?.focus();
-  }, [levelIndex]);
+  }, [promptFile.id, promptIndex]);
+
+  // 25-second continuous countdown bar (starts immediately, keeps running while typing, no seconds number)
+  useEffect(() => {
+    resolvedRef.current = false;
+    const startTime = Date.now();
+    let rafId = 0;
+
+    const tick = () => {
+      if (resolvedRef.current) return;
+      const elapsed = Date.now() - startTime;
+      const frac = Math.max(0, 1 - elapsed / DURATION_MS);
+      setRemainingFraction(frac);
+
+      if (elapsed >= DURATION_MS) {
+        resolvedRef.current = true;
+        onResolvedRef.current({
+          playerInput: latestInputRef.current.trim(),
+          matchedAnswer: null,
+          timedOut: true,
+          skipped: false,
+        });
+        return;
+      }
+      rafId = window.requestAnimationFrame(tick);
+    };
+
+    rafId = window.requestAnimationFrame(tick);
+    return () => {
+      window.cancelAnimationFrame(rafId);
+    };
+  }, [promptFile.id, promptIndex]);
 
   const triggerShake = () => {
     setShaking(false);
     window.requestAnimationFrame(() => {
       setShaking(true);
-      window.setTimeout(() => setShaking(false), 380);
+      window.setTimeout(() => setShaking(false), 360);
     });
   };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (resolvedRef.current) return;
     const trimmed = input.trim();
     if (!trimmed) return;
 
-    const result = matchAnswer(trimmed, level.answers);
+    const outcome = matchAnswer(trimmed, promptFile.answers);
 
-    if (result.status === "exact") {
-      onResolved({
+    // Accept exact AND close fuzzy matches straight away (no "Did you mean" pop-up)
+    if (outcome.status === "exact" || outcome.status === "fuzzy") {
+      resolvedRef.current = true;
+      onResolvedRef.current({
         playerInput: trimmed,
-        matchedAnswer: result.answer,
-        outOfGuesses: false,
+        matchedAnswer: outcome.answer,
+        timedOut: false,
+        skipped: false,
       });
       return;
     }
 
-    if (result.status === "fuzzy") {
-      setFuzzyCandidate(result.answer);
-      setFuzzyInputSnapshot(trimmed);
-      setMissNotice(false);
-      return;
-    }
-
-    // Guess not on the list -> consumes 1 try
-    const nextTries = triesLeft - 1;
-    setTriesLeft(nextTries);
+    // Wrong guess: short shake, "Not in the files", clear input, timer keeps running
     setMissNotice(true);
     triggerShake();
-
-    if (nextTries <= 0) {
-      onResolved({
-        playerInput: trimmed,
-        matchedAnswer: null,
-        outOfGuesses: true,
-      });
-      return;
-    }
-
     setInput("");
+    latestInputRef.current = "";
     inputRef.current?.focus();
   };
 
-  const handleConfirmFuzzy = () => {
-    if (!fuzzyCandidate) return;
-    onResolved({
-      playerInput: fuzzyInputSnapshot,
-      matchedAnswer: fuzzyCandidate,
-      outOfGuesses: false,
-    });
-  };
-
-  const handleRejectFuzzy = () => {
-    // Yes/No do NOT use a try
-    setFuzzyCandidate(null);
-    setFuzzyInputSnapshot("");
-    inputRef.current?.focus();
-  };
-
-  const handleGiveUp = () => {
-    onResolved({
-      playerInput: input.trim(),
+  const handleSkip = () => {
+    if (resolvedRef.current) return;
+    resolvedRef.current = true;
+    onResolvedRef.current({
+      playerInput: latestInputRef.current.trim(),
       matchedAnswer: null,
-      outOfGuesses: false,
+      timedOut: false,
+      skipped: true,
     });
   };
 
-  const missesUsed = MAX_GUESSES_PER_PROMPT - triesLeft;
-  const mostCommon = level.answers[0];
-  const showClueLine = missesUsed >= 2 && Boolean(mostCommon);
+  const barColor =
+    remainingFraction <= 0.2
+      ? "bg-[#C0392B]"
+      : remainingFraction <= 0.45
+      ? "bg-[#D9A441]"
+      : "bg-[#4A5D23]";
 
   return (
     <section
       aria-label="Current prompt"
       className="border-2 border-[#1A1612] bg-[#F4EBD9] p-4 text-[#1A1612] shadow-[4px_4px_0px_#1A1612]"
     >
-      {/* Top row: Level name · X/5 + 3 small pips for tries left */}
-      <div className="flex items-center justify-between gap-2 mb-3">
+      {/* Top row: prompt counter (e.g. "3/7") + topic label */}
+      <div className="flex items-center justify-between gap-2 mb-2">
         <span className="font-pixel text-[11px] text-[#5C3D24] tracking-tight tabular-nums">
-          {level.level} · {levelIndex + 1}/{ROUND_SIZE}
+          {isPracticeMode
+            ? `Practice #${promptIndex + 1}`
+            : `${promptIndex + 1}/${ROUND_SIZE}`}
         </span>
+        <span className="text-[11px] font-bold uppercase tracking-wide text-[#5C3D24]">
+          {promptFile.topic}
+        </span>
+      </div>
 
+      {/* Thin 25-second timer bar (NO seconds number) */}
+      <div
+        role="progressbar"
+        aria-label="Time remaining"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={Math.round(remainingFraction * 100)}
+        data-timer-bar="true"
+        className="w-full h-2 border border-[#1A1612] bg-[#D4C5A9] overflow-hidden mb-4"
+      >
         <div
-          className="flex items-center gap-1.5"
-          aria-label={`${triesLeft} of ${MAX_GUESSES_PER_PROMPT} tries left`}
-        >
-          {Array.from({ length: MAX_GUESSES_PER_PROMPT }).map((_, idx) => {
-            const filled = idx < triesLeft;
-            return (
-              <span
-                key={idx}
-                className={`inline-block w-2.5 h-2.5 border border-[#1A1612] ${
-                  filled ? "bg-[#C0392B]" : "bg-[#D4C5A9]"
-                }`}
-                aria-hidden="true"
-              />
-            );
-          })}
-        </div>
+          data-timer-fill="true"
+          className={`h-full origin-left ${barColor}`}
+          style={{ width: `${(remainingFraction * 100).toFixed(2)}%` }}
+        />
       </div>
 
       {/* Big prompt text */}
       <h2 className="text-xl sm:text-2xl font-extrabold leading-snug text-[#1A1612] mb-4">
-        {level.prompt}
+        {promptFile.prompt}
       </h2>
 
-      {/* Fuzzy confirmation (swaps input row so prompt stays uncluttered; neither Yes/No uses a try) */}
-      {fuzzyCandidate ? (
-        <div
-          role="alert"
-          className="border-2 border-[#1A1612] bg-[#E8DCC4] p-3.5 text-sm"
+      {/* Input + Dig button on the same row (Tappable #1 and #2) */}
+      <form onSubmit={handleSubmit} className="flex items-stretch gap-2">
+        <label htmlFor="rabbit-hole-guess" className="sr-only">
+          Type your answer
+        </label>
+        <input
+          ref={inputRef}
+          id="rabbit-hole-guess"
+          type="text"
+          value={input}
+          onChange={(e) => {
+            setInput(e.target.value);
+            latestInputRef.current = e.target.value;
+            if (missNotice) setMissNotice(false);
+          }}
+          placeholder="Type your answer..."
+          autoComplete="off"
+          autoCorrect="off"
+          spellCheck={false}
+          className={`flex-1 min-w-0 min-h-[46px] border-2 border-[#1A1612] bg-[#FFFDF9] px-3 py-2 text-base font-medium text-[#1A1612] placeholder-[#8B6F4E] focus:outline-none focus:ring-2 focus:ring-[#C0392B] ${
+            shaking ? "animate-shake border-[#C0392B]" : ""
+          }`}
+        />
+
+        <button
+          type="submit"
+          className="shrink-0 min-h-[46px] border-2 border-[#1A1612] bg-[#C0392B] px-4 py-2 font-pixel text-xs text-[#F4EBD9] shadow-[3px_3px_0px_#1A1612] hover:bg-[#A52F23] active:translate-y-0.5 cursor-pointer whitespace-nowrap"
         >
-          <p className="font-bold mb-3">
-            Did you mean{" "}
-            <span className="underline decoration-[#C0392B] decoration-2">
-              {fuzzyCandidate.name}
-            </span>
-            ?
+          Dig
+        </button>
+      </form>
+
+      {/* Invalid guess notice */}
+      <div className="mt-2 min-h-[18px]">
+        {missNotice && (
+          <p role="status" className="text-xs font-bold text-[#96281B]">
+            Not in the files
           </p>
-          <div className="flex items-center gap-2.5">
-            <button
-              type="button"
-              onClick={handleConfirmFuzzy}
-              className="flex-1 min-h-[44px] border-2 border-[#1A1612] bg-[#C0392B] px-4 py-2 font-pixel text-xs text-[#F4EBD9] shadow-[2px_2px_0px_#1A1612] hover:bg-[#A52F23] cursor-pointer whitespace-nowrap"
-            >
-              Yes
-            </button>
-            <button
-              type="button"
-              onClick={handleRejectFuzzy}
-              className="flex-1 min-h-[44px] border-2 border-[#1A1612] bg-[#F4EBD9] px-4 py-2 font-pixel text-xs text-[#1A1612] shadow-[2px_2px_0px_#1A1612] hover:bg-[#E8DCC4] cursor-pointer whitespace-nowrap"
-            >
-              No
-            </button>
-          </div>
-        </div>
-      ) : (
-        <>
-          {/* Input + Dig button on the same row */}
-          <form onSubmit={handleSubmit} className="flex items-stretch gap-2">
-            <label htmlFor="rabbit-hole-guess" className="sr-only">
-              Type your answer
-            </label>
-            <input
-              ref={inputRef}
-              id="rabbit-hole-guess"
-              type="text"
-              value={input}
-              onChange={(e) => {
-                setInput(e.target.value);
-                if (missNotice) setMissNotice(false);
-              }}
-              placeholder="Type your answer..."
-              autoComplete="off"
-              autoCorrect="off"
-              spellCheck={false}
-              className={`flex-1 min-w-0 min-h-[46px] border-2 border-[#1A1612] bg-[#FFFDF9] px-3 py-2 text-base font-medium text-[#1A1612] placeholder-[#8B6F4E] focus:outline-none focus:ring-2 focus:ring-[#C0392B] ${
-                shaking ? "animate-shake border-[#C0392B]" : ""
-              }`}
-            />
+        )}
+      </div>
 
-            <button
-              type="submit"
-              className="shrink-0 min-h-[46px] border-2 border-[#1A1612] bg-[#C0392B] px-4 py-2 font-pixel text-xs text-[#F4EBD9] shadow-[3px_3px_0px_#1A1612] hover:bg-[#A52F23] active:translate-y-0.5 cursor-pointer whitespace-nowrap"
-            >
-              Dig
-            </button>
-          </form>
-
-          {/* Miss feedback & after-2nd-miss clue line */}
-          <div className="mt-2.5 min-h-[20px] space-y-1">
-            {missNotice && (
-              <p
-                role="status"
-                className="text-xs font-bold text-[#96281B]"
-              >
-                Not in the files
-              </p>
-            )}
-            {showClueLine && mostCommon && (
-              <p
-                data-clue="true"
-                className="text-xs font-mono font-bold text-[#5C3D24] tracking-wide"
-              >
-                {maskMostCommonClue(mostCommon.name)} (common)
-              </p>
-            )}
-          </div>
-
-          {/* Small Give up text link under the input */}
-          <div className="mt-2 text-center">
-            <button
-              type="button"
-              onClick={handleGiveUp}
-              className="py-1.5 px-2 text-xs font-semibold text-[#5C3D24] underline hover:text-[#1A1612] cursor-pointer"
-            >
-              Give up
-            </button>
-          </div>
-        </>
-      )}
+      {/* Small Skip text link under input (Tappable #3 — nothing else tappable) */}
+      <div className="mt-1 text-center">
+        <button
+          type="button"
+          onClick={handleSkip}
+          className="py-1.5 px-2 text-xs font-semibold text-[#5C3D24] underline hover:text-[#1A1612] cursor-pointer"
+        >
+          Skip
+        </button>
+      </div>
     </section>
   );
 };

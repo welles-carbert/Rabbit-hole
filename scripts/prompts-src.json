@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "conspiracy-theories",
+    "prompt": "Name a conspiracy theory",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q159535 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "phantom time conspiracy theory",
+      "fact": "A 1991 German theory claims the years 614 to 911 AD never happened and Charlemagne is fictional."
+    }
+  },
+  {
+    "id": "spies",
+    "prompt": "Name a spy or intelligence agent",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q9352089 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Mata Hari",
+      "fact": "Her exotic stage name means Eye of the Day in Malay and she was executed in France in 1917."
+    }
+  },
+  {
+    "id": "pirates",
+    "prompt": "Name a real historical pirate",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q10729326 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Blackbeard",
+      "fact": "Edward Teach wove slow-burning hemp fuses under his hat to look wreathed in smoke during battle."
+    }
+  },
+  {
+    "id": "hoaxes",
+    "prompt": "Name a famous hoax",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q190084 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Piltdown Man",
+      "fact": "A stained orangutan jaw and human skull fooled anthropologists for 41 years until 1953."
+    }
+  },
+  {
+    "id": "ghost-towns",
+    "prompt": "Name a ghost town",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q74047 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Centralia",
+      "fact": "An underground coal-seam fire has burned beneath this Pennsylvania town since 1962."
+    }
+  },
+  {
+    "id": "impact-craters",
+    "prompt": "Name a meteorite impact crater",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q55818 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Vredefort impact structure",
+      "fact": "At 300 km across in South Africa, it is the largest verified impact crater on Earth."
+    }
+  },
+  {
+    "id": "internet-memes",
+    "prompt": "Name an internet meme",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q2927074 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "All your base are belong to us",
+      "fact": "A 1991 Sega Genesis mistranslation from Zero Wing sparked one of the web's earliest viral remixes."
+    }
+  },
+  {
+    "id": "urban-legends",
+    "prompt": "Name an urban legend",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q189349 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Polybius",
+      "fact": "Supposedly tested in 1981 Portland arcades, the phantom cabinet inspired decades of lore."
+    }
+  },
+  {
+    "id": "undeciphered-scripts",
+    "prompt": "Name an undeciphered writing system",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1677942 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Linear A",
+      "fact": "Minoan Crete scribes pressed Linear A into wet clay nearly 4,000 years ago and nobody can read it yet."
+    }
+  },
+  {
+    "id": "intelligence-agencies",
+    "prompt": "Name an intelligence agency",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q47913 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Bletchley Park",
+      "fact": "Codebreakers there decrypted Enigma traffic and shortened World War II by years."
+    }
+  },
+  {
+    "id": "famous-trials",
+    "prompt": "Name a famous historical trial",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q8016240 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Scopes Trial",
+      "fact": "The 1925 Dayton, Tennessee courtroom clash was the first US trial broadcast live on national radio."
+    }
+  },
+  {
+    "id": "shipwrecks",
+    "prompt": "Name a famous shipwreck",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q852190 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Vasa",
+      "fact": "Sweden's flagship sank 1,300 meters into its 1628 maiden voyage and was raised intact 333 years later."
+    }
+  },
+  {
+    "id": "micronations",
+    "prompt": "Name a micronation",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q188443 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Principality of Sealand",
+      "fact": "Founded on a WWII North Sea anti-aircraft fort, it once issued its own passports and stamps."
+    }
+  },
+  {
+    "id": "meteorites",
+    "prompt": "Name a famous meteorite",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q60186 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Murchison meteorite",
+      "fact": "Falling in Australia in 1969, it carried over 90 amino acids older than the Solar System."
+    }
+  },
+  {
+    "id": "supercomputers",
+    "prompt": "Name a famous supercomputer",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q121117 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Cray-1",
+      "fact": "Its curved bench-like shape minimized wire length so signals could travel faster."
+    }
+  },
+  {
+    "id": "mythical-creatures",
+    "prompt": "Name a mythical creature",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q2239243 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Manticore",
+      "fact": "Persian legend described it with a human face, lion body, and a scorpion tail firing venomous spines."
+    }
+  },
+  {
+    "id": "stone-circles",
+    "prompt": "Name a famous archaeological site",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q839954 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Göbekli Tepe",
+      "fact": "Carved T-shaped pillars in Turkey predate Stonehenge by roughly 6,000 years."
+    }
+  },
+  {
+    "id": "secret-societies",
+    "prompt": "Name a secret society",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q276548 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Illuminati",
+      "fact": "Founded in Bavaria in 1776 by Adam Weishaupt, the real group lasted less than a decade."
+    }
+  },
+  {
+    "id": "economic-bubbles",
+    "prompt": "Name a financial crisis or market bubble",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q114380 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Tulip mania",
+      "fact": "At the peak in 1637, a single rare tulip bulb contract in Holland traded for the price of a house."
+    }
+  },
+  {
+    "id": "historical-expeditions",
+    "prompt": "Name a famous historical expedition",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q2401485 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Franklin's lost expedition",
+      "fact": "HMS Erebus and HMS Terror vanished in the Arctic in 1845 and were finally located in 2014 and 2016."
+    }
+  },
+  {
+    "id": "ancient-cities",
+    "prompt": "Name an ancient city",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q15661340 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Petra",
+      "fact": "Nabataean engineers carved the rose-red city into sandstone cliffs with flash-flood cisterns."
+    }
+  },
+  {
+    "id": "exoplanets",
+    "prompt": "Name an exoplanet",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q44559 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "51 Pegasi b",
+      "fact": "Discovered in 1995, this scorching hot Jupiter was the first exoplanet found around a Sun-like star."
+    }
+  },
+  {
+    "id": "computer-viruses",
+    "prompt": "Name a famous computer virus or malware",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q485 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Brain",
+      "fact": "Written by two Pakistani brothers in 1986, it was the first IBM PC boot-sector virus and listed their phone number."
+    }
+  },
+  {
+    "id": "greek-deities",
+    "prompt": "Name a Greek god or goddess",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q22989102 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Hecate",
+      "fact": "Ancient Greeks left offerings at three-way crossroads for the goddess of magic and torches."
+    }
+  },
+  {
+    "id": "ghost-ships",
+    "prompt": "Name a ghost ship or mysterious vessel",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q281629 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Mary Celeste",
+      "fact": "Found adrift in 1872 with six months of food intact and its crew vanished without a trace."
+    }
+  },
+  {
+    "id": "political-scandals",
+    "prompt": "Name a political scandal",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q934744 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Teapot Dome scandal",
+      "fact": "Before Watergate, this 1920s oil-reserve bribery case was the biggest scandal in US politics."
+    }
+  },
+  {
+    "id": "stage-illusionists",
+    "prompt": "Name a famous magician or escape artist",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q15855449 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Harry Houdini",
+      "fact": "Born Erik Weisz in Budapest, he spent his final years exposing fraudulent spirit mediums."
+    }
+  },
+  {
+    "id": "airships",
+    "prompt": "Name a famous airship or zeppelin",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q133585 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "USS Akron",
+      "fact": "The 1931 US Navy flying aircraft carrier could launch and recover five biplanes mid-flight."
+    }
+  },
+  {
+    "id": "underground-cities",
+    "prompt": "Name an underground city",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7883697 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Derinkuyu underground city",
+      "fact": "Carved 18 levels deep in Cappadocia, it could shelter 20,000 people with stone rolling doors."
+    }
+  },
+  {
+    "id": "optical-illusions",
+    "prompt": "Name an optical illusion",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q174923 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Ames room",
+      "fact": "A trapezoidal room tricks your brain into seeing two normal people as giant and tiny."
+    }
+  },
+  {
+    "id": "game-consoles",
+    "prompt": "Name a video game console",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q56682555 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Dreamcast",
+      "fact": "Sega's 1998 console shipped with a built-in dial-up modem for online multiplayer before Xbox Live existed."
+    }
+  },
+  {
+    "id": "mythological-places",
+    "prompt": "Name a mythical or legendary place",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q3238337 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Hy-Brasil",
+      "fact": "This phantom island off Ireland appeared on real nautical charts from 1325 until 1865."
+    }
+  },
+  {
+    "id": "ancient-pyramids",
+    "prompt": "Name an ancient pyramid",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q12516 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Pyramid of Djoser",
+      "fact": "Built around 2670 BC by Imhotep, it is the earliest colossal cut-stone building on Earth."
+    }
+  },
+  {
+    "id": "cipher-machines",
+    "prompt": "Name a cipher or cryptographic algorithm",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q141090 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Enigma machine",
+      "fact": "Its rotating wired wheels created over 158 quintillion daily key settings."
+    }
+  },
+  {
+    "id": "heist-films",
+    "prompt": "Name a heist film",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q496523 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Rififi",
+      "fact": "Its 1955 32-minute silent safe-cracking scene was copied by real burglars across Europe."
+    }
+  },
+  {
+    "id": "roman-emperors",
+    "prompt": "Name a Roman emperor",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P39 wd:Q842606 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Diocletian",
+      "fact": "He voluntarily abdicated the Roman throne in 305 AD to retire and grow cabbages in Dalmatia."
+    }
+  },
+  {
+    "id": "uninhabited-islands",
+    "prompt": "Name an uninhabited island",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q226995 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Bouvet Island",
+      "fact": "This icy South Atlantic volcano is the most remote island on Earth, 1,700 km from Antarctica."
+    }
+  },
+  {
+    "id": "paradoxes",
+    "prompt": "Name a famous paradox",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q483372 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Ship of Theseus",
+      "fact": "Plutarch asked whether a ship with every single plank replaced is still the same ship."
+    }
+  },
+  {
+    "id": "programming-languages",
+    "prompt": "Name a programming language",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q9143 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Brainfuck",
+      "fact": "Created in 1993 with just eight punctuation commands, it is still Turing complete."
+    }
+  },
+  {
+    "id": "mythological-weapons",
+    "prompt": "Name a legendary weapon or artifact",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q16987020 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Mjölnir",
+      "fact": "Norse myths say Loki turned into a fly to distract the dwarves forging it, leaving the handle short."
+    }
+  },
+  {
+    "id": "cryptids",
+    "prompt": "Name a cryptid",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q772636 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Mokele-mbembe",
+      "fact": "Over 50 expeditions have searched the Congo River Basin for this rumored sauropod-like creature."
+    }
+  },
+  {
+    "id": "block-ciphers",
+    "prompt": "Name a block cipher",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q470694 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Blowfish",
+      "fact": "Bruce Schneier released it in 1993 completely unpatented and free for anyone to use."
+    }
+  },
+  {
+    "id": "fictional-detectives",
+    "prompt": "Name a fictional detective",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q15632617 ; wdt:P106 wd:Q842782 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Hercule Poirot",
+      "fact": "He is the only fictional character to receive a front-page obituary in The New York Times."
+    }
+  },
+  {
+    "id": "worlds-fairs",
+    "prompt": "Name a World's Fair or Expo",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q172754 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "World's Columbian Exposition",
+      "fact": "Chicago's 1893 fair debuted the Ferris wheel, Cracker Jack, and alternating-current lighting."
+    }
+  },
+  {
+    "id": "ruins",
+    "prompt": "Name a famous archaeological ruin",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q109607 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Pompeii",
+      "fact": "Mount Vesuvius buried the Roman city under 4 to 6 meters of volcanic ash in 79 AD."
+    }
+  },
+  {
+    "id": "pseudosciences",
+    "prompt": "Name a pseudoscience or fringe theory",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q483677 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Phrenology",
+      "fact": "19th-century practitioners claimed skull bumps revealed personality traits like wit or greed."
+    }
+  },
+  {
+    "id": "home-computers",
+    "prompt": "Name a classic home computer",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q473708 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "ZX Spectrum",
+      "fact": "The 1982 British micro shipped with rubber keys and launched a generation of bedroom coders."
+    }
+  },
+  {
+    "id": "roman-deities",
+    "prompt": "Name a Roman god or goddess",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11688446 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Janus",
+      "fact": "The two-faced Roman god of doorways and transitions gave January its name."
+    }
+  },
+  {
+    "id": "ancient-monuments",
+    "prompt": "Name a megalithic monument",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q164240 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Carnac stones",
+      "fact": "More than 3,000 standing stones line Brittany in rows stretching four kilometers."
+    }
+  },
+  {
+    "id": "cryptographers",
+    "prompt": "Name a famous cryptographer",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q15442776 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Alan Turing",
+      "fact": "He helped crack the naval Enigma cipher and formalized modern computing theory."
+    }
+  },
+  {
+    "id": "historic-prisons",
+    "prompt": "Name a famous prison",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q40357 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Alcatraz Federal Penitentiary",
+      "fact": "Its showers ran hot water so inmates wouldn't acclimate to the freezing San Francisco Bay."
+    }
+  },
+  {
+    "id": "volcanic-eruptions",
+    "prompt": "Name a major volcanic eruption",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7692360 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "1883 eruption of Krakatoa",
+      "fact": "Its shockwave circled the globe seven times and produced blood-red sunsets for years."
+    }
+  },
+  {
+    "id": "deserts",
+    "prompt": "Name a desert",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q8514 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Atacama Desert",
+      "fact": "Parts of Chile's coastal desert are so arid NASA tests Mars rovers in its soil."
+    }
+  },
+  {
+    "id": "chemical-elements",
+    "prompt": "Name a chemical element",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11344 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Gallium",
+      "fact": "This silvery metal is solid at room temperature yet melts right in the palm of your hand."
+    }
+  },
+  {
+    "id": "arcade-games",
+    "prompt": "Name a classic arcade video game",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7889 ; wdt:P400 wd:Q192851 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Polybius",
+      "fact": "Rumors of a mysterious 1981 Portland arcade cabinet became gaming's most famous urban legend."
+    }
+  },
+  {
+    "id": "norse-deities",
+    "prompt": "Name a Norse god or goddess",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q16513881 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Heimdall",
+      "fact": "Guardian of the Bifrost rainbow bridge, he could hear grass growing on Earth and wool on sheep."
+    }
+  },
+  {
+    "id": "sacred-sites",
+    "prompt": "Name an ancient temple",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q44539 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Angkor Wat",
+      "fact": "It is the largest religious monument in the world, spanning over 160 hectares in Cambodia."
+    }
+  },
+  {
+    "id": "treaties",
+    "prompt": "Name a historic peace treaty",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q625298 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "privateers",
+    "prompt": "Name a historical privateer or corsair",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q201559 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ancient-empires",
+    "prompt": "Name a historical empire",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q48349 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Achaemenid Empire",
+      "fact": "Cyrus the Great's Persian realm built the 2,700-km Royal Road with horse-relay couriers."
+    }
+  },
+  {
+    "id": "volcanoes",
+    "prompt": "Name a volcano",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q8072 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Mount Erebus",
+      "fact": "Antarctica's southernmost active volcano hosts a persistent lava lake and ice fumaroles."
+    }
+  },
+  {
+    "id": "moons",
+    "prompt": "Name a moon in our Solar System",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q2537 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Titan",
+      "fact": "Saturn's largest moon has dense nitrogen air and liquid methane lakes and rain."
+    }
+  },
+  {
+    "id": "operating-systems",
+    "prompt": "Name an operating system",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q9135 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "TempleOS",
+      "fact": "Programmer Terry Davis spent over a decade coding a 64-bit OS with a flight simulator from scratch."
+    }
+  },
+  {
+    "id": "egyptian-deities",
+    "prompt": "Name an Egyptian god or goddess",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q146083 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Thoth",
+      "fact": "Depicted with the head of an ibis, he was credited with inventing writing and measuring time."
+    }
+  },
+  {
+    "id": "labyrinths-mazes",
+    "prompt": "Name a famous cave or cavern",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q35509 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Son Doong Cave",
+      "fact": "Vietnam's colossal cavern is so huge it holds its own jungle, river, and localized weather."
+    }
+  },
+  {
+    "id": "coups",
+    "prompt": "Name a historical coup d'état",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q45382 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "crime-novels",
+    "prompt": "Name a mystery or detective novel",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7725634 ; wdt:P136 wd:Q208505 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "explorers",
+    "prompt": "Name a famous explorer",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q11900058 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Ibn Battuta",
+      "fact": "The 14th-century Moroccan traveler covered roughly 117,000 kilometers — triple Marco Polo's route."
+    }
+  },
+  {
+    "id": "remote-archipelagos",
+    "prompt": "Name an island archipelago",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q33837 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "constellations",
+    "prompt": "Name a constellation",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q8928 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "web-browsers",
+    "prompt": "Name a web browser",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q6368 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "fairy-tales",
+    "prompt": "Name a classic fairy tale",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q699 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ancient-tombs",
+    "prompt": "Name a famous ancient tomb or mausoleum",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q162875 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Mausoleum at Halicarnassus",
+      "fact": "Built for Persian satrap Mausolus in 350 BC, it gave the English language the word mausoleum."
+    }
+  },
+  {
+    "id": "military-operations",
+    "prompt": "Name a World War II military operation",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q645883 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "casinos",
+    "prompt": "Name a famous casino",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q133215 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "inventions",
+    "prompt": "Name an ancient or historic invention",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q39546 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "mountain-passes",
+    "prompt": "Name a famous mountain pass",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q133056 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "nebulae",
+    "prompt": "Name a nebula",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q42372 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "search-engines",
+    "prompt": "Name a web search engine",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q4182287 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "folklore-characters",
+    "prompt": "Name a legendary figure from folklore",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q13002315 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "illuminated-manuscripts",
+    "prompt": "Name an illuminated manuscript or codex",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q48498 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Book of Kells",
+      "fact": "Ninth-century monks packed some pages with knotwork so fine it takes a magnifying glass to see."
+    }
+  },
+  {
+    "id": "spy-planes",
+    "prompt": "Name a reconnaissance aircraft",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q3041792 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "card-games",
+    "prompt": "Name a card game",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q142714 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "pharaohs",
+    "prompt": "Name an Egyptian pharaoh",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P39 wd:Q37110 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "deep-lakes",
+    "prompt": "Name a famous lake",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q23397 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "galaxies",
+    "prompt": "Name a galaxy",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q318 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "linux-distros",
+    "prompt": "Name a Linux distribution",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q131669 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "arthurian-characters",
+    "prompt": "Name an Arthurian legend character",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P1080 wd:Q1121633 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "archaeological-artifacts",
+    "prompt": "Name a famous archaeological artifact",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q220659 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Antikythera mechanism",
+      "fact": "Recovered from a 1901 Greek shipwreck, this 2nd-century BC bronze gearwork predicted eclipses."
+    }
+  },
+  {
+    "id": "bunkers",
+    "prompt": "Name a famous fortress or citadel",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q57821 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "board-games",
+    "prompt": "Name a classic board game",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q131436 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "siegess",
+    "prompt": "Name a famous historical siege",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q188055 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "canyons",
+    "prompt": "Name a famous canyon or gorge",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q150784 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "asteroids",
+    "prompt": "Name an asteroid",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q3863 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "file-formats",
+    "prompt": "Name a digital file format",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q235557 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "japanese-folklore",
+    "prompt": "Name a creature from Japanese folklore (yokai)",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q275482 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "observatories",
+    "prompt": "Name a famous astronomical observatory",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q62832 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Arecibo Observatory",
+      "fact": "Its 305-meter radio dish beamed the 1974 Arecibo message toward star cluster M13."
+    }
+  },
+  {
+    "id": "whistleblowers",
+    "prompt": "Name a whistleblower",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q26102 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "vault-gems",
+    "prompt": "Name a famous diamond or gemstone",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5283 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Hope Diamond",
+      "fact": "The 45-carat deep-blue diamond glows bright red under ultraviolet light."
+    }
+  },
+  {
+    "id": "pandemics",
+    "prompt": "Name a historical pandemic or epidemic",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q12184 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "glaciers",
+    "prompt": "Name a famous glacier",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q35666 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "space-probes",
+    "prompt": "Name a space probe",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q26529 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Voyager 1",
+      "fact": "Launched in 1977, it carries a Golden Record and is the farthest human-made object from Earth."
+    }
+  },
+  {
+    "id": "network-protocols",
+    "prompt": "Name an internet or network protocol",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q132364 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "epic-poems",
+    "prompt": "Name a famous epic poem",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q37484 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "oracle-sites",
+    "prompt": "Name a famous ruined monastery or abbey",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q160742 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "diplomats",
+    "prompt": "Name a famous historical diplomat",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q193391 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "stolen-paintings",
+    "prompt": "Name a famous painting",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q3305213 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ocean-liners",
+    "prompt": "Name a famous ocean liner",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q697196 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "waterfalls",
+    "prompt": "Name a famous waterfall",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q34038 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "minerals",
+    "prompt": "Name a mineral",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7946 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "social-networks",
+    "prompt": "Name a social networking service",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q3220391 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "hindu-deities",
+    "prompt": "Name a Hindu deity",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q178885 ; wdt:P361 wd:Q9089 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "lighthouses",
+    "prompt": "Name a famous lighthouse",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q39715 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+    "gem": {
+      "name": "Pharos of Alexandria",
+      "fact": "Standing over 100 meters tall, it guided ships for 1,500 years before earthquakes toppled it."
+    }
+  },
+  {
+    "id": "assassinations",
+    "prompt": "Name a historic assassination",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q3882219 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "historic-banks",
+    "prompt": "Name a central bank",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q66344 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "space-missions",
+    "prompt": "Name a spaceflight mission",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q752783 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "peninsulas",
+    "prompt": "Name a peninsula",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q34763 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "dinosaurs",
+    "prompt": "Name a dinosaur genus",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q16521 ; wdt:P105 wd:Q34740 ; wdt:P171 wd:Q430 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "game-engines",
+    "prompt": "Name a video game engine",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q193564 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "celtic-deities",
+    "prompt": "Name a Celtic god or goddess",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1470705 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "geoglyphs",
+    "prompt": "Name a geoglyph or hill figure",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q667509 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "propaganda-films",
+    "prompt": "Name a spy film",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q2297927 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "currencies",
+    "prompt": "Name a world currency",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q8142 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ancient-philosophers",
+    "prompt": "Name a famous philosopher",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q4964182 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "straits",
+    "prompt": "Name a strait or sea channel",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q37901 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "cognitive-biases",
+    "prompt": "Name a cognitive bias",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1127759 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "computer-worms",
+    "prompt": "Name a famous computer worm",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q14671 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "dragons",
+    "prompt": "Name a famous dragon from myth or fiction",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7559 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "meteor-showers",
+    "prompt": "Name a meteor shower",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q101600 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "spy-novels",
+    "prompt": "Name a spy novel",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7725634 ; wdt:P136 wd:Q1426213 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "smugglers-ships",
+    "prompt": "Name a famous train",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q870 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "dynasties",
+    "prompt": "Name a ruling dynasty",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q164950 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "atolls",
+    "prompt": "Name a coral atoll",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q42523 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "logical-fallacies",
+    "prompt": "Name a logical fallacy",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q186150 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "microprocessors",
+    "prompt": "Name a microprocessor or CPU",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5297 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ghosts-spirits",
+    "prompt": "Name a type of spirit or supernatural being",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q28855038 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "sunken-treasures",
+    "prompt": "Name a famous treasure hoard",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q957632 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "cold-war-crisis",
+    "prompt": "Name a Cold War event or crisis",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P361 wd:Q8683 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "detective-shows",
+    "prompt": "Name a crime television series",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5398426 ; wdt:P136 wd:Q959790 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "alchemists",
+    "prompt": "Name a historical alchemist",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q10732476 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "fjords",
+    "prompt": "Name a fjord",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q45776 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "thought-experiments",
+    "prompt": "Name a thought experiment",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q147027 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "text-editors",
+    "prompt": "Name a text editor or code editor",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q131212 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "fictional-monsters",
+    "prompt": "Name a famous movie monster",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q15773317 ; wdt:P31 wd:Q276453 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ancient-scripts",
+    "prompt": "Name a historic writing system or script",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q8192 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "number-stations",
+    "prompt": "Name a shortwave or international radio broadcaster",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q14350 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "mafia-films",
+    "prompt": "Name a gangster or crime film",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q959790 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "astronauts",
+    "prompt": "Name an astronaut or cosmonaut",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q11631 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "castles-ireland",
+    "prompt": "Name a castle in Ireland",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q23413 ; wdt:P17 wd:Q27 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "subatomic-particles",
+    "prompt": "Name an elementary or subatomic particle",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q43116 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "databases",
+    "prompt": "Name a database management system",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q176165 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "zodiac-signs",
+    "prompt": "Name an astrological sign",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1795024 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "mystic-texts",
+    "prompt": "Name a grimoire or occult text",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q913554 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "hash-functions",
+    "prompt": "Name a cryptographic hash function",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q477202 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "historical-duels",
+    "prompt": "Name a historic battle",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q178561 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "historic-fires",
+    "prompt": "Name a famous historical fire",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q168983 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "palaces",
+    "prompt": "Name a famous royal palace",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q16560 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "mathematical-constants",
+    "prompt": "Name a mathematical constant",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q186509 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "cryptocurrencies",
+    "prompt": "Name a cryptocurrency",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q13479982 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "tarot-cards",
+    "prompt": "Name a Major Arcana tarot card",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q19260602 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "haunted-castles",
+    "prompt": "Name a historic castle",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q23413 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "knightly-orders",
+    "prompt": "Name a chivalric or military order",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q474717 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "lock-puzzles",
+    "prompt": "Name a mechanical puzzle",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q13698 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "earthquakes",
+    "prompt": "Name a major historical earthquake",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7944 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "canals",
+    "prompt": "Name a famous canal",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q12284 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "clouds",
+    "prompt": "Name a type of cloud",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q4845349 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "chess-engines",
+    "prompt": "Name a chess engine or chess program",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1248874 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "mythic-heroes",
+    "prompt": "Name a hero from Greek mythology",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q162244 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "catacombs",
+    "prompt": "Name a famous cemetery or necropolis",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q39614 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "fraternities",
+    "prompt": "Name a historic fraternal organization",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q996839 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "court-cases",
+    "prompt": "Name a landmark US Supreme Court case",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q114079647 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "aviation-pioneers",
+    "prompt": "Name a famous aviator",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q2095549 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "tunnels",
+    "prompt": "Name a famous tunnel",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q44377 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "phobias",
+    "prompt": "Name a phobia",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q175854 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "robots",
+    "prompt": "Name a famous robot",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11012 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "demons-lore",
+    "prompt": "Name a mythological underworld or afterlife",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q167794 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ancient-statues",
+    "prompt": "Name a colossal statue",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q179700 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "secret-police",
+    "prompt": "Name a historical secret police force",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q188754 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "poker-variants",
+    "prompt": "Name a dice or gambling game",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11410 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "historical-flags",
+    "prompt": "Name a historical country or former state",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q3024240 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "dams",
+    "prompt": "Name a famous dam",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q12323 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "nobel-physicists",
+    "prompt": "Name a famous physicist",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q169470 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "typefaces",
+    "prompt": "Name a famous font or typeface",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q17451 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "legendary-beasts",
+    "prompt": "Name a hybrid mythical creature",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1268775 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "submarines",
+    "prompt": "Name a historic submarine",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q2811 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "stealth-aircraft",
+    "prompt": "Name a military aircraft",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11436 ; wdt:P31 wd:Q216916 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "historic-mutinies",
+    "prompt": "Name a historical rebellion or revolt",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q124734 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "clock-towers",
+    "prompt": "Name a famous tower",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q12518 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "national-parks",
+    "prompt": "Name a national park",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q46169 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "carnivorous-plants",
+    "prompt": "Name a carnivorous plant",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q18240 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "messaging-apps",
+    "prompt": "Name an instant messaging app",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q2462003 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "fables",
+    "prompt": "Name one of Aesop's Fables",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q693 ; wdt:P50 wd:Q43423 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "sailing-ships",
+    "prompt": "Name a historic sailing ship",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1075310 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "satellites",
+    "prompt": "Name a space satellite",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q26540 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "escape-films",
+    "prompt": "Name a prison film",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q622291 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "historic-libraries",
+    "prompt": "Name a famous library",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q7075 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "seas",
+    "prompt": "Name a sea",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q165 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "deep-sea-fish",
+    "prompt": "Name a shark species",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q16521 ; wdt:P171 wd:Q23722 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "tech-companies",
+    "prompt": "Name a computer hardware company",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q4830453 ; wdt:P452 wd:Q11661 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "mythic-kings",
+    "prompt": "Name a mythical king",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q4271324 ; wdt:P39 wd:Q12097 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "lost-books",
+    "prompt": "Name a medieval manuscript",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q87167 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "nuclear-tests",
+    "prompt": "Name a nuclear weapons test",
+    "topic": "Secrets & Spies",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q210112 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "mystery-authors",
+    "prompt": "Name a crime fiction writer",
+    "topic": "Crime & Capers",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q10297252 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "cathedrals",
+    "prompt": "Name a famous cathedral",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q2977 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "capes",
+    "prompt": "Name a famous cape or headland",
+    "topic": "Lost Places",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q185113 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "unit-systems",
+    "prompt": "Name a unit of measurement",
+    "topic": "Weird Science",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q47574 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "sci-fi-films",
+    "prompt": "Name a cyberpunk or sci-fi classic film",
+    "topic": "Internet & Tech",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q11424 ; wdt:P136 wd:Q471839 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "sacred-mountains",
+    "prompt": "Name a sacred or mythological mountain",
+    "topic": "Myths & Lore",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q1545721 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "ancient-bridges",
+    "prompt": "Name a famous historic bridge",
+    "topic": "Mysteries",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q12280 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  },
+  {
+    "id": "calendars",
+    "prompt": "Name a calendar system",
+    "topic": "Strange History",
+    "sparql": "SELECT ?item ?itemLabel ?itemDescription ?article ?sitelinks WHERE { { SELECT DISTINCT ?item ?sitelinks WHERE { ?item wdt:P31 wd:Q12132 . ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 2) } ORDER BY DESC(?sitelinks) LIMIT 450 } hint:Prior hint:runFirst true . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+  }
+]

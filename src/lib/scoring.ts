@@ -1,10 +1,11 @@
-import { HoleAnswer, LevelName, Tier } from "../types/content";
+import { DepthLayer, PromptAnswer, Tier } from "../types/content";
 
 export const TIER_FEET: Record<Tier | "miss", number> = {
   common: 10,
   uncommon: 25,
   rare: 50,
-  deep: 100,
+  deep: 85,
+  gem: 100,
   miss: 0,
 };
 
@@ -13,88 +14,50 @@ export const TIER_LABELS: Record<Tier | "miss", string> = {
   uncommon: "Uncommon",
   rare: "Rare",
   deep: "Deep",
+  gem: "Gem",
   miss: "Miss",
 };
 
-export const LEVEL_NAMES: LevelName[] = [
-  "Topsoil",
-  "Roots",
-  "Burrow",
-  "Bedrock",
-  "The Vault",
-];
-
 export interface DepthLayerInfo {
-  name: LevelName;
+  name: DepthLayer;
   minFeet: number;
   maxFeet: number | null;
 }
 
 export const DEPTH_LAYERS: DepthLayerInfo[] = [
-  { name: "Topsoil", minFeet: 0, maxFeet: 49 },
-  { name: "Roots", minFeet: 50, maxFeet: 124 },
-  { name: "Burrow", minFeet: 125, maxFeet: 224 },
-  { name: "Bedrock", minFeet: 225, maxFeet: 349 },
-  { name: "The Vault", minFeet: 350, maxFeet: null },
+  { name: "Topsoil", minFeet: 0, maxFeet: 59 },
+  { name: "Roots", minFeet: 60, maxFeet: 139 },
+  { name: "Burrow", minFeet: 140, maxFeet: 249 },
+  { name: "Bedrock", minFeet: 250, maxFeet: 379 },
+  { name: "The Vault", minFeet: 380, maxFeet: 519 },
+  { name: "The Core", minFeet: 520, maxFeet: null },
 ];
+
+export const MAX_DAILY_FEET = 700;
 
 export function getFeetForTier(tier: Tier | "miss"): number {
   return TIER_FEET[tier] ?? 0;
 }
 
-export function getDepthLayer(totalFeet: number): LevelName {
-  if (totalFeet >= 350) return "The Vault";
-  if (totalFeet >= 225) return "Bedrock";
-  if (totalFeet >= 125) return "Burrow";
-  if (totalFeet >= 50) return "Roots";
+export function getDepthLayer(totalFeet: number): DepthLayer {
+  if (totalFeet >= 520) return "The Core";
+  if (totalFeet >= 380) return "The Vault";
+  if (totalFeet >= 250) return "Bedrock";
+  if (totalFeet >= 140) return "Burrow";
+  if (totalFeet >= 60) return "Roots";
   return "Topsoil";
 }
 
-/**
- * Masks the most common answer for the post-2nd-miss clue line:
- * e.g. "Jupiter" -> "J _ _ _ _ _ _"
- *      "United States" -> "U _ _ _ _ _  S _ _ _ _ _"
- */
-export function maskMostCommonClue(name: string): string {
-  return name
-    .trim()
-    .split(/\s+/)
-    .map((word) => {
-      let firstAlphaSeen = false;
-      const chars: string[] = [];
-      for (const ch of word) {
-        if (/[0-9]/.test(ch)) {
-          chars.push(ch);
-        } else if (/[a-zA-ZÀ-ÿ]/.test(ch)) {
-          if (!firstAlphaSeen) {
-            firstAlphaSeen = true;
-            chars.push(ch);
-          } else {
-            chars.push("_");
-          }
-        } else {
-          chars.push(ch);
-        }
-      }
-      return chars.join(" ");
-    })
-    .join("  ");
-}
-
-/**
- * Returns the deepest (highest rank number / rarest) answer in a level's sorted list.
- */
-export function getDeepestAnswer(answers: HoleAnswer[]): HoleAnswer | null {
+export function getDeepestAnswer(answers: PromptAnswer[]): PromptAnswer | null {
   if (answers.length === 0) return null;
+  const gem = answers.find((a) => a.tier === "gem");
+  if (gem) return gem;
   return answers[answers.length - 1];
 }
 
-/**
- * Returns the top N (default 3) most common answers in a level's sorted list.
- */
 export function getMostCommonAnswers(
-  answers: HoleAnswer[],
+  answers: PromptAnswer[],
   count: number = 3
-): HoleAnswer[] {
+): PromptAnswer[] {
   return answers.slice(0, count);
 }
