@@ -2,7 +2,7 @@
 
 This is the logic of the game, written down before the code. Tests are written **from these rules and examples**, not from the code. If code and rule book disagree, the code is wrong. If a rule is wrong, Welles changes it here first, then the code follows.
 
-Version: 16 Dec 2026 (Krillion-style play, rabbit-hole topics).
+Version: 16 Dec 2026, forgiving matching added (Krillion-style play, rabbit-hole topics).
 
 ## R1. The day
 - R1.1 Everyone gets the same Dig #N. N = whole days from LAUNCH_DATE to the player's local date, plus 1. A new dig starts at the player's local midnight.
@@ -19,13 +19,16 @@ Version: 16 Dec 2026 (Krillion-style play, rabbit-hole topics).
 - R2.6 An empty guess or only spaces is ignored (no shake).
 
 ## R3. Matching (what counts as "the same answer")
-- R3.1 Normalize both sides: lowercase, strip accents (é → e), remove punctuation, turn "&" into "and", drop a leading "the", "a" or "an", squeeze spaces.
-- R3.2 Exact match on the answer's name or any alias → that answer.
-- R3.3 **People: the surname alone counts** when only one person in that list has that surname ("Aldrin" → Buzz Aldrin). If two or more share it ("Armstrong" when the list has Neil and another Armstrong), the surname alone matches the most famous one (lowest rank).
-- R3.4 If an alias belongs to more than one answer, it matches the most famous one (lowest rank). An alias that is exactly another answer's name never points away from that answer.
-- R3.5 Typos: for guesses of 5+ letters, allow 1 wrong letter up to 8 letters and 2 wrong letters from 9 letters up. Guesses of 4 letters or fewer must match exactly. If two answers are equally close, take the most famous.
-- R3.6 Aliases of 2 characters or fewer are not used for matching (they cause false hits).
-- R3.7 A guess that's an exact match beats a typo match, always.
+Welles, 15 Dec: "anything remotely correct should be accepted" and "I should be able to type and get it corrected." So matching is forgiving, but a guess must never land on a different answer than the one the player clearly meant.
+- R3.1 Normalize both sides: lowercase, strip accents (é → e), drop apostrophes (Xi'an → xian), "&" → "and", other punctuation → space, drop a leading "the", "a" or "an".
+- R3.2 Exact: the answer's name, any alias, the name without its "(...)" part, its initials for names of 3+ words ("CIA"), or any of these with the spaces removed ("big foot" = Bigfoot).
+- R3.3 Words, spelled right: if every meaningful word of the guess is in an answer, it counts ("krakatoa" → 1883 eruption of Krakatoa, "watergate" → Watergate scandal, "aldrin" → Buzz Aldrin, "yetis" → Yeti). Small words (of, the, de, von...) don't count as meaningful, and plurals count as singulars.
+- R3.4 Describing words are optional: the player can add or leave out words like scandal, ship, mount, desert, treaty, god, famous ("watergate scandal", "the titanic ship"). A guess made only of describing words ("ship", "famous shipwreck") is not an answer.
+- R3.5 Typos: the whole guess may be off by 1 letter (4–6 letters), 2 (7–10) or 3 (11+); a single word inside a longer name may be off by 1 (6–9 letters) or 2 (10+). Typos never change the first letter. Guesses of 3 letters or fewer must be exact.
+- R3.6 A one-word guess must point to a specific answer: it counts only if that word appears in 3 answers or fewer ("houdini" yes, "john" no).
+- R3.7 Order: exact (R3.2), then right-spelled words (R3.3), then typos (R3.5). When two answers fit equally, the most famous (lowest rank) wins.
+- R3.8 Live correction: while typing, once the guess counts as an answer that's spelled differently, show that answer under the box ("↳ Harry Houdini"). Dig or Enter accepts it.
+- R3.9 Answer names always match exactly, even 2 letters (Ra, Io, Go). Aliases of 2 letters or fewer are ignored.
 
 ## R4. The lists
 - R4.1 A list holds **every** real answer Wikidata has for that prompt. There is no cap. (A cap of 400 currently cuts real answers: Chris Hadfield is rejected for "Name an astronaut".)
@@ -63,3 +66,11 @@ Version: 16 Dec 2026 (Krillion-style play, rabbit-hole topics).
 | E13 | Replay of today's dig scores more | Stats and streak unchanged (R1.4) |
 | E14 | Guess "  " | Ignored, no shake (R2.6) |
 | E15 | "Name a famous hoax", guess "The Cardiff Giant" | Cardiff Giant ("the" dropped, R3.1) |
+| E16 | Volcanic eruptions, guess "krakatoa" | 1883 eruption of Krakatoa (R3.3) |
+| E17 | Political scandals, guess "watergate" | Watergate scandal, never Qatargate (R3.3 before R3.5) |
+| E18 | Intelligence agencies, guess "cia" | Central Intelligence Agency (R3.2 initials) |
+| E19 | Magicians, guess "houdni" | Harry Houdini (R3.5 word typo) |
+| E20 | Shipwrecks, guess "ship" | Miss (R3.4) |
+| E21 | Programming languages, guess "python" when Python is missing from the list | Miss, never Cython (R3.5 first letter); the missing answer is a list bug (R4) |
+| E22 | Typing "houdi" | Nothing shown until it counts; at "houdini" the box shows "↳ Harry Houdini" (R3.8) |
+| E23 | Egyptian gods, guess "ra" | Ra (R3.9) |
