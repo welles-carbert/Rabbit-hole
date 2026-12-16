@@ -1,0 +1,2183 @@
+{
+  "id": "privateers",
+  "prompt": "Name a historical privateer or corsair",
+  "topic": "Crime & Capers",
+  "answers": [
+    {
+      "name": "Francis Drake",
+      "aliases": [],
+      "desc": "English sailor and privateer (c. 1540 – 1596)",
+      "url": "https://en.wikipedia.org/wiki/Francis_Drake",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Hayreddin Barbarossa",
+      "aliases": [],
+      "desc": "Turkish admiral (1478–1546)",
+      "url": "https://en.wikipedia.org/wiki/Hayreddin_Barbarossa",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Henry Morgan",
+      "aliases": [],
+      "desc": "Welsh pirate (1635-1688)",
+      "url": "https://en.wikipedia.org/wiki/Henry_Morgan",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "William Dampier",
+      "aliases": [],
+      "desc": "British pirate and explorer (1651-1715)",
+      "url": "https://en.wikipedia.org/wiki/William_Dampier",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Amaro Rodríguez Felipe",
+      "aliases": [],
+      "desc": "Spanish corsair (1678–1747)",
+      "url": "https://en.wikipedia.org/wiki/Amaro_Pargo",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "William Kidd",
+      "aliases": [],
+      "desc": "Scottish sailor who was tried and executed for piracy after returning from a voyage to the Indian Ocean",
+      "url": "https://en.wikipedia.org/wiki/William_Kidd",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Henry Every",
+      "aliases": [],
+      "desc": "English captain and pirate",
+      "url": "https://en.wikipedia.org/wiki/Henry_Every",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Turgut Reis",
+      "aliases": [],
+      "desc": "Ottoman corsair, naval commander, and governor (1485–1565)",
+      "url": "https://en.wikipedia.org/wiki/Dragut",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "John Hawkins",
+      "aliases": [],
+      "desc": "English navigator, admiral, privateer and slave trader (1532-1595)",
+      "url": "https://en.wikipedia.org/wiki/John_Hawkins_(naval_commander)",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Oruç Reis",
+      "aliases": [],
+      "desc": "Ottoman corsair, later Sultan of Algiers (c. 1474–1518)",
+      "url": "https://en.wikipedia.org/wiki/Aruj_Barbarossa",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Jean Bart",
+      "aliases": [],
+      "desc": "French admiral and privateer (1651-1702)",
+      "url": "https://en.wikipedia.org/wiki/Jean_Bart",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Sayyida al-Hurra",
+      "aliases": [],
+      "desc": "16th-century Moroccan ruler of Tétouan and privateer",
+      "url": "https://en.wikipedia.org/wiki/Sayyida_al_Hurra",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Benjamin Hornygold",
+      "aliases": [],
+      "desc": "English pirate (1680–1719)",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Hornigold",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Stede Bonnet",
+      "aliases": [],
+      "desc": "early 18th-century Barbadian pirate",
+      "url": "https://en.wikipedia.org/wiki/Stede_Bonnet",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Piet Pieterszoon Hein",
+      "aliases": [],
+      "desc": "Dutch admiral (1578-1629)",
+      "url": "https://en.wikipedia.org/wiki/Piet_Pieterszoon_Hein",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "François l'Olonnais",
+      "aliases": [],
+      "desc": "French pirate of the Caribbean",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_l%27Olonnais",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Jean Lafitte",
+      "aliases": [],
+      "desc": "French pirate and privateer",
+      "url": "https://en.wikipedia.org/wiki/Jean_Lafitte",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Kılıç Ali Paşa",
+      "aliases": [],
+      "desc": "Italian-born Ottoman privateer and admiral (1519–1587)",
+      "url": "https://en.wikipedia.org/wiki/Occhiali",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Klaus Störtebeker",
+      "aliases": [],
+      "desc": "leader of privateers",
+      "url": "https://en.wikipedia.org/wiki/Klaus_St%C3%B6rtebeker",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Charles Vane",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Charles_Vane",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Woodes Rogers",
+      "aliases": [],
+      "desc": "British sea captain and governor of the Bahamas (1679–1732)",
+      "url": "https://en.wikipedia.org/wiki/Woodes_Rogers",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Jan Mourad Janszoon",
+      "aliases": [],
+      "desc": "Barbary pirate of Dutch descent",
+      "url": "https://en.wikipedia.org/wiki/Jan_Janszoon",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Leo of Tripoli",
+      "aliases": [],
+      "desc": "Byzantine renegade, Arab corsair, pirate and naval commander in the service of the Abbasid Caliphate",
+      "url": "https://en.wikipedia.org/wiki/Leo_of_Tripoli",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "René Duguay-Trouin",
+      "aliases": [],
+      "desc": "French privateer (1673-1736)",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Duguay-Trouin",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Robert Surcouf",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Robert_Surcouf",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Pierre Le Moyne d'Iberville",
+      "aliases": [],
+      "desc": "French soldier, ship captain, explorer, and founder of Louisiana (1661-1706)",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Le_Moyne_d%27Iberville",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Cigalazade Yusuf Sinan Paşa",
+      "aliases": [],
+      "desc": "Ottoman grand vizier (1544–1606)",
+      "url": "https://en.wikipedia.org/wiki/C%C4%B1%C4%9Falazade_Yusuf_Sinan_Pasha",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Zheng Zhilong",
+      "aliases": [],
+      "desc": "Chinese merchant, pirate, admiral (1604-1661)",
+      "url": "https://en.wikipedia.org/wiki/Zheng_Zhilong",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Roche Braziliano",
+      "aliases": [],
+      "desc": "Dutch buccaneer",
+      "url": "https://en.wikipedia.org/wiki/Roche_Braziliano",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Thomas Tew",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Tew",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Francesco I Gattilusio",
+      "aliases": [],
+      "desc": "Italian patrician and Archon of Lesbos",
+      "url": "https://en.wikipedia.org/wiki/Francesco_I_Gattilusio",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Howell Davis",
+      "aliases": [],
+      "desc": "Welsh pirate",
+      "url": "https://en.wikipedia.org/wiki/Howell_Davis",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Jack Ward",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Jack_Ward",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Murat Reis the Elder",
+      "aliases": [],
+      "desc": "Ottoman admiral and statesman of Albanian origin (d. 1609)",
+      "url": "https://en.wikipedia.org/wiki/Murat_Reis_the_Elder",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Christopher Newport",
+      "aliases": [],
+      "desc": "English privateer",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Newport",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Israel Hands",
+      "aliases": [],
+      "desc": "18th-century pirate",
+      "url": "https://en.wikipedia.org/wiki/Israel_Hands",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Yusuf Karamanli",
+      "aliases": [],
+      "desc": "Pasha of tripolitania",
+      "url": "https://en.wikipedia.org/wiki/Yusuf_Karamanli",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Roberto Cofresí",
+      "aliases": [],
+      "desc": "Puerto Rican pirate (1791–1825)",
+      "url": "https://en.wikipedia.org/wiki/Roberto_Cofres%C3%AD",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Alonso de Contreras",
+      "aliases": [],
+      "desc": "Spanish privateer and writer",
+      "url": "https://en.wikipedia.org/wiki/Alonso_de_Contreras",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Ambroise Louis Garneray",
+      "aliases": [],
+      "desc": "French corsair, painter and writer (1783-1857)",
+      "url": "https://en.wikipedia.org/wiki/Ambroise_Louis_Garneray",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Bartolomeu Português",
+      "aliases": [],
+      "desc": "Portuguese buccaneer",
+      "url": "https://en.wikipedia.org/wiki/Bartolomeu_Portugu%C3%AAs",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Christopher Condent",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Edward_Congdon",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Hippolyte Bouchard",
+      "aliases": [],
+      "desc": "French navy officer",
+      "url": "https://en.wikipedia.org/wiki/Hippolyte_Bouchard",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Ivan Dirkie de Veenboer",
+      "aliases": [],
+      "desc": "Dutch Corsair",
+      "url": "https://en.wikipedia.org/wiki/Sulayman_Reis",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Limahong",
+      "aliases": [],
+      "desc": "Chinese pirate",
+      "url": "https://en.wikipedia.org/wiki/Limahong",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Magnus Heinason",
+      "aliases": [],
+      "desc": "Faroese naval hero, trader and privateer",
+      "url": "https://en.wikipedia.org/wiki/Magnus_Heinason",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Salah Reis",
+      "aliases": [],
+      "desc": "Ottoman Empire admiral",
+      "url": "https://en.wikipedia.org/wiki/Salah_Rais",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Zymen Danseker",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Zymen_Danseker",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Henry Jennings",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Henry_Jennings",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Jacques de Sores",
+      "aliases": [],
+      "desc": "French pirate",
+      "url": "https://en.wikipedia.org/wiki/Jacques_de_Sores",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Johan Evertsen",
+      "aliases": [],
+      "desc": "Dutch admiral (1600-1666)",
+      "url": "https://en.wikipedia.org/wiki/Johan_Evertsen",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Lawrence Prince",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Lawrence_Prince",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Michel de Grammont",
+      "aliases": [],
+      "desc": "French pirate",
+      "url": "https://en.wikipedia.org/wiki/Michel_de_Grammont",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Alexander Hamilton",
+      "aliases": [],
+      "desc": "Scottish sea captain",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Hamilton_(Bombay_Marine_officer)",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Antoine Escalin des Aimars",
+      "aliases": [],
+      "desc": "French diplomat",
+      "url": "https://en.wikipedia.org/wiki/Antoine_Escalin_des_Aimars",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Charlotte Badger",
+      "aliases": [],
+      "desc": "Australian pirate",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_Badger",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Henry, Count of Malta",
+      "aliases": [],
+      "desc": "Italian privateer",
+      "url": "https://en.wikipedia.org/wiki/Henry,_Count_of_Malta",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Laurens de Graaf",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Laurens_de_Graaf",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sinan Reis",
+      "aliases": [],
+      "desc": "pirate",
+      "url": "https://en.wikipedia.org/wiki/Sinan_Reis",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Antonio Barceló",
+      "aliases": [],
+      "desc": "Spanish admiral",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Barcel%C3%B3",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Egidio Boccanegra",
+      "aliases": [],
+      "desc": "genoese Soldier",
+      "url": "https://en.wikipedia.org/wiki/Egidio_Boccanegra",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "François le Clerc",
+      "aliases": [],
+      "desc": "privateer",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Le_Clerc",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gottfried Michaelsen",
+      "aliases": [],
+      "desc": "German pirate",
+      "url": "https://en.wikipedia.org/wiki/Gottfried_Michaelsen",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pierre le Grand",
+      "aliases": [],
+      "desc": "French pirate",
+      "url": "https://en.wikipedia.org/wiki/Pierre_le_Grand_(pirate)",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adam Baldridge",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Adam_Baldridge",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Andrew Barton",
+      "aliases": [],
+      "desc": "Scottish admiral",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Barton_(privateer)",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arnaut Mami",
+      "aliases": [],
+      "desc": "Albanian privateer",
+      "url": "https://en.wikipedia.org/wiki/Arnaut_Mami",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Claes Gerritszoon Compaen",
+      "aliases": [],
+      "desc": "privateer and pirate",
+      "url": "https://en.wikipedia.org/wiki/Claes_Gerritszoon_Compaen",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edward Mansvelt",
+      "aliases": [],
+      "desc": "Dutch corsair",
+      "url": "https://en.wikipedia.org/wiki/Edward_Mansvelt",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jean-François Duclerc",
+      "aliases": [],
+      "desc": "French Navy officer",
+      "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Duclerc",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Juan Bautista Azopardo",
+      "aliases": [],
+      "desc": "Argentine privateer and Navy officer, born in Malta.",
+      "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Azopardo",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lars Gathenhielm",
+      "aliases": [],
+      "desc": "Swedish privateer",
+      "url": "https://en.wikipedia.org/wiki/Lars_Gathenhielm",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Louis-Michel Aury",
+      "aliases": [],
+      "desc": "French pirate (1786-1821)",
+      "url": "https://en.wikipedia.org/wiki/Louis-Michel_Aury",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mohamed Trik",
+      "aliases": [],
+      "desc": "ruler of Algiers (d. 1682)",
+      "url": "https://en.wikipedia.org/wiki/Muhammad_Trik",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pierre Belain d'Esnambuc",
+      "aliases": [],
+      "desc": "governor of St. Christopher",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Belain_d%27Esnambuc",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Andrea Morisco",
+      "aliases": [],
+      "desc": "Italian privateer",
+      "url": "https://en.wikipedia.org/wiki/Andrea_Morisco",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chen Zuyi",
+      "aliases": [],
+      "desc": "Chinese pirate",
+      "url": "https://en.wikipedia.org/wiki/Chen_Zuyi",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Christina Anna Skytte",
+      "aliases": [],
+      "desc": "Swedish pirate",
+      "url": "https://en.wikipedia.org/wiki/Christina_Anna_Skytte",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "George Shelvocke",
+      "aliases": [],
+      "desc": "English naval officer and privateer",
+      "url": "https://en.wikipedia.org/wiki/George_Shelvocke",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "George Somers",
+      "aliases": [],
+      "desc": "16th/17th-century English admiral",
+      "url": "https://en.wikipedia.org/wiki/George_Somers",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ingela Gathenhielm",
+      "aliases": [],
+      "desc": "Swedish privateer (1692-1729)",
+      "url": "https://en.wikipedia.org/wiki/Ingela_Gathenhielm",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jean Fleury",
+      "aliases": [],
+      "desc": "French naval officer and privateer",
+      "url": "https://en.wikipedia.org/wiki/Jean_Fleury",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jean Gaspard de Vence",
+      "aliases": [],
+      "desc": "French corsaire and rear admiral",
+      "url": "https://en.wikipedia.org/wiki/Jean_Gaspard_de_Vence",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John de lo Cavo",
+      "aliases": [],
+      "desc": "genoese pirate captain",
+      "url": "https://en.wikipedia.org/wiki/John_de_lo_Cavo",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Martel",
+      "aliases": [],
+      "desc": "pirate",
+      "url": "https://en.wikipedia.org/wiki/John_Martel_(pirate)",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Klein Henszlein",
+      "aliases": [],
+      "desc": "German pirate",
+      "url": "https://en.wikipedia.org/wiki/Klein_Henszlein",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ohama Kagetaka",
+      "aliases": [],
+      "desc": "Pirate and General",
+      "url": "https://en.wikipedia.org/wiki/Ohama_Kagetaka",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paul Beneke",
+      "aliases": [],
+      "desc": "German admiral and city councilor",
+      "url": "https://en.wikipedia.org/wiki/Paul_Beneke",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pedro Gilbert",
+      "aliases": [],
+      "desc": "Spanish pirate (c. 1797–1835)",
+      "url": "https://en.wikipedia.org/wiki/Pedro_Gilbert",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Raveneau de Lussan",
+      "aliases": [],
+      "desc": "French buccaneer",
+      "url": "https://en.wikipedia.org/wiki/Raveneau_de_Lussan",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shirahama Kenki",
+      "aliases": [],
+      "desc": "Japanese pirate",
+      "url": "https://en.wikipedia.org/wiki/Shirahama_Kenki",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Walter Kennedy",
+      "aliases": [],
+      "desc": "Irish pirate",
+      "url": "https://en.wikipedia.org/wiki/Walter_Kennedy_(pirate)",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Willem Bloys van Treslong",
+      "aliases": [],
+      "desc": "Dutch nobleman (1529–1594)",
+      "url": "https://en.wikipedia.org/wiki/Willem_Bloys_van_Treslong",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Albert W. Hicks",
+      "aliases": [],
+      "desc": "American pirate",
+      "url": "https://en.wikipedia.org/wiki/Albert_W._Hicks",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ali Betchine",
+      "aliases": [],
+      "desc": "Algerian corsair",
+      "url": "https://en.wikipedia.org/wiki/Ali_Bitchin",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "André, marquis de Nesmond",
+      "aliases": [],
+      "desc": "French naval commander (1641-1702)",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9,_marquis_de_Nesmond",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baltazar de Cordes",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Baltazar_de_Cordes",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bernard Desjean, Baron de Pointis",
+      "aliases": [],
+      "desc": "French admiral and privateer",
+      "url": "https://en.wikipedia.org/wiki/Bernard_Desjean,_Baron_de_Pointis",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charles Swan",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Charles_Swan_(pirate)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Christopher Moody",
+      "aliases": [],
+      "desc": "pirate",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Moody",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chui A-poo",
+      "aliases": [],
+      "desc": "Chinese pirate",
+      "url": "https://en.wikipedia.org/wiki/Chui_A-poo",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cornelis Jol",
+      "aliases": [],
+      "desc": "Dutch admiral",
+      "url": "https://en.wikipedia.org/wiki/Cornelis_Jol",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dirk Chivers",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Dirk_Chivers",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edward Spragge",
+      "aliases": [],
+      "desc": "admiral of the Royal Navy (1629-1673)",
+      "url": "https://en.wikipedia.org/wiki/Edward_Spragge",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Esek Hopkins",
+      "aliases": [],
+      "desc": "Continental Navy officer (1718-1802)",
+      "url": "https://en.wikipedia.org/wiki/Esek_Hopkins",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Etienne Pellot",
+      "aliases": [],
+      "desc": "French corsair",
+      "url": "https://en.wikipedia.org/wiki/%C3%89tienne_Pellot",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Glaucetas",
+      "aliases": [],
+      "desc": "ancient Greek pirate",
+      "url": "https://en.wikipedia.org/wiki/Glaucetas",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jean-Baptiste de Valbelle",
+      "aliases": [],
+      "desc": "French naval officer",
+      "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_de_Valbelle",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Julienne David",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Julienne_David",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kristoffer Throndsen",
+      "aliases": [],
+      "desc": "Danish-Norwegian admiral",
+      "url": "https://en.wikipedia.org/wiki/Kristoffer_Throndsen",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lai Choi San",
+      "aliases": [],
+      "desc": "Chinese pirate",
+      "url": "https://en.wikipedia.org/wiki/Lai_Choi_San",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Michel le Basque",
+      "aliases": [],
+      "desc": "Basque pirate",
+      "url": "https://en.wikipedia.org/wiki/Michel_le_Basque",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nathaniel Butler",
+      "aliases": [],
+      "desc": "English privateer and Governor of Bermuda",
+      "url": "https://en.wikipedia.org/wiki/Nathaniel_Butler",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Osta Morat",
+      "aliases": [],
+      "desc": "Dey of Tunis (1570-1640)",
+      "url": "https://en.wikipedia.org/wiki/Usta_Murad",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peter Easton",
+      "aliases": [],
+      "desc": "Canadian pirate",
+      "url": "https://en.wikipedia.org/wiki/Peter_Easton",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Richard Goodwin Keats",
+      "aliases": [],
+      "desc": "Royal Navy admiral (1757-1834)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Goodwin_Keats",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Richard Worley",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Richard_Worley_(pirate)",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charles François d'Angennes, Marquis de Maintenon",
+      "aliases": [],
+      "desc": "French nobleman and buccaneer",
+      "url": "https://en.wikipedia.org/wiki/Charles_Fran%C3%A7ois_d%27Angennes,_Marquis_de_Maintenon",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Francis Spriggs",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Francis_Spriggs",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "François Thurot",
+      "aliases": [],
+      "desc": "French privateer, merchant naval captain and smuggler",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Thurot",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gustaf Adolf Skytte",
+      "aliases": [],
+      "desc": "Swedish pirate",
+      "url": "https://en.wikipedia.org/wiki/Gustav_Skytte",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jacob Collaert",
+      "aliases": [],
+      "desc": "Flemish admiral",
+      "url": "https://en.wikipedia.org/wiki/Jacob_Collaert",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jasim bin Jabir",
+      "aliases": [],
+      "desc": "persian Gulf pirate",
+      "url": "https://en.wikipedia.org/wiki/Jasim_bin_Jabir",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Elliot",
+      "aliases": [],
+      "desc": "Royal Navy officer (1732-1808)",
+      "url": "https://en.wikipedia.org/wiki/John_Elliot_(Royal_Navy_officer)",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Halsey",
+      "aliases": [],
+      "desc": "Colonial American privateer and pirate",
+      "url": "https://en.wikipedia.org/wiki/John_Halsey_(privateer)",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Norcross",
+      "aliases": [],
+      "desc": "English pirate (1688-1758)",
+      "url": "https://en.wikipedia.org/wiki/John_Norcross",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Quelch",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/John_Quelch_(pirate)",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Yates Beall",
+      "aliases": [],
+      "desc": "Confederate privateer",
+      "url": "https://en.wikipedia.org/wiki/John_Yates_Beall",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lionel Wafer",
+      "aliases": [],
+      "desc": "Welsh privateer (1640–1705)",
+      "url": "https://en.wikipedia.org/wiki/Lionel_Wafer",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moses Cohen Henriques",
+      "aliases": [],
+      "desc": "Sephardic pirate",
+      "url": "https://en.wikipedia.org/wiki/Moses_Cohen_Henriques",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pero Niño",
+      "aliases": [],
+      "desc": "Castilian privateer (1378-1453)",
+      "url": "https://en.wikipedia.org/wiki/Pero_Ni%C3%B1o",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Philippe Bequel",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Philippe_Bequel",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pierre le Picard",
+      "aliases": [],
+      "desc": "French buccaneer",
+      "url": "https://en.wikipedia.org/wiki/Pierre_le_Picard",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Renato Beluche",
+      "aliases": [],
+      "desc": "Venezuelan sailor (1780–1860)",
+      "url": "https://en.wikipedia.org/wiki/Renato_Beluche",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Culliford",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Robert_Culliford",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Samuel Burgess",
+      "aliases": [],
+      "desc": "pirate",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Burgess",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thomas Anstis",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Anstis",
+      "rank": 137,
+      "tier": "rare"
+    },
+    {
+      "name": "Tom Souville",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Tom_Souville",
+      "rank": 138,
+      "tier": "rare"
+    },
+    {
+      "name": "Andrew Wood of Largo",
+      "aliases": [],
+      "desc": "Scottish sea captain",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Wood_of_Largo",
+      "rank": 139,
+      "tier": "rare"
+    },
+    {
+      "name": "Bill Johnston",
+      "aliases": [],
+      "desc": "American pirate (1782-1870)",
+      "url": "https://en.wikipedia.org/wiki/Bill_Johnston_(pirate)",
+      "rank": 140,
+      "tier": "rare"
+    },
+    {
+      "name": "Boudewijn Hendricksz",
+      "aliases": [],
+      "desc": "Dutch corsair and admiral",
+      "url": "https://en.wikipedia.org/wiki/Boudewijn_Hendricksz",
+      "rank": 141,
+      "tier": "rare"
+    },
+    {
+      "name": "Filips van Zuylen",
+      "aliases": [],
+      "desc": "Dutch corsair",
+      "url": "https://en.wikipedia.org/wiki/Filips_van_Zuylen",
+      "rank": 142,
+      "tier": "rare"
+    },
+    {
+      "name": "François-Thomas Le Même",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois-Thomas_Le_M%C3%AAme",
+      "rank": 143,
+      "tier": "rare"
+    },
+    {
+      "name": "George Robert Twelves Hewes",
+      "aliases": [],
+      "desc": "Shoemaker, Privateer, American Revolutionary War militiaman",
+      "url": "https://en.wikipedia.org/wiki/George_Robert_Twelves_Hewes",
+      "rank": 144,
+      "tier": "rare"
+    },
+    {
+      "name": "Jan Jacobsen",
+      "aliases": [],
+      "desc": "Flemish naval commander",
+      "url": "https://en.wikipedia.org/wiki/Jan_Jacobsen",
+      "rank": 145,
+      "tier": "rare"
+    },
+    {
+      "name": "Jean Dalbarade",
+      "aliases": [],
+      "desc": "French politician",
+      "url": "https://en.wikipedia.org/wiki/Jean_Dalbarade",
+      "rank": 146,
+      "tier": "rare"
+    },
+    {
+      "name": "John Fenn",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/John_Fenn_(pirate)",
+      "rank": 147,
+      "tier": "rare"
+    },
+    {
+      "name": "Joost van Dyk",
+      "aliases": [],
+      "desc": "Dutch privateer",
+      "url": "https://en.wikipedia.org/wiki/Joost_van_Dyk",
+      "rank": 148,
+      "tier": "rare"
+    },
+    {
+      "name": "Limberakis Gerakaris",
+      "aliases": [],
+      "desc": "Greek pirate",
+      "url": "https://en.wikipedia.org/wiki/Limberakis_Gerakaris",
+      "rank": 149,
+      "tier": "rare"
+    },
+    {
+      "name": "Michael Antoine Garoutte",
+      "aliases": [],
+      "desc": "French privateer in America (1750–1829)",
+      "url": "https://en.wikipedia.org/wiki/Michael_Antoine_Garoutte",
+      "rank": 150,
+      "tier": "rare"
+    },
+    {
+      "name": "Moise Vauquelin",
+      "aliases": [],
+      "desc": "French buccaneer",
+      "url": "https://en.wikipedia.org/wiki/Mo%C3%AFse_Vauquelin",
+      "rank": 151,
+      "tier": "rare"
+    },
+    {
+      "name": "Paul Andreas Kaald",
+      "aliases": [],
+      "desc": "Norwegian ship captain",
+      "url": "https://en.wikipedia.org/wiki/Paul_Andreas_Kaald",
+      "rank": 152,
+      "tier": "rare"
+    },
+    {
+      "name": "Pierre Lafitte",
+      "aliases": [],
+      "desc": "pirate",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Lafitte",
+      "rank": 153,
+      "tier": "rare"
+    },
+    {
+      "name": "Pietro Gelalich",
+      "aliases": [],
+      "desc": "Maltese corsair",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Gelalich",
+      "rank": 154,
+      "tier": "rare"
+    },
+    {
+      "name": "Samuel Axe",
+      "aliases": [],
+      "desc": "English privateer",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Axe",
+      "rank": 155,
+      "tier": "rare"
+    },
+    {
+      "name": "Sefer Reis",
+      "aliases": [],
+      "desc": "Turkish privateer and Ottoman admiral",
+      "url": "https://en.wikipedia.org/wiki/Sefer_Reis",
+      "rank": 156,
+      "tier": "rare"
+    },
+    {
+      "name": "Walter P. Lane",
+      "aliases": [],
+      "desc": "Confederate Army general (1817-1892)",
+      "url": "https://en.wikipedia.org/wiki/Walter_P._Lane",
+      "rank": 157,
+      "tier": "rare"
+    },
+    {
+      "name": "William Parker",
+      "aliases": [],
+      "desc": "English captain, privateer and Mayor of Plymouth",
+      "url": "https://en.wikipedia.org/wiki/William_Parker_(privateer)",
+      "rank": 158,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexander Dalzeel",
+      "aliases": [],
+      "desc": "Scottish pirate and privateer",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Dalzeel",
+      "rank": 159,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexander Godfrey",
+      "aliases": [],
+      "desc": "18th-century British privateer",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Godfrey",
+      "rank": 160,
+      "tier": "rare"
+    },
+    {
+      "name": "Anthony Knyvett",
+      "aliases": [],
+      "desc": "English sailor",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Knivet",
+      "rank": 161,
+      "tier": "rare"
+    },
+    {
+      "name": "Bent Salvesen",
+      "aliases": [],
+      "desc": "Norwegian privateer (1787–1820)",
+      "url": "https://en.wikipedia.org/wiki/Bent_Salvesen",
+      "rank": 162,
+      "tier": "rare"
+    },
+    {
+      "name": "Bernard-Anselme d'Abbadie de Saint-Castin",
+      "aliases": [],
+      "desc": "military officer",
+      "url": "https://en.wikipedia.org/wiki/Bernard-Anselme_d%27Abbadie_de_Saint-Castin",
+      "rank": 163,
+      "tier": "rare"
+    },
+    {
+      "name": "Broder Svensson",
+      "aliases": [],
+      "desc": "Swedish politician",
+      "url": "https://en.wikipedia.org/wiki/Broder_Svensson",
+      "rank": 164,
+      "tier": "rare"
+    },
+    {
+      "name": "Buenaventura Marcó del Pont",
+      "aliases": [],
+      "desc": "Spanish businessman",
+      "url": "https://en.wikipedia.org/wiki/Buenaventura_Marc%C3%B3_del_Pont",
+      "rank": 165,
+      "tier": "rare"
+    },
+    {
+      "name": "Caspar Henrik Wolffsen",
+      "aliases": [],
+      "desc": "Danish privateer (1781-1836)",
+      "url": "https://en.wikipedia.org/wiki/Caspar_Henrik_Wolfsen",
+      "rank": 166,
+      "tier": "rare"
+    },
+    {
+      "name": "Charles Harris",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Charles_Harris_(pirate)",
+      "rank": 167,
+      "tier": "rare"
+    },
+    {
+      "name": "Christopher Goffe",
+      "aliases": [],
+      "desc": "17th-century pirate and privateer",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Goffe",
+      "rank": 168,
+      "tier": "rare"
+    },
+    {
+      "name": "Daniel Elfrith",
+      "aliases": [],
+      "desc": "English privateer, colonist and slave trader",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Elfrith",
+      "rank": 169,
+      "tier": "rare"
+    },
+    {
+      "name": "David Marteen",
+      "aliases": [],
+      "desc": "Dutch privateer",
+      "url": "https://en.wikipedia.org/wiki/David_Marteen",
+      "rank": 170,
+      "tier": "rare"
+    },
+    {
+      "name": "Edward Glemham",
+      "aliases": [],
+      "desc": "English voyager and privateer (died in or after 1594)",
+      "url": "https://en.wikipedia.org/wiki/Edward_Glemham",
+      "rank": 171,
+      "tier": "rare"
+    },
+    {
+      "name": "François Aregnaudeau",
+      "aliases": [],
+      "desc": "French privateer captain",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Aregnaudeau",
+      "rank": 172,
+      "tier": "rare"
+    },
+    {
+      "name": "François Ripaud",
+      "aliases": [],
+      "desc": "privateer (1755-1814)",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Ripaud",
+      "rank": 173,
+      "tier": "rare"
+    },
+    {
+      "name": "Gamaliel Bradford",
+      "aliases": [],
+      "desc": "American privateer (1763-1824)",
+      "url": "https://en.wikipedia.org/wiki/Gamaliel_Bradford_(privateersman)",
+      "rank": 174,
+      "tier": "rare"
+    },
+    {
+      "name": "George Miller Bligh",
+      "aliases": [],
+      "desc": "Royal Navy officer during the French Revolutionary Wars and the Napoleonic Wars",
+      "url": "https://en.wikipedia.org/wiki/George_Miller_Bligh",
+      "rank": 175,
+      "tier": "rare"
+    },
+    {
+      "name": "Hugh Crow",
+      "aliases": [],
+      "desc": "Manx privateer and slave trader",
+      "url": "https://en.wikipedia.org/wiki/Hugh_Crow",
+      "rank": 176,
+      "tier": "rare"
+    },
+    {
+      "name": "Jacques François Perroud",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Fran%C3%A7ois_Perroud",
+      "rank": 177,
+      "tier": "rare"
+    },
+    {
+      "name": "James Reiskimmer",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/James_Reiskimmer",
+      "rank": 178,
+      "tier": "rare"
+    },
+    {
+      "name": "Jan de Bouff",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Jan_de_Bouff",
+      "rank": 179,
+      "tier": "rare"
+    },
+    {
+      "name": "Jan Erasmus Reyning",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Jan_Erasmus_Reyning",
+      "rank": 180,
+      "tier": "rare"
+    },
+    {
+      "name": "Jan Willems",
+      "aliases": [],
+      "desc": "Dutch privateer",
+      "url": "https://en.wikipedia.org/wiki/Jan_Willems_(Dutch_buccaneer)",
+      "rank": 181,
+      "tier": "rare"
+    },
+    {
+      "name": "Jean Bernanos",
+      "aliases": [],
+      "desc": "French privateer (1648-1695)",
+      "url": "https://en.wikipedia.org/wiki/Jean_Bernanos",
+      "rank": 182,
+      "tier": "rare"
+    },
+    {
+      "name": "John Foster Williams",
+      "aliases": [],
+      "desc": "American revolution naval officer",
+      "url": "https://en.wikipedia.org/wiki/John_Foster_Williams",
+      "rank": 183,
+      "tier": "rare"
+    },
+    {
+      "name": "John Rous",
+      "aliases": [],
+      "desc": "American privateer and officer of the British Royal Navy (1702-1760)",
+      "url": "https://en.wikipedia.org/wiki/John_Rous",
+      "rank": 184,
+      "tier": "rare"
+    },
+    {
+      "name": "John Watling",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/John_Watling",
+      "rank": 185,
+      "tier": "rare"
+    },
+    {
+      "name": "José Joaquín Almeida",
+      "aliases": [],
+      "desc": "Portuguese Barbary corsair (1777-1832)",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Joaquim_Almeida",
+      "rank": 186,
+      "tier": "rare"
+    },
+    {
+      "name": "Joseph Bannister",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Bannister",
+      "rank": 187,
+      "tier": "rare"
+    },
+    {
+      "name": "Joseph Barss",
+      "aliases": [],
+      "desc": "Canadian sea captain (1776–1824)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Barss_(privateer)",
+      "rank": 188,
+      "tier": "rare"
+    },
+    {
+      "name": "Joshua Loring",
+      "aliases": [],
+      "desc": "colonial American captain in British service",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Loring",
+      "rank": 189,
+      "tier": "rare"
+    },
+    {
+      "name": "Juan García",
+      "aliases": [],
+      "desc": "Spanish privateer",
+      "url": "https://en.wikipedia.org/wiki/Juan_Garc%C3%ADa_(privateer)",
+      "rank": 190,
+      "tier": "rare"
+    },
+    {
+      "name": "Lord George Graham",
+      "aliases": [],
+      "desc": "British officer of the Royal Navy and politician (1715-1747)",
+      "url": "https://en.wikipedia.org/wiki/Lord_George_Graham",
+      "rank": 191,
+      "tier": "rare"
+    },
+    {
+      "name": "Louise Antonini",
+      "aliases": [],
+      "desc": "French female soldier",
+      "url": "https://en.wikipedia.org/wiki/Louise_Antonini",
+      "rank": 192,
+      "tier": "rare"
+    },
+    {
+      "name": "Manuel Ribeiro Pardal",
+      "aliases": [],
+      "desc": "Portuguese pirate",
+      "url": "https://en.wikipedia.org/wiki/Manuel_Ribeiro_Pardal",
+      "rank": 193,
+      "tier": "rare"
+    },
+    {
+      "name": "Michael Geare",
+      "aliases": [],
+      "desc": "English privateer",
+      "url": "https://en.wikipedia.org/wiki/Michael_Geare",
+      "rank": 194,
+      "tier": "rare"
+    },
+    {
+      "name": "Nicolas Surcouf",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Surcouf",
+      "rank": 195,
+      "tier": "rare"
+    },
+    {
+      "name": "Olav Nilsson",
+      "aliases": [],
+      "desc": "Norwegian pirate",
+      "url": "https://en.wikipedia.org/wiki/Olav_Nilsson",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "Pedro de la Plesa",
+      "aliases": [],
+      "desc": "Spanish privateer",
+      "url": "https://en.wikipedia.org/wiki/Pedro_de_la_Plesa",
+      "rank": 197,
+      "tier": "rare"
+    },
+    {
+      "name": "Peter Love",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Peter_Love",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "Peter Wallace",
+      "aliases": [],
+      "desc": "Scottish ship captain and corsair, associated with Walter Raleigh",
+      "url": "https://en.wikipedia.org/wiki/Peter_Wallace_(buccaneer)",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "Philip Fitzgerald",
+      "aliases": [],
+      "desc": "Irish pirate and privateer",
+      "url": "https://en.wikipedia.org/wiki/Philip_Fitzgerald_(pirate)",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "Pierre Maisonnat dit Baptiste",
+      "aliases": [],
+      "desc": "famous privateer",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Maisonnat_dit_Baptiste",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Pierre Morpain",
+      "aliases": [],
+      "desc": "French ship captain (1686-1749)",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Morpain",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Pieter Ita",
+      "aliases": [],
+      "desc": "Dutch admiral",
+      "url": "https://en.wikipedia.org/wiki/Pieter_Ita",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Pieter Schouten",
+      "aliases": [],
+      "desc": "Dutch privateer",
+      "url": "https://en.wikipedia.org/wiki/Pieter_Schouten",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Raïs Hadj Embarek",
+      "aliases": [],
+      "desc": "privateer",
+      "url": "https://en.wikipedia.org/wiki/Ra%C3%AFs_Hadj_Embarek",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Simon Hatley",
+      "aliases": [],
+      "desc": "English sailor",
+      "url": "https://en.wikipedia.org/wiki/Simon_Hatley",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Thomas Pound",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Pound",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Timoji",
+      "aliases": [],
+      "desc": "privateer",
+      "url": "https://en.wikipedia.org/wiki/Timoji",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "William Jackson",
+      "aliases": [],
+      "desc": "English privateer (17th century)",
+      "url": "https://en.wikipedia.org/wiki/William_Jackson_(pirate)",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "William Knight",
+      "aliases": [],
+      "desc": "English buccaneer",
+      "url": "https://en.wikipedia.org/wiki/William_Knight_(pirate)",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "William Kyd",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/William_Kyd",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "William Wright",
+      "aliases": [],
+      "desc": "English privateer in French service and later buccaneer",
+      "url": "https://en.wikipedia.org/wiki/William_Wright_(privateer)",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Abraham Samuel",
+      "aliases": [],
+      "desc": "Malagasy pirate",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Samuel",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Ali Arraez Rabazin",
+      "aliases": [],
+      "desc": "Barbary corsair",
+      "url": "https://en.wikipedia.org/wiki/Ali_Arraez_Rabazin",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Antoine-Joseph Preira",
+      "aliases": [],
+      "desc": "Portuguese privateer who fought for the French during the Napoleonic wars",
+      "url": "https://en.wikipedia.org/wiki/Antoine-Joseph_Preira",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Arthur Farquhar",
+      "aliases": [],
+      "desc": "Royal Navy rear-admiral; (1772-1843)",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Farquhar_(Royal_Navy_officer,_born_1772)",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Asbury Harpending",
+      "aliases": [],
+      "desc": "American businessman",
+      "url": "https://en.wikipedia.org/wiki/Asbury_Harpending",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Augustin Blanco",
+      "aliases": [],
+      "desc": "Spanish corsair",
+      "url": "https://en.wikipedia.org/wiki/Augustin_Blanco",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Charles Gibbs",
+      "aliases": [],
+      "desc": "American pirate (1798-1831)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Gibbs",
+      "rank": 219,
+      "tier": "deep"
+    },
+    {
+      "name": "Claude Deschiens",
+      "aliases": [],
+      "desc": "privateer and slave trader",
+      "url": "https://en.wikipedia.org/wiki/Claude_Deschiens",
+      "rank": 220,
+      "tier": "deep"
+    },
+    {
+      "name": "Cyprian Southack",
+      "aliases": [],
+      "desc": "English cartographer",
+      "url": "https://en.wikipedia.org/wiki/Cyprian_Southack",
+      "rank": 221,
+      "tier": "deep"
+    },
+    {
+      "name": "David Hawley",
+      "aliases": [],
+      "desc": "Continental Navy officer and privateer in the American Revolutionary War",
+      "url": "https://en.wikipedia.org/wiki/David_Hawley",
+      "rank": 222,
+      "tier": "deep"
+    },
+    {
+      "name": "Edward Collier",
+      "aliases": [],
+      "desc": "English pirate",
+      "url": "https://en.wikipedia.org/wiki/Edward_Collier_(pirate)",
+      "rank": 223,
+      "tier": "deep"
+    },
+    {
+      "name": "Flora Burn",
+      "aliases": [],
+      "desc": "British pirate",
+      "url": "https://en.wikipedia.org/wiki/Flora_Burn",
+      "rank": 224,
+      "tier": "deep"
+    },
+    {
+      "name": "Fortunatus Wright",
+      "aliases": [],
+      "desc": "English privateer (1712–1757)",
+      "url": "https://en.wikipedia.org/wiki/Fortunatus_Wright",
+      "rank": 225,
+      "tier": "deep"
+    },
+    {
+      "name": "Francis Townley",
+      "aliases": [],
+      "desc": "English buccaneer, privateer, and pirate, died 1686",
+      "url": "https://en.wikipedia.org/wiki/Francis_Townley",
+      "rank": 226,
+      "tier": "deep"
+    },
+    {
+      "name": "Frescheville Holles",
+      "aliases": [],
+      "desc": "Members of the Parliament of England",
+      "url": "https://en.wikipedia.org/wiki/Frescheville_Holles",
+      "rank": 227,
+      "tier": "deep"
+    },
+    {
+      "name": "George Cusack",
+      "aliases": [],
+      "desc": "17th-century Irish pirate",
+      "url": "https://en.wikipedia.org/wiki/George_Cusack",
+      "rank": 228,
+      "tier": "deep"
+    },
+    {
+      "name": "George Walker",
+      "aliases": [],
+      "desc": "English privateer (18th century)",
+      "url": "https://en.wikipedia.org/wiki/George_Walker_(privateer)",
+      "rank": 229,
+      "tier": "deep"
+    },
+    {
+      "name": "Gustavus Conyngham",
+      "aliases": [],
+      "desc": "Continental Navy officer",
+      "url": "https://en.wikipedia.org/wiki/Gustavus_Conyngham",
+      "rank": 230,
+      "tier": "deep"
+    },
+    {
+      "name": "Harry Paye",
+      "aliases": [],
+      "desc": "English privateer and smuggler",
+      "url": "https://en.wikipedia.org/wiki/Harry_Paye",
+      "rank": 231,
+      "tier": "deep"
+    },
+    {
+      "name": "Henry Simms",
+      "aliases": [],
+      "desc": "British criminal",
+      "url": "https://en.wikipedia.org/wiki/Henry_Simms",
+      "rank": 232,
+      "tier": "deep"
+    },
+    {
+      "name": "Hezekiah Frith",
+      "aliases": [],
+      "desc": "British privateer",
+      "url": "https://en.wikipedia.org/wiki/Hezekiah_Frith",
+      "rank": 233,
+      "tier": "deep"
+    },
+    {
+      "name": "Indio Mariano",
+      "aliases": [],
+      "desc": "Mexican rebel",
+      "url": "https://en.wikipedia.org/wiki/Indio_Mariano",
+      "rank": 234,
+      "tier": "deep"
+    },
+    {
+      "name": "Isaac Rochussen",
+      "aliases": [],
+      "desc": "Dutch privateer",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Rochussen",
+      "rank": 235,
+      "tier": "deep"
+    },
+    {
+      "name": "Israel Thorndike",
+      "aliases": [],
+      "desc": "American businessman",
+      "url": "https://en.wikipedia.org/wiki/Israel_Thorndike",
+      "rank": 236,
+      "tier": "deep"
+    },
+    {
+      "name": "Jacob Fackman",
+      "aliases": [],
+      "desc": "17th-century English pirate",
+      "url": "https://en.wikipedia.org/wiki/Jacob_Fackman",
+      "rank": 237,
+      "tier": "deep"
+    },
+    {
+      "name": "Jacob Pettersson Degenaar",
+      "aliases": [],
+      "desc": "Swedish pirate",
+      "url": "https://en.wikipedia.org/wiki/Jacob_Pettersson_Degenaar",
+      "rank": 238,
+      "tier": "deep"
+    },
+    {
+      "name": "Jacques Colaert",
+      "aliases": [],
+      "desc": "Dutch pirate",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Colaert",
+      "rank": 239,
+      "tier": "deep"
+    },
+    {
+      "name": "Jean Bontemps",
+      "aliases": [],
+      "desc": "French pirate",
+      "url": "https://en.wikipedia.org/wiki/Jean_Bontemps",
+      "rank": 240,
+      "tier": "deep"
+    },
+    {
+      "name": "Jean-François Hodoul",
+      "aliases": [],
+      "desc": "French corsair",
+      "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Hodoul",
+      "rank": 241,
+      "tier": "deep"
+    },
+    {
+      "name": "Jean-Joseph Roux",
+      "aliases": [],
+      "desc": "French privateer of the late 18th century, active in the Mediterranean",
+      "url": "https://en.wikipedia.org/wiki/Jean-Joseph_Roux",
+      "rank": 242,
+      "tier": "deep"
+    },
+    {
+      "name": "Jean-Marie Dutertre",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Jean-Marie_Dutertre",
+      "rank": 243,
+      "tier": "deep"
+    },
+    {
+      "name": "John Black",
+      "aliases": [],
+      "desc": "English sailor and privateer (1778-1802)",
+      "url": "https://en.wikipedia.org/wiki/John_Black_(privateer)",
+      "rank": 244,
+      "tier": "deep"
+    },
+    {
+      "name": "John Carnes",
+      "aliases": [],
+      "desc": "privateer of Massachusetts",
+      "url": "https://en.wikipedia.org/wiki/John_Carnes",
+      "rank": 245,
+      "tier": "deep"
+    },
+    {
+      "name": "John Golden",
+      "aliases": [],
+      "desc": "(born 1694)",
+      "url": "https://en.wikipedia.org/wiki/John_Golden_(pirate)",
+      "rank": 246,
+      "tier": "deep"
+    },
+    {
+      "name": "John Hoar",
+      "aliases": [],
+      "desc": "Pirate and privateer active in the late 1690s in the Red Sea area.",
+      "url": "https://en.wikipedia.org/wiki/John_Hoar_(pirate)",
+      "rank": 247,
+      "tier": "deep"
+    },
+    {
+      "name": "John Morris",
+      "aliases": [],
+      "desc": "English buccaneer",
+      "url": "https://en.wikipedia.org/wiki/John_Morris_(pirate)",
+      "rank": 248,
+      "tier": "deep"
+    },
+    {
+      "name": "Jonas Lambert-Wenman",
+      "aliases": [],
+      "desc": "Swedish pirate",
+      "url": "https://en.wikipedia.org/wiki/Jonas_Lambert-Wenman",
+      "rank": 249,
+      "tier": "deep"
+    },
+    {
+      "name": "Joseph Dugas",
+      "aliases": [],
+      "desc": "merchant",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Dugas_(merchant)",
+      "rank": 250,
+      "tier": "deep"
+    },
+    {
+      "name": "Joseph Potier",
+      "aliases": [],
+      "desc": "French privateer and slave trader",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Potier",
+      "rank": 251,
+      "tier": "deep"
+    },
+    {
+      "name": "Joshua Hailey",
+      "aliases": [],
+      "desc": "American privateer",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Hailey",
+      "rank": 252,
+      "tier": "deep"
+    },
+    {
+      "name": "Joshua Huddy",
+      "aliases": [],
+      "desc": "American militia commander",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Huddy",
+      "rank": 253,
+      "tier": "deep"
+    },
+    {
+      "name": "Juan Corso",
+      "aliases": [],
+      "desc": "corsican pirate",
+      "url": "https://en.wikipedia.org/wiki/Juan_Corso",
+      "rank": 254,
+      "tier": "deep"
+    },
+    {
+      "name": "Juana Larando",
+      "aliases": [],
+      "desc": "Basque privateer",
+      "url": "https://en.wikipedia.org/wiki/Juana_Larando",
+      "rank": 255,
+      "tier": "deep"
+    },
+    {
+      "name": "Lewis Scot",
+      "aliases": [],
+      "desc": "English buccaneer",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Scot",
+      "rank": 256,
+      "tier": "deep"
+    },
+    {
+      "name": "Mathurin Desmarestz",
+      "aliases": [],
+      "desc": "Late 17th-century French buccaneer and pirate",
+      "url": "https://en.wikipedia.org/wiki/Mathurin_Desmarestz",
+      "rank": 257,
+      "tier": "deep"
+    },
+    {
+      "name": "Nathaniel Grubing",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Nathaniel_Grubing",
+      "rank": 258,
+      "tier": "deep"
+    },
+    {
+      "name": "Noah Stoddard",
+      "aliases": [],
+      "desc": "American privateer (1755–1850)",
+      "url": "https://en.wikipedia.org/wiki/Noah_Stoddard",
+      "rank": 259,
+      "tier": "deep"
+    },
+    {
+      "name": "Nuno da Silva",
+      "aliases": [],
+      "desc": "Portuguese privateer (16th c.)",
+      "url": "https://en.wikipedia.org/wiki/Nuno_da_Silva_(navigator)",
+      "rank": 260,
+      "tier": "deep"
+    },
+    {
+      "name": "Pierre Lhermite",
+      "aliases": [],
+      "desc": "French admiral (1761-1828)",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Lhermite",
+      "rank": 261,
+      "tier": "deep"
+    },
+    {
+      "name": "Pierre-Edouard Plucket",
+      "aliases": [],
+      "desc": "French naval officer and privateer 1759–1845",
+      "url": "https://en.wikipedia.org/wiki/Pierre-%C3%89douard_Plucket",
+      "rank": 262,
+      "tier": "deep"
+    },
+    {
+      "name": "Red Legs Greaves",
+      "aliases": [],
+      "desc": "Scottish-Barbadian pirate",
+      "url": "https://en.wikipedia.org/wiki/Red_Legs_Greaves",
+      "rank": 263,
+      "tier": "deep"
+    },
+    {
+      "name": "Robert Linzee",
+      "aliases": [],
+      "desc": "Royal Navy officer during the American War of Independence, and the French Revolutionary Wars and Napoleonic Wars. (1739-1804)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Linzee",
+      "rank": 264,
+      "tier": "deep"
+    },
+    {
+      "name": "Robert Surcouf de Maisonneuve",
+      "aliases": [],
+      "desc": "French privateer",
+      "url": "https://en.wikipedia.org/wiki/Robert_Surcouf_de_Maisonneuve",
+      "rank": 265,
+      "tier": "deep"
+    },
+    {
+      "name": "Samuel Hildreth",
+      "aliases": [],
+      "desc": "Massachusetts militia, Massachusetts naval privateer, father of Samuel Prescott Hildreth",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Hildreth_(American_Revolution)",
+      "rank": 266,
+      "tier": "deep"
+    },
+    {
+      "name": "Simon Mascarino",
+      "aliases": [],
+      "desc": "Portuguese pirate",
+      "url": "https://en.wikipedia.org/wiki/Simon_Mascarino",
+      "rank": 267,
+      "tier": "deep"
+    },
+    {
+      "name": "Thomas Collins",
+      "aliases": [],
+      "desc": "Personality",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Collins_(pirate)",
+      "rank": 268,
+      "tier": "deep"
+    },
+    {
+      "name": "Thomas Jones",
+      "aliases": [],
+      "desc": "Irish emigrant to New England and privateer",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Jones_(privateer)",
+      "rank": 269,
+      "tier": "deep"
+    },
+    {
+      "name": "Thomas Whetstone",
+      "aliases": [],
+      "desc": "English privateer",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Whetstone",
+      "rank": 270,
+      "tier": "deep"
+    },
+    {
+      "name": "Thomas Woolerly",
+      "aliases": [],
+      "desc": "17th century pirate and privateer",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Woolerly",
+      "rank": 271,
+      "tier": "deep"
+    },
+    {
+      "name": "Will",
+      "aliases": [],
+      "desc": "Miskito pirate",
+      "url": "https://en.wikipedia.org/wiki/Will_(Indian)",
+      "rank": 272,
+      "tier": "deep"
+    }
+  ]
+}

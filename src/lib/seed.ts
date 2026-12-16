@@ -1,9 +1,6 @@
 import { LAUNCH_DATE } from "../config";
-import { HoleIndexEntry } from "../types/content";
+import { ScheduleData } from "../types/content";
 
-/**
- * Format a local Date as YYYY-MM-DD
- */
 export function getLocalDateKey(date: Date = new Date()): string {
   const year = date.getFullYear();
   const month = String(date.getMonth() + 1).padStart(2, "0");
@@ -16,11 +13,7 @@ function parseLocalMidnightToUTC(dateStr: string): number {
   return Date.UTC(y, m - 1, d);
 }
 
-/**
- * Hole number N = (whole days between LAUNCH_DATE and the player's local date) + 1.
- * A new hole starts at local midnight.
- */
-export function getHoleNumber(
+export function getDigNumber(
   date: Date = new Date(),
   launchDateStr: string = LAUNCH_DATE
 ): number {
@@ -31,58 +24,39 @@ export function getHoleNumber(
   return Math.max(1, diffDays + 1);
 }
 
-/**
- * Holes play in order from data/holes/index.json; after the last one, loop from hole 1.
- */
-export function getHoleForNumber(
-  index: HoleIndexEntry[],
-  holeNumber: number
-): HoleIndexEntry | null {
-  if (index.length === 0) return null;
-  const zeroBased = ((Math.max(1, holeNumber) - 1) % index.length + index.length) % index.length;
-  return index[zeroBased];
+export function getScheduleForDig(
+  schedule: ScheduleData,
+  digNumber: number
+): string[] {
+  if (schedule.length === 0) return [];
+  const zeroBased =
+    (((Math.max(1, digNumber) - 1) % schedule.length) + schedule.length) %
+    schedule.length;
+  return schedule[zeroBased] ?? [];
 }
 
-/**
- * Returns earlier holes (n < todayHoleNumber) in reverse chronological order
- * so players can dig past holes as practice after finishing today's hole.
- */
-export function getPastHoles(
-  index: HoleIndexEntry[],
-  todayHoleNumber: number
-): { holeNumber: number; entry: HoleIndexEntry }[] {
-  if (index.length === 0 || todayHoleNumber <= 1) return [];
-  const count = Math.min(todayHoleNumber - 1, index.length);
-  const list: { holeNumber: number; entry: HoleIndexEntry }[] = [];
-  for (let offset = 1; offset <= count; offset++) {
-    const holeNumber = todayHoleNumber - offset;
-    const entry = getHoleForNumber(index, holeNumber);
-    if (entry) {
-      list.push({ holeNumber, entry });
+export function getAllScheduledPromptIds(schedule: ScheduleData): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const day of schedule) {
+    for (const id of day) {
+      if (!seen.has(id)) {
+        seen.add(id);
+        out.push(id);
+      }
     }
   }
-  return list;
+  return out;
 }
 
-export function getMsUntilNextLocalMidnight(now: Date = new Date()): number {
-  const nextMidnight = new Date(
-    now.getFullYear(),
-    now.getMonth(),
-    now.getDate() + 1,
-    0,
-    0,
-    0,
-    0
-  );
-  return Math.max(0, nextMidnight.getTime() - now.getTime());
-}
-
-export function formatCountdown(ms: number): string {
-  const totalSeconds = Math.floor(ms / 1000);
-  const hours = Math.floor(totalSeconds / 3600);
-  const minutes = Math.floor((totalSeconds % 3600) / 60);
-  const seconds = totalSeconds % 60;
-  return [hours, minutes, seconds]
-    .map((n) => String(n).padStart(2, "0"))
-    .join(":");
+export function pickRandomPracticePromptId(
+  allIds: string[],
+  recentIds: string[]
+): string | null {
+  if (allIds.length === 0) return null;
+  const recentSet = new Set(recentIds);
+  const fresh = allIds.filter((id) => !recentSet.has(id));
+  const pool = fresh.length > 0 ? fresh : allIds;
+  const idx = Math.floor(Math.random() * pool.length);
+  return pool[idx] ?? pool[0];
 }

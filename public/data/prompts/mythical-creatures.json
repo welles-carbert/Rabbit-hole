@@ -1,0 +1,3087 @@
+{
+  "id": "mythical-creatures",
+  "prompt": "Name a mythical creature",
+  "topic": "Myths & Lore",
+  "answers": [
+    {
+      "name": "phoenix",
+      "aliases": [],
+      "desc": "mythological bird that cyclically regenerates or is reborn from its own ashes in Greek, Roman, Arabian, Persian, and East Asian...",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_(mythology)",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Cupid",
+      "aliases": [],
+      "desc": "Roman deity, counterpart of Eros",
+      "url": "https://en.wikipedia.org/wiki/Cupid",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Loch Ness Monster",
+      "aliases": [],
+      "desc": "lake monster of Scottish folklore",
+      "url": "https://en.wikipedia.org/wiki/Loch_Ness_Monster",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Azrael",
+      "aliases": [],
+      "desc": "angel in some Abrahamic religions; often identified with the angel of death",
+      "url": "https://en.wikipedia.org/wiki/Azrael",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Chupacabra",
+      "aliases": [],
+      "desc": "legendary creature; first purported sighting in Puerto Rico",
+      "url": "https://en.wikipedia.org/wiki/Chupacabra",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Easter Bunny",
+      "aliases": [],
+      "desc": "folkloric figure and symbol of Easter",
+      "url": "https://en.wikipedia.org/wiki/Easter_Bunny",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Death",
+      "aliases": [],
+      "desc": "personification of death",
+      "url": "https://en.wikipedia.org/wiki/Personifications_of_death",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Buraq",
+      "aliases": [],
+      "desc": "mythical horse in Islamic tradition",
+      "url": "https://en.wikipedia.org/wiki/Buraq",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Baphomet",
+      "aliases": [],
+      "desc": "claimed idol or demon of the Templars, introduced into modern occultism by Éliphas Lévi",
+      "url": "https://en.wikipedia.org/wiki/Baphomet",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Behemoth",
+      "aliases": [],
+      "desc": "biblical creature",
+      "url": "https://en.wikipedia.org/wiki/Behemoth",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Ceryneian Hind",
+      "aliases": [],
+      "desc": "animal from Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Ceryneian_Hind",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Uraeus",
+      "aliases": [],
+      "desc": "stylized, upright form of an Egyptian cobra used as a symbol of sovereignty, royalty, deity and divine authority in Ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Uraeus",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Erymanthian Boar",
+      "aliases": [],
+      "desc": "mythological boar",
+      "url": "https://en.wikipedia.org/wiki/Erymanthian_boar",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Mothman",
+      "aliases": [],
+      "desc": "a singular legendary creature based around West Virginia, United States",
+      "url": "https://en.wikipedia.org/wiki/Mothman",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Mongolian death worm",
+      "aliases": [],
+      "desc": "legendary deadly cryptid of the Gobi desert",
+      "url": "https://en.wikipedia.org/wiki/Mongolian_death_worm",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Purusha",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Purusha",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Makara",
+      "aliases": [],
+      "desc": "mythical hybrid creatures common in Hindu, Buddhist and Jain temple arts",
+      "url": "https://en.wikipedia.org/wiki/Makara",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "wyvern",
+      "aliases": [],
+      "desc": "legendary winged creature with a dragon's head",
+      "url": "https://en.wikipedia.org/wiki/Wyvern",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "hippocamp",
+      "aliases": [],
+      "desc": "mythological creature in Phoenician and Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Hippocampus_(mythology)",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Kinnara",
+      "aliases": [],
+      "desc": "Hindu mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Kinnara",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "bunyip",
+      "aliases": [],
+      "desc": "mythical creature from Aboriginal mythology",
+      "url": "https://en.wikipedia.org/wiki/Bunyip",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Melek Taus",
+      "aliases": [],
+      "desc": "the Yazidi name for the central figure of their faith",
+      "url": "https://en.wikipedia.org/wiki/Taw%C3%BBs%C3%AE_Melek",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Empusa",
+      "aliases": [],
+      "desc": "legendary figure",
+      "url": "https://en.wikipedia.org/wiki/Empusa",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Jersey Devil",
+      "aliases": [],
+      "desc": "also known as the Leeds Devil, legendary creature said to inhabit southern New Jersey, USA",
+      "url": "https://en.wikipedia.org/wiki/Jersey_Devil",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Bull of Heaven",
+      "aliases": [],
+      "desc": "figure in ancient Mesopotamian mythology",
+      "url": "https://en.wikipedia.org/wiki/Bull_of_Heaven",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Moon rabbit",
+      "aliases": [],
+      "desc": "mythical creature in Asian folklore who lives on the Moon",
+      "url": "https://en.wikipedia.org/wiki/Moon_rabbit",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Druk",
+      "aliases": [],
+      "desc": "creature in Tibetan and Bhutanese mythology; a Bhutanese national symbol",
+      "url": "https://en.wikipedia.org/wiki/Druk",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Huldra",
+      "aliases": [],
+      "desc": "creature found in the Scandinavian Folklore",
+      "url": "https://en.wikipedia.org/wiki/Hulder",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Japanese dragon",
+      "aliases": [],
+      "desc": "serpentine creature in Japanese mythology",
+      "url": "https://en.wikipedia.org/wiki/Japanese_dragon",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Tatzelwurm",
+      "aliases": [],
+      "desc": "Mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Tatzelwurm",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Zhu Bajie",
+      "aliases": [],
+      "desc": "character of the novel Journey to the West",
+      "url": "https://en.wikipedia.org/wiki/Zhu_Bajie",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "fravashi",
+      "aliases": [],
+      "desc": "Zoroastrian concept of a personal spirit of an individual",
+      "url": "https://en.wikipedia.org/wiki/Fravashi",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Serpopard",
+      "aliases": [],
+      "desc": "mythical animal known from ancient Egyptian and Mesopotamian art",
+      "url": "https://en.wikipedia.org/wiki/Serpopard",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Barong",
+      "aliases": [],
+      "desc": "Indonesian lion-like creature and character in the mythology of Java and Bali",
+      "url": "https://en.wikipedia.org/wiki/Barong_(mythology)",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Lady Midday",
+      "aliases": [],
+      "desc": "Slavic mythological creature, personification of sunstroke",
+      "url": "https://en.wikipedia.org/wiki/Lady_Midday",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Namazu",
+      "aliases": [],
+      "desc": "Legendary creatures of Japan",
+      "url": "https://en.wikipedia.org/wiki/Namazu",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "cockatrice",
+      "aliases": [],
+      "desc": "mythological serpent",
+      "url": "https://en.wikipedia.org/wiki/Cockatrice",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Bahamut",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Bahamut",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Baku",
+      "aliases": [],
+      "desc": "Japanese supernatural beings",
+      "url": "https://en.wikipedia.org/wiki/Baku_(mythology)",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Camazotz",
+      "aliases": [],
+      "desc": "Mayan god",
+      "url": "https://en.wikipedia.org/wiki/Camazotz",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Vegetable Lamb of Tartary",
+      "aliases": [],
+      "desc": "mythical creature in Central Asia",
+      "url": "https://en.wikipedia.org/wiki/Vegetable_Lamb_of_Tartary",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "lindworm",
+      "aliases": [],
+      "desc": "dragon or serpent monster in Nordic mythology",
+      "url": "https://en.wikipedia.org/wiki/Lindworm",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Shahmaran",
+      "aliases": [],
+      "desc": "mythical creature often depicted as a woman in the upper half of her body and a serpent in the lower half of her body",
+      "url": "https://en.wikipedia.org/wiki/Shahmaran",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "The Beast",
+      "aliases": [],
+      "desc": "one of the two beasts described in the Book of Revelation; the first comes out of the sea, while the second comes out of the ea...",
+      "url": "https://en.wikipedia.org/wiki/The_Beast_(Revelation)",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Yeren",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Yeren",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Taotie",
+      "aliases": [],
+      "desc": "legendary voracious beast motif",
+      "url": "https://en.wikipedia.org/wiki/Taotie",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "vetala",
+      "aliases": [],
+      "desc": "creature from Hindu mythology",
+      "url": "https://en.wikipedia.org/wiki/Vetala",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "bishop-fish",
+      "aliases": [],
+      "desc": "mythical monster",
+      "url": "https://en.wikipedia.org/wiki/Bishop-fish",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Coco",
+      "aliases": [],
+      "desc": "mythical ghost-monster found in many Hispanic and Lusophone countries",
+      "url": "https://en.wikipedia.org/wiki/Coco_(folklore)",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Karkadann",
+      "aliases": [],
+      "desc": "mythical creature said to have lived on the grassy plains of India and Persia",
+      "url": "https://en.wikipedia.org/wiki/Karkadann",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "nagea",
+      "aliases": [],
+      "desc": "shapeshifting sorcerer in Mesoamerican folk religion",
+      "url": "https://en.wikipedia.org/wiki/Nagual",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Sha Wujing",
+      "aliases": [],
+      "desc": "character of the classic Chinese novel Journey to the West",
+      "url": "https://en.wikipedia.org/wiki/Sha_Wujing",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Bai Ze",
+      "aliases": [],
+      "desc": "mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Bai_Ze",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Cipactli",
+      "aliases": [],
+      "desc": "first day of the Aztec tōnalpōhualli calendar and mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Cipactli",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Dullahan",
+      "aliases": [],
+      "desc": "headless rider on a black horse in Irish folklore",
+      "url": "https://en.wikipedia.org/wiki/Dullahan",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Hiisi",
+      "aliases": [],
+      "desc": "term in Finnic mythologies",
+      "url": "https://en.wikipedia.org/wiki/Hiisi",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Iron Wolf",
+      "aliases": [],
+      "desc": "mythical character from a medieval legend of the founding of Vilnius",
+      "url": "https://en.wikipedia.org/wiki/Iron_Wolf_(character)",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Manananggal",
+      "aliases": [],
+      "desc": "Vampire-like creature from Filipino folklore",
+      "url": "https://en.wikipedia.org/wiki/Manananggal",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "xiezhi",
+      "aliases": [],
+      "desc": "Chinese mythological beast",
+      "url": "https://en.wikipedia.org/wiki/Xiezhi",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "skunk ape",
+      "aliases": [],
+      "desc": "hominid cryptid",
+      "url": "https://en.wikipedia.org/wiki/Skunk_ape",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Snow Lion",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Snow_Lion",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "yale",
+      "aliases": [],
+      "desc": "mythical beast found in European mythology and heraldry",
+      "url": "https://en.wikipedia.org/wiki/Yale_(mythical_creature)",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Gashadokuro",
+      "aliases": [],
+      "desc": "Japanese yōkai",
+      "url": "https://en.wikipedia.org/wiki/Gashadokuro",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Ichthyocentaurs",
+      "aliases": [],
+      "desc": "mythological aquatic creatures",
+      "url": "https://en.wikipedia.org/wiki/Ichthyocentaur",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Kirtimukha",
+      "aliases": [],
+      "desc": "monster face in Asian iconography",
+      "url": "https://en.wikipedia.org/wiki/Kirtimukha",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Salmon of Knowledge",
+      "aliases": [],
+      "desc": "creature/character in Irish mythology",
+      "url": "https://en.wikipedia.org/wiki/Salmon_of_Knowledge",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Basajaun",
+      "aliases": [],
+      "desc": "huge, hairy hominid dwelling in the woods in Basque mythology",
+      "url": "https://en.wikipedia.org/wiki/Basajaun",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Curupira",
+      "aliases": [],
+      "desc": "mythological creature of Brazilian folklore",
+      "url": "https://en.wikipedia.org/wiki/Curupira",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Dahu",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Dahu",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Drekavac",
+      "aliases": [],
+      "desc": "mythical creature in South Slavic mythology",
+      "url": "https://en.wikipedia.org/wiki/Drekavac",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Iku-Turso",
+      "aliases": [],
+      "desc": "sea monster in Finnish mythology",
+      "url": "https://en.wikipedia.org/wiki/Iku-Turso_(creature)",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Marid",
+      "aliases": [],
+      "desc": "rebellious demon in Islamic belief",
+      "url": "https://en.wikipedia.org/wiki/Marid",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Mawu",
+      "aliases": [],
+      "desc": "Creator goddess in Dahomey mythology",
+      "url": "https://en.wikipedia.org/wiki/Mawu-Lisa",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Nahuelito Barrera",
+      "aliases": [],
+      "desc": "cryptid",
+      "url": "https://en.wikipedia.org/wiki/Nahuelito",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Raijū",
+      "aliases": [],
+      "desc": "legendary creature from Japanese mythology",
+      "url": "https://en.wikipedia.org/wiki/Raij%C5%AB",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Vrykolakas",
+      "aliases": [],
+      "desc": "vampire-like undead creature in Greek folklore",
+      "url": "https://en.wikipedia.org/wiki/Vrykolakas",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Aghasura",
+      "aliases": [],
+      "desc": "demon in Hindu mythology",
+      "url": "https://en.wikipedia.org/wiki/Aghasura",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Balaur",
+      "aliases": [],
+      "desc": "Romanian folklore",
+      "url": "https://en.wikipedia.org/wiki/Balaur",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Goatman",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Goatman_(urban_legend)",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jin Chan",
+      "aliases": [],
+      "desc": "three-legged frog charm",
+      "url": "https://en.wikipedia.org/wiki/Jin_Chan",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kting voar",
+      "aliases": [],
+      "desc": "fictional species of mammal",
+      "url": "https://en.wikipedia.org/wiki/Kting_voar",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Loveland frog",
+      "aliases": [],
+      "desc": "legendary humanoid frog allegedly spotted in Loveland, Ohio, US",
+      "url": "https://en.wikipedia.org/wiki/Loveland_frog",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "táltos",
+      "aliases": [],
+      "desc": "shamanistic figure in Hungarian mythology",
+      "url": "https://en.wikipedia.org/wiki/T%C3%A1ltos",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Al Basty",
+      "aliases": [],
+      "desc": "ancient female spirit in Caucasian folklore",
+      "url": "https://en.wikipedia.org/wiki/Al_Basty",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Azhi Dahaka",
+      "aliases": [],
+      "desc": "Mythical creature, a dragon div of Persian myth",
+      "url": "https://en.wikipedia.org/wiki/Azhdaha",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Blue men of the Minch",
+      "aliases": [],
+      "desc": "Scottish mythological creatures",
+      "url": "https://en.wikipedia.org/wiki/Blue_men_of_the_Minch",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chinthe",
+      "aliases": [],
+      "desc": "lion in Burmese culture",
+      "url": "https://en.wikipedia.org/wiki/Chinthe",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clurichaun",
+      "aliases": [],
+      "desc": "mischevious fairy from Irish folklore",
+      "url": "https://en.wikipedia.org/wiki/Clurichaun",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hundun",
+      "aliases": [],
+      "desc": "Legendary Chinese figure, variously primordial chaos, a legendary monster, and a legendary ruler or dynasty of the 8th era befo...",
+      "url": "https://en.wikipedia.org/wiki/Hundun",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leyak",
+      "aliases": [],
+      "desc": "mythological figure in Balinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Leyak",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zduhać",
+      "aliases": [],
+      "desc": "legendary creature in Balkan folklore",
+      "url": "https://en.wikipedia.org/wiki/Zduha%C4%87",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Afanc",
+      "aliases": [],
+      "desc": "Legendary Welsh lake monster",
+      "url": "https://en.wikipedia.org/wiki/Afanc",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ahuizotl",
+      "aliases": [],
+      "desc": "Aztec mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Ahuizotl_(mythology)",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aosaginohi",
+      "aliases": [],
+      "desc": "Japanese mythological bird",
+      "url": "https://en.wikipedia.org/wiki/Aosaginohi",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "aspidochelone",
+      "aliases": [],
+      "desc": "fabled giant sea creature in medieval European legends, variously described as a large whale or vast sea turtle, and a giant se...",
+      "url": "https://en.wikipedia.org/wiki/Aspidochelone",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cithaeronian Lion",
+      "aliases": [],
+      "desc": "mythical lion of Boeotia",
+      "url": "https://en.wikipedia.org/wiki/Lion_of_Cithaeron",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Indrik",
+      "aliases": [],
+      "desc": "Beast in Russian folklore",
+      "url": "https://en.wikipedia.org/wiki/Indrik",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lilin",
+      "aliases": [],
+      "desc": "evil spirits in ancient Middle eastern mythology",
+      "url": "https://en.wikipedia.org/wiki/Lilin",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alp",
+      "aliases": [],
+      "desc": "nightmare creature originating in German folklore",
+      "url": "https://en.wikipedia.org/wiki/Alp_(folklore)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Antaboga",
+      "aliases": [],
+      "desc": "serpent deity in Javanism and Sundanism",
+      "url": "https://en.wikipedia.org/wiki/Antaboga",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Asanbosam",
+      "aliases": [],
+      "desc": "vampire-like folkloric being from the Akan people",
+      "url": "https://en.wikipedia.org/wiki/Sasabonsam",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Badalisc",
+      "aliases": [],
+      "desc": "mythical creature of the Val Camonica, Italy",
+      "url": "https://en.wikipedia.org/wiki/Badalisc",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Boitatá",
+      "aliases": [],
+      "desc": "mythical beast from Brazil",
+      "url": "https://en.wikipedia.org/wiki/Boitat%C3%A1",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bolla",
+      "aliases": [],
+      "desc": "demon in Albanian mythology and folklore",
+      "url": "https://en.wikipedia.org/wiki/Kulshedra",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "bonnacon",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Bonnacon",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Colchian Dragon",
+      "aliases": [],
+      "desc": "bestiary, monster (Ther) / Drakones",
+      "url": "https://en.wikipedia.org/wiki/Colchian_Dragon",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jean de l'Ours",
+      "aliases": [],
+      "desc": "character in Jean de l'Ours",
+      "url": "https://en.wikipedia.org/wiki/Jean_de_l%27Ours",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "kijo",
+      "aliases": [],
+      "desc": "Japanese folk story",
+      "url": "https://en.wikipedia.org/wiki/Kijo_(folklore)",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kurupi",
+      "aliases": [],
+      "desc": "fifth Paraguayan myth",
+      "url": "https://en.wikipedia.org/wiki/Kurupi",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mae Nak Phra Khanong",
+      "aliases": [],
+      "desc": "ghost of Thai folklore",
+      "url": "https://en.wikipedia.org/wiki/Mae_Nak_Phra_Khanong",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Questing Beast",
+      "aliases": [],
+      "desc": "mythical creature from Arthurian legend",
+      "url": "https://en.wikipedia.org/wiki/Questing_Beast",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "sea goat",
+      "aliases": [],
+      "desc": "legendary aquatic creature",
+      "url": "https://en.wikipedia.org/wiki/Sea_goat",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Strzyga",
+      "aliases": [],
+      "desc": "female demon in Slavic mythology",
+      "url": "https://en.wikipedia.org/wiki/Strzyga",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zmeu",
+      "aliases": [],
+      "desc": "fantastic creature of Romanian folklore and mythology",
+      "url": "https://en.wikipedia.org/wiki/Zmeu",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adze",
+      "aliases": [],
+      "desc": "African mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Adze_(folklore)",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Am Fear Liath Mòr",
+      "aliases": [],
+      "desc": "Purported Scottish mountain phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Am_Fear_Liath_M%C3%B2r",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crocotta",
+      "aliases": [],
+      "desc": "mythical dog-wolf of India or Ethiopia",
+      "url": "https://en.wikipedia.org/wiki/Crocotta",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lai Khutsangbi",
+      "aliases": [],
+      "desc": "long handed demoness in Meitei folklore of Ancient Manipur (Kangleipak)",
+      "url": "https://en.wikipedia.org/wiki/Lai_Khutshangbi",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lotan",
+      "aliases": [],
+      "desc": "Servant of the sea god Yam",
+      "url": "https://en.wikipedia.org/wiki/Lotan",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mogwai",
+      "aliases": [],
+      "desc": "transliteration of the Cantonese word 魔鬼 meaning \"monster\", \"evil spirit\", \"devil\" or \"demon\"",
+      "url": "https://en.wikipedia.org/wiki/Mogwai_(Chinese_culture)",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Morag",
+      "aliases": [],
+      "desc": "Mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Morag_(lake_monster)",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Myrmecoleon",
+      "aliases": [],
+      "desc": "fantastical animal, hybrid of an ant and a lion.",
+      "url": "https://en.wikipedia.org/wiki/Myrmecoleon",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Owlman",
+      "aliases": [],
+      "desc": "creature in Cornish folklore",
+      "url": "https://en.wikipedia.org/wiki/Owlman",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Solomon's shamir",
+      "aliases": [],
+      "desc": "mythical worm or substance",
+      "url": "https://en.wikipedia.org/wiki/Solomon%27s_shamir",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "squonk",
+      "aliases": [],
+      "desc": "mythical creature from American folklore",
+      "url": "https://en.wikipedia.org/wiki/Squonk",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tartalo",
+      "aliases": [],
+      "desc": "Basque mythological figure",
+      "url": "https://en.wikipedia.org/wiki/Tartalo",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tarvos Trigaranus",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Tarvos_Trigaranus",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trauco",
+      "aliases": [],
+      "desc": "humanoid creature in Chilota mythology",
+      "url": "https://en.wikipedia.org/wiki/Trauco",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Á Bao A Qu",
+      "aliases": [],
+      "desc": "Creature in Borges's Book of Imaginary Beings.",
+      "url": "https://en.wikipedia.org/wiki/%C3%81_Bao_A_Qu",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adlivun",
+      "aliases": [],
+      "desc": "spirits in Inuit mythology",
+      "url": "https://en.wikipedia.org/wiki/Adlivun",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aiyy",
+      "aliases": [],
+      "desc": "benevolent spirits in Yakutmythology",
+      "url": "https://en.wikipedia.org/wiki/Aiy",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Beast of Exmoor",
+      "aliases": [],
+      "desc": "Urban legend",
+      "url": "https://en.wikipedia.org/wiki/Beast_of_Exmoor",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fur-bearing trout",
+      "aliases": [],
+      "desc": "Legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Fur-bearing_trout",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hodag",
+      "aliases": [],
+      "desc": "Mythical creature from American folklore",
+      "url": "https://en.wikipedia.org/wiki/Hodag",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lambton Worm",
+      "aliases": [],
+      "desc": "legend from North East England concerning a knight and a dragon",
+      "url": "https://en.wikipedia.org/wiki/Lambton_Worm",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Minhocão",
+      "aliases": [],
+      "desc": "legendary animal",
+      "url": "https://en.wikipedia.org/wiki/Minhoc%C3%A3o_(legendary_creature)",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nasnas",
+      "aliases": [],
+      "desc": "monstrous creature in Arab folklore",
+      "url": "https://en.wikipedia.org/wiki/Nasnas",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nongshaba",
+      "aliases": [],
+      "desc": "Dragon Lion in Meitei mythology",
+      "url": "https://en.wikipedia.org/wiki/Nongsh%C4%81ba",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pombero",
+      "aliases": [],
+      "desc": "legendary monster from South America",
+      "url": "https://en.wikipedia.org/wiki/Pombero",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rahab",
+      "aliases": [],
+      "desc": "mythical sea monster, sometimes used as a symbol for Egypt or for arrogance, in the Hebrew Bible",
+      "url": "https://en.wikipedia.org/wiki/Rahab_(mythology)",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarimanok",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Sarimanok",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vanapagan",
+      "aliases": [],
+      "desc": "Mythological character in Estonian folk tales",
+      "url": "https://en.wikipedia.org/wiki/Vanapagan",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "𓃩 Set-animal (jeroglífico)",
+      "aliases": [],
+      "desc": "Egyptian hieroglyph",
+      "url": "https://en.wikipedia.org/wiki/Set_animal",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adlet",
+      "aliases": [],
+      "desc": "Mythological creature from Inuit mythology",
+      "url": "https://en.wikipedia.org/wiki/Adlet",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Apotamkin",
+      "aliases": [],
+      "desc": "creature in Native American mythology",
+      "url": "https://en.wikipedia.org/wiki/Apotamkin",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bahkauv",
+      "aliases": [],
+      "desc": "monster",
+      "url": "https://en.wikipedia.org/wiki/Bahkauv",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Boiúna",
+      "aliases": [],
+      "desc": "mythological snake in Brazilian mythology",
+      "url": "https://en.wikipedia.org/wiki/Boiuna",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bugonia",
+      "aliases": [],
+      "desc": "ritual of the ancient Mediterranean",
+      "url": "https://en.wikipedia.org/wiki/Bugonia",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bugul Noz",
+      "aliases": [],
+      "desc": "fairy spirit in Breton mythology",
+      "url": "https://en.wikipedia.org/wiki/Bugul_Noz",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chullachaqui",
+      "aliases": [],
+      "desc": "legendary devil of the Peruvian and Brazilian Amazonian jungle",
+      "url": "https://en.wikipedia.org/wiki/Chullachaki",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cù Sìth",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/C%C3%B9-s%C3%ACth",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Headless Mule",
+      "aliases": [],
+      "desc": "Brazilian legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Headless_Mule",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Herensuge",
+      "aliases": [],
+      "desc": "dragon in Basque Mythology",
+      "url": "https://en.wikipedia.org/wiki/Herensuge",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ilabrat",
+      "aliases": [],
+      "desc": "mesopotamian god",
+      "url": "https://en.wikipedia.org/wiki/Ilabrat",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jentil",
+      "aliases": [],
+      "desc": "a race of giants in the Basque mythology, derived from the word \"gentile\"",
+      "url": "https://en.wikipedia.org/wiki/Jentil",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Karkinos",
+      "aliases": [],
+      "desc": "giant crab in Greek mythology",
+      "url": "https://en.wikipedia.org/wiki/Cancer_(mythology)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Knocker",
+      "aliases": [],
+      "desc": "small, subterranean creature archetype associated with mining folklore",
+      "url": "https://en.wikipedia.org/wiki/Knocker_(folklore)",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kudan",
+      "aliases": [],
+      "desc": "Japanese spirit",
+      "url": "https://en.wikipedia.org/wiki/Kudan_(y%C5%8Dkai)",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mairu",
+      "aliases": [],
+      "desc": "Giant race in Basque mythology, associated with megalithic structures",
+      "url": "https://en.wikipedia.org/wiki/Mairu",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ninki Nanka",
+      "aliases": [],
+      "desc": "legendary creature of West African folklore",
+      "url": "https://en.wikipedia.org/wiki/Ninki_Nanka",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oynyena Maria",
+      "aliases": [],
+      "desc": "Slavic folk Christianity",
+      "url": "https://en.wikipedia.org/wiki/Ognyena_Maria",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pishtaco",
+      "aliases": [],
+      "desc": "andean mythological figure",
+      "url": "https://en.wikipedia.org/wiki/Pishtaco",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Psoglav",
+      "aliases": [],
+      "desc": "Demonic creature in Balkan mythology",
+      "url": "https://en.wikipedia.org/wiki/Psoglav",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pulgasari",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Bulgasari_(creature)",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qianliyan",
+      "aliases": [],
+      "desc": "figure in Chinese mythology, frequently presented as a door god (menshen)",
+      "url": "https://en.wikipedia.org/wiki/Qianliyan",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qiongqi",
+      "aliases": [],
+      "desc": "Chinese monster",
+      "url": "https://en.wikipedia.org/wiki/Qiongqi",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "re'em",
+      "aliases": [],
+      "desc": "animal mentioned in the Hebrew Bible",
+      "url": "https://en.wikipedia.org/wiki/Re%27em",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shen",
+      "aliases": [],
+      "desc": "creature from Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Shen_(clam-monster)",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shishiga",
+      "aliases": [],
+      "desc": "legendary creature in Russian folklore",
+      "url": "https://en.wikipedia.org/wiki/Shishiga",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "triple-headed eagle",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Triple-headed_eagle",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Uchek Langmeitong",
+      "aliases": [],
+      "desc": "ancient Meitei folktale",
+      "url": "https://en.wikipedia.org/wiki/Uchek_Langmeitong",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aigamuxa",
+      "aliases": [],
+      "desc": "Legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Aigamuxa",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alukah",
+      "aliases": [],
+      "desc": "Biblical monster",
+      "url": "https://en.wikipedia.org/wiki/Alukah",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "angel of death",
+      "aliases": [],
+      "desc": "mythological archetype",
+      "url": "https://en.wikipedia.org/wiki/Angel_of_death",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aziza",
+      "aliases": [],
+      "desc": "mythical creatures from African mythology",
+      "url": "https://en.wikipedia.org/wiki/Aziza_(mythology)",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Beast from the Sea",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Beast_from_the_sea",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bicorn and Chichevache",
+      "aliases": [],
+      "desc": "medieval fabulous beasts used to satirize marriage relationships",
+      "url": "https://en.wikipedia.org/wiki/Bicorn_and_Chichevache",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bramrachokh",
+      "aliases": [],
+      "desc": "a mythical creature from Kashmiri folklore",
+      "url": "https://en.wikipedia.org/wiki/Bramrachokh",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chessie",
+      "aliases": [],
+      "desc": "legendary monster supposedly living in the Chesapeake Bay, United States",
+      "url": "https://en.wikipedia.org/wiki/Chessie_(sea_monster)",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chimimōryō",
+      "aliases": [],
+      "desc": "mythological creatures",
+      "url": "https://en.wikipedia.org/wiki/Chimim%C5%8Dry%C5%8D",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "cikavac",
+      "aliases": [],
+      "desc": "Serbian mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Cikavac",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cola Pesce",
+      "aliases": [],
+      "desc": "European folktale",
+      "url": "https://en.wikipedia.org/wiki/Cola_Pesce",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Daramulum",
+      "aliases": [],
+      "desc": "Sky hero associated with Baiame, and an emu-wife",
+      "url": "https://en.wikipedia.org/wiki/Daramulum",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Denglong",
+      "aliases": [],
+      "desc": "Chinese legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Denglong_(mythology)",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Devil Bird",
+      "aliases": [],
+      "desc": "cryptid in Sri Lankan folklore",
+      "url": "https://en.wikipedia.org/wiki/Devil_Bird",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gajasimha",
+      "aliases": [],
+      "desc": "a mythical hybrid animal in Hindu mythology, appearing as a sinha or rajasiha (mythical lion) with the head or trunk of an elep...",
+      "url": "https://en.wikipedia.org/wiki/Gajasimha",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kui",
+      "aliases": [],
+      "desc": "Separate figures in Chinese mythology, one a one-legged monster, another a legendary minister credited with the invention of mu...",
+      "url": "https://en.wikipedia.org/wiki/Kui_(Chinese_mythology)",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lou Carcolh",
+      "aliases": [],
+      "desc": "Mythical beast in French folklore",
+      "url": "https://en.wikipedia.org/wiki/Lou_Carcolh",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Monocerus",
+      "aliases": [],
+      "desc": "legendary creature with only one horn",
+      "url": "https://en.wikipedia.org/wiki/Monoceros_(legendary_creature)",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ocho-Kochi",
+      "aliases": [],
+      "desc": "Georgian mythological Character",
+      "url": "https://en.wikipedia.org/wiki/Ochokochi",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sheshe",
+      "aliases": [],
+      "desc": "creature from Persian mythology",
+      "url": "https://en.wikipedia.org/wiki/Sheshe",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Siyokoy",
+      "aliases": [],
+      "desc": "Philippine mythological creatures",
+      "url": "https://en.wikipedia.org/wiki/Siyokoy_(disambiguation)",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Taowu",
+      "aliases": [],
+      "desc": "mythical creature in Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Taowu",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tesso",
+      "aliases": [],
+      "desc": "creature in Japanese mythology",
+      "url": "https://en.wikipedia.org/wiki/Tesso",
+      "rank": 194,
+      "tier": "rare"
+    },
+    {
+      "name": "Topielec",
+      "aliases": [],
+      "desc": "slavic spirits of water",
+      "url": "https://en.wikipedia.org/wiki/Topielec",
+      "rank": 195,
+      "tier": "rare"
+    },
+    {
+      "name": "Türst",
+      "aliases": [],
+      "desc": "ghostly wild huntsman from Swiss-German folklore",
+      "url": "https://en.wikipedia.org/wiki/T%C3%BCrst",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "Valravn",
+      "aliases": [],
+      "desc": "supernatural raven in Danish folklore",
+      "url": "https://en.wikipedia.org/wiki/Valravn",
+      "rank": 197,
+      "tier": "rare"
+    },
+    {
+      "name": "Yara-ma-yha-who",
+      "aliases": [],
+      "desc": "Australian Aboriginal mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Yara-ma-yha-who",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "Zână",
+      "aliases": [],
+      "desc": "fairy godmother type creature in Romanian mythology",
+      "url": "https://en.wikipedia.org/wiki/Z%C3%A2n%C4%83",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "Zouyu",
+      "aliases": [],
+      "desc": "legendary creature in old Chinese literature",
+      "url": "https://en.wikipedia.org/wiki/Zouyu",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "Abchanchu",
+      "aliases": [],
+      "desc": "Legendary creature of Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Anchanchu",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Anguiped",
+      "aliases": [],
+      "desc": "Divinity on Greco-Roman amulets",
+      "url": "https://en.wikipedia.org/wiki/Anguiped",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Ayaz Ata",
+      "aliases": [],
+      "desc": "tengri winter god and Turkic gift-giver",
+      "url": "https://en.wikipedia.org/wiki/Ayaz_Ata",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Beast from the Earth",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Beast_from_the_Earth",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Bichura (folklore)",
+      "aliases": [],
+      "desc": "Turkic folklore",
+      "url": "https://en.wikipedia.org/wiki/Bichura_(folklore)",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Buggane",
+      "aliases": [],
+      "desc": "Isle of Mann folklore figure",
+      "url": "https://en.wikipedia.org/wiki/Buggane",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Bukavac",
+      "aliases": [],
+      "desc": "demonic creature from Serbian Mythology",
+      "url": "https://en.wikipedia.org/wiki/Bukavac",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Căpcăun",
+      "aliases": [],
+      "desc": "Romanian legendary creature",
+      "url": "https://en.wikipedia.org/wiki/C%C4%83pc%C4%83un",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Chai nenesi",
+      "aliases": [],
+      "desc": "turkic water spirit",
+      "url": "https://en.wikipedia.org/wiki/Chai_nenesi",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Cornflower Wraith",
+      "aliases": [],
+      "desc": "mythical character",
+      "url": "https://en.wikipedia.org/wiki/Cornflower_Wraith",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Dawon",
+      "aliases": [],
+      "desc": "sacred tiger",
+      "url": "https://en.wikipedia.org/wiki/Dawon",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "fengli",
+      "aliases": [],
+      "desc": "yokai, often appeared in Chinese and Japanese literature",
+      "url": "https://en.wikipedia.org/wiki/Fengli",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Keibu Keioiba",
+      "aliases": [],
+      "desc": "mythical creature in Meitei folklore",
+      "url": "https://en.wikipedia.org/wiki/Keibu_Keioiba",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Kubikajiri",
+      "aliases": [],
+      "desc": "Japanese mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Kubikajiri",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Lariosauro",
+      "aliases": [],
+      "desc": "Lake Como monster",
+      "url": "https://en.wikipedia.org/wiki/Lariosauro",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Manaul",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Manaul",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Muladona",
+      "aliases": [],
+      "desc": "female mule with a human woman's head",
+      "url": "https://en.wikipedia.org/wiki/Muladona",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Odontotyrannos",
+      "aliases": [],
+      "desc": "legendary creature appearing in stories of Alexander the Great",
+      "url": "https://en.wikipedia.org/wiki/Odontotyrannos",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Parandrus",
+      "aliases": [],
+      "desc": "legendary reindeer-like creature with chameleon properties",
+      "url": "https://en.wikipedia.org/wiki/Tarand_(animal)",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Punga",
+      "aliases": [],
+      "desc": "Maori mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Punga_(mythology)",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Rabisu",
+      "aliases": [],
+      "desc": "akkadian mythological spirits",
+      "url": "https://en.wikipedia.org/wiki/Rabisu",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Samaton",
+      "aliases": [],
+      "desc": "flying winged horse in ancient Meitei mythology and religion",
+      "url": "https://en.wikipedia.org/wiki/Samaton",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Sila",
+      "aliases": [],
+      "desc": "Supernatural creature",
+      "url": "https://en.wikipedia.org/wiki/Sila_(mythology)",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Snallygaster",
+      "aliases": [],
+      "desc": "mythical creature from American folklore",
+      "url": "https://en.wikipedia.org/wiki/Snallygaster",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Solomonari",
+      "aliases": [],
+      "desc": "Weather-controlling wizards in Romanian folklore",
+      "url": "https://en.wikipedia.org/wiki/Solomonari",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Stuhać",
+      "aliases": [],
+      "desc": "demonic creature in Serbian mythology",
+      "url": "https://en.wikipedia.org/wiki/Stuha%C4%87",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "taniwha",
+      "aliases": [],
+      "desc": "Māori mythological beings",
+      "url": "https://en.wikipedia.org/wiki/Taniwha",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Teka-her",
+      "aliases": [],
+      "desc": "monstrous serpent from Egyptian mythology",
+      "url": "https://en.wikipedia.org/wiki/Teka-her",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "The Dragon of the North",
+      "aliases": [],
+      "desc": "legendary frog-like creature in Estonian folklore",
+      "url": "https://en.wikipedia.org/wiki/The_Dragon_of_the_North",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Tibicena",
+      "aliases": [],
+      "desc": "race of dog-like demons of the Canary Islands",
+      "url": "https://en.wikipedia.org/wiki/Tibicena",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Water bull",
+      "aliases": [],
+      "desc": "mythological Scottish creature",
+      "url": "https://en.wikipedia.org/wiki/Water_bull",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Xirang",
+      "aliases": [],
+      "desc": "magical substance in Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Xirang",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Zburator",
+      "aliases": [],
+      "desc": "supernatural being in Romanian folklore",
+      "url": "https://en.wikipedia.org/wiki/Zbur%C4%83tor",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Aana Marutha",
+      "aliases": [],
+      "desc": "character on Indian mythology",
+      "url": "https://en.wikipedia.org/wiki/Aana_Marutha",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Aani",
+      "aliases": [],
+      "desc": "Egyptian dog-headed ape",
+      "url": "https://en.wikipedia.org/wiki/Aani",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Äbädä",
+      "aliases": [],
+      "desc": "forest spirit from Tatar mythology",
+      "url": "https://en.wikipedia.org/wiki/%C3%84b%C3%A4d%C3%A4",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Ahkiyyini",
+      "aliases": [],
+      "desc": "skeleton spirit in Inuit mythology",
+      "url": "https://en.wikipedia.org/wiki/Ahkiyyini",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Amaguq",
+      "aliases": [],
+      "desc": "Inuit deity",
+      "url": "https://en.wikipedia.org/wiki/Amaguq",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Anggitay",
+      "aliases": [],
+      "desc": "Philippine mythological figures",
+      "url": "https://en.wikipedia.org/wiki/Anggitay",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Apukohai",
+      "aliases": [],
+      "desc": "marine monster in the mythology of the island of Kauai, Hawaii",
+      "url": "https://en.wikipedia.org/wiki/Apukohai",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Beithir",
+      "aliases": [],
+      "desc": "large snake-like cryptid reported in Scotland",
+      "url": "https://en.wikipedia.org/wiki/Beithir",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Cadejo",
+      "aliases": [],
+      "desc": "mythical creature in meso-American folklore",
+      "url": "https://en.wikipedia.org/wiki/Cadejo",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Drude",
+      "aliases": [],
+      "desc": "kind of malevolent nocturnal spirit in German folklore",
+      "url": "https://en.wikipedia.org/wiki/Drude",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Eeyeekalduk",
+      "aliases": [],
+      "desc": "Inuit deity",
+      "url": "https://en.wikipedia.org/wiki/Eeyeekalduk",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "El Hombre Caimán",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/El_Hombre_Caim%C3%A1n",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Huoshu",
+      "aliases": [],
+      "desc": "fantastical beast in Chinese tradition",
+      "url": "https://en.wikipedia.org/wiki/Huoshu",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Jasy Jatere",
+      "aliases": [],
+      "desc": "figure in Guaraní mythology",
+      "url": "https://en.wikipedia.org/wiki/Jasy_Jatere",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Jenglot",
+      "aliases": [],
+      "desc": "Creature in Indonesian mythology",
+      "url": "https://en.wikipedia.org/wiki/Jenglot",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Konrul",
+      "aliases": [],
+      "desc": "mythologic figure",
+      "url": "https://en.wikipedia.org/wiki/Konrul",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Nguruvilu",
+      "aliases": [],
+      "desc": "mythical beast",
+      "url": "https://en.wikipedia.org/wiki/Nguruvilu",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "night raven",
+      "aliases": [],
+      "desc": "creatures of European folklore",
+      "url": "https://en.wikipedia.org/wiki/Night_raven",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Nightmarchers",
+      "aliases": [],
+      "desc": "mythical creatures; deadly ghosts of ancient Hawaiian warriors",
+      "url": "https://en.wikipedia.org/wiki/Nightmarchers",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Nine-headed Bird",
+      "aliases": [],
+      "desc": "Creature in Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Nine-headed_bird",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Pitsen",
+      "aliases": [],
+      "desc": "mythological creature of the Siberian Tatars",
+      "url": "https://en.wikipedia.org/wiki/Pitsen",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Rantas",
+      "aliases": [],
+      "desc": "mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Rantas",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Scrofa semilanuta",
+      "aliases": [],
+      "desc": "City emblem of Milan, Italy",
+      "url": "https://en.wikipedia.org/wiki/Scrofa_semilanuta",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Spirit turtle",
+      "aliases": [],
+      "desc": "creature from Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Spirit_turtle",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Squasc",
+      "aliases": [],
+      "desc": "Mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Squasc",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Surma",
+      "aliases": [],
+      "desc": "character in the Finnish folklore of Kalevala",
+      "url": "https://en.wikipedia.org/wiki/Surma_(Finnish_mythology)",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Tlahuelpuchi",
+      "aliases": [],
+      "desc": "Mexican mythical bloodsucker",
+      "url": "https://en.wikipedia.org/wiki/Tlahuelpuchi",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Vishap",
+      "aliases": [],
+      "desc": "Armenian dragon, slain by the dragon slayer Vagahn",
+      "url": "https://en.wikipedia.org/wiki/Vishap",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Water leaper",
+      "aliases": [],
+      "desc": "creature from Welsh folklore",
+      "url": "https://en.wikipedia.org/wiki/Llamhigyn_y_D%C5%B5r",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Wayob",
+      "aliases": [],
+      "desc": "person able to shapeshift into an animal to do harm in their sleep",
+      "url": "https://en.wikipedia.org/wiki/Wayob",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Werejaguar",
+      "aliases": [],
+      "desc": "Olmec concept of a man able to shapeshift into a Jaguar",
+      "url": "https://en.wikipedia.org/wiki/Werejaguar",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Yacumama",
+      "aliases": [],
+      "desc": "fabulous marine monster, said to haunt the lagoons of the Amazon, and to suck into its mouth and swallow whatever comes within...",
+      "url": "https://en.wikipedia.org/wiki/Yacumama",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Zana e malit",
+      "aliases": [],
+      "desc": "Albanian mythological figures",
+      "url": "https://en.wikipedia.org/wiki/Zana_(mythology)",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Abzar İyesi",
+      "aliases": [],
+      "desc": "household spirit in Turkic mythology",
+      "url": "https://en.wikipedia.org/wiki/Abzar_iyesi",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Adaro",
+      "aliases": [],
+      "desc": "mythological beings of the Solomon Islands",
+      "url": "https://en.wikipedia.org/wiki/Adaro_(mythology)",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Anchimayen",
+      "aliases": [],
+      "desc": "creature in Mapuche mythology",
+      "url": "https://en.wikipedia.org/wiki/Anchimayen",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Arkan Sonney",
+      "aliases": [],
+      "desc": "Manx term for hedgehog",
+      "url": "https://en.wikipedia.org/wiki/Arkan_sonney",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Atshen",
+      "aliases": [],
+      "desc": "spirit in Inuit mythology",
+      "url": "https://en.wikipedia.org/wiki/Atshen",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "ball-tailed cat",
+      "aliases": [],
+      "desc": "mythical creature from American folklore",
+      "url": "https://en.wikipedia.org/wiki/Ball-tailed_cat",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Barong Bali",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Barong_Bali",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Berbalang",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Berbalang",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Bleiddwn",
+      "aliases": [],
+      "desc": "wolf-man of Welsh mythology",
+      "url": "https://en.wikipedia.org/wiki/Bleiddwn",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Cabra cabriola",
+      "aliases": [],
+      "desc": "Portuguese and Brazilian fictive man-eating goatlike monster",
+      "url": "https://en.wikipedia.org/wiki/Cabra_cabriola",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Colo Colo",
+      "aliases": [],
+      "desc": "creature from Mapuche mythology",
+      "url": "https://en.wikipedia.org/wiki/Colo_Colo_(mythology)",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "cuero",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Cuero_(legendary_creature)",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Devil Whale",
+      "aliases": [],
+      "desc": "legendary demonic whale-like sea monster",
+      "url": "https://en.wikipedia.org/wiki/Devil_Whale",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Dokkakgwi",
+      "aliases": [],
+      "desc": "East Asian legendary creature, one legged ghost",
+      "url": "https://en.wikipedia.org/wiki/Dokkakgwi",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "dragon",
+      "aliases": [],
+      "desc": "character in Hungarian folk tales",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1rk%C3%A1ny_(mythology)",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Echeneis",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Echeneis",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Fengxi",
+      "aliases": [],
+      "desc": "two-headed boar in Chinese mythology",
+      "url": "https://en.wikipedia.org/wiki/Fengxi_(mythology)",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Flaming Teeth",
+      "aliases": [],
+      "desc": "creature form Fijian mythology",
+      "url": "https://en.wikipedia.org/wiki/Flaming_Teeth",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Gulon",
+      "aliases": [],
+      "desc": "bulon",
+      "url": "https://en.wikipedia.org/wiki/Gulon",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "hircocervus",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Hircocervus",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Hiyang Athouba",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Hiyang_Athouba",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Hjúki",
+      "aliases": [],
+      "desc": "Norse mythical character",
+      "url": "https://en.wikipedia.org/wiki/Hj%C3%BAki",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Hödekin",
+      "aliases": [],
+      "desc": "sprite of German folklore",
+      "url": "https://en.wikipedia.org/wiki/H%C3%B6dekin",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Howling Celestial Dog",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Xiaotian_Quan",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Huān Dōu",
+      "aliases": [],
+      "desc": "miao ruler in ancient China",
+      "url": "https://en.wikipedia.org/wiki/Huandou",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Huay Chivo",
+      "aliases": [],
+      "desc": "legendary Maya beast",
+      "url": "https://en.wikipedia.org/wiki/Huay_Chivo",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Ichneumon",
+      "aliases": [],
+      "desc": "Enemy of the dragon in medieval literature",
+      "url": "https://en.wikipedia.org/wiki/Ichneumon_(medieval_zoology)",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Irshi",
+      "aliases": [],
+      "desc": "mythical being in Turkic folklore",
+      "url": "https://en.wikipedia.org/wiki/Irshi",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Kakuen",
+      "aliases": [],
+      "desc": "mythological monkey",
+      "url": "https://en.wikipedia.org/wiki/Jueyuan_(mythology)",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Kanglā Shā",
+      "aliases": [],
+      "desc": "guardian dragon lion in Manipur",
+      "url": "https://en.wikipedia.org/wiki/Kangl%C4%81_sh%C4%81",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Khoirentak Tiger",
+      "aliases": [],
+      "desc": "A semi historical and semi mythical ferocious beast slain by Khamba in the ancient epic \"Khamba Thoibi\"",
+      "url": "https://en.wikipedia.org/wiki/Khoirentak_tiger",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Kinoko",
+      "aliases": [],
+      "desc": "Japanese mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Kinoko",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Lava bear",
+      "aliases": [],
+      "desc": "Variety of black bear living in central Oregon.",
+      "url": "https://en.wikipedia.org/wiki/Lava_bear",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "lilu",
+      "aliases": [],
+      "desc": "masculine Akkadian word for a spirit",
+      "url": "https://en.wikipedia.org/wiki/Lilu_(mythology)",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Maaemä",
+      "aliases": [],
+      "desc": "Estonian and Finnish goddess of earth",
+      "url": "https://en.wikipedia.org/wiki/Maaem%C3%A4",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Minoan Genius",
+      "aliases": [],
+      "desc": "fantastic mythological creature that was common in ancient Crete",
+      "url": "https://en.wikipedia.org/wiki/Minoan_Genius",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Mo-sin-a",
+      "aliases": [],
+      "desc": "creature in Taiwanese folklore",
+      "url": "https://en.wikipedia.org/wiki/Mo-sin-a",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Moddey Dhoo",
+      "aliases": [],
+      "desc": "legendary Manx ghost-dog",
+      "url": "https://en.wikipedia.org/wiki/Moddey_Dhoo",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "moehau",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Moehau",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Monster of Lake Tota",
+      "aliases": [],
+      "desc": "Colombian mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Monster_of_Lake_Tota",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Nain Rouge",
+      "aliases": [],
+      "desc": "legendary creature of the Detroit, Michigan, area",
+      "url": "https://en.wikipedia.org/wiki/Nain_Rouge",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Nie Xiaoqian",
+      "aliases": [],
+      "desc": "Chinese literary fictional character",
+      "url": "https://en.wikipedia.org/wiki/Nie_Xiaoqian",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "nuno",
+      "aliases": [],
+      "desc": "dwarf-like nature spirit in Philippine mythology",
+      "url": "https://en.wikipedia.org/wiki/Nuno_sa_punso",
+      "rank": 309,
+      "tier": "deep"
+    },
+    {
+      "name": "Patupaiarehe",
+      "aliases": [],
+      "desc": "supernatural beings (he iwi atua) in Māori mythology",
+      "url": "https://en.wikipedia.org/wiki/Patupaiarehe",
+      "rank": 310,
+      "tier": "deep"
+    },
+    {
+      "name": "Pinglak",
+      "aliases": [],
+      "desc": "character in ancient Indian animal fables",
+      "url": "https://en.wikipedia.org/wiki/Pinglak",
+      "rank": 311,
+      "tier": "deep"
+    },
+    {
+      "name": "Pipa Jing",
+      "aliases": [],
+      "desc": "Investiture of the Gods character",
+      "url": "https://en.wikipedia.org/wiki/Pipa_Jing",
+      "rank": 312,
+      "tier": "deep"
+    },
+    {
+      "name": "Płanetnik",
+      "aliases": [],
+      "desc": "Demonic creature in Slavic folklore",
+      "url": "https://en.wikipedia.org/wiki/P%C5%82anetnik",
+      "rank": 313,
+      "tier": "deep"
+    },
+    {
+      "name": "Pyinsarupa",
+      "aliases": [],
+      "desc": "chimeric animal from Burmese mythology",
+      "url": "https://en.wikipedia.org/wiki/Pyinsarupa",
+      "rank": 314,
+      "tier": "deep"
+    },
+    {
+      "name": "Qallupilluit",
+      "aliases": [],
+      "desc": "Mythical creature from Inuit folklore",
+      "url": "https://en.wikipedia.org/wiki/Qallupilluit",
+      "rank": 315,
+      "tier": "deep"
+    },
+    {
+      "name": "Salige Frau",
+      "aliases": [],
+      "desc": "mythical figure in German alpine regions",
+      "url": "https://en.wikipedia.org/wiki/Salige_Frau",
+      "rank": 316,
+      "tier": "deep"
+    },
+    {
+      "name": "Sazakan",
+      "aliases": [],
+      "desc": "Turkish mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Sazakan",
+      "rank": 317,
+      "tier": "deep"
+    },
+    {
+      "name": "Sea Swine",
+      "aliases": [],
+      "desc": "Mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Sea_Swine",
+      "rank": 318,
+      "tier": "deep"
+    },
+    {
+      "name": "Şekä",
+      "aliases": [],
+      "desc": "dwarf in the Tatar mythology",
+      "url": "https://en.wikipedia.org/wiki/Sheka_(mythology)",
+      "rank": 319,
+      "tier": "deep"
+    },
+    {
+      "name": "Shangyang",
+      "aliases": [],
+      "desc": "Mythological Chinese rainbird",
+      "url": "https://en.wikipedia.org/wiki/Shangyang_(rainbird)",
+      "rank": 320,
+      "tier": "deep"
+    },
+    {
+      "name": "The Hairy Leg",
+      "aliases": [],
+      "desc": "Brazilian urban legend",
+      "url": "https://en.wikipedia.org/wiki/The_Hairy_Leg",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Tiyanak",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Tiyanak",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Tlanchana",
+      "aliases": [],
+      "desc": "Figure in Matlatzincan mythology",
+      "url": "https://en.wikipedia.org/wiki/Tlanchana",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Ulm Sparrow",
+      "aliases": [],
+      "desc": "symbol of German city of Ulm",
+      "url": "https://en.wikipedia.org/wiki/Ulm_Sparrow",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Urmahlullu",
+      "aliases": [],
+      "desc": "Mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Urmahlullu",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Usiququmadevu",
+      "aliases": [],
+      "desc": "monster from Zulu mythology",
+      "url": "https://en.wikipedia.org/wiki/Usiququmadevu",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Wakwak",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Wakwak",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Yilbegän",
+      "aliases": [],
+      "desc": "multi-headed man-eating monster in the mythology of Turkic people",
+      "url": "https://en.wikipedia.org/wiki/Yelbeghen",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Zitiron",
+      "aliases": [],
+      "desc": "Mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Zitiron",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Achlis",
+      "aliases": [],
+      "desc": "fictional creature described by Pliny the Elder",
+      "url": "https://en.wikipedia.org/wiki/Achlis",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Adne Sadeh",
+      "aliases": [],
+      "desc": "humanoid from Jewish folklore",
+      "url": "https://en.wikipedia.org/wiki/Adnei_haSadeh",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Amarum",
+      "aliases": [],
+      "desc": "spirit in the mythology of the Quechua people of Peru",
+      "url": "https://en.wikipedia.org/wiki/Amarum",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Arganão",
+      "aliases": [],
+      "desc": "legendary creature from North Portugal",
+      "url": "https://en.wikipedia.org/wiki/Argan%C3%A3o",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Batibat",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Batibat",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Bestial beast",
+      "aliases": [],
+      "desc": "Brazilian reptile",
+      "url": "https://en.wikipedia.org/wiki/Bestial_beast",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Bownessie",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Bownessie",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Broxa",
+      "aliases": [],
+      "desc": "mythological creature of Jewish folklore",
+      "url": "https://en.wikipedia.org/wiki/Broxa",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Camahueto",
+      "aliases": [],
+      "desc": "legendary creature from Chilote mythology",
+      "url": "https://en.wikipedia.org/wiki/Camahueto",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Capelobo",
+      "aliases": [],
+      "desc": "mythical creature from Brazilian mythology",
+      "url": "https://en.wikipedia.org/wiki/Capelobo",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Chang (creature)",
+      "aliases": [],
+      "desc": "Chinese legend",
+      "url": "https://en.wikipedia.org/wiki/Chang_(monster)",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Dandan",
+      "aliases": [],
+      "desc": "fictional sea creature",
+      "url": "https://en.wikipedia.org/wiki/Dandan",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Dorlis",
+      "aliases": [],
+      "desc": "Mythological spiritual creature",
+      "url": "https://en.wikipedia.org/wiki/Dorlis",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Dzoavits",
+      "aliases": [],
+      "desc": "demon or ogre from Shoshonean mythology",
+      "url": "https://en.wikipedia.org/wiki/Dzoavits",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Eloko",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Eloko",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Erdhenne",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Erdhenne",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Ethiopian pegasus",
+      "aliases": [],
+      "desc": "legendary creature from Medieval bestiaries",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_pegasus",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Gajamina",
+      "aliases": [],
+      "desc": "elephant-fish mythical figure used in funeral ceremonies in Bali, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Gajamina",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Glas Gaibhnenn",
+      "aliases": [],
+      "desc": "Cow in Irish folklore",
+      "url": "https://en.wikipedia.org/wiki/Glas_Gaibhnenn",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Hāhau-whenua",
+      "aliases": [],
+      "desc": "great fish in Māori tradition",
+      "url": "https://en.wikipedia.org/wiki/H%C4%81hau-whenua",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Hatuibwari",
+      "aliases": [],
+      "desc": "dragon of Solomon Islands",
+      "url": "https://en.wikipedia.org/wiki/Hatuibwari",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Hoop snake",
+      "aliases": [],
+      "desc": "folklore creature of tall tales in the United States, Canada, and Australia.",
+      "url": "https://en.wikipedia.org/wiki/Hoop_snake",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Huodou",
+      "aliases": [],
+      "desc": "legendary creature of China",
+      "url": "https://en.wikipedia.org/wiki/Huodou",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "imugi",
+      "aliases": [],
+      "desc": "Korean legendary serpent, destined to become a dragon",
+      "url": "https://en.wikipedia.org/wiki/Imugi",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Indus worm",
+      "aliases": [],
+      "desc": "mythical worm from the Indus river",
+      "url": "https://en.wikipedia.org/wiki/Indus_worm",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Jenu",
+      "aliases": [],
+      "desc": "Giant in Mi'kmaq folklore",
+      "url": "https://en.wikipedia.org/wiki/Jenu",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Jimmy Squarefoot",
+      "aliases": [],
+      "desc": "legendary bipedal pig-headed creature from Manx folklore",
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Squarefoot",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Kigatilik",
+      "aliases": [],
+      "desc": "demon in Inuit mythology",
+      "url": "https://en.wikipedia.org/wiki/Kigatilik",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Klushund",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Klushund",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Lagahoo",
+      "aliases": [],
+      "desc": "mythical shapeshifting monster seen in Trinidad and Tobago",
+      "url": "https://en.wikipedia.org/wiki/Lagahoo",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Lepus cornutus",
+      "aliases": [],
+      "desc": "mythical horned hare",
+      "url": "https://en.wikipedia.org/wiki/Lepus_cornutus",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Letiche",
+      "aliases": [],
+      "desc": "creature in Cajun folklore in Louisiana",
+      "url": "https://en.wikipedia.org/wiki/Letiche",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Luanda Magere",
+      "aliases": [],
+      "desc": "Folk hero",
+      "url": "https://en.wikipedia.org/wiki/Luanda_Magere",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Manaia",
+      "aliases": [],
+      "desc": "mythological creature in Māori culture",
+      "url": "https://en.wikipedia.org/wiki/Manaia_(mythological_creature)",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Marabbecca",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Marabbecca",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Mazapégul",
+      "aliases": [],
+      "desc": "mischievous elves in the folklore of Romagna, Italy",
+      "url": "https://en.wikipedia.org/wiki/Mazap%C3%A9gul",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Minokawa",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Minokawa",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Muscaliet",
+      "aliases": [],
+      "desc": "mythical animal",
+      "url": "https://en.wikipedia.org/wiki/Muscaliet",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Nargun",
+      "aliases": [],
+      "desc": "mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Nargun",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Nghê",
+      "aliases": [],
+      "desc": "legendary creature in Vietnamese mythology",
+      "url": "https://en.wikipedia.org/wiki/Ngh%C3%AA",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Ojáncanu",
+      "aliases": [],
+      "desc": "giant in Cantabrian mythology",
+      "url": "https://en.wikipedia.org/wiki/Oj%C3%A1ncanu",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Otomitl",
+      "aliases": [],
+      "desc": "aztec giant",
+      "url": "https://en.wikipedia.org/wiki/Otomitl",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Pyrausta",
+      "aliases": [],
+      "desc": "Mythological insect from Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Pyrausta",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Qarakorshaq",
+      "aliases": [],
+      "desc": "mythical creature in Turkic mythology",
+      "url": "https://en.wikipedia.org/wiki/Qarakorshaq",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Queen of Elphame",
+      "aliases": [],
+      "desc": "Female folkloric being",
+      "url": "https://en.wikipedia.org/wiki/Queen_of_Elphame",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Rahko",
+      "aliases": [],
+      "desc": "deity in Finnish mythology",
+      "url": "https://en.wikipedia.org/wiki/Rahko",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Szelatya",
+      "aliases": [],
+      "desc": "Hungarian god or deity of wind",
+      "url": "https://en.wikipedia.org/wiki/Sz%C3%A9latya",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Tigmamanukan",
+      "aliases": [],
+      "desc": "Philippine mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Tigmamanukan",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Trenti",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Trenti",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Unhcegila",
+      "aliases": [],
+      "desc": "in Lakota mythology, is a serpentoid creature",
+      "url": "https://en.wikipedia.org/wiki/Unhcegila",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Ušumgallu",
+      "aliases": [],
+      "desc": "one of the three horned snakes in Akkadian mythology",
+      "url": "https://en.wikipedia.org/wiki/U%C5%A1umgallu",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Uylak",
+      "aliases": [],
+      "desc": "witch or spirit in Turkic mythology",
+      "url": "https://en.wikipedia.org/wiki/Uylak",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Uzuh",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Uzuh",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Wirry-cow",
+      "aliases": [],
+      "desc": "Scottish word",
+      "url": "https://en.wikipedia.org/wiki/Wirry-cow",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Xeglun",
+      "aliases": [],
+      "desc": "tungusic mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Xeglun",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Yunak İyesi",
+      "aliases": [],
+      "desc": "bathhouse spirit in Turkic mythology",
+      "url": "https://en.wikipedia.org/wiki/Yunak_iyesi",
+      "rank": 385,
+      "tier": "deep"
+    }
+  ]
+}

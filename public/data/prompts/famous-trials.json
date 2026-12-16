@@ -1,0 +1,1199 @@
+{
+  "id": "famous-trials",
+  "prompt": "Name a famous historical trial",
+  "topic": "Crime & Capers",
+  "answers": [
+    {
+      "name": "Sacco and Vanzetti",
+      "aliases": [],
+      "desc": "Italian American anarchist duo executed by Massachusetts",
+      "url": "https://en.wikipedia.org/wiki/Sacco_and_Vanzetti",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Moscow Trials",
+      "aliases": [],
+      "desc": "series of three trials held in the Soviet Union at the instigation of Joseph Stalin between 1936 and 1938 against so-called Tro...",
+      "url": "https://en.wikipedia.org/wiki/Moscow_trials",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "subsequent Nuremberg trials",
+      "aliases": [],
+      "desc": "series of military tribunals held in Germany after World War II",
+      "url": "https://en.wikipedia.org/wiki/Subsequent_Nuremberg_trials",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Loving v. Virginia",
+      "aliases": [],
+      "desc": "1967 U.S. Supreme Court case abolishing restrictions on interracial marriage",
+      "url": "https://en.wikipedia.org/wiki/Loving_v._Virginia",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Rivonia Trial",
+      "aliases": [],
+      "desc": "South Africa trial which imprisoned Nelson Mandela",
+      "url": "https://en.wikipedia.org/wiki/Rivonia_Trial",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Galileo affair",
+      "aliases": [],
+      "desc": "17th century conflict between Galileo Galilei and the Roman Catholic Church",
+      "url": "https://en.wikipedia.org/wiki/Galileo_affair",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Sanhedrin trial of Jesus",
+      "aliases": [],
+      "desc": "trial of Jesus before the Sanhedrin",
+      "url": "https://en.wikipedia.org/wiki/Sanhedrin_trial_of_Jesus",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "2015 FIFA corruption case",
+      "aliases": [],
+      "desc": "cases of corruption by officials and associates connected with FIFA",
+      "url": "https://en.wikipedia.org/wiki/2015_FIFA_corruption_case",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Trial of Nicolae and Elena Ceaușescu",
+      "aliases": [],
+      "desc": "1989 trial in Romania of Nicolae and Elena Ceaușescu",
+      "url": "https://en.wikipedia.org/wiki/Trial_and_execution_of_Nicolae_and_Elena_Ceau%C8%99escu",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "IG Farben Trial",
+      "aliases": [],
+      "desc": "Nuremberg trial IG Farben",
+      "url": "https://en.wikipedia.org/wiki/IG_Farben_Trial",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Milch Trial",
+      "aliases": [],
+      "desc": "2nd U.S. military tribunal in post-World War II Germany",
+      "url": "https://en.wikipedia.org/wiki/Milch_Trial",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "trial of Catalonia independence leaders",
+      "aliases": [],
+      "desc": "trial in Spain's Supreme Court in 2019",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Catalonia_independence_leaders",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Depp v. Heard",
+      "aliases": [],
+      "desc": "defamation trial",
+      "url": "https://en.wikipedia.org/wiki/Depp_v._Heard",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "trial of Socrates",
+      "aliases": [],
+      "desc": "399 BCE legal case against Socrates",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Socrates",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Pilate's court",
+      "aliases": [],
+      "desc": "trial of Jesus in praetorium before Pontius Pilate",
+      "url": "https://en.wikipedia.org/wiki/Pilate%27s_court",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Adolf Eichmann trial",
+      "aliases": [],
+      "desc": "trial of Adolf Eichmann",
+      "url": "https://en.wikipedia.org/wiki/Eichmann_trial",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Belsen Trial",
+      "aliases": [],
+      "desc": "allied trial of Nazis after World War II",
+      "url": "https://en.wikipedia.org/wiki/Belsen_trials",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Mortara case",
+      "aliases": [],
+      "desc": "Italian kidnapping of the 1850s and 1860s",
+      "url": "https://en.wikipedia.org/wiki/Mortara_case",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Trial of the Juntas",
+      "aliases": [],
+      "desc": "trial of the members of the de facto military government that ruled Argentina during the dictatorship of the Proceso de Reorgan...",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_Juntas",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Trial of Louis XVI",
+      "aliases": [],
+      "desc": "legal process",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Louis_XVI",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Sinyavsky–Daniel trial",
+      "aliases": [],
+      "desc": "show trial of Soviet dissident writers",
+      "url": "https://en.wikipedia.org/wiki/Sinyavsky%E2%80%93Daniel_trial",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Stutthof Trials",
+      "aliases": [],
+      "desc": "trials held in postwar Poland for the prosecution of Stutthof death camp staff",
+      "url": "https://en.wikipedia.org/wiki/Stutthof_trials",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Industrial Party Trial",
+      "aliases": [],
+      "desc": "1930 Soviet show trial",
+      "url": "https://en.wikipedia.org/wiki/Industrial_Party_Trial",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Kazakhgate",
+      "aliases": [],
+      "desc": "bribery scandal involving oil fields in Kazakhstan",
+      "url": "https://en.wikipedia.org/wiki/Kazakhgate",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "trial of Michael Jackson",
+      "aliases": [],
+      "desc": "2005 trial involving recording artist Michael Jackson",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Michael_Jackson",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Trial of the Six",
+      "aliases": [],
+      "desc": "1922 trial in Greece",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_Six",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "McMartin preschool trial",
+      "aliases": [],
+      "desc": "American court case",
+      "url": "https://en.wikipedia.org/wiki/McMartin_preschool_trial",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Queen Boat arrests",
+      "aliases": [],
+      "desc": "trial in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Cairo_52",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "death of Adama Traoré",
+      "aliases": [],
+      "desc": "2016 death in France",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Adama_Traor%C3%A9",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Luanda Trial",
+      "aliases": [],
+      "desc": "trial in Angola",
+      "url": "https://en.wikipedia.org/wiki/Luanda_Trial",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Silvio Berlusconi underage prostitution charges",
+      "aliases": [],
+      "desc": "trial involving former Prime Minister of Italy Silvio Berlusconi",
+      "url": "https://en.wikipedia.org/wiki/Silvio_Berlusconi_prostitution_trial",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trial of Joan of Arc",
+      "aliases": [],
+      "desc": "Trial and execution conducted by a pro-English church court overseen by English commanders at Rouen",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baby M Case",
+      "aliases": [],
+      "desc": "American custody case",
+      "url": "https://en.wikipedia.org/wiki/Baby_M",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "USA Gymnastics sex abuse scandal",
+      "aliases": [],
+      "desc": "sexual abuse of female athletes by people in the industry",
+      "url": "https://en.wikipedia.org/wiki/USA_Gymnastics_sex_abuse_scandal",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hamburg Ravensbrück Trials",
+      "aliases": [],
+      "desc": "War crime trials after World War II",
+      "url": "https://en.wikipedia.org/wiki/Hamburg_Ravensbr%C3%BCck_trials",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tumult of Thorn",
+      "aliases": [],
+      "desc": "religious conflict in Royal Prussia in 1724",
+      "url": "https://en.wikipedia.org/wiki/Tumult_of_Thorn_(Toru%C5%84)",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Burgos trials",
+      "aliases": [],
+      "desc": "1970 Military tribunals held in Burgos",
+      "url": "https://en.wikipedia.org/wiki/Burgos_trials",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clearstream 2 affair",
+      "aliases": [],
+      "desc": "political scandal in France",
+      "url": "https://en.wikipedia.org/wiki/Clearstream_affair",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "execution of Agnes and Alice Samuel",
+      "aliases": [],
+      "desc": "1589-1593 English witchcraft trial",
+      "url": "https://en.wikipedia.org/wiki/Witches_of_Warboys",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "New York v. Strauss-Kahn",
+      "aliases": [],
+      "desc": "American criminal case",
+      "url": "https://en.wikipedia.org/wiki/New_York_v._Strauss-Kahn",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amasya trials",
+      "aliases": [],
+      "desc": "special ad hoc trials organized by the Turkish National Movement",
+      "url": "https://en.wikipedia.org/wiki/Amasya_trials",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Annecy shootings",
+      "aliases": [],
+      "desc": "2012 murders of a British family and French citizen",
+      "url": "https://en.wikipedia.org/wiki/2012_Alps_killings",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anwar Ibrahim sodomy trials",
+      "aliases": [],
+      "desc": "Malaysian series of criminal trials",
+      "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim_sodomy_trials",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Caso Nóos",
+      "aliases": [],
+      "desc": "corruption case in Spain",
+      "url": "https://en.wikipedia.org/wiki/N%C3%B3os_affair",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chevron U.S.A., Inc. v. Natural Resources Defense Council, Inc.",
+      "aliases": [],
+      "desc": "1984 United States Supreme Court case",
+      "url": "https://en.wikipedia.org/wiki/Chevron_U.S.A.,_Inc._v._Natural_Resources_Defense_Council,_Inc.",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cologne Communist Trial",
+      "aliases": [],
+      "desc": "Trial conducted by the Prussian government against eleven members of the Communist League who were suspected of having particip...",
+      "url": "https://en.wikipedia.org/wiki/Cologne_Communist_Trial",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "El Escorial Conspiracy",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/El_Escorial_Conspiracy",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Greek Junta Trials",
+      "aliases": [],
+      "desc": "Trial of the dictators in the Greek Regime of the Colonels",
+      "url": "https://en.wikipedia.org/wiki/Greek_junta_trials",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kremlin trial",
+      "aliases": [],
+      "desc": "1935 attempt to assassinate Stalin",
+      "url": "https://en.wikipedia.org/wiki/Kremlin_Plot",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mafia Commission Trial",
+      "aliases": [],
+      "desc": "1985–1986 criminal trial against the heads of New York City's \"Five Families\"",
+      "url": "https://en.wikipedia.org/wiki/Mafia_Commission_Trial",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Racism-Turanism trials",
+      "aliases": [],
+      "desc": "trials in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Racism-Turanism_trials",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Riga Trial",
+      "aliases": [],
+      "desc": "war crimes trial",
+      "url": "https://en.wikipedia.org/wiki/Riga_Trial",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trial of former Republic of Artsakh leaders",
+      "aliases": [],
+      "desc": "2025–2026 court case in Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_former_Republic_of_Artsakh_leaders",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2004 Pitcairn Islands sexual assault trial",
+      "aliases": [],
+      "desc": "Trial of seven men living on Pitcairn Island",
+      "url": "https://en.wikipedia.org/wiki/2004_Pitcairn_Islands_sexual_assault_trial",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Affair of the parliamentary assistants of the National Front in the European Parliament",
+      "aliases": [],
+      "desc": "2014–2025 French political affair and legal case",
+      "url": "https://en.wikipedia.org/wiki/National_Front_assistants_affair",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brest trials",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Brest_trials",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bruneri-Canella case",
+      "aliases": [],
+      "desc": "notorious judicial and media affair in Italy",
+      "url": "https://en.wikipedia.org/wiki/Bruneri-Canella_case",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fillon affair",
+      "aliases": [],
+      "desc": "French political-financial scandal",
+      "url": "https://en.wikipedia.org/wiki/Fillon_affair",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kansk case",
+      "aliases": [],
+      "desc": "fabricated political criminal case in Kansk, Russia",
+      "url": "https://en.wikipedia.org/wiki/Kansk_affair",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nathaniel Craver",
+      "aliases": [],
+      "desc": "tragic infant death",
+      "url": "https://en.wikipedia.org/wiki/Nathaniel_Craver",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Somerset v Stewart",
+      "aliases": [],
+      "desc": "judgment of the English Court of King's Bench in 1772",
+      "url": "https://en.wikipedia.org/wiki/Somerset_v_Stewart",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trial of Abdullah Öcalan",
+      "aliases": [],
+      "desc": "trial of the leader of the Kurdistan Workers' Party",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Abdullah_%C3%96calan",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trial of Clay Shaw",
+      "aliases": [],
+      "desc": "only criminal trial connected with the assassination of President John F. Kennedy",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Clay_Shaw",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zahia Affair",
+      "aliases": [],
+      "desc": "2010 French underage prostitution case",
+      "url": "https://en.wikipedia.org/wiki/Zahia_affair",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "arrest and trial of Alberto Fujimori",
+      "aliases": [],
+      "desc": "judicial process in Peru",
+      "url": "https://en.wikipedia.org/wiki/Arrest_and_trial_of_Alberto_Fujimori",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Associated Provincial Picture Houses v Wednesbury Corporation",
+      "aliases": [],
+      "desc": "English legal case setting rule on \"unreasonability\" of administrative decisions",
+      "url": "https://en.wikipedia.org/wiki/Associated_Provincial_Picture_Houses_Ltd_v_Wednesbury_Corporation",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baneheia murders",
+      "aliases": [],
+      "desc": "Norwegian double murder",
+      "url": "https://en.wikipedia.org/wiki/Baneheia_murders",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Case of Slavonic scholars",
+      "aliases": [],
+      "desc": "political law suit against Russian philologists in the USSR",
+      "url": "https://en.wikipedia.org/wiki/Slavists_case",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Death of Elisa Pilarski",
+      "aliases": [],
+      "desc": "fatal dog attack in France",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Elisa_Pilarski",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "death of Ian Tomlinson",
+      "aliases": [],
+      "desc": "1999 death of a newspaper vendor in London at the hands of the Metropolitan Police",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Ian_Tomlinson",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Deniz Feneri Trials",
+      "aliases": [],
+      "desc": "trial",
+      "url": "https://en.wikipedia.org/wiki/Deniz_Feneri_Trials",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dominici Affair",
+      "aliases": [],
+      "desc": "Criminal Case",
+      "url": "https://en.wikipedia.org/wiki/Dominici_affair",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HKSAR v Tong Ying Kit",
+      "aliases": [],
+      "desc": "First Hong Kong National Security Law case",
+      "url": "https://en.wikipedia.org/wiki/HKSAR_v_Tong_Ying_Kit",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Karachi affair",
+      "aliases": [],
+      "desc": "political scandal in France and Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Karachi_affair",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Miller Arnold case",
+      "aliases": [],
+      "desc": "landmark German court case and cause célèbre",
+      "url": "https://en.wikipedia.org/wiki/Miller_Arnold_case",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mirandola witch trials",
+      "aliases": [],
+      "desc": "16th-century witch trials in Mirandola, Italy",
+      "url": "https://en.wikipedia.org/wiki/Mirandola_witch_trials",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Operación Galgo",
+      "aliases": [],
+      "desc": "Spanish athletics doping investigation",
+      "url": "https://en.wikipedia.org/wiki/Operaci%C3%B3n_Galgo",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Returnees from Albania",
+      "aliases": [],
+      "desc": "1999 Egyptian criminal trial",
+      "url": "https://en.wikipedia.org/wiki/Returnees_from_Albania",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Serious case review",
+      "aliases": [],
+      "desc": "English judicial procedure",
+      "url": "https://en.wikipedia.org/wiki/Serious_case_review",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "Spartacus Trial",
+      "aliases": [],
+      "desc": "series of criminal trials against Camorra",
+      "url": "https://en.wikipedia.org/wiki/Spartacus_Trial",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Thomas family murders",
+      "aliases": [],
+      "desc": "2014 murders in France",
+      "url": "https://en.wikipedia.org/wiki/Thomas_family_murders",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Trial of Ghazi Beji and Jabeur Mejri",
+      "aliases": [],
+      "desc": "trial",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Ghazi_Beji_and_Jabeur_Mejri",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Trial of Penenden Heath",
+      "aliases": [],
+      "desc": "trial held in the 1070s in England",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Penenden_Heath",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Trial of the 149",
+      "aliases": [],
+      "desc": "1924 trial in Estonia where 149 communists were accused",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_149",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Admirals' Trial",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Admirals%27_Trial",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Affaire des 16 de Basse-Pointe",
+      "aliases": [],
+      "desc": "French unsolved criminal case",
+      "url": "https://en.wikipedia.org/wiki/Case_of_the_Basse-Pointe_16",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "Betharram scandal",
+      "aliases": [],
+      "desc": "legal scandal relating to corporal punishment and sexual abuse in Notre-Dame de Bétharram in France",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A9tharram_scandal",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Bettencourt affair",
+      "aliases": [],
+      "desc": "2010 French political scandal",
+      "url": "https://en.wikipedia.org/wiki/Bettencourt_affair",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Bombers' trial",
+      "aliases": [],
+      "desc": "1928 trial against Josip Broz Tito",
+      "url": "https://en.wikipedia.org/wiki/Bombers%27_trial",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Case of the Lin Biao and Jiang Qing Counter-Revolutionary Cliques",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Case_of_the_Lin_Biao_and_Jiang_Qing_Counter-Revolutionary_Cliques",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Death of Ben Zygier",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Ben_Zygier",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "death of Cédric Chouviat",
+      "aliases": [],
+      "desc": "judicial case in France",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_C%C3%A9dric_Chouviat",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Guthrie vs. Elliott",
+      "aliases": [],
+      "desc": "Canadian case regarding harassment and freedom of speech",
+      "url": "https://en.wikipedia.org/wiki/R_v_Elliott",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "Haridas Mundhra",
+      "aliases": [],
+      "desc": "Indian businessman",
+      "url": "https://en.wikipedia.org/wiki/Haridas_Mundhra",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "Kairouan homosexuality case",
+      "aliases": [],
+      "desc": "case of six male students in Kairouan, Tunisia, sentenced to prison for allegedly engaging in gay sex",
+      "url": "https://en.wikipedia.org/wiki/Kairouan_homosexuality_case",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Lahore Conspiracy Case trial",
+      "aliases": [],
+      "desc": "series of trials",
+      "url": "https://en.wikipedia.org/wiki/Lahore_Conspiracy_Case_trial",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Massie Trial",
+      "aliases": [],
+      "desc": "1932 murder trial in Hawaii",
+      "url": "https://en.wikipedia.org/wiki/Massie_Trial",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Matter of Kasinga",
+      "aliases": [],
+      "desc": "US case about female genital mutilation",
+      "url": "https://en.wikipedia.org/wiki/In_re_Kasinga",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "Multan affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Multan_affair",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "National Socialist Underground trial",
+      "aliases": [],
+      "desc": "trial against a right-wing terrorist organization in Germany",
+      "url": "https://en.wikipedia.org/wiki/National_Socialist_Underground_trial",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "Nekrep Case",
+      "aliases": [],
+      "desc": "court trial due to misdiagnosis in Slovenia",
+      "url": "https://en.wikipedia.org/wiki/Nekrep_Case",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "Nicolas Sarkozy corruption trial",
+      "aliases": [],
+      "desc": "2020 trial of former French President",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Sarkozy_corruption_trial",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "Pizza Connection Trial",
+      "aliases": [],
+      "desc": "criminal trial against Mafia members",
+      "url": "https://en.wikipedia.org/wiki/Pizza_Connection_Trial",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Rupan Deol Bajaj case",
+      "aliases": [],
+      "desc": "The Rupan Deol Bajaj case or Rupan Deol Bajaj vs KPS Gill case was one of the most publicized, high-profile legal cases in Indi...",
+      "url": "https://en.wikipedia.org/wiki/Rupan_Deol_Bajaj_case",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Seznec Affair",
+      "aliases": [],
+      "desc": "controversial French court case of 1923-1924",
+      "url": "https://en.wikipedia.org/wiki/Seznec_affair",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Smarthavicharam",
+      "aliases": [],
+      "desc": "ritualistic trial for adultery",
+      "url": "https://en.wikipedia.org/wiki/Smarthavicharam",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Sony BMG v. Tenenbaum",
+      "aliases": [],
+      "desc": "American legal case involving music filesharing",
+      "url": "https://en.wikipedia.org/wiki/Sony_BMG_Music_Entertainment_v._Tenenbaum_(2009)",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "Théo affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Th%C3%A9o_affair",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "Trial of Jehovah's Witnesses in Taganrog",
+      "aliases": [],
+      "desc": "2011-2015 trial of Jehovah's Witnesses in Taganrog, Rostov Oblast, Russia",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_Sixteen_(2011%E2%80%932015)",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "Trial of the Detectives",
+      "aliases": [],
+      "desc": "police corruption scandal involving three senior officers at Scotland Yard in 1877",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_Detectives",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "Trial of the Vestal Virgins",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_Vestal_Virgins_(114%E2%80%93113_BC)",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "Ulm Einsatzkommando trial",
+      "aliases": [],
+      "desc": "1958 trial in Ulm, West Germany",
+      "url": "https://en.wikipedia.org/wiki/Ulm_Einsatzkommando_trial",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "Wallace v. International Business Machines Corp. et al.",
+      "aliases": [],
+      "desc": "case in the development of free software",
+      "url": "https://en.wikipedia.org/wiki/Wallace_v._International_Business_Machines_Corp.",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "8 December 2020 incident",
+      "aliases": [],
+      "desc": "arrest of French terrorists",
+      "url": "https://en.wikipedia.org/wiki/8_December_2020_case",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "Alavandar murder case",
+      "aliases": [],
+      "desc": "1950s criminal case in India",
+      "url": "https://en.wikipedia.org/wiki/Alavandar_murder_case",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "Angers pedophile network",
+      "aliases": [],
+      "desc": "child sexual abuse scandal in France",
+      "url": "https://en.wikipedia.org/wiki/Angers_pedophile_network",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "Besançon poisonings",
+      "aliases": [],
+      "desc": "2008–2017 French crimes",
+      "url": "https://en.wikipedia.org/wiki/Besan%C3%A7on_poisonings",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "Council of Civil Service Unions v Minister for the Civil Service",
+      "aliases": [],
+      "desc": "United Kingdom constitutional law",
+      "url": "https://en.wikipedia.org/wiki/Council_of_Civil_Service_Unions_v_Minister_for_the_Civil_Service",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "Delmas Treason Trial",
+      "aliases": [],
+      "desc": "Prosecution of anti-apartheid activists",
+      "url": "https://en.wikipedia.org/wiki/Delmas_Treason_Trial",
+      "rank": 119,
+      "tier": "rare"
+    },
+    {
+      "name": "Diag Human",
+      "aliases": [],
+      "desc": "Czech affair",
+      "url": "https://en.wikipedia.org/wiki/Diag_Human_case",
+      "rank": 120,
+      "tier": "rare"
+    },
+    {
+      "name": "disappearance of Émile Soleil",
+      "aliases": [],
+      "desc": "child death in France",
+      "url": "https://en.wikipedia.org/wiki/Death_of_%C3%89mile_Soleil",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "El Banna v. Bush",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/El_Banna_v._Bush",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "Empain affair",
+      "aliases": [],
+      "desc": "1978 kidnapping of a Belgian businessman",
+      "url": "https://en.wikipedia.org/wiki/Empain_affair",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "Habeas corpus petitions of Guantanamo Bay detainees",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Habeas_corpus_petitions_of_Guantanamo_Bay_detainees",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "Irish of Vincennes",
+      "aliases": [],
+      "desc": "French political scandal",
+      "url": "https://en.wikipedia.org/wiki/Irish_of_Vincennes",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "Killing of Anthony Griffin",
+      "aliases": [],
+      "desc": "1987 killing",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Anthony_Griffin",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "Killing of Nooran Rezayi",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Nooran_Rezayi",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Lafarge scandal",
+      "aliases": [],
+      "desc": "2010s ISIS-related allegations against French industrial company",
+      "url": "https://en.wikipedia.org/wiki/Lafarge_scandal",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Maillé affair",
+      "aliases": [],
+      "desc": "controversial event",
+      "url": "https://en.wikipedia.org/wiki/Maill%C3%A9_affair",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "O'Reilly v Mackman",
+      "aliases": [],
+      "desc": "décision de justice britannique",
+      "url": "https://en.wikipedia.org/wiki/O%27Reilly_v_Mackman",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Omnibus Autism Proceeding",
+      "aliases": [],
+      "desc": "Set of test cases examining link between vaccines and autism",
+      "url": "https://en.wikipedia.org/wiki/Omnibus_Autism_Proceeding",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "Orange S.A. suicides",
+      "aliases": [],
+      "desc": "French employee harassment trial",
+      "url": "https://en.wikipedia.org/wiki/Orange_S.A._suicides",
+      "rank": 132,
+      "tier": "deep"
+    },
+    {
+      "name": "Patrick Bruel sexual assault cases",
+      "aliases": [],
+      "desc": "Legal case arising from allegations of sexual violence",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Bruel_sexual_assault_cases",
+      "rank": 133,
+      "tier": "deep"
+    },
+    {
+      "name": "Philippine War Crimes Trial",
+      "aliases": [],
+      "desc": "Trial",
+      "url": "https://en.wikipedia.org/wiki/World_War_II_Philippine_war_crimes_trials",
+      "rank": 134,
+      "tier": "deep"
+    },
+    {
+      "name": "Raymond Allen Davis incident",
+      "aliases": [],
+      "desc": "Diplomatic incident involving Pakistan and the United States",
+      "url": "https://en.wikipedia.org/wiki/Raymond_Allen_Davis_incident",
+      "rank": 135,
+      "tier": "deep"
+    },
+    {
+      "name": "Rosenthal murder case",
+      "aliases": [],
+      "desc": "murder of Herman Rosenthal and subsequent trial",
+      "url": "https://en.wikipedia.org/wiki/Murder_of_Herman_Rosenthal",
+      "rank": 136,
+      "tier": "deep"
+    },
+    {
+      "name": "Sukhovo-Kobylin affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Sukhovo-Kobylin_affair",
+      "rank": 137,
+      "tier": "deep"
+    },
+    {
+      "name": "Tayeb Benabderrahmane v. Qatar",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Tayeb_Benabderrahmane_v._Qatar",
+      "rank": 138,
+      "tier": "deep"
+    },
+    {
+      "name": "trial and conviction of Alfred Dreyfus",
+      "aliases": [],
+      "desc": "initial trial of Alfred Dreyfus in the Dreyfus affair",
+      "url": "https://en.wikipedia.org/wiki/Trial_and_conviction_of_Alfred_Dreyfus",
+      "rank": 139,
+      "tier": "deep"
+    },
+    {
+      "name": "Trial of Ali Feruz",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Ali_Feruz",
+      "rank": 140,
+      "tier": "deep"
+    },
+    {
+      "name": "trial of Anders Behring Breivik",
+      "aliases": [],
+      "desc": "2012 trial of the perpetrator of the 2011 Norway attacks",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Anders_Behring_Breivik",
+      "rank": 141,
+      "tier": "deep"
+    },
+    {
+      "name": "Trial of Anming Hu",
+      "aliases": [],
+      "desc": "Trial of a Chinese-Canadian researcher accused of fraud and espionage for China but ultimately acquitted",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Anming_Hu",
+      "rank": 142,
+      "tier": "deep"
+    },
+    {
+      "name": "Trial of Archbishop Laud",
+      "aliases": [],
+      "desc": "1640s treason trial in the House of Lords",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_William_Laud",
+      "rank": 143,
+      "tier": "deep"
+    },
+    {
+      "name": "Trial of Marcos Pérez Jiménez",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Marcos_P%C3%A9rez_Jim%C3%A9nez",
+      "rank": 144,
+      "tier": "deep"
+    },
+    {
+      "name": "Trial of Reuben Crandall",
+      "aliases": [],
+      "desc": "American abolitionist (1806 - 1838)",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Reuben_Crandall",
+      "rank": 145,
+      "tier": "deep"
+    },
+    {
+      "name": "Trial of the 66",
+      "aliases": [],
+      "desc": "1883 French political trial",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_66",
+      "rank": 146,
+      "tier": "deep"
+    },
+    {
+      "name": "Trial of the Fourteen",
+      "aliases": [],
+      "desc": "1884 trial in the Russian Empire",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_the_Fourteen",
+      "rank": 147,
+      "tier": "deep"
+    },
+    {
+      "name": "trial of Thomas Paine",
+      "aliases": [],
+      "desc": "seditious libel trial was held in England on 18 December 1792",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Thomas_Paine",
+      "rank": 148,
+      "tier": "deep"
+    },
+    {
+      "name": "Trials of the Derg members",
+      "aliases": [],
+      "desc": "1994–2008 trials of the Derg members in Ethiopia",
+      "url": "https://en.wikipedia.org/wiki/Trials_of_the_Derg_members",
+      "rank": 149,
+      "tier": "deep"
+    }
+  ]
+}

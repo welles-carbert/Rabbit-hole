@@ -1,0 +1,608 @@
+{
+  "id": "cryptids",
+  "prompt": "Name a cryptid",
+  "topic": "Mysteries",
+  "answers": [
+    {
+      "name": "Yeti",
+      "aliases": [],
+      "desc": "ape-like creature purported to inhabit the Himalayan mountain range in Asia",
+      "url": "https://en.wikipedia.org/wiki/Yeti",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Chupacabra",
+      "aliases": [],
+      "desc": "legendary creature; first purported sighting in Puerto Rico",
+      "url": "https://en.wikipedia.org/wiki/Chupacabra",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Mokele-mbembe",
+      "aliases": [],
+      "desc": "water-dwelling entity that supposedly lives in the Congo River Basin",
+      "url": "https://en.wikipedia.org/wiki/Mokele-mbembe",
+      "rank": 3,
+      "tier": "gem",
+      "fact": "Over 50 expeditions have searched the Congo River Basin for this rumored sauropod-like creature."
+    },
+    {
+      "name": "Mothman",
+      "aliases": [],
+      "desc": "a singular legendary creature based around West Virginia, United States",
+      "url": "https://en.wikipedia.org/wiki/Mothman",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Mongolian death worm",
+      "aliases": [],
+      "desc": "legendary deadly cryptid of the Gobi desert",
+      "url": "https://en.wikipedia.org/wiki/Mongolian_death_worm",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "bunyip",
+      "aliases": [],
+      "desc": "mythical creature from Aboriginal mythology",
+      "url": "https://en.wikipedia.org/wiki/Bunyip",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Tatzelwurm",
+      "aliases": [],
+      "desc": "Mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Tatzelwurm",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Yowie",
+      "aliases": [],
+      "desc": "creature from Australian folklore",
+      "url": "https://en.wikipedia.org/wiki/Yowie",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Flatwoods monster",
+      "aliases": [],
+      "desc": "Folklore creature",
+      "url": "https://en.wikipedia.org/wiki/Flatwoods_monster",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Orang Pendek",
+      "aliases": [],
+      "desc": "Cryptozoological primate supposed to inhabit the island of Sumatra",
+      "url": "https://en.wikipedia.org/wiki/Orang_Pendek",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Yeren",
+      "aliases": [],
+      "desc": "legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Yeren",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Almas",
+      "aliases": [],
+      "desc": "mythical species",
+      "url": "https://en.wikipedia.org/wiki/Almas_(folklore)",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Dover Demon",
+      "aliases": [],
+      "desc": "alleged creature sighted in Dover, Massachusetts, United States",
+      "url": "https://en.wikipedia.org/wiki/Dover_Demon",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Dullahan",
+      "aliases": [],
+      "desc": "headless rider on a black horse in Irish folklore",
+      "url": "https://en.wikipedia.org/wiki/Dullahan",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Mapinguari",
+      "aliases": [],
+      "desc": "legendary cryptid in the Amazon",
+      "url": "https://en.wikipedia.org/wiki/Mapinguari",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "marozi",
+      "aliases": [],
+      "desc": "subspecies of big cat",
+      "url": "https://en.wikipedia.org/wiki/Marozi",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Monkey-man of Delhi",
+      "aliases": [],
+      "desc": "Indian urban legend",
+      "url": "https://en.wikipedia.org/wiki/Monkey-man_of_Delhi",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "skunk ape",
+      "aliases": [],
+      "desc": "hominid cryptid",
+      "url": "https://en.wikipedia.org/wiki/Skunk_ape",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cadborosaurus willsi",
+      "aliases": [],
+      "desc": "sea monster named for Cadboro Bay, where it has often been sighted",
+      "url": "https://en.wikipedia.org/wiki/Cadborosaurus",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Basajaun",
+      "aliases": [],
+      "desc": "huge, hairy hominid dwelling in the woods in Basque mythology",
+      "url": "https://en.wikipedia.org/wiki/Basajaun",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nahuelito Barrera",
+      "aliases": [],
+      "desc": "cryptid",
+      "url": "https://en.wikipedia.org/wiki/Nahuelito",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ebu gogo",
+      "aliases": [],
+      "desc": "creatures in Indonesian folklore",
+      "url": "https://en.wikipedia.org/wiki/Ebu_gogo",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Issie",
+      "aliases": [],
+      "desc": "Japanese lake monster",
+      "url": "https://en.wikipedia.org/wiki/Issie",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kongamato",
+      "aliases": [],
+      "desc": "Mythological creature",
+      "url": "https://en.wikipedia.org/wiki/Kongamato",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Loveland frog",
+      "aliases": [],
+      "desc": "legendary humanoid frog allegedly spotted in Loveland, Ohio, US",
+      "url": "https://en.wikipedia.org/wiki/Loveland_frog",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ameranthropoides loysi",
+      "aliases": [],
+      "desc": "species of mammals",
+      "url": "https://en.wikipedia.org/wiki/De_Loys%27s_ape",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nandi Bear",
+      "aliases": [],
+      "desc": "creature from east African folklore",
+      "url": "https://en.wikipedia.org/wiki/Nandi_bear",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Beast of Bray Road",
+      "aliases": [],
+      "desc": "North American cryptid",
+      "url": "https://en.wikipedia.org/wiki/Beast_of_Bray_Road",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lizard Man of the Mississippi River",
+      "aliases": [],
+      "desc": "entity said to inhabit swampland of Lee County, South Carolina",
+      "url": "https://en.wikipedia.org/wiki/Lizard_Man_of_Scape_Ore_Swamp",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brosno dragon",
+      "aliases": [],
+      "desc": "mythological serpent",
+      "url": "https://en.wikipedia.org/wiki/Brosno_dragon",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bili ape",
+      "aliases": [],
+      "desc": "large chimpanzees that inhabit Bili Forest in the Congo",
+      "url": "https://en.wikipedia.org/wiki/Bili_ape",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ningun",
+      "aliases": [],
+      "desc": "Mythical creature",
+      "url": "https://en.wikipedia.org/wiki/Ningen_(folklore)",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "squonk",
+      "aliases": [],
+      "desc": "mythical creature from American folklore",
+      "url": "https://en.wikipedia.org/wiki/Squonk",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Altamaha-ha",
+      "aliases": [],
+      "desc": "folklore about a legendary monster from Georgia, US",
+      "url": "https://en.wikipedia.org/wiki/Altamaha-ha",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hibagon",
+      "aliases": [],
+      "desc": "Japanese cryptid",
+      "url": "https://en.wikipedia.org/wiki/Hibagon",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hodag",
+      "aliases": [],
+      "desc": "Mythical creature from American folklore",
+      "url": "https://en.wikipedia.org/wiki/Hodag",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lusca",
+      "aliases": [],
+      "desc": "suggested to be a gigantic octopus",
+      "url": "https://en.wikipedia.org/wiki/Lusca",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pope Lick Monster",
+      "aliases": [],
+      "desc": "Urban legend",
+      "url": "https://en.wikipedia.org/wiki/Pope_Lick_Monster",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gambo",
+      "aliases": [],
+      "desc": "Gambian globster",
+      "url": "https://en.wikipedia.org/wiki/Gambo_(cryptid)",
+      "rank": 39,
+      "tier": "rare"
+    },
+    {
+      "name": "Barmanou",
+      "aliases": [],
+      "desc": "humanoid cryptid from northern Pakistan and Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Barmanou",
+      "rank": 40,
+      "tier": "rare"
+    },
+    {
+      "name": "Fouke Monster",
+      "aliases": [],
+      "desc": "creature of 1970s Arkansas folklore",
+      "url": "https://en.wikipedia.org/wiki/Fouke_Monster",
+      "rank": 41,
+      "tier": "rare"
+    },
+    {
+      "name": "Kalanoro",
+      "aliases": [],
+      "desc": "cryptid from Malagasy mythology",
+      "url": "https://en.wikipedia.org/wiki/Kalanoro",
+      "rank": 42,
+      "tier": "rare"
+    },
+    {
+      "name": "Onza",
+      "aliases": [],
+      "desc": "cryptid feline species similar to a cougar",
+      "url": "https://en.wikipedia.org/wiki/Onza",
+      "rank": 43,
+      "tier": "rare"
+    },
+    {
+      "name": "Waitoreke",
+      "aliases": [],
+      "desc": "fictional New Zealand mammal",
+      "url": "https://en.wikipedia.org/wiki/Waitoreke",
+      "rank": 44,
+      "tier": "rare"
+    },
+    {
+      "name": "Bathysphaera",
+      "aliases": [],
+      "desc": "genus of fishes",
+      "url": "https://en.wikipedia.org/wiki/Bathysphaera",
+      "rank": 45,
+      "tier": "rare"
+    },
+    {
+      "name": "Beast of Bladenboro",
+      "aliases": [],
+      "desc": "1953–54 creature that caused string of deaths in North Calorina",
+      "url": "https://en.wikipedia.org/wiki/Beast_of_Bladenboro",
+      "rank": 46,
+      "tier": "rare"
+    },
+    {
+      "name": "Beast of Busco",
+      "aliases": [],
+      "desc": "folklore snapping turtle",
+      "url": "https://en.wikipedia.org/wiki/Beast_of_Busco",
+      "rank": 47,
+      "tier": "rare"
+    },
+    {
+      "name": "Crawfordsville monster",
+      "aliases": [],
+      "desc": "alleged creature reported by residents of Crawfordsville, Indiana",
+      "url": "https://en.wikipedia.org/wiki/Crawfordsville_monster",
+      "rank": 48,
+      "tier": "rare"
+    },
+    {
+      "name": "Honey Island Swamp monster",
+      "aliases": [],
+      "desc": "Cryptid supposedly found in Louisiana",
+      "url": "https://en.wikipedia.org/wiki/Honey_Island_Swamp_monster",
+      "rank": 49,
+      "tier": "rare"
+    },
+    {
+      "name": "Memphre",
+      "aliases": [],
+      "desc": "legendary lake monster of Lake Memphremagog",
+      "url": "https://en.wikipedia.org/wiki/Memphre",
+      "rank": 50,
+      "tier": "rare"
+    },
+    {
+      "name": "Menk",
+      "aliases": [],
+      "desc": "creature with a similar physical description to that of a Yeti",
+      "url": "https://en.wikipedia.org/wiki/Menk",
+      "rank": 51,
+      "tier": "rare"
+    },
+    {
+      "name": "Minnesota Iceman",
+      "aliases": [],
+      "desc": "hoax",
+      "url": "https://en.wikipedia.org/wiki/Minnesota_Iceman",
+      "rank": 52,
+      "tier": "rare"
+    },
+    {
+      "name": "Mogollon Monster",
+      "aliases": [],
+      "desc": "creature of Arizona folklore",
+      "url": "https://en.wikipedia.org/wiki/Mogollon_Monster",
+      "rank": 53,
+      "tier": "rare"
+    },
+    {
+      "name": "Orang Mawas",
+      "aliases": [],
+      "desc": "cryptid",
+      "url": "https://en.wikipedia.org/wiki/Orang_Mawas",
+      "rank": 54,
+      "tier": "rare"
+    },
+    {
+      "name": "Ozark Howler",
+      "aliases": [],
+      "desc": "legendary creature in Arkansas folklore",
+      "url": "https://en.wikipedia.org/wiki/Ozark_Howler",
+      "rank": 55,
+      "tier": "rare"
+    },
+    {
+      "name": "Queensland tiger",
+      "aliases": [],
+      "desc": "cryptid reported to live near Queensland, Australia; described as being a dog-sized feline with stripes and a long tail, promin...",
+      "url": "https://en.wikipedia.org/wiki/Queensland_tiger",
+      "rank": 56,
+      "tier": "rare"
+    },
+    {
+      "name": "Beaman Monster",
+      "aliases": [],
+      "desc": "American cryptid",
+      "url": "https://en.wikipedia.org/wiki/Beaman_Monster",
+      "rank": 57,
+      "tier": "rare"
+    },
+    {
+      "name": "Bukit Timah Monkey Man",
+      "aliases": [],
+      "desc": "Singapore cryptid",
+      "url": "https://en.wikipedia.org/wiki/Bukit_Timah_Monkey_Man",
+      "rank": 58,
+      "tier": "rare"
+    },
+    {
+      "name": "Cressie",
+      "aliases": [],
+      "desc": "cryptid",
+      "url": "https://en.wikipedia.org/wiki/Cressie",
+      "rank": 59,
+      "tier": "rare"
+    },
+    {
+      "name": "Falco washingonii",
+      "aliases": [],
+      "desc": "Species of bird (cryptid)",
+      "url": "https://en.wikipedia.org/wiki/Bird_of_Washington",
+      "rank": 60,
+      "tier": "rare"
+    },
+    {
+      "name": "Kallana",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Kallana",
+      "rank": 61,
+      "tier": "deep"
+    },
+    {
+      "name": "Manatee of Helena",
+      "aliases": [],
+      "desc": "creature believed to inhabit the coast of Saint Helena",
+      "url": "https://en.wikipedia.org/wiki/Manatee_of_Helena",
+      "rank": 62,
+      "tier": "deep"
+    },
+    {
+      "name": "Steller's sea ape",
+      "aliases": [],
+      "desc": "purported marine mammal",
+      "url": "https://en.wikipedia.org/wiki/Steller%27s_sea_ape",
+      "rank": 63,
+      "tier": "deep"
+    },
+    {
+      "name": "Bathyembryx",
+      "aliases": [],
+      "desc": "hypothetical genus of fish",
+      "url": "https://en.wikipedia.org/wiki/Bathyembryx",
+      "rank": 64,
+      "tier": "deep"
+    },
+    {
+      "name": "Blue Mountains panther",
+      "aliases": [],
+      "desc": "Legendary Australian big cat",
+      "url": "https://en.wikipedia.org/wiki/Blue_Mountains_panther",
+      "rank": 65,
+      "tier": "deep"
+    },
+    {
+      "name": "Kaijin",
+      "aliases": [],
+      "desc": "alleged sea monster living in Japan",
+      "url": "https://en.wikipedia.org/wiki/Kaijin_(folklore)",
+      "rank": 66,
+      "tier": "deep"
+    },
+    {
+      "name": "Nittaewo",
+      "aliases": [],
+      "desc": "hominid cryptid native to Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Nittaewo",
+      "rank": 67,
+      "tier": "deep"
+    },
+    {
+      "name": "Rompo",
+      "aliases": [],
+      "desc": "legendary mythological beast of Africa and Asia",
+      "url": "https://en.wikipedia.org/wiki/Rompo",
+      "rank": 68,
+      "tier": "deep"
+    },
+    {
+      "name": "Urayuli",
+      "aliases": [],
+      "desc": "Cryptids",
+      "url": "https://en.wikipedia.org/wiki/Urayuli",
+      "rank": 69,
+      "tier": "deep"
+    },
+    {
+      "name": "hairy eel",
+      "aliases": [],
+      "desc": "legendary creature in Canary Islands mythology",
+      "url": "https://en.wikipedia.org/wiki/Anguila_peluda",
+      "rank": 70,
+      "tier": "deep"
+    },
+    {
+      "name": "Proctor Valley Monster",
+      "aliases": [],
+      "desc": "folkloric Creature of San Diego County",
+      "url": "https://en.wikipedia.org/wiki/Proctor_Valley_Monster",
+      "rank": 71,
+      "tier": "deep"
+    },
+    {
+      "name": "Thunderbird",
+      "aliases": [],
+      "desc": "term used in cryptozoology to describe large, bird-like creatures",
+      "url": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)",
+      "rank": 72,
+      "tier": "deep"
+    },
+    {
+      "name": "Tuttle Bottoms Monster",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Tuttle_Bottoms_Monster",
+      "rank": 73,
+      "tier": "deep"
+    },
+    {
+      "name": "Vegetable Man",
+      "aliases": [],
+      "desc": "modern urban legend",
+      "url": "https://en.wikipedia.org/wiki/Vegetable_Man_(hoax)",
+      "rank": 74,
+      "tier": "deep"
+    },
+    {
+      "name": "White River Monster",
+      "aliases": [],
+      "desc": "large creature in Arkansas folklore reportedly spotted by White River near Newport",
+      "url": "https://en.wikipedia.org/wiki/White_River_Monster",
+      "rank": 75,
+      "tier": "deep"
+    }
+  ]
+}

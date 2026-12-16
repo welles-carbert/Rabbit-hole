@@ -1,0 +1,3207 @@
+{
+  "id": "shipwrecks",
+  "prompt": "Name a famous shipwreck",
+  "topic": "Strange History",
+  "answers": [
+    {
+      "name": "Titanic",
+      "aliases": [],
+      "desc": "British transatlantic passenger liner, launched and foundered in 1912",
+      "url": "https://en.wikipedia.org/wiki/Titanic",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Bismarck",
+      "aliases": [],
+      "desc": "1939 Bismarck-class battleship",
+      "url": "https://en.wikipedia.org/wiki/German_battleship_Bismarck",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Moskva",
+      "aliases": [],
+      "desc": "1979 Slava-class guided missile cruiser",
+      "url": "https://en.wikipedia.org/wiki/Russian_cruiser_Moskva",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Costa Concordia",
+      "aliases": [],
+      "desc": "cruise ship that ran aground in a maritime accident in 2012.",
+      "url": "https://en.wikipedia.org/wiki/Costa_Concordia",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Yamato",
+      "aliases": [],
+      "desc": "Yamato-class battleship",
+      "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Yamato",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Hood",
+      "aliases": [],
+      "desc": "1918 Admiral-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hood",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Kursk",
+      "aliases": [],
+      "desc": "1994 Oscar-II-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Russian_submarine_Kursk",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Admiral Graf Spee",
+      "aliases": [],
+      "desc": "1934 Deutschland-class heavy cruiser",
+      "url": "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "HMHS Britannic",
+      "aliases": [],
+      "desc": "British Olympic-class ocean liner and hospital ship (1915–1916)",
+      "url": "https://en.wikipedia.org/wiki/HMHS_Britannic",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "RMS Carpathia",
+      "aliases": [],
+      "desc": "British ocean liner known for rescuing survivors of the RMS Titanic",
+      "url": "https://en.wikipedia.org/wiki/RMS_Carpathia",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Musashi",
+      "aliases": [],
+      "desc": "1940 Yamato-class battleship",
+      "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Musashi",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "MS Estonia",
+      "aliases": [],
+      "desc": "cruise ferry which sunk on 28 September 1994",
+      "url": "https://en.wikipedia.org/wiki/MS_Estonia",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Scharnhorst",
+      "aliases": [],
+      "desc": "1936 Scharnhorst-class battleship",
+      "url": "https://en.wikipedia.org/wiki/German_battleship_Scharnhorst",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "USS Yorktown",
+      "aliases": [],
+      "desc": "1936 Yorktown-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/USS_Yorktown_(CV-5)",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "USS Lexington",
+      "aliases": [],
+      "desc": "1925 Lexington-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/USS_Lexington_(CV-2)",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Akagi",
+      "aliases": [],
+      "desc": "1925 aircraft carrier initially laid down as a battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Akagi",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "USS Maine",
+      "aliases": [],
+      "desc": "second-class battleship of the United States Navy",
+      "url": "https://en.wikipedia.org/wiki/USS_Maine_(1890)",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "German aircraft carrier Graf Zeppelin",
+      "aliases": [],
+      "desc": "1938 Graf Zeppelin-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/German_aircraft_carrier_Graf_Zeppelin",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Mary Rose",
+      "aliases": [],
+      "desc": "1511 carrack warship",
+      "url": "https://en.wikipedia.org/wiki/Mary_Rose",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "German cruiser Prinz Eugen",
+      "aliases": [],
+      "desc": "1938 Admiral Hipper-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/German_cruiser_Prinz_Eugen",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Royal Oak",
+      "aliases": [],
+      "desc": "1914 Revenge-class super-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Royal_Oak_(08)",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Endurance",
+      "aliases": [],
+      "desc": "barquentine built 1912, used by Sir Ernest Shackleton on a South Pole expedition",
+      "url": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Ark Royal",
+      "aliases": [],
+      "desc": "1937 aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/HMS_Ark_Royal_(91)",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Deepwater Horizon",
+      "aliases": [],
+      "desc": "former offshore oil drilling rig",
+      "url": "https://en.wikipedia.org/wiki/Deepwater_Horizon",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Endeavour",
+      "aliases": [],
+      "desc": "1764 collier and survey vessel",
+      "url": "https://en.wikipedia.org/wiki/HMS_Endeavour",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Prince of Wales",
+      "aliases": [],
+      "desc": "1939 King George V-class battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Prince_of_Wales_(53)",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Schleswig-Holstein",
+      "aliases": [],
+      "desc": "1906 Deutschland-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Blücher",
+      "aliases": [],
+      "desc": "1937 Admiral Hipper-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/German_cruiser_Bl%C3%BCcher",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Kaga",
+      "aliases": [],
+      "desc": "Japanese aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Kaga",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Bounty",
+      "aliases": [],
+      "desc": "1784 survey ship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Bounty",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Repulse",
+      "aliases": [],
+      "desc": "1916 Renown-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Repulse_(1916)",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Japanese aircraft carrier Zuikaku",
+      "aliases": [],
+      "desc": "1939 Shōkaku-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Zuikaku",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Birkenhead",
+      "aliases": [],
+      "desc": "1845 steam troopship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Birkenhead_(1845)",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Queen Anne's Revenge",
+      "aliases": [],
+      "desc": "pirate Blackbeard's ship",
+      "url": "https://en.wikipedia.org/wiki/Queen_Anne%27s_Revenge",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Uluburun shipwreck",
+      "aliases": [],
+      "desc": "late Bronze Age shipwreck",
+      "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Batavia",
+      "aliases": [],
+      "desc": "ship wrecked in 1629 on Houtman Abrolhos with at least 110 men, women and children being murdered during subsequent mutiny",
+      "url": "https://en.wikipedia.org/wiki/Batavia_(1628_ship)",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Amoco Cadiz",
+      "aliases": [],
+      "desc": "very large crude carrier",
+      "url": "https://en.wikipedia.org/wiki/Amoco_Cadiz",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "German cruiser Karlsruhe",
+      "aliases": [],
+      "desc": "1927 Königsberg-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/German_cruiser_Karlsruhe",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "ARA San Juan",
+      "aliases": [],
+      "desc": "1983 TR-1700-class submarine",
+      "url": "https://en.wikipedia.org/wiki/ARA_San_Juan_(S-42)",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "H. L. Hunley",
+      "aliases": [],
+      "desc": "submarine of the Confederate States of America (1863/1864)",
+      "url": "https://en.wikipedia.org/wiki/H._L._Hunley",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Barham",
+      "aliases": [],
+      "desc": "1914 Queen Elizabeth-class battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Barham_(04)",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Nelson",
+      "aliases": [],
+      "desc": "1925 Nelson-class battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Nelson_(28)",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "SMS König",
+      "aliases": [],
+      "desc": "1913 König-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_K%C3%B6nig",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Seydlitz",
+      "aliases": [],
+      "desc": "German battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Seydlitz",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "wreck of the RMS Titanic",
+      "aliases": [],
+      "desc": "shipwreck of the Titanic, which sank in 1912",
+      "url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Courageous",
+      "aliases": [],
+      "desc": "1916 Courageous-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Courageous_(50)",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Hermes",
+      "aliases": [],
+      "desc": "1919 aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hermes_(95)",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "RMS Empress of Ireland",
+      "aliases": [],
+      "desc": "Ocean liner",
+      "url": "https://en.wikipedia.org/wiki/RMS_Empress_of_Ireland",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "RV Belgica",
+      "aliases": [],
+      "desc": "Belgian research ship built in 1884",
+      "url": "https://en.wikipedia.org/wiki/RV_Belgica_(1884)",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Moltke",
+      "aliases": [],
+      "desc": "1910 Moltke-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Moltke",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Viribus Unitis",
+      "aliases": [],
+      "desc": "1911 Tegetthoff-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Viribus_Unitis",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "SS Edmund Fitzgerald",
+      "aliases": [],
+      "desc": "American Great Lakes freighter",
+      "url": "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Indefatigable",
+      "aliases": [],
+      "desc": "1909 Indefatigable-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Indefatigable_(1909)",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Terror",
+      "aliases": [],
+      "desc": "1813 Vesuvius-class bomb vessel",
+      "url": "https://en.wikipedia.org/wiki/HMS_Terror_(1813)",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Japanese cruiser Mikuma",
+      "aliases": [],
+      "desc": "1934 Mogami-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/Japanese_cruiser_Mikuma",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "MV Goya",
+      "aliases": [],
+      "desc": "Norwegian Freighter, sunk in 1945 while in German service as a troop transport",
+      "url": "https://en.wikipedia.org/wiki/MV_Goya",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "NAe São Paulo",
+      "aliases": [],
+      "desc": "1959 Clemenceau-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Brazilian_aircraft_carrier_S%C3%A3o_Paulo",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Bayern",
+      "aliases": [],
+      "desc": "1915 Bayern-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Bayern",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Derfflinger",
+      "aliases": [],
+      "desc": "1913 Derfflinger-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Derfflinger",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Von der Tann",
+      "aliases": [],
+      "desc": "German battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Von_der_Tann",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Exeter",
+      "aliases": [],
+      "desc": "1929 York-class heavy cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Exeter_(68)",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Punjabi",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Punjabi",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Queen Mary",
+      "aliases": [],
+      "desc": "1912 Lion-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Queen_Mary",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "IRIS Dena",
+      "aliases": [],
+      "desc": "light frigate of the Iranian Navy",
+      "url": "https://en.wikipedia.org/wiki/IRIS_Dena",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Japanese aircraft carrier Ryūjō",
+      "aliases": [],
+      "desc": "Japanese light aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Ry%C5%ABj%C5%8D",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Hindenburg",
+      "aliases": [],
+      "desc": "1915 Derfflinger-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Hindenburg",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "SMS Lützow",
+      "aliases": [],
+      "desc": "1913 Derfflinger-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_L%C3%BCtzow",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "SS Chelyuskin",
+      "aliases": [],
+      "desc": "ship built in 1934",
+      "url": "https://en.wikipedia.org/wiki/SS_Chelyuskin",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Chikuma",
+      "aliases": [],
+      "desc": "1938 Tone-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/Japanese_cruiser_Chikuma_(1938)",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Glorious",
+      "aliases": [],
+      "desc": "1916 Courageous-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Glorious",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Invincible",
+      "aliases": [],
+      "desc": "1907 Invincible-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Invincible_(1907)",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Resolution",
+      "aliases": [],
+      "desc": "1770 survey vessel",
+      "url": "https://en.wikipedia.org/wiki/HMS_Resolution_(1771)",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Sheffield",
+      "aliases": [],
+      "desc": "1971 Type 42 guided missile destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "U-39",
+      "aliases": [],
+      "desc": "1938 Type IXA submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-39_(1938)",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "HMAS Australia",
+      "aliases": [],
+      "desc": "1911 Indefatigable-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Australia_(1911)",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "HMAS Sydney",
+      "aliases": [],
+      "desc": "1934 Perth-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Sydney_(D48)",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Eagle",
+      "aliases": [],
+      "desc": "1918 Almirante Latorre-class super-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Eagle_(1918)",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Gloucester",
+      "aliases": [],
+      "desc": "1937 Gloucester-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Gloucester_(62)",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "HMS Glowworm",
+      "aliases": [],
+      "desc": "1935 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Glowworm_(H92)",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Japanese aircraft carrier Hiyō",
+      "aliases": [],
+      "desc": "1941 Hiyō-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Hiy%C5%8D",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Japanese aircraft carrier Zuihō",
+      "aliases": [],
+      "desc": "1936 Zuihō-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Zuih%C5%8D",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kronan",
+      "aliases": [],
+      "desc": "Swedish warship that served as a flag ship in Swedish navy",
+      "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MS Herald of Free Enterprise",
+      "aliases": [],
+      "desc": "passenger and car ferry that capsized at Zeebrugge in March 1987",
+      "url": "https://en.wikipedia.org/wiki/Herald_of_Free_Enterprise",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Dresden",
+      "aliases": [],
+      "desc": "1907 Dresden-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Dresden_(1907)",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Friedrich der Grosse",
+      "aliases": [],
+      "desc": "1911 Kaiser-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Friedrich_der_Grosse_(1911)",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Grosser Kurfürst",
+      "aliases": [],
+      "desc": "1913 König-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Grosser_Kurf%C3%BCrst_(1913)",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Kaiser",
+      "aliases": [],
+      "desc": "1911 Kaiser-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Kaiser_(1911)",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Pommern",
+      "aliases": [],
+      "desc": "1905 Deutschland-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Pommern",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SS America",
+      "aliases": [],
+      "desc": "American ocean liner built in 1939",
+      "url": "https://en.wikipedia.org/wiki/SS_America_(1939)",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Terra Nova",
+      "aliases": [],
+      "desc": "ship",
+      "url": "https://en.wikipedia.org/wiki/Terra_Nova_(ship)",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMAS Perth",
+      "aliases": [],
+      "desc": "1934 Perth-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Perth_(D29)",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Dorsetshire",
+      "aliases": [],
+      "desc": "1929 County-class heavy cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Dorsetshire_(40)",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Good Hope",
+      "aliases": [],
+      "desc": "1901 Drake-class armored cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Good_Hope_(1901)",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Manchester",
+      "aliases": [],
+      "desc": "1937 Gloucester-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Manchester_(15)",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kormoran",
+      "aliases": [],
+      "desc": "ship scuttled off the coast of Western Australia after battle with HMAS Sydney during the second World War",
+      "url": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Kormoran",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mogami",
+      "aliases": [],
+      "desc": "1934 Mogami-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/Japanese_cruiser_Mogami_(1934)",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MV Erika",
+      "aliases": [],
+      "desc": "tanker built in 1975",
+      "url": "https://en.wikipedia.org/wiki/MV_Erika",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SS Sultana",
+      "aliases": [],
+      "desc": "US steamboat that exploded on April 27, 1865",
+      "url": "https://en.wikipedia.org/wiki/Sultana_(steamboat)",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-1",
+      "aliases": [],
+      "desc": "1935 Type IIA submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-1_(1935)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-331",
+      "aliases": [],
+      "desc": "1940 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-331",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "USS Scorpion",
+      "aliases": [],
+      "desc": "1959 Skipjack-class submarine that sunk on May 22, 1968 without conclusive explanation",
+      "url": "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Audacious",
+      "aliases": [],
+      "desc": "1912 King George V-class dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Audacious_(1912)",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Cossack",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Cossack_(F03)",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Defence",
+      "aliases": [],
+      "desc": "1907 Minotaur-class armoured cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Defence_(1907)",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Edinburgh",
+      "aliases": [],
+      "desc": "1938 Edinburgh-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Edinburgh_(16)",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Irresistible",
+      "aliases": [],
+      "desc": "1898 Formidable-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Irresistible_(1898)",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Monmouth",
+      "aliases": [],
+      "desc": "1901 Monmouth-class armored cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Monmouth_(1901)",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Neptune",
+      "aliases": [],
+      "desc": "1933 Leander-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Neptune_(20)",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Southampton",
+      "aliases": [],
+      "desc": "1936 Southampton-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Southampton_(83)",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese aircraft carrier Chitose",
+      "aliases": [],
+      "desc": "1936 Chitose-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Chitose",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "RMS Oceanic",
+      "aliases": [],
+      "desc": "1899 ocean liner",
+      "url": "https://en.wikipedia.org/wiki/RMS_Oceanic",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Baden",
+      "aliases": [],
+      "desc": "1915 Bayern-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Baden",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Kronprinz",
+      "aliases": [],
+      "desc": "König-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Kronprinz_(1914)",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Markgraf",
+      "aliases": [],
+      "desc": "1913 König-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Markgraf",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-1206",
+      "aliases": [],
+      "desc": "1943 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-1206",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "USS Arizona Memorial",
+      "aliases": [],
+      "desc": "memorial to soldiers killed on the USS Arizona during the attack on Pearl Harbor",
+      "url": "https://en.wikipedia.org/wiki/USS_Arizona_Memorial",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "USS Princeton",
+      "aliases": [],
+      "desc": "1942 Independence-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/USS_Princeton_(CVL-23)",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "AHS Centaur",
+      "aliases": [],
+      "desc": "shipwreck in Queensland, Australia",
+      "url": "https://en.wikipedia.org/wiki/AHS_Centaur",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Antikythera wreck",
+      "aliases": [],
+      "desc": "Roman shipwreck dating from the 2nd quarter of the 1st century BC",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Cornwall",
+      "aliases": [],
+      "desc": "1926 County-class heavy cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Cornwall_(56)",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Coventry",
+      "aliases": [],
+      "desc": "1974 Type 42 guided missile destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Coventry_(D118)",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Royal Sovereign",
+      "aliases": [],
+      "desc": "1915 Revenge-class super-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Royal_Sovereign_(05)",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Zealous",
+      "aliases": [],
+      "desc": "1944 W and Z-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Zealous_(R39)",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iranian ship Kharg",
+      "aliases": [],
+      "desc": "1977 Ol-class tanker",
+      "url": "https://en.wikipedia.org/wiki/IRIS_Kharg",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese destroyer Asashio",
+      "aliases": [],
+      "desc": "1936 Asashio-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Japanese_destroyer_Asashio_(1936)",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese destroyer Tanikaze",
+      "aliases": [],
+      "desc": "1940 Kagerō-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Japanese_destroyer_Tanikaze_(1940)",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Kaiserin",
+      "aliases": [],
+      "desc": "1911 Kaiser-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Kaiserin",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS Prinzregent Luitpold",
+      "aliases": [],
+      "desc": "1912 Kaiser-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_Prinzregent_Luitpold",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SS Admiral Nakhimov",
+      "aliases": [],
+      "desc": "1925 ocean liner converted to hospital ship",
+      "url": "https://en.wikipedia.org/wiki/SS_Admiral_Nakhimov",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-864",
+      "aliases": [],
+      "desc": "1943 Type IXD-1 submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-864",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "USS Texas",
+      "aliases": [],
+      "desc": "second-class battleship of the United States Navy",
+      "url": "https://en.wikipedia.org/wiki/USS_Texas_(1892)",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Foch",
+      "aliases": [],
+      "desc": "Clemenceau-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/French_aircraft_carrier_Foch",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Janus",
+      "aliases": [],
+      "desc": "1938 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Janus_(F53)",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Newcastle",
+      "aliases": [],
+      "desc": "1936 Southampton-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Newcastle_(C76)",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Rawalpindi",
+      "aliases": [],
+      "desc": "1925 ocean liner converted to armed merchant cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Rawalpindi",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Vanguard",
+      "aliases": [],
+      "desc": "1909 St. Vincent-class dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Vanguard_(1909)",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Warrior",
+      "aliases": [],
+      "desc": "1905 Warrior-class armoured cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Warrior_(1905)",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese aircraft carrier Chiyoda",
+      "aliases": [],
+      "desc": "1937 Chitose-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Chiyoda",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese cruiser Isuzu",
+      "aliases": [],
+      "desc": "1921 Nagara-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/Japanese_cruiser_Isuzu",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese destroyer Arashio",
+      "aliases": [],
+      "desc": "1937 Asashio-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Japanese_destroyer_Arashio",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MTS Oceanos",
+      "aliases": [],
+      "desc": "cruise ship that sank in 1991",
+      "url": "https://en.wikipedia.org/wiki/MTS_Oceanos",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ORP Grom",
+      "aliases": [],
+      "desc": "1936 Grom-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/ORP_Grom_(1936)",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "RMS Carmania",
+      "aliases": [],
+      "desc": "1905 liner converted to armed merchant cruiser",
+      "url": "https://en.wikipedia.org/wiki/RMS_Carmania_(1905)",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shigure",
+      "aliases": [],
+      "desc": "1935 Shiratsuyu-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Japanese_destroyer_Shigure_(1935)",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SMS König Albert",
+      "aliases": [],
+      "desc": "1912 Kaiser-class battleship",
+      "url": "https://en.wikipedia.org/wiki/SMS_K%C3%B6nig_Albert",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SS Thistlegorm",
+      "aliases": [],
+      "desc": "British armed Merchant Navy ship built in 1940",
+      "url": "https://en.wikipedia.org/wiki/SS_Thistlegorm",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-26",
+      "aliases": [],
+      "desc": "1936 Type I submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-26_(1936)",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-5",
+      "aliases": [],
+      "desc": "1935 Type II submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-5_(1935)",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-7",
+      "aliases": [],
+      "desc": "1935 Type IIB submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-7_(1935)",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-8",
+      "aliases": [],
+      "desc": "1935 Type IIB submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-8_(1935)",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "USS Gambier Bay",
+      "aliases": [],
+      "desc": "Casablanca-class escort carrier",
+      "url": "https://en.wikipedia.org/wiki/USS_Gambier_Bay",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "USS Massachusetts",
+      "aliases": [],
+      "desc": "1893 Indiana-class battleship",
+      "url": "https://en.wikipedia.org/wiki/USS_Massachusetts_(BB-2)",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Curacoa",
+      "aliases": [],
+      "desc": "1917 C-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Curacoa_(D41)",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Effingham",
+      "aliases": [],
+      "desc": "1921 Hawkins-class heavy cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Effingham",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Fiji",
+      "aliases": [],
+      "desc": "1939 Crown Colony-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Fiji",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Hardy",
+      "aliases": [],
+      "desc": "1936 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hardy_(H87)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Hawke",
+      "aliases": [],
+      "desc": "1891 Edgar-class protected cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hawke_(1891)",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Jervis",
+      "aliases": [],
+      "desc": "1938 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Jervis",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Penelope",
+      "aliases": [],
+      "desc": "1935 Arethusa-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Penelope_(97)",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Sikh",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Sikh_(F82)",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Trinidad",
+      "aliases": [],
+      "desc": "1941 Crown Colony-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Trinidad_(46)",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Victoria",
+      "aliases": [],
+      "desc": "1887 Victoria-class ironclad battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Victoria_(1887)",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HTMS Sukhothai",
+      "aliases": [],
+      "desc": "Ratanakosin-class corvette of the Royal Thai Navy",
+      "url": "https://en.wikipedia.org/wiki/HTMS_Sukhothai",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ilmarinen",
+      "aliases": [],
+      "desc": "1931 Väinämöinen-class coastal defence ship",
+      "url": "https://en.wikipedia.org/wiki/Finnish_coastal_defence_ship_Ilmarinen",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese aircraft carrier Akitsu Maru",
+      "aliases": [],
+      "desc": "1941 Akitsu Maru-class carrier",
+      "url": "https://en.wikipedia.org/wiki/Japanese_landing_craft_carrier_Akitsu_Maru",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Japanese cruiser Nisshin",
+      "aliases": [],
+      "desc": "1903 Kasuga-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/Japanese_cruiser_Nisshin",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mars",
+      "aliases": [],
+      "desc": "Swedish warship that was built between 1563 and 1564",
+      "url": "https://en.wikipedia.org/wiki/Swedish_warship_Mars",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MS Hans Hedtoft",
+      "aliases": [],
+      "desc": "20th-century Danish ship",
+      "url": "https://en.wikipedia.org/wiki/MS_Hans_Hedtoft",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nuestra Señora de Atocha",
+      "aliases": [],
+      "desc": "sailing ship",
+      "url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tsezar Kunikov",
+      "aliases": [],
+      "desc": "Russian Ropucha-class landing ship",
+      "url": "https://en.wikipedia.org/wiki/Russian_ship_Tsezar_Kunikov",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-166",
+      "aliases": [],
+      "desc": "1941 Type IXC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-166_(1941)",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "U-25",
+      "aliases": [],
+      "desc": "1936 Type I submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-25_(1936)",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arromanches",
+      "aliases": [],
+      "desc": "1943 Colossus-class light aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/French_aircraft_carrier_Arromanches",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BRP Sierra Madre",
+      "aliases": [],
+      "desc": "1944 LST-542-class tank landing ship",
+      "url": "https://en.wikipedia.org/wiki/BRP_Sierra_Madre",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clotilda",
+      "aliases": [],
+      "desc": "slave ship",
+      "url": "https://en.wikipedia.org/wiki/Clotilda_(slave_ship)",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cristóbal Colón",
+      "aliases": [],
+      "desc": "1898 Giuseppe Garibaldi-class armored cruiser",
+      "url": "https://en.wikipedia.org/wiki/Spanish_cruiser_Crist%C3%B3bal_Col%C3%B3n",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Felicity Ace",
+      "aliases": [],
+      "desc": "vehicles carrier which sunk in 2022",
+      "url": "https://en.wikipedia.org/wiki/Felicity_Ace",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMAS AE1",
+      "aliases": [],
+      "desc": "1913 E-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMAS_AE1",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Aboukir",
+      "aliases": [],
+      "desc": "1900 Cressy-class armored cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Aboukir_(1900)",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Acasta",
+      "aliases": [],
+      "desc": "1929 A-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Acasta_(H09)",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Ardent",
+      "aliases": [],
+      "desc": "1975 Type 21 frigate",
+      "url": "https://en.wikipedia.org/wiki/HMS_Ardent_(F184)",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Audacity",
+      "aliases": [],
+      "desc": "1939 escort carrier",
+      "url": "https://en.wikipedia.org/wiki/HMS_Audacity",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Calypso",
+      "aliases": [],
+      "desc": "1917 C-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Calypso_(D61)",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Charybdis",
+      "aliases": [],
+      "desc": "1940 Dido-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Charybdis_(88)",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Formidable",
+      "aliases": [],
+      "desc": "1898 Formidable-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Formidable_(1898)",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Galatea",
+      "aliases": [],
+      "desc": "1934 Arethusa-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Galatea_(71)",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Goliath",
+      "aliases": [],
+      "desc": "1898 Canopus-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Goliath_(1898)",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Graph",
+      "aliases": [],
+      "desc": "1941 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_Graph",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Gurkha",
+      "aliases": [],
+      "desc": "1940 L-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Gurkha_(G63)",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Hampshire",
+      "aliases": [],
+      "desc": "1903 Devonshire-class armored cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hampshire_(1903)",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Havock",
+      "aliases": [],
+      "desc": "1936 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Havock_(H43)",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Hereward",
+      "aliases": [],
+      "desc": "1936 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hereward_(H93)",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Hermione",
+      "aliases": [],
+      "desc": "1939 Dido-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hermione_(74)",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Hostile",
+      "aliases": [],
+      "desc": "1936 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hostile",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Hunter",
+      "aliases": [],
+      "desc": "1936 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hunter_(H35)",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Jervis Bay",
+      "aliases": [],
+      "desc": "1922 armed merchant cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Jervis_Bay",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Jupiter",
+      "aliases": [],
+      "desc": "1938 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Jupiter_(F85)",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Majestic",
+      "aliases": [],
+      "desc": "1895 Majestic-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Majestic_(1895)",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Ocean",
+      "aliases": [],
+      "desc": "1898 Canopus-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Ocean_(1898)",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Pandora",
+      "aliases": [],
+      "desc": "1779 Porcupine-class post ship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Pandora_(1779)",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HMS Scylla",
+      "aliases": [],
+      "desc": "1940 Dido-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Scylla_(98)",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Triumph",
+      "aliases": [],
+      "desc": "1903 Swiftsure-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Triumph_(1903)",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Zulu",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Zulu_(F18)",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "SMS Wiesbaden",
+      "aliases": [],
+      "desc": "1915 Wiesbaden-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Wiesbaden",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "SS Atlantic Conveyor",
+      "aliases": [],
+      "desc": "ship built in 1970",
+      "url": "https://en.wikipedia.org/wiki/SS_Atlantic_Conveyor",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "U-16",
+      "aliases": [],
+      "desc": "1936 Type IIB submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-16_(1936)",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "U-161",
+      "aliases": [],
+      "desc": "1941 Type IXC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-161_(1941)",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "U-249",
+      "aliases": [],
+      "desc": "1943 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-249",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "U-848",
+      "aliases": [],
+      "desc": "1942 Type IXD-2 submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-848",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "U-85",
+      "aliases": [],
+      "desc": "1941 Type VIIB submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-85_(1941)",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "USS Hammann",
+      "aliases": [],
+      "desc": "Sims-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/USS_Hammann_(DD-412)",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "CSS Shenandoah",
+      "aliases": [],
+      "desc": "confederate Navy warship",
+      "url": "https://en.wikipedia.org/wiki/CSS_Shenandoah",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "French protected cruiser Châteaurenault",
+      "aliases": [],
+      "desc": "ship",
+      "url": "https://en.wikipedia.org/wiki/French_cruiser_Ch%C3%A2teaurenault_(1898)",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "German submarine U-64",
+      "aliases": [],
+      "desc": "1939 Type IXB submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-64_(1939)",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "HDMS Niels Juel",
+      "aliases": [],
+      "desc": "steamboat",
+      "url": "https://en.wikipedia.org/wiki/HDMS_Niels_Juel_(1918)",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "HMAS Vampire",
+      "aliases": [],
+      "desc": "1917 V and W-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Vampire_(D68)",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Abdiel",
+      "aliases": [],
+      "desc": "1940 Abdiel-class minelayer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Abdiel_(M39)",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Achates",
+      "aliases": [],
+      "desc": "1929 A-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Achates_(H12)",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Afridi",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Afridi_(F07)",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Antelope",
+      "aliases": [],
+      "desc": "1972 Type 21 frigate",
+      "url": "https://en.wikipedia.org/wiki/HMS_Antelope_(F170)",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Britannia",
+      "aliases": [],
+      "desc": "1904 King Edward VII-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Britannia_(1904)",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Curlew",
+      "aliases": [],
+      "desc": "1917 C-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Curlew_(D42)",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Grafton",
+      "aliases": [],
+      "desc": "1935 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Grafton_(H89)",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Grenville",
+      "aliases": [],
+      "desc": "1935 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Grenville_(H03)",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Ivanhoe",
+      "aliases": [],
+      "desc": "1937 I-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Ivanhoe_(D16)",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Jersey",
+      "aliases": [],
+      "desc": "1938 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Jersey_(F72)",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Juno",
+      "aliases": [],
+      "desc": "1938 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Juno_(F46)",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Kashmir",
+      "aliases": [],
+      "desc": "1939 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Kashmir_(F12)",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Maori",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Maori_(F24)",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Mohawk",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Mohawk_(F31)",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Naiad",
+      "aliases": [],
+      "desc": "1939 Dido-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Naiad_(93)",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Royal George",
+      "aliases": [],
+      "desc": "1756 first-rate ship of the line",
+      "url": "https://en.wikipedia.org/wiki/HMS_Royal_George_(1756)",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Russell",
+      "aliases": [],
+      "desc": "1901 Duncan-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Russell_(1901)",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Somali",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Somali",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Sea of Galilee Boat",
+      "aliases": [],
+      "desc": "ancient shipwreck in Israel",
+      "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "SMS Möwe",
+      "aliases": [],
+      "desc": "German auxiliary cruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_M%C3%B6we_(1914)",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "SS Laurentic",
+      "aliases": [],
+      "desc": "1927 ocean liner",
+      "url": "https://en.wikipedia.org/wiki/SS_Laurentic_(1927)",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "U-12",
+      "aliases": [],
+      "desc": "1935 Type IIB submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-12_(1935)",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "USS Grayback",
+      "aliases": [],
+      "desc": "1941 Tambor-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Grayback_(SS-208)",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Grace Dieu",
+      "aliases": [],
+      "desc": "1418 English warship, destroyed by fire in 1439",
+      "url": "https://en.wikipedia.org/wiki/Grace_Dieu_(ship)",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "HMAS Adelaide",
+      "aliases": [],
+      "desc": "1978 Adelaide-class frigate",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Adelaide_(FFG_01)",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS A1",
+      "aliases": [],
+      "desc": "1902 A-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_A1",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Acheron",
+      "aliases": [],
+      "desc": "1930 A-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Acheron_(H45)",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Agamemnon",
+      "aliases": [],
+      "desc": "1781 Ardent-class third-rate ship of the line",
+      "url": "https://en.wikipedia.org/wiki/HMS_Agamemnon_(1781)",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Avenger",
+      "aliases": [],
+      "desc": "1940 Avenger-class escort carrier",
+      "url": "https://en.wikipedia.org/wiki/HMS_Avenger_(D14)",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Basilisk",
+      "aliases": [],
+      "desc": "1930 B-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Basilisk_(H11)",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Bedouin",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Bedouin",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Bonaventure",
+      "aliases": [],
+      "desc": "1939 Dido-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Bonaventure_(31)",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Captain",
+      "aliases": [],
+      "desc": "1869 turret warship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Captain_(1869)",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Cressy",
+      "aliases": [],
+      "desc": "1899 Cressy-class armored cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Cressy_(1899)",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Daring",
+      "aliases": [],
+      "desc": "1932 D-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Daring_(H16)",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Dasher",
+      "aliases": [],
+      "desc": "1941 Avenger-class escort carrier",
+      "url": "https://en.wikipedia.org/wiki/HMS_Dasher_(D37)",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Duchess",
+      "aliases": [],
+      "desc": "1932 D-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Duchess_(H64)",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Electra",
+      "aliases": [],
+      "desc": "1934 E-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Electra_(H27)",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Encounter",
+      "aliases": [],
+      "desc": "1934 E-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Encounter_(H10)",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Express",
+      "aliases": [],
+      "desc": "1934 E-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Express_(H61)",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Hasty",
+      "aliases": [],
+      "desc": "1936 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hasty_(H24)",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Havant",
+      "aliases": [],
+      "desc": "1939 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Havant_(H32)",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Imperial",
+      "aliases": [],
+      "desc": "1936 I-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Imperial",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Inglefield",
+      "aliases": [],
+      "desc": "1936 I-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Inglefield",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Intrepid",
+      "aliases": [],
+      "desc": "1936 I-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Intrepid_(D10)",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Jackal",
+      "aliases": [],
+      "desc": "1938 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Jackal_(F22)",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Jaguar",
+      "aliases": [],
+      "desc": "1938 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Jaguar_(F34)",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Kelly",
+      "aliases": [],
+      "desc": "1938 K-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Kelly",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Kipling",
+      "aliases": [],
+      "desc": "1939 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Kipling",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Mashona",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Mashona",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Matabele",
+      "aliases": [],
+      "desc": "1937 Tribal-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Matabele",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Seal",
+      "aliases": [],
+      "desc": "1938 Grampus-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_Seal_(N37)",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Spartan",
+      "aliases": [],
+      "desc": "1942 Dido-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Spartan_(95)",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Sussex",
+      "aliases": [],
+      "desc": "1693 third-rate ship of the line",
+      "url": "https://en.wikipedia.org/wiki/HMS_Sussex_(1693)",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Thetis",
+      "aliases": [],
+      "desc": "1938 T-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_Thetis_(N25)",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Japanese destroyer Wakaba",
+      "aliases": [],
+      "desc": "1934 Hatsuharu-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Japanese_destroyer_Wakaba_(1934)",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Japanese submarine I-17",
+      "aliases": [],
+      "desc": "1939 Type B1 submarine",
+      "url": "https://en.wikipedia.org/wiki/Japanese_submarine_I-17",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Minerve",
+      "aliases": [],
+      "desc": "1962 Daphné-class submarine",
+      "url": "https://en.wikipedia.org/wiki/French_submarine_Minerve_(S647)",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "MS Jan Heweliusz",
+      "aliases": [],
+      "desc": "Polish RoRo-Ferry built in 1977",
+      "url": "https://en.wikipedia.org/wiki/MS_Jan_Heweliusz",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "MS Rigel",
+      "aliases": [],
+      "desc": "Norwegian cargo ship, 1924-1944",
+      "url": "https://en.wikipedia.org/wiki/MS_Rigel",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "MT Haven",
+      "aliases": [],
+      "desc": "crude oil carrier that sank off the coast of Genoa, Italy in 1991",
+      "url": "https://en.wikipedia.org/wiki/MT_Haven",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "ORP Orkan",
+      "aliases": [],
+      "desc": "1942 M-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/ORP_Orkan_(G90)",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Prinzessin Victoria Luise",
+      "aliases": [],
+      "desc": "German passenger ship",
+      "url": "https://en.wikipedia.org/wiki/Prinzessin_Victoria_Luise",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "SM U-11",
+      "aliases": [],
+      "desc": "submarine",
+      "url": "https://en.wikipedia.org/wiki/SM_U-11_(Germany)",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "SMS Cöln",
+      "aliases": [],
+      "desc": "1916 Cöln-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_C%C3%B6ln_(1916)",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "SS Espagne (1909)",
+      "aliases": [],
+      "desc": "Belgian cargo ship",
+      "url": "https://en.wikipedia.org/wiki/SS_Espagne_(Anversois,_1909)",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "U-130",
+      "aliases": [],
+      "desc": "1941 Type IXC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-130_(1941)",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "U-159",
+      "aliases": [],
+      "desc": "1941 Type IXC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-159_(1941)",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "U-2511",
+      "aliases": [],
+      "desc": "1944 Type XXI submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-2511",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "U-293",
+      "aliases": [],
+      "desc": "1943 Type VII C/41 submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-293",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "U-352",
+      "aliases": [],
+      "desc": "1941 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-352",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "U-40",
+      "aliases": [],
+      "desc": "1938 Type IXA submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-40_(1938)",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "U-415",
+      "aliases": [],
+      "desc": "1942 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-415",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "U-502",
+      "aliases": [],
+      "desc": "German world war II submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-502",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "U-601",
+      "aliases": [],
+      "desc": "1941 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-601",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "U-606",
+      "aliases": [],
+      "desc": "1941 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-606",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "USS Hackleback",
+      "aliases": [],
+      "desc": "1943 Balao-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Hackleback",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Amsterdam",
+      "aliases": [],
+      "desc": "18th-century cargo ship of the Dutch East India Company",
+      "url": "https://en.wikipedia.org/wiki/Amsterdam_(1748_ship)",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "FSO Safer",
+      "aliases": [],
+      "desc": "moored vessel in Yemen used as oil terminal",
+      "url": "https://en.wikipedia.org/wiki/FSO_Safer",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "HMAS AE2",
+      "aliases": [],
+      "desc": "1913 E-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMAS_AE2",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "HMAS Waterhen",
+      "aliases": [],
+      "desc": "1918 V and W-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Waterhen_(D22)",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Cairo",
+      "aliases": [],
+      "desc": "1918 C-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Cairo",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Calcutta",
+      "aliases": [],
+      "desc": "1918 C-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Calcutta_(D82)",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Codrington",
+      "aliases": [],
+      "desc": "1929 A-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Codrington",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Defender",
+      "aliases": [],
+      "desc": "1932 D-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Defender_(H07)",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Dragon",
+      "aliases": [],
+      "desc": "1917 Danae-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Dragon_(D46)",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Empress of India",
+      "aliases": [],
+      "desc": "1891 Royal Sovereign-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Empress_of_India",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Exmouth",
+      "aliases": [],
+      "desc": "1934 E-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Exmouth_(H02)",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Fearless",
+      "aliases": [],
+      "desc": "1934 F-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Fearless_(H67)",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Greyhound",
+      "aliases": [],
+      "desc": "1935 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Greyhound_(H05)",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Hogue",
+      "aliases": [],
+      "desc": "1900 Cressy-class armored cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hogue_(1900)",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Hyperion",
+      "aliases": [],
+      "desc": "1936 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hyperion_(H97)",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Imogen",
+      "aliases": [],
+      "desc": "1936 I-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Imogen_(D44)",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Investigator",
+      "aliases": [],
+      "desc": "Merchant ship used in Arctic exploration",
+      "url": "https://en.wikipedia.org/wiki/HMS_Investigator_(1848)",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Isis",
+      "aliases": [],
+      "desc": "1936 I-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Isis_(D87)",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Kandahar",
+      "aliases": [],
+      "desc": "1939 K and N-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Kandahar",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Khartoum",
+      "aliases": [],
+      "desc": "1939 K-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Khartoum",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS King Edward VII",
+      "aliases": [],
+      "desc": "1903 King Edward VII-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_King_Edward_VII",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Laforey",
+      "aliases": [],
+      "desc": "1941 L-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Laforey_(G99)",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Lutine",
+      "aliases": [],
+      "desc": "1779 Magicienne-class fifth-rate frigate",
+      "url": "https://en.wikipedia.org/wiki/HMS_Lutine_(1793)",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS M1",
+      "aliases": [],
+      "desc": "1917 M-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_M1_(1917)",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Martin",
+      "aliases": [],
+      "desc": "1940 M-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Martin_(G44)",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Pakenham",
+      "aliases": [],
+      "desc": "1941 O and P-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Pakenham_(G06)",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Pathfinder",
+      "aliases": [],
+      "desc": "1904 Pathfinder-class scout cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Pathfinder_(1904)",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "HMS Prince Royal",
+      "aliases": [],
+      "desc": "1610 55-gun royal ship of the line",
+      "url": "https://en.wikipedia.org/wiki/English_ship_Prince_Royal",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Quentin",
+      "aliases": [],
+      "desc": "1941 Q and R-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Quentin",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Raglan",
+      "aliases": [],
+      "desc": "1915 Abercrombie-class monitor",
+      "url": "https://en.wikipedia.org/wiki/HMS_Raglan",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Victory",
+      "aliases": [],
+      "desc": "1737 first-rate ship of the line",
+      "url": "https://en.wikipedia.org/wiki/HMS_Victory_(1737)",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "HNoMS Svenner",
+      "aliases": [],
+      "desc": "1943 S and T-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HNoMS_Svenner_(G03)",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Japanese destroyer Kazagumo",
+      "aliases": [],
+      "desc": "1941 Yūgumo-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Japanese_destroyer_Kazagumo",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Kasato Maru",
+      "aliases": [],
+      "desc": "Japanese cargo/passenger ship",
+      "url": "https://en.wikipedia.org/wiki/Kasato_Maru",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "MS Zenobia",
+      "aliases": [],
+      "desc": "Challenger-class RO-RO ferry which sank in June 1980",
+      "url": "https://en.wikipedia.org/wiki/MS_Zenobia",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "ORP Kujawiak",
+      "aliases": [],
+      "desc": "1940 Hunt-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/ORP_Kujawiak_(L72)",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "RFA Sir Galahad",
+      "aliases": [],
+      "desc": "1966 Round Table-class landing ship logistics",
+      "url": "https://en.wikipedia.org/wiki/RFA_Sir_Galahad_(1966)",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "RMS Andania",
+      "aliases": [],
+      "desc": "1921 liner converted to armed merchant cruiser",
+      "url": "https://en.wikipedia.org/wiki/RMS_Andania_(1921)",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "U-1105",
+      "aliases": [],
+      "desc": "1944 Type VII C/41 submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-1105",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "U-214",
+      "aliases": [],
+      "desc": "1941 Type VII submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-214",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "U-282",
+      "aliases": [],
+      "desc": "1943 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-282",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "U-605",
+      "aliases": [],
+      "desc": "1941 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-605",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "U-701",
+      "aliases": [],
+      "desc": "1941 Type VII submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-701",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "U-711",
+      "aliases": [],
+      "desc": "1942 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-711",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Cairo",
+      "aliases": [],
+      "desc": "1861 City-class ironclad",
+      "url": "https://en.wikipedia.org/wiki/USS_Cairo",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Peary",
+      "aliases": [],
+      "desc": "1920 Clemson-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/USS_Peary",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Robalo",
+      "aliases": [],
+      "desc": "1943 Gato-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Robalo",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Seawolf",
+      "aliases": [],
+      "desc": "1939 Sargo-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Seawolf_(SS-197)",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Alexander Nevsky",
+      "aliases": [],
+      "desc": "screw frigate of the Russian Imperial Navy",
+      "url": "https://en.wikipedia.org/wiki/Russian_frigate_Alexander_Nevsky",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Doris",
+      "aliases": [],
+      "desc": "1927 Circé-class submarine",
+      "url": "https://en.wikipedia.org/wiki/French_submarine_Doris_(Q135)",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "German destroyer ZH1",
+      "aliases": [],
+      "desc": "1939 Gerard Callenburgh-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/German_destroyer_ZH1",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "HMAS Canberra",
+      "aliases": [],
+      "desc": "1978 Adelaide-class frigate",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Canberra_(FFG_02)",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Amphion",
+      "aliases": [],
+      "desc": "1911 Active-class scout cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Amphion_(1911)",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Arethusa",
+      "aliases": [],
+      "desc": "1913 Arethusa-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Arethusa_(1913)",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Arno",
+      "aliases": [],
+      "desc": "1915 destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Arno",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Boadicea",
+      "aliases": [],
+      "desc": "1930 B-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Boadicea_(H65)",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Bulwark",
+      "aliases": [],
+      "desc": "1899 London-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Bulwark_(1899)",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Cobra",
+      "aliases": [],
+      "desc": "2009 B-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Cobra",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Cornwallis",
+      "aliases": [],
+      "desc": "1901 Duncan-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Cornwallis_(1901)",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Crescent",
+      "aliases": [],
+      "desc": "1931 C and D-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Crescent_(1931)",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Crusader",
+      "aliases": [],
+      "desc": "1931 Canadian River-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Crusader_(H60)",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Dainty",
+      "aliases": [],
+      "desc": "1932 D-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Dainty_(H53)",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Dunedin",
+      "aliases": [],
+      "desc": "1918 Danae-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Dunedin",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Eclipse",
+      "aliases": [],
+      "desc": "1934 E-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Eclipse_(H08)",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Eridge",
+      "aliases": [],
+      "desc": "1940 Hunt-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Eridge_(L68)",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Escort",
+      "aliases": [],
+      "desc": "1934 E-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Escort_(H66)",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Firedrake",
+      "aliases": [],
+      "desc": "1934 F-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Firedrake_(H79)",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Foresight",
+      "aliases": [],
+      "desc": "1934 F-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Foresight_(H68)",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Glamorgan",
+      "aliases": [],
+      "desc": "1964 County-class guided missile destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Glamorgan",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Grenade",
+      "aliases": [],
+      "desc": "1935 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Grenade_(H86)",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Harvester",
+      "aliases": [],
+      "desc": "1939 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Harvester_(H19)",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Hurricane",
+      "aliases": [],
+      "desc": "1939 G and H-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hurricane",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS M2",
+      "aliases": [],
+      "desc": "1918 M-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_M2_(1918)",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Montagu",
+      "aliases": [],
+      "desc": "1901 Duncan-class pre-dreadnought battleship",
+      "url": "https://en.wikipedia.org/wiki/HMS_Montagu_(1901)",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Pegasus",
+      "aliases": [],
+      "desc": "1897 Pelorus-class protected cruiser",
+      "url": "https://en.wikipedia.org/wiki/HMS_Pegasus_(1897)",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Porcupine",
+      "aliases": [],
+      "desc": "1941 O and P-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Porcupine_(G93)",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Pretoria Castle",
+      "aliases": [],
+      "desc": "1939 escort carrier",
+      "url": "https://en.wikipedia.org/wiki/HMS_Pretoria_Castle",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Sealion",
+      "aliases": [],
+      "desc": "1934 S-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_Sealion_(72S)",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Searcher",
+      "aliases": [],
+      "desc": "1942 Attacker-class escort carrier",
+      "url": "https://en.wikipedia.org/wiki/HMS_Searcher_(D40)",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Shark",
+      "aliases": [],
+      "desc": "1912 Acasta-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Shark_(1912)",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Sunfish",
+      "aliases": [],
+      "desc": "1936 S-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_Sunfish_(81S)",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Tally-Ho",
+      "aliases": [],
+      "desc": "1942 T-class submarine",
+      "url": "https://en.wikipedia.org/wiki/HMS_Tally-Ho",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Wager",
+      "aliases": [],
+      "desc": "1734 East Indiaman, later sixth-rate frigate",
+      "url": "https://en.wikipedia.org/wiki/HMS_Wager_(1739)",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "HMS Welshman",
+      "aliases": [],
+      "desc": "1940 Abdiel-class minelayer",
+      "url": "https://en.wikipedia.org/wiki/HMS_Welshman",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "HNLMS Van Ghent",
+      "aliases": [],
+      "desc": "1926 Admiralen-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/HNLMS_Van_Ghent",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "INS Dakar",
+      "aliases": [],
+      "desc": "1943 T-class submarine",
+      "url": "https://en.wikipedia.org/wiki/INS_Dakar",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "JDS Oyashio",
+      "aliases": [],
+      "desc": "Japan submarine (SS-511)",
+      "url": "https://en.wikipedia.org/wiki/JDS_Oyashio",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "La Combattante",
+      "aliases": [],
+      "desc": "1942 Hunt-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/French_destroyer_La_Combattante",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Mahdia shipwreck",
+      "aliases": [],
+      "desc": "archaeological site in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Mahdia_shipwreck",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Nanhai One",
+      "aliases": [],
+      "desc": "Sunken Chinese merchant ship",
+      "url": "https://en.wikipedia.org/wiki/Nanhai_One",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "San Diego",
+      "aliases": [],
+      "desc": "warship of the Spanish Navy",
+      "url": "https://en.wikipedia.org/wiki/San_Diego_(ship)",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "SM U-8",
+      "aliases": [],
+      "desc": "1911 Type U 5 submarine",
+      "url": "https://en.wikipedia.org/wiki/SM_U-8",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "SMS Cormoran",
+      "aliases": [],
+      "desc": "Russian-German armed merchantman",
+      "url": "https://en.wikipedia.org/wiki/SMS_Cormoran_(1914)",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "SMS Emden",
+      "aliases": [],
+      "desc": "1916 Königsberg-class light cruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Emden_(1916)",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "SMS Frankfurt",
+      "aliases": [],
+      "desc": "1915 Wiesbaden-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_Frankfurt",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "SMS München",
+      "aliases": [],
+      "desc": "1904 Bremen-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/SMS_M%C3%BCnchen",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "SS Rio de Janeiro",
+      "aliases": [],
+      "desc": "cargo steamship",
+      "url": "https://en.wikipedia.org/wiki/SS_Rio_de_Janeiro",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "U-1023",
+      "aliases": [],
+      "desc": "1944 Type VII C/41 submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-1023",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "U-442",
+      "aliases": [],
+      "desc": "1942 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-442",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "U-528",
+      "aliases": [],
+      "desc": "1942 Type IXC/40 submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-528",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "U-600",
+      "aliases": [],
+      "desc": "1941 Type VIIC submarine",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-600",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Cisco",
+      "aliases": [],
+      "desc": "1942 Balao-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Cisco",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Corvina",
+      "aliases": [],
+      "desc": "1943 Gato-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Corvina",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Darter",
+      "aliases": [],
+      "desc": "1943 Gato-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Darter_(SS-227)",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Herndon",
+      "aliases": [],
+      "desc": "1919 Town-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/USS_Herndon_(DD-198)",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Hopewell",
+      "aliases": [],
+      "desc": "1918 Wickes-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/USS_Hopewell_(DD-181)",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "USS Sea Fox",
+      "aliases": [],
+      "desc": "1944 Balao-class submarine",
+      "url": "https://en.wikipedia.org/wiki/USS_Sea_Fox",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

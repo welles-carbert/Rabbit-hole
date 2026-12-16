@@ -1,0 +1,3208 @@
+{
+  "id": "spies",
+  "prompt": "Name a spy or intelligence agent",
+  "topic": "Secrets & Spies",
+  "answers": [
+    {
+      "name": "Daniel Defoe",
+      "aliases": [],
+      "desc": "English trader, writer, and journalist (1660–1731)",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Graham Greene",
+      "aliases": [],
+      "desc": "British writer, playwright and literary critic (1904–1991)",
+      "url": "https://en.wikipedia.org/wiki/Graham_Greene",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Harriet Tubman",
+      "aliases": [],
+      "desc": "African-American abolitionist (1822–1913)",
+      "url": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Pierre-Augustin de Beaumarchais",
+      "aliases": [],
+      "desc": "French playwright, diplomat and polymath (1732–1799)",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Augustin_de_Beaumarchais",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "T. E. Lawrence",
+      "aliases": [],
+      "desc": "British archaeologist, army officer and diplomat (1888–1935)",
+      "url": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Mata Hari",
+      "aliases": [],
+      "desc": "Dutch exotic dancer, courtesan and spy (1876-1917)",
+      "url": "https://en.wikipedia.org/wiki/Mata_Hari",
+      "rank": 6,
+      "tier": "gem",
+      "fact": "Her exotic stage name means Eye of the Day in Malay and she was executed in France in 1917."
+    },
+    {
+      "name": "Emir Kusturica",
+      "aliases": [],
+      "desc": "Serbian and French film director, screenwriter, writer, actor and musician",
+      "url": "https://en.wikipedia.org/wiki/Emir_Kusturica",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "John le Carré",
+      "aliases": [],
+      "desc": "British novelist and spy (1931–2020)",
+      "url": "https://en.wikipedia.org/wiki/John_le_Carr%C3%A9",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Richard Francis Burton",
+      "aliases": [],
+      "desc": "British explorer, army officer, writer and scholar (1821–1890)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Francis_Burton",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Julia Child",
+      "aliases": [],
+      "desc": "American chef",
+      "url": "https://en.wikipedia.org/wiki/Julia_Child",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Ma Ying-jeou",
+      "aliases": [],
+      "desc": "12th and 13th President of Republic of China(Taiwan)",
+      "url": "https://en.wikipedia.org/wiki/Ma_Ying-jeou",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Tzipi Livni",
+      "aliases": [],
+      "desc": "Israeli politician, former Israeli Foreign Minister and former leader of the Coalition: Zionist Union together with Isaac Herzo...",
+      "url": "https://en.wikipedia.org/wiki/Tzipi_Livni",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Alexander Litvinenko",
+      "aliases": [],
+      "desc": "ex-KGB agent and FSB lieutenant-colonel (1962-2006)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Litvinenko",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Gertrude Bell",
+      "aliases": [],
+      "desc": "British traveller, writer, mountaineer, politician, archaeologist and spy (1868–1926)",
+      "url": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Richard Sorge",
+      "aliases": [],
+      "desc": "Soviet spy in Germany and Japan (1895－1944)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Sorge",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Wilhelm Canaris",
+      "aliases": [],
+      "desc": "German admiral, head of military intelligence service (1887–1945)",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Canaris",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Frederick Forsyth",
+      "aliases": [],
+      "desc": "English novelist (1938–2025)",
+      "url": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Nobusuke Kishi",
+      "aliases": [],
+      "desc": "56th and 57th Prime Minister of Japan (1896–1987)",
+      "url": "https://en.wikipedia.org/wiki/Nobusuke_Kishi",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Nikolai Patrushev",
+      "aliases": [],
+      "desc": "Aide to the President of the Russian Federation since 2024 and former secretary of the Security Council of Russia (2008–2024)",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Patrushev",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Park Hon-young",
+      "aliases": [],
+      "desc": "North Korean politician (1900–1955)",
+      "url": "https://en.wikipedia.org/wiki/Pak_Hon-yong",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "John Buchan",
+      "aliases": [],
+      "desc": "Scottish author and politician (1875–1940)",
+      "url": "https://en.wikipedia.org/wiki/John_Buchan",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Kim Philby",
+      "aliases": [],
+      "desc": "KGB mole for the Soviet Union (1912–1988)",
+      "url": "https://en.wikipedia.org/wiki/Kim_Philby",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Eli Cohen",
+      "aliases": [],
+      "desc": "Israeli spy (1924–1965)",
+      "url": "https://en.wikipedia.org/wiki/Eli_Cohen",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Savitri Devi",
+      "aliases": [],
+      "desc": "Greek-French writer (1905-1982)",
+      "url": "https://en.wikipedia.org/wiki/Savitri_Devi",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Francis Gary Powers",
+      "aliases": [],
+      "desc": "American pilot shot down flying a U-2 spy plane over the Soviet Union (1929-1977)",
+      "url": "https://en.wikipedia.org/wiki/Francis_Gary_Powers",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Rudolf Abel",
+      "aliases": [],
+      "desc": "Soviet intelligence officer (1903–1971)",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Abel",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Nancy Wake",
+      "aliases": [],
+      "desc": "New Zealander and Australian war heroine",
+      "url": "https://en.wikipedia.org/wiki/Nancy_Wake",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Ramón Mercader",
+      "aliases": [],
+      "desc": "NKVD agent, murderer of Leon Trotsky",
+      "url": "https://en.wikipedia.org/wiki/Ram%C3%B3n_Mercader",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Markus Wolf",
+      "aliases": [],
+      "desc": "Head of the East German foreign intelligence service during the Cold War (1923–2006)",
+      "url": "https://en.wikipedia.org/wiki/Markus_Wolf",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Walter Schellenberg",
+      "aliases": [],
+      "desc": "German police and SS general, head of the military secret services and convicted war criminal (1910-1952)",
+      "url": "https://en.wikipedia.org/wiki/Walter_Schellenberg",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Viktor Suvorov",
+      "aliases": [],
+      "desc": "Soviet and Russian writer",
+      "url": "https://en.wikipedia.org/wiki/Viktor_Suvorov",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Count of St. Germain",
+      "aliases": [],
+      "desc": "18th-century European adventurer and intellectual",
+      "url": "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Leon Theremin",
+      "aliases": [],
+      "desc": "Russian inventor, physicist, and musician (1896-1993)",
+      "url": "https://en.wikipedia.org/wiki/Leon_Theremin",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Omar Suleiman",
+      "aliases": [],
+      "desc": "Egyptian head of intelligence and vice president (1936–2012)",
+      "url": "https://en.wikipedia.org/wiki/Omar_Suleiman_(politician)",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Robert Maxwell",
+      "aliases": [],
+      "desc": "Czechoslovak-born British media proprietor and Member of Parliament (1923-1991)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Maxwell",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Aldrich Ames",
+      "aliases": [],
+      "desc": "CIA analyst and Soviet spy (1941–2026)",
+      "url": "https://en.wikipedia.org/wiki/Aldrich_Ames",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Sergei Skripal",
+      "aliases": [],
+      "desc": "Soviet military intelligence officer convicted of spying for the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Sergei_Skripal",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Violette Szabo",
+      "aliases": [],
+      "desc": "French-British SOE spy",
+      "url": "https://en.wikipedia.org/wiki/Violette_Szabo",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Mark Felt",
+      "aliases": [],
+      "desc": "Whistleblower who exposed the Watergate scandal (1913-2008)",
+      "url": "https://en.wikipedia.org/wiki/Mark_Felt",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Alfred Redl",
+      "aliases": [],
+      "desc": "Austro-Hungarian army officer",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Redl",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Döme Sztójay",
+      "aliases": [],
+      "desc": "Hungarian-Serb politician executed for war crimes (1883-1946)",
+      "url": "https://en.wikipedia.org/wiki/D%C3%B6me_Szt%C3%B3jay",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Ernő Gerő",
+      "aliases": [],
+      "desc": "former First Secretary of the Hungarian Working People's Party",
+      "url": "https://en.wikipedia.org/wiki/Ern%C5%91_Ger%C5%91",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Oleg Penkovsky",
+      "aliases": [],
+      "desc": "British spy in the USSR (1919–1963)",
+      "url": "https://en.wikipedia.org/wiki/Oleg_Penkovsky",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Robert Hanssen",
+      "aliases": [],
+      "desc": "FBI agent who spied for Soviet and Russian intelligence services (1944–2023)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Hanssen",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Vladimir Kryuchkov",
+      "aliases": [],
+      "desc": "Soviet politician, chairman of KGB (1924-2007)",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Kryuchkov",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Alice Bradley Sheldon",
+      "aliases": [],
+      "desc": "American science fiction writer (1915–1987)",
+      "url": "https://en.wikipedia.org/wiki/James_Tiptree_Jr.",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Boris Skossyreff",
+      "aliases": [],
+      "desc": "Russian adventurer, self-declared King of Andorra (1896-1989)",
+      "url": "https://en.wikipedia.org/wiki/Boris_Skossyreff",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Chevalier d'Éon",
+      "aliases": [],
+      "desc": "French diplomat, spy and soldier. d’Éon lived openly as a trans woman while in exile in England. (1728–1810)",
+      "url": "https://en.wikipedia.org/wiki/Chevali%C3%A8re_d%27%C3%89on",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "George Blake",
+      "aliases": [],
+      "desc": "British spy, a double agent in the service of the Soviet Union",
+      "url": "https://en.wikipedia.org/wiki/George_Blake",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Isser Harel",
+      "aliases": [],
+      "desc": "Israeli politician (1912-2003)",
+      "url": "https://en.wikipedia.org/wiki/Isser_Harel",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Reinhard Gehlen",
+      "aliases": [],
+      "desc": "German general, Nazi, spy (1902-1979)",
+      "url": "https://en.wikipedia.org/wiki/Reinhard_Gehlen",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Arnon Milchan",
+      "aliases": [],
+      "desc": "Israeli film producer and spy (born 1944)",
+      "url": "https://en.wikipedia.org/wiki/Arnon_Milchan",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Guy Burgess",
+      "aliases": [],
+      "desc": "British-born radio producer, intelligence and Foreign Office officer and double agent",
+      "url": "https://en.wikipedia.org/wiki/Guy_Burgess",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Ion Mihai Pacepa",
+      "aliases": [],
+      "desc": "Romanian general and defector (1928–2021)",
+      "url": "https://en.wikipedia.org/wiki/Ion_Mihai_Pacepa",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Joan Pujol García",
+      "aliases": [],
+      "desc": "Spanish spy, double agent for the British in World War II",
+      "url": "https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Nathan Hale",
+      "aliases": [],
+      "desc": "soldier for the Continental Army during the American Revolutionary War",
+      "url": "https://en.wikipedia.org/wiki/Nathan_Hale",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Oleg Gordievsky",
+      "aliases": [],
+      "desc": "colonel of the KGB (1938–2025)",
+      "url": "https://en.wikipedia.org/wiki/Oleg_Gordievsky",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Policarpa Salavarrieta",
+      "aliases": [],
+      "desc": "heroine of the Colombian Independence Movement (1795–1817)",
+      "url": "https://en.wikipedia.org/wiki/Policarpa_Salavarrieta",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Tamara Bunke",
+      "aliases": [],
+      "desc": "Argentinian revolutionary (1937–1967)",
+      "url": "https://en.wikipedia.org/wiki/Tamara_Bunke",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Zvi Zamir",
+      "aliases": [],
+      "desc": "director of the Mossad (1968–1974)",
+      "url": "https://en.wikipedia.org/wiki/Zvi_Zamir",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Anthony Blunt",
+      "aliases": [],
+      "desc": "British art historian and Soviet spy (1907-1983)",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Blunt",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Meir Dagan",
+      "aliases": [],
+      "desc": "Israeli general and spy (1945–2016)",
+      "url": "https://en.wikipedia.org/wiki/Meir_Dagan",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Oliver North",
+      "aliases": [],
+      "desc": "American political commentator",
+      "url": "https://en.wikipedia.org/wiki/Oliver_North",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Sidney Reilly",
+      "aliases": [],
+      "desc": "Russian-born adventurer and secret agent (1873–1925)",
+      "url": "https://en.wikipedia.org/wiki/Sidney_Reilly",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Pavel Sudoplatov",
+      "aliases": [],
+      "desc": "Soviet spy (1907–1996)",
+      "url": "https://en.wikipedia.org/wiki/Pavel_Sudoplatov",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Virginia Hall",
+      "aliases": [],
+      "desc": "American spy with the British Special Operations Executive (1906-1982)",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Hall",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Yoshiko Kawashima",
+      "aliases": [],
+      "desc": "Japanese spy in China (1907-1948)",
+      "url": "https://en.wikipedia.org/wiki/Yoshiko_Kawashima",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Ahmed Doğan",
+      "aliases": [],
+      "desc": "Turkish-Bulgarian statesperson (born 1954)",
+      "url": "https://en.wikipedia.org/wiki/Ahmed_Dogan",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "David Barnea",
+      "aliases": [],
+      "desc": "Director of the Mossad",
+      "url": "https://en.wikipedia.org/wiki/David_Barnea",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Donald Maclean",
+      "aliases": [],
+      "desc": "British diplomat and spy (1913–1983)",
+      "url": "https://en.wikipedia.org/wiki/Donald_Maclean_(spy)",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Jean Lafitte",
+      "aliases": [],
+      "desc": "French pirate and privateer",
+      "url": "https://en.wikipedia.org/wiki/Jean_Lafitte",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Jonathan Pollard",
+      "aliases": [],
+      "desc": "U.S. civilian intelligence analyst turned Israeli spy",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Pollard",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Krystyna Skarbek",
+      "aliases": [],
+      "desc": "Polish spy (1908–1952)",
+      "url": "https://en.wikipedia.org/wiki/Krystyna_Skarbek",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Marta Kos",
+      "aliases": [],
+      "desc": "Slovene diplomat and politician",
+      "url": "https://en.wikipedia.org/wiki/Marta_Kos",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Mosab Hassan Yousef",
+      "aliases": [],
+      "desc": "Arab-Christian-American human rights activist and author; aka The Green Prince",
+      "url": "https://en.wikipedia.org/wiki/Mosab_Hassan_Yousef",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Nikolai Kuznetsov",
+      "aliases": [],
+      "desc": "Soviet partisan and intelligence agent",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Kuznetsov_(spy)",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Patrick Leigh Fermor",
+      "aliases": [],
+      "desc": "British author, scholar and soldier (1915–2011)",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Yevno Azef",
+      "aliases": [],
+      "desc": "Russian revolutionary (1869–1918)",
+      "url": "https://en.wikipedia.org/wiki/Yevno_Azef",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Mitja Ribičič",
+      "aliases": [],
+      "desc": "Yugoslav politician (1919–2013)",
+      "url": "https://en.wikipedia.org/wiki/Mitja_Ribi%C4%8Di%C4%8D",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "William Colby",
+      "aliases": [],
+      "desc": "American intelligence agent (1920–1996)",
+      "url": "https://en.wikipedia.org/wiki/William_Colby",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Ferdinand Walsin Esterhazy",
+      "aliases": [],
+      "desc": "French army officer (1847-1923)",
+      "url": "https://en.wikipedia.org/wiki/Ferdinand_Walsin_Esterhazy",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Günter Guillaume",
+      "aliases": [],
+      "desc": "German intelligence officer (1927–1995)",
+      "url": "https://en.wikipedia.org/wiki/G%C3%BCnter_Guillaume",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jerzy Pawłowski",
+      "aliases": [],
+      "desc": "Polish fencer and double agent (1932–2005)",
+      "url": "https://en.wikipedia.org/wiki/Jerzy_Paw%C5%82owski",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kenji Doihara",
+      "aliases": [],
+      "desc": "Japanese general (1883–1948)",
+      "url": "https://en.wikipedia.org/wiki/Kenji_Doihara",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarah Aaronsohn",
+      "aliases": [],
+      "desc": "Jewish spy working for the British in World War I (1890–1917)",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Aaronsohn",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elyesa Bazna",
+      "aliases": [],
+      "desc": "Secret agent for Nazi Germany during World War II, operating under the code name Cicero (1904–1970)",
+      "url": "https://en.wikipedia.org/wiki/Elyesa_Bazna",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gevork Vartanian",
+      "aliases": [],
+      "desc": "Soviet spy (1924–2012)",
+      "url": "https://en.wikipedia.org/wiki/Gevork_Vartanian",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "James Jesus Angleton",
+      "aliases": [],
+      "desc": "chief of the CIA's counterintelligence (CI) staff from 1954 to 1975",
+      "url": "https://en.wikipedia.org/wiki/James_Jesus_Angleton",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kim Hyon-hui",
+      "aliases": [],
+      "desc": "former North Korean agent",
+      "url": "https://en.wikipedia.org/wiki/Kim_Hyon-hui",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Louise de Keroual, Duchess of Portsmouth",
+      "aliases": [],
+      "desc": "English and French noble (1649-1734)",
+      "url": "https://en.wikipedia.org/wiki/Louise_de_K%C3%A9rouaille,_Duchess_of_Portsmouth",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nadezhda Troyan",
+      "aliases": [],
+      "desc": "Hero of the Soviet Union",
+      "url": "https://en.wikipedia.org/wiki/Nadezhda_Troyan",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vasili Mitrokhin",
+      "aliases": [],
+      "desc": "KGB officer (1922–2004)",
+      "url": "https://en.wikipedia.org/wiki/Vasili_Mitrokhin",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Virginia Oldoini, Countess of Castiglione",
+      "aliases": [],
+      "desc": "Italian aristocrat who achieved notoriety as a mistress of Napoleon III (1837–1899)",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Oldoini,_Countess_of_Castiglione",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Whittaker Chambers",
+      "aliases": [],
+      "desc": "American defected communist spy, writer, editor (1901–1961)",
+      "url": "https://en.wikipedia.org/wiki/Whittaker_Chambers",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Andy McNab",
+      "aliases": [],
+      "desc": "English novelist and former Special Air Service sergeant",
+      "url": "https://en.wikipedia.org/wiki/Andy_McNab",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Basil Zaharoff",
+      "aliases": [],
+      "desc": "Greek-born arms dealer and industrialist (1849-1936)",
+      "url": "https://en.wikipedia.org/wiki/Basil_Zaharoff",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jacques Bergier",
+      "aliases": [],
+      "desc": "French writer and scientist (1912–1978)",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Bergier",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joseph D. Pistone",
+      "aliases": [],
+      "desc": "American FBI agent",
+      "url": "https://en.wikipedia.org/wiki/Joseph_D._Pistone",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Perseus",
+      "aliases": [],
+      "desc": "Alleged Soviet spy",
+      "url": "https://en.wikipedia.org/wiki/Perseus_(spy)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Philip Agee",
+      "aliases": [],
+      "desc": "former CIA agent; author; expatriate American (1935-2008)",
+      "url": "https://en.wikipedia.org/wiki/Philip_Agee",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "St John Philby",
+      "aliases": [],
+      "desc": "English Arabist, explorer, writer, and British colonial office intelligence officer (1885–1960)",
+      "url": "https://en.wikipedia.org/wiki/St_John_Philby",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "George Koval",
+      "aliases": [],
+      "desc": "American and Soviet intelligence officer (1913–2006)",
+      "url": "https://en.wikipedia.org/wiki/George_Koval",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "James R. Clapper",
+      "aliases": [],
+      "desc": "US government official (born 1941)",
+      "url": "https://en.wikipedia.org/wiki/James_Clapper",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sergey Lebedev",
+      "aliases": [],
+      "desc": "Russian military officer, CIS secretary-general",
+      "url": "https://en.wikipedia.org/wiki/Sergey_Lebedev_(politician)",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Valerie Plame",
+      "aliases": [],
+      "desc": "American writer and CIA officer",
+      "url": "https://en.wikipedia.org/wiki/Valerie_Plame",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ashraf Marwan",
+      "aliases": [],
+      "desc": "Egyptian businessman",
+      "url": "https://en.wikipedia.org/wiki/Ashraf_Marwan",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elizaveta Mukasei",
+      "aliases": [],
+      "desc": "Soviet spy (1912-2009)",
+      "url": "https://en.wikipedia.org/wiki/Elizaveta_Mukasei",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Juanita Castro",
+      "aliases": [],
+      "desc": "sister of Fidel Castro, stateswoman (1933-2023)",
+      "url": "https://en.wikipedia.org/wiki/Juanita_Castro",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Katharine Gun",
+      "aliases": [],
+      "desc": "translator and whistle-blower",
+      "url": "https://en.wikipedia.org/wiki/Katharine_Gun",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Melita Norwood",
+      "aliases": [],
+      "desc": "British civil servant and spy for the Soviet Union (1912–2005)",
+      "url": "https://en.wikipedia.org/wiki/Melita_Norwood",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Roman Malinovsky",
+      "aliases": [],
+      "desc": "Russian politician (1876-1918)",
+      "url": "https://en.wikipedia.org/wiki/Roman_Malinovsky",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ryszard Kukliński",
+      "aliases": [],
+      "desc": "Polish brigadier general, and spy for NATO during Cold War times (1930–2004)",
+      "url": "https://en.wikipedia.org/wiki/Ryszard_Kukli%C5%84ski",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shi Pei Pu",
+      "aliases": [],
+      "desc": "Chinese opera singer, spy (1938–2009)",
+      "url": "https://en.wikipedia.org/wiki/Shi_Pei_Pu",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ursula Kuczynski",
+      "aliases": [],
+      "desc": "German spy (1907-2000)",
+      "url": "https://en.wikipedia.org/wiki/Ursula_Kuczynski",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Abdelbaset al-Megrahi",
+      "aliases": [],
+      "desc": "Libyan mass murderer (1952-2012)",
+      "url": "https://en.wikipedia.org/wiki/Abdelbaset_al-Megrahi",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alexander Orlov",
+      "aliases": [],
+      "desc": "Soviet spy (1895–1973)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Orlov_(Soviet_defector)",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ali Bey al-Abbasi",
+      "aliases": [],
+      "desc": "Spanish explorer who witnessed the Saudi conquest of Mecca in 1807",
+      "url": "https://en.wikipedia.org/wiki/Ali_Bey_el_Abbassi",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ami Ayalon",
+      "aliases": [],
+      "desc": "Israeli politician",
+      "url": "https://en.wikipedia.org/wiki/Ami_Ayalon",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Félix Rodríguez",
+      "aliases": [],
+      "desc": "American CIA officer",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Rodr%C3%ADguez_(soldier)",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Isaac Hofi",
+      "aliases": [],
+      "desc": "Israeli military officer (1927-2014)",
+      "url": "https://en.wikipedia.org/wiki/Yitzhak_Hofi",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Cairncross",
+      "aliases": [],
+      "desc": "British intelligence officer and spy for the Soviet Union (1913-1995)",
+      "url": "https://en.wikipedia.org/wiki/John_Cairncross",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leopold Trepper",
+      "aliases": [],
+      "desc": "Polish-Soviet spy (1904–1982)",
+      "url": "https://en.wikipedia.org/wiki/Leopold_Trepper",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarat Chandra Das",
+      "aliases": [],
+      "desc": "Indian scholar of Tibetan language and culture (1849-1917)",
+      "url": "https://en.wikipedia.org/wiki/Sarat_Chandra_Das",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shlomo Hillel",
+      "aliases": [],
+      "desc": "Israeli diplomat (1923-2021)",
+      "url": "https://en.wikipedia.org/wiki/Shlomo_Hillel",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sholem Schwarzbard",
+      "aliases": [],
+      "desc": "Russian-born Moldovan-French Yiddish poet of Jewish descent and anarchist (1886-1938)",
+      "url": "https://en.wikipedia.org/wiki/Sholem_Schwarzbard",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arne Treholt",
+      "aliases": [],
+      "desc": "Norwegian politician and spy (1942–2023)",
+      "url": "https://en.wikipedia.org/wiki/Arne_Treholt",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Françoise-Louise de Warens",
+      "aliases": [],
+      "desc": "Swiss baroness (1699-1762)",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7oise-Louise_de_Warens",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Luis Posada Carriles",
+      "aliases": [],
+      "desc": "Cuban terrorist and CIA agent (1928–2018)",
+      "url": "https://en.wikipedia.org/wiki/Luis_Posada_Carriles",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moe Berg",
+      "aliases": [],
+      "desc": "baseball player, spy (1902–1972)",
+      "url": "https://en.wikipedia.org/wiki/Moe_Berg",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rafi Eitan",
+      "aliases": [],
+      "desc": "Israeli politician (1926-2019)",
+      "url": "https://en.wikipedia.org/wiki/Rafi_Eitan",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Samuel Morland",
+      "aliases": [],
+      "desc": "British academic, diplomat and spy",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Morland",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sonja Wigert",
+      "aliases": [],
+      "desc": "Norwegian-Swedish actress (1913–1980)",
+      "url": "https://en.wikipedia.org/wiki/Sonja_Wigert",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Walter Krivitsky",
+      "aliases": [],
+      "desc": "Soviet spy (1899-1941)",
+      "url": "https://en.wikipedia.org/wiki/Walter_Krivitsky",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "África de las Heras Gavilán",
+      "aliases": [],
+      "desc": "Spanish spy and intelligence agent",
+      "url": "https://en.wikipedia.org/wiki/%C3%81frica_de_las_Heras",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "E. Howard Hunt",
+      "aliases": [],
+      "desc": "American intelligence officer and author (1918-2007)",
+      "url": "https://en.wikipedia.org/wiki/E._Howard_Hunt",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eddie Chapman",
+      "aliases": [],
+      "desc": "English spy (1914–1997)",
+      "url": "https://en.wikipedia.org/wiki/Eddie_Chapman",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edward Lansdale",
+      "aliases": [],
+      "desc": "United States general (1908-1987)",
+      "url": "https://en.wikipedia.org/wiki/Edward_Lansdale",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hotsumi Ozaki",
+      "aliases": [],
+      "desc": "Japanese journalist, communist and Soviet spy (1901-1944)",
+      "url": "https://en.wikipedia.org/wiki/Hotsumi_Ozaki",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Igor Korobov",
+      "aliases": [],
+      "desc": "Russian general (1956-2018)",
+      "url": "https://en.wikipedia.org/wiki/Igor_Korobov",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lev Knipper",
+      "aliases": [],
+      "desc": "Russian composer and secret police agent (1898–1974)",
+      "url": "https://en.wikipedia.org/wiki/Lev_Knipper",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oleg Kalugin",
+      "aliases": [],
+      "desc": "Russian activist and KGB general",
+      "url": "https://en.wikipedia.org/wiki/Oleg_Kalugin",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Ressler",
+      "aliases": [],
+      "desc": "FBI agent (1937–2013)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Ressler",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yossi Cohen",
+      "aliases": [],
+      "desc": "Israeli intelligence officer, director of Mossad",
+      "url": "https://en.wikipedia.org/wiki/Yossi_Cohen",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Avshalom Feinberg",
+      "aliases": [],
+      "desc": "Jewish British spy (1889–1917)",
+      "url": "https://en.wikipedia.org/wiki/Avshalom_Feinberg",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Belle Boyd",
+      "aliases": [],
+      "desc": "American Confederate spy (1844–1900)",
+      "url": "https://en.wikipedia.org/wiki/Belle_Boyd",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bohdan Stashynsky",
+      "aliases": [],
+      "desc": "KGB agent",
+      "url": "https://en.wikipedia.org/wiki/Bogdan_Stashinsky",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Etta Palm",
+      "aliases": [],
+      "desc": "Dutch feminist and spy",
+      "url": "https://en.wikipedia.org/wiki/Etta_Palm_d%27Aelders",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gabrielle Petit",
+      "aliases": [],
+      "desc": "Belgian spy (1893-1916)",
+      "url": "https://en.wikipedia.org/wiki/Gabrielle_Petit",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Helmut Zilk",
+      "aliases": [],
+      "desc": "Austrian politician and journalist (1927–2008)",
+      "url": "https://en.wikipedia.org/wiki/Helmut_Zilk",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nahum Eitingon",
+      "aliases": [],
+      "desc": "Soviet intelligence officer (1899–1981)",
+      "url": "https://en.wikipedia.org/wiki/Nahum_Eitingon",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Moray",
+      "aliases": [],
+      "desc": "Scottish soldier, statesman, diplomat, judge, spy and philosopher",
+      "url": "https://en.wikipedia.org/wiki/Robert_Moray",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Roberto D'Aubuisson",
+      "aliases": [],
+      "desc": "extreme-right Salvadoran soldier, politician and death-squad leader (1944-1992)",
+      "url": "https://en.wikipedia.org/wiki/Roberto_D%27Aubuisson",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarabjit Singh",
+      "aliases": [],
+      "desc": "Indian national convicted of terrorism and spying by a Pakistani court (1963-2013)",
+      "url": "https://en.wikipedia.org/wiki/Sarabjit_Singh",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tamir Pardo",
+      "aliases": [],
+      "desc": "Israeli military officer, Director of the Mossad",
+      "url": "https://en.wikipedia.org/wiki/Tamir_Pardo",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yakov Blumkin",
+      "aliases": [],
+      "desc": "Russian revolutionary and spy (1900-1929)",
+      "url": "https://en.wikipedia.org/wiki/Yakov_Blumkin",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zoya Voskresenskaya",
+      "aliases": [],
+      "desc": "Russian / Soviet author and diplomat (1907-1992)",
+      "url": "https://en.wikipedia.org/wiki/Zoya_Voskresenskaya",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aleksey Botyan",
+      "aliases": [],
+      "desc": "soviet and Russian intelligence officer (1917–2020)",
+      "url": "https://en.wikipedia.org/wiki/Aleksey_Botyan",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Henry Tizard",
+      "aliases": [],
+      "desc": "British chemist (1885–1959)",
+      "url": "https://en.wikipedia.org/wiki/Henry_Tizard",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iosif Grigulevich",
+      "aliases": [],
+      "desc": "Soviet spy and Costa Rican diplomat (1913–1988)",
+      "url": "https://en.wikipedia.org/wiki/Iosif_Grigulevich",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jorge Juan y Santacilia",
+      "aliases": [],
+      "desc": "Spanish mathematician and naval officer",
+      "url": "https://en.wikipedia.org/wiki/Jorge_Juan_y_Santacilia",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jürgen Kuczynski",
+      "aliases": [],
+      "desc": "German economist and economic historian (1904-1997)",
+      "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Kuczynski",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lona Cohen",
+      "aliases": [],
+      "desc": "American spy for the Soviet Union (1913–1992)",
+      "url": "https://en.wikipedia.org/wiki/Lona_Cohen",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Michael Morell",
+      "aliases": [],
+      "desc": "Deputy Director of the CIA",
+      "url": "https://en.wikipedia.org/wiki/Michael_Morell",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nikolai Leonov",
+      "aliases": [],
+      "desc": "KGB officer and Russian politician (1928–2022)",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Leonov",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Baer",
+      "aliases": [],
+      "desc": "American CIA case officer and author",
+      "url": "https://en.wikipedia.org/wiki/Robert_Baer",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wolfgang Lotz",
+      "aliases": [],
+      "desc": "Israeli spy (1921-1993)",
+      "url": "https://en.wikipedia.org/wiki/Wolfgang_Lotz",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alexander Radó",
+      "aliases": [],
+      "desc": "Hungarian cartographer, communist activist, spy (1899-1981)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Rad%C3%B3",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ana Montes",
+      "aliases": [],
+      "desc": "American intelligence analyst",
+      "url": "https://en.wikipedia.org/wiki/Ana_Montes",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Denise Bloch",
+      "aliases": [],
+      "desc": "French secret agent (1916-1945)",
+      "url": "https://en.wikipedia.org/wiki/Denise_Bloch",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Anthony Walker",
+      "aliases": [],
+      "desc": "Soviet spy (1937–2014)",
+      "url": "https://en.wikipedia.org/wiki/John_Anthony_Walker",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Keith B. Alexander",
+      "aliases": [],
+      "desc": "United States Army general and former head of the National Security Agency",
+      "url": "https://en.wikipedia.org/wiki/Keith_B._Alexander",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Konon Molody",
+      "aliases": [],
+      "desc": "KGB officer (1922-1970)",
+      "url": "https://en.wikipedia.org/wiki/Konon_Molody",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Manfred Stern",
+      "aliases": [],
+      "desc": "Communist, comintern and spy of the Soviet military intelligence, GRU (1896–1954)",
+      "url": "https://en.wikipedia.org/wiki/Manfred_Stern",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Manuel Contreras",
+      "aliases": [],
+      "desc": "Chilean general (1929-2015)",
+      "url": "https://en.wikipedia.org/wiki/Manuel_Contreras",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maria Vittoria of Savoy",
+      "aliases": [],
+      "desc": "Italian princess (1690-1766)",
+      "url": "https://en.wikipedia.org/wiki/Maria_Vittoria_of_Savoy",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marthe Richard",
+      "aliases": [],
+      "desc": "French politician, prostitute and spy (1889-1982)",
+      "url": "https://en.wikipedia.org/wiki/Marthe_Richard",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nikolai Skoblin",
+      "aliases": [],
+      "desc": "Russian military officer",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Skoblin",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Percy Molsworth Sykes",
+      "aliases": [],
+      "desc": "British general, diplomat and scholar (1867–1945)",
+      "url": "https://en.wikipedia.org/wiki/Percy_Sykes",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peter Malkin",
+      "aliases": [],
+      "desc": "Israeli spy (1927-2005)",
+      "url": "https://en.wikipedia.org/wiki/Peter_Malkin",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ronen Bar",
+      "aliases": [],
+      "desc": "head of Shin Bet",
+      "url": "https://en.wikipedia.org/wiki/Ronen_Bar",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sylvia Rafael",
+      "aliases": [],
+      "desc": "Israeli spy (1937–2005)",
+      "url": "https://en.wikipedia.org/wiki/Sylvia_Raphael",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tony Mendez",
+      "aliases": [],
+      "desc": "American CIA technical operations officer and writer",
+      "url": "https://en.wikipedia.org/wiki/Tony_Mendez",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vasyl Hrytsak",
+      "aliases": [],
+      "desc": "Ukrainian general, head of the secret service",
+      "url": "https://en.wikipedia.org/wiki/Vasyl_Hrytsak",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yoshio Kodama",
+      "aliases": [],
+      "desc": "Japanese criminal (1911-1984)",
+      "url": "https://en.wikipedia.org/wiki/Yoshio_Kodama",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zheng Pingru",
+      "aliases": [],
+      "desc": "Chinese socialite and spy",
+      "url": "https://en.wikipedia.org/wiki/Zheng_Pingru",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zmago Jelinčič Plemeniti",
+      "aliases": [],
+      "desc": "Slovenian politician",
+      "url": "https://en.wikipedia.org/wiki/Zmago_Jelin%C4%8Di%C4%8D_Plemeniti",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "David Zini",
+      "aliases": [],
+      "desc": "head of Shin Bet",
+      "url": "https://en.wikipedia.org/wiki/David_Zini",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dmitri Polyakov",
+      "aliases": [],
+      "desc": "Soviet Major General, high-ranking GRU officer, and prominent Cold War spy",
+      "url": "https://en.wikipedia.org/wiki/Dmitri_Polyakov",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eliza Manningham-Buller",
+      "aliases": [],
+      "desc": "former Director General of MI5 (born 1948)",
+      "url": "https://en.wikipedia.org/wiki/Eliza_Manningham-Buller",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hamid Gul",
+      "aliases": [],
+      "desc": "Pakistani general (1936–2015)",
+      "url": "https://en.wikipedia.org/wiki/Hamid_Gul",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ignaz Trebitsch-Lincoln",
+      "aliases": [],
+      "desc": "British politician (1879-1943)",
+      "url": "https://en.wikipedia.org/wiki/Ignaz_Trebitsch-Lincoln",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leen Kullman",
+      "aliases": [],
+      "desc": "Estonian intelligence agent in Soviet service (1920-1943)",
+      "url": "https://en.wikipedia.org/wiki/Helene_Kullman",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lucy Hay, Countess of Carlisle",
+      "aliases": [],
+      "desc": "alleged intrigant at the royal court of Charles I of England (lived 1599-1660)",
+      "url": "https://en.wikipedia.org/wiki/Lucy_Hay,_Countess_of_Carlisle",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Marthe Cohn",
+      "aliases": [],
+      "desc": "Spy for France during the Second World War",
+      "url": "https://en.wikipedia.org/wiki/Marthe_Cohn",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paul Thümmel",
+      "aliases": [],
+      "desc": "German counterintelligence agent (1902–1945)",
+      "url": "https://en.wikipedia.org/wiki/Paul_Th%C3%BCmmel",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pauline Cushman",
+      "aliases": [],
+      "desc": "American actress and Civil War spy (1833-1893)",
+      "url": "https://en.wikipedia.org/wiki/Pauline_Cushman",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Reginald Victor Jones",
+      "aliases": [],
+      "desc": "World War II scientist (1911-1997)",
+      "url": "https://en.wikipedia.org/wiki/Reginald_Victor_Jones",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarah Emma Edmonds",
+      "aliases": [],
+      "desc": "Canadian-born woman who is known for serving as a man with the Union Army during the American Civil War (1841-1898)",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Emma_Edmonds",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vera Atkins",
+      "aliases": [],
+      "desc": "Romanian-born British intelligence officer and SOE agent",
+      "url": "https://en.wikipedia.org/wiki/Vera_Atkins",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Viatcheslav Troubnikov",
+      "aliases": [],
+      "desc": "Russian soldier",
+      "url": "https://en.wikipedia.org/wiki/Vyacheslav_Trubnikov",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Xu Lai",
+      "aliases": [],
+      "desc": "Chinese actress and secret agent",
+      "url": "https://en.wikipedia.org/wiki/Xu_Lai_(actress)",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Yolande Beekman",
+      "aliases": [],
+      "desc": "French SOE agent (1911–1944)",
+      "url": "https://en.wikipedia.org/wiki/Yolande_Beekman",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Yury Drozdov",
+      "aliases": [],
+      "desc": "Belarusian military personnel (1925–2017)",
+      "url": "https://en.wikipedia.org/wiki/Yuri_Drozdov_(general)",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Yuval Diskin",
+      "aliases": [],
+      "desc": "director of Shin Bet",
+      "url": "https://en.wikipedia.org/wiki/Yuval_Diskin",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Adolf Tolkachev",
+      "aliases": [],
+      "desc": "Soviet engineer and CIA spy (1927-1986)",
+      "url": "https://en.wikipedia.org/wiki/Adolf_Tolkachev",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexander Feklisov",
+      "aliases": [],
+      "desc": "Soviet spy (1914–2007)",
+      "url": "https://en.wikipedia.org/wiki/Aleksandr_Feklisov",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Alice Huang",
+      "aliases": [],
+      "desc": "Chinese technology executive and investor (born 1977)",
+      "url": "https://en.wikipedia.org/wiki/Alice_Huang_(executive)",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Alphonse Rabbe",
+      "aliases": [],
+      "desc": "French writer (1784-1829)",
+      "url": "https://en.wikipedia.org/wiki/Alphonse_Rabbe",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Dennis C. Blair",
+      "aliases": [],
+      "desc": "US Navy admiral and 3rd Director of National Intelligence",
+      "url": "https://en.wikipedia.org/wiki/Dennis_C._Blair",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Hugon Hanke",
+      "aliases": [],
+      "desc": "Polish politician (1904-1964)",
+      "url": "https://en.wikipedia.org/wiki/Hugon_Hanke",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Ibad Huseynov",
+      "aliases": [],
+      "desc": "Azerbaijani guerrilla",
+      "url": "https://en.wikipedia.org/wiki/Ibad_Huseynov",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Isser Be'eri",
+      "aliases": [],
+      "desc": "Director of the Haganah Intelligence Service, Israel (1901–1958)",
+      "url": "https://en.wikipedia.org/wiki/Isser_Be%27eri",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Jane Horney",
+      "aliases": [],
+      "desc": "World War II spy",
+      "url": "https://en.wikipedia.org/wiki/Jane_Horney",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Javier Peña",
+      "aliases": [],
+      "desc": "DEA agent",
+      "url": "https://en.wikipedia.org/wiki/Javier_Pe%C3%B1a",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "John Stonehouse",
+      "aliases": [],
+      "desc": "British politician & novelist (1925-1988)",
+      "url": "https://en.wikipedia.org/wiki/John_Stonehouse",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Karl-Heinz Kurras",
+      "aliases": [],
+      "desc": "German police officer (1927–2014)",
+      "url": "https://en.wikipedia.org/wiki/Karl-Heinz_Kurras",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Leonid Shebarshin",
+      "aliases": [],
+      "desc": "Soviet intelligence chairman (1935–2012)",
+      "url": "https://en.wikipedia.org/wiki/Leonid_Shebarshin",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Lieuwe van Aitzema",
+      "aliases": [],
+      "desc": "Dutch diplomat, writer, philanderer and spy (1600-1669)",
+      "url": "https://en.wikipedia.org/wiki/Lieuwe_van_Aitzema",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "María Parado de Bellido",
+      "aliases": [],
+      "desc": "Peruvian revolutionary",
+      "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Parado_de_Bellido",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Michael Harari",
+      "aliases": [],
+      "desc": "Israeli Mossad agent",
+      "url": "https://en.wikipedia.org/wiki/Michael_Harari",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Ravindra Kaushik",
+      "aliases": [],
+      "desc": "Indian spy operative",
+      "url": "https://en.wikipedia.org/wiki/Ravindra_Kaushik",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Rudolf Roessler",
+      "aliases": [],
+      "desc": "German spy for the Soviet Union (1897–1958)",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Roessler",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Wilhelm Wassmuss",
+      "aliases": [],
+      "desc": "German diplomat and spy (1880-1931)",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Wassmuss",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Yuri Shvets",
+      "aliases": [],
+      "desc": "former KGB officer",
+      "url": "https://en.wikipedia.org/wiki/Yuri_Shvets",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Agustín Gómez Pagóla",
+      "aliases": [],
+      "desc": "Soviet footballer (1922-1975)",
+      "url": "https://en.wikipedia.org/wiki/Agust%C3%ADn_G%C3%B3mez_(footballer,_born_1922)",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Anatoliy Golitsyn",
+      "aliases": [],
+      "desc": "KGB officer (1926–2008)",
+      "url": "https://en.wikipedia.org/wiki/Anatoliy_Golitsyn",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Ann Lambton",
+      "aliases": [],
+      "desc": "British academic and spy (1912-2008)",
+      "url": "https://en.wikipedia.org/wiki/Ann_Lambton",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Arnold Deutsch",
+      "aliases": [],
+      "desc": "Austrian spy (1904–1942)",
+      "url": "https://en.wikipedia.org/wiki/Arnold_Deutsch",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Arshavir Shirakian",
+      "aliases": [],
+      "desc": "Armenian writer (d. 1973)",
+      "url": "https://en.wikipedia.org/wiki/Arshavir_Shirakian",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Carl Hans Lody",
+      "aliases": [],
+      "desc": "German naval reserve officer; spy (1877-1914)",
+      "url": "https://en.wikipedia.org/wiki/Carl_Hans_Lody",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "David Kimche",
+      "aliases": [],
+      "desc": "Israeli diplomat and spy (1928-2010)",
+      "url": "https://en.wikipedia.org/wiki/David_Kimche",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Elizabeth Bentley",
+      "aliases": [],
+      "desc": "American spy for the USSR (1908–1963)",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Bentley",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Emil Bodnăraș",
+      "aliases": [],
+      "desc": "Romanian general and politician (1904-1976)",
+      "url": "https://en.wikipedia.org/wiki/Emil_Bodn%C4%83ra%C8%99",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "George Langelaan",
+      "aliases": [],
+      "desc": "British-French writer",
+      "url": "https://en.wikipedia.org/wiki/George_Langelaan",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Georges Agabekov",
+      "aliases": [],
+      "desc": "Soviet spy and defector (1895–1937)",
+      "url": "https://en.wikipedia.org/wiki/Georges_Agabekov",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Hans Lunding",
+      "aliases": [],
+      "desc": "Danish colonel (1899–1984)",
+      "url": "https://en.wikipedia.org/wiki/Hans_Lunding",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Harry Gold",
+      "aliases": [],
+      "desc": "American chemist (1910–1972)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Gold",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Ihor Smeshko",
+      "aliases": [],
+      "desc": "Ukrainian intelligence officer",
+      "url": "https://en.wikipedia.org/wiki/Ihor_Smeshko",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Jeannie Rousseau",
+      "aliases": [],
+      "desc": "French spy in World War II (1919–2017)",
+      "url": "https://en.wikipedia.org/wiki/Jeannie_Rousseau",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Julius Rosenberg",
+      "aliases": [],
+      "desc": "American man executed for spying for the Soviet Union (1918–1953)",
+      "url": "https://en.wikipedia.org/wiki/Julius_Rosenberg",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Lilian Rolfe",
+      "aliases": [],
+      "desc": "Allied secret agent in World War II (1914–1945)",
+      "url": "https://en.wikipedia.org/wiki/Lilian_Rolfe",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Louis-Alexandre de Launay, comte d'Antraigues",
+      "aliases": [],
+      "desc": "French pamphleteer, diplomat, spy and political adventurer (1753–1812)",
+      "url": "https://en.wikipedia.org/wiki/Louis-Alexandre_de_Launay,_comte_d%27Antraigues",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Marita Lorenz",
+      "aliases": [],
+      "desc": "German who had affair with Fidel Castro (1939–2019)",
+      "url": "https://en.wikipedia.org/wiki/Marita_Lorenz",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Martha Dodd",
+      "aliases": [],
+      "desc": "American journalist, novelist and spy for the Soviet Union (1908–1990)",
+      "url": "https://en.wikipedia.org/wiki/Martha_Dodd",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Mordechai Ben-Porat",
+      "aliases": [],
+      "desc": "Israeli politician",
+      "url": "https://en.wikipedia.org/wiki/Mordechai_Ben-Porat",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Moura Budberg",
+      "aliases": [],
+      "desc": "Russian noble (1892-1974)",
+      "url": "https://en.wikipedia.org/wiki/Moura_Budberg",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Otto Katz",
+      "aliases": [],
+      "desc": "Czech publicist (1895-1952)",
+      "url": "https://en.wikipedia.org/wiki/Otto_Katz",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Pablo González",
+      "aliases": [],
+      "desc": "Russian-Spanish journalist, spy",
+      "url": "https://en.wikipedia.org/wiki/Pablo_Gonz%C3%A1lez_Yag%C3%BCe",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Pavel Fitin",
+      "aliases": [],
+      "desc": "Soviet intelligence officer and statesman (1907-1971)",
+      "url": "https://en.wikipedia.org/wiki/Pavel_Fitin",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Pyotr Ivashutin",
+      "aliases": [],
+      "desc": "General of the army (1909-2002)",
+      "url": "https://en.wikipedia.org/wiki/Pyotr_Ivashutin",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Roderigo López",
+      "aliases": [],
+      "desc": "16th century physician",
+      "url": "https://en.wikipedia.org/wiki/Roderigo_Lopes",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Shulamit Kishik-Cohen",
+      "aliases": [],
+      "desc": "Israeli spy",
+      "url": "https://en.wikipedia.org/wiki/Shulamit_Kishik-Cohen",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Stig Wennerström",
+      "aliases": [],
+      "desc": "Swedish spy (1906–2006)",
+      "url": "https://en.wikipedia.org/wiki/Stig_Wennerstr%C3%B6m_(colonel)",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Takeo Yoshikawa",
+      "aliases": [],
+      "desc": "Japanese spy in Hawaii",
+      "url": "https://en.wikipedia.org/wiki/Takeo_Yoshikawa",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Vitaly Fedorchuk",
+      "aliases": [],
+      "desc": "KGB Chairman (1918-2008)",
+      "url": "https://en.wikipedia.org/wiki/Vitaly_Fedorchuk",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "William Stephenson",
+      "aliases": [],
+      "desc": "Canadian spymaster (1897–1989)",
+      "url": "https://en.wikipedia.org/wiki/William_Stephenson",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Alan Nunn May",
+      "aliases": [],
+      "desc": "British physicist and Soviet spy (1911–2003)",
+      "url": "https://en.wikipedia.org/wiki/Alan_Nunn_May",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Alastair Denniston",
+      "aliases": [],
+      "desc": "British cryptographer and Royal Navy Commander (1881-1961)",
+      "url": "https://en.wikipedia.org/wiki/Alastair_Denniston",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Artur Artuzov",
+      "aliases": [],
+      "desc": "Headed Soviet foreign intelligence service INO/part of OGPU/NKVD",
+      "url": "https://en.wikipedia.org/wiki/Artur_Artuzov",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Asbjørn Sunde",
+      "aliases": [],
+      "desc": "Norwegian politician (1909-1985)",
+      "url": "https://en.wikipedia.org/wiki/Asbj%C3%B8rn_Sunde",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Carmen Mory",
+      "aliases": [],
+      "desc": "Swiss-Nazi German spy and kapo (1906-1947)",
+      "url": "https://en.wikipedia.org/wiki/Carmen_Mory",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Carmi Gillon",
+      "aliases": [],
+      "desc": "Israeli diplomat",
+      "url": "https://en.wikipedia.org/wiki/Carmi_Gillon",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Curveball",
+      "aliases": [],
+      "desc": "Iraqi defector",
+      "url": "https://en.wikipedia.org/wiki/Curveball_(informant)",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "David Greenglass",
+      "aliases": [],
+      "desc": "Atomic spy for the Soviet Union (1922–2014)",
+      "url": "https://en.wikipedia.org/wiki/David_Greenglass",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "David Mallet",
+      "aliases": [],
+      "desc": "Scottish writer, editor and spy",
+      "url": "https://en.wikipedia.org/wiki/David_Mallet_(writer)",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Elizabeth Zarubina",
+      "aliases": [],
+      "desc": "Soviet spy (1900–1987)",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Zarubina",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Francois Xavier d'Entrecolles",
+      "aliases": [],
+      "desc": "French Jesuit priest",
+      "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Xavier_d%27Entrecolles",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Frank Wisner",
+      "aliases": [],
+      "desc": "Head of CIA department (1909–1965)",
+      "url": "https://en.wikipedia.org/wiki/Frank_Wisner",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Greville Wynne",
+      "aliases": [],
+      "desc": "British spy (1919–1990)",
+      "url": "https://en.wikipedia.org/wiki/Greville_Wynne",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Ivar Lissner",
+      "aliases": [],
+      "desc": "German author, journalist, and spy (1909–1967)",
+      "url": "https://en.wikipedia.org/wiki/Ivar_Lissner",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Jesús Galíndez",
+      "aliases": [],
+      "desc": "Spanish writer (1915-1956)",
+      "url": "https://en.wikipedia.org/wiki/Jes%C3%BAs_Gal%C3%ADndez",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Johanna Brandt",
+      "aliases": [],
+      "desc": "South African propagandist of Afrikaner nationalism, spy during the Boer War, prophet and writer on controversial health subjec...",
+      "url": "https://en.wikipedia.org/wiki/Johanna_Brandt",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Larry Wu-tai Chin",
+      "aliases": [],
+      "desc": "Chinese spy (1922-1986)",
+      "url": "https://en.wikipedia.org/wiki/Larry_Wu-tai_Chin",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Lise de Baissac",
+      "aliases": [],
+      "desc": "Mauritian SOE agent (1905-2004)",
+      "url": "https://en.wikipedia.org/wiki/Lise_de_Baissac",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Majda Vrhovnik",
+      "aliases": [],
+      "desc": "Slovenian spy (1922–1945)",
+      "url": "https://en.wikipedia.org/wiki/Majda_Vrhovnik",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Marcus Klingberg",
+      "aliases": [],
+      "desc": "Israeli physician (1918–2015)",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Klingberg",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Michał Goleniewski",
+      "aliases": [],
+      "desc": "Polish spy (1922–1993)",
+      "url": "https://en.wikipedia.org/wiki/Micha%C5%82_Goleniewski",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Morris Cohen",
+      "aliases": [],
+      "desc": "American spy (1910-1995)",
+      "url": "https://en.wikipedia.org/wiki/Morris_Cohen_(spy)",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Moshe Marzouk",
+      "aliases": [],
+      "desc": "Egyptian spy (1926–1955)",
+      "url": "https://en.wikipedia.org/wiki/Moshe_Marzouk",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Nadezhda Plevitskaya",
+      "aliases": [],
+      "desc": "Russian singer and spy (1884–1940)",
+      "url": "https://en.wikipedia.org/wiki/Nadezhda_Plevitskaya",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Nicola Calipari",
+      "aliases": [],
+      "desc": "Italian major general and SISMI military intelligence officer (1953–2005)",
+      "url": "https://en.wikipedia.org/wiki/Nicola_Calipari",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Noshir Gowadia",
+      "aliases": [],
+      "desc": "former aerospace engineer and convicted spy",
+      "url": "https://en.wikipedia.org/wiki/Noshir_Gowadia",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Okinori Kaya",
+      "aliases": [],
+      "desc": "Japanese politician (1889-1977)",
+      "url": "https://en.wikipedia.org/wiki/Okinori_Kaya",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Refaat Al-Gammal",
+      "aliases": [],
+      "desc": "Egyptian spy hero (1919-1982)",
+      "url": "https://en.wikipedia.org/wiki/Refaat_Al-Gammal",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Steve Murphy",
+      "aliases": [],
+      "desc": "DEA agent",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Murphy_(civil_servant)",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Victor Ostrovsky",
+      "aliases": [],
+      "desc": "American/Israeli writer",
+      "url": "https://en.wikipedia.org/wiki/Victor_Ostrovsky",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Vittorio Vidali",
+      "aliases": [],
+      "desc": "Italian spy and politician (1900–1983)",
+      "url": "https://en.wikipedia.org/wiki/Vittorio_Vidali",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Wilhelm Stieber",
+      "aliases": [],
+      "desc": "Prussian politician (1818–1882)",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Stieber",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Alexis Nour",
+      "aliases": [],
+      "desc": "Romanian journalist, author and activist",
+      "url": "https://en.wikipedia.org/wiki/Alexis_Nour",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Anatoli Yatskov",
+      "aliases": [],
+      "desc": "Soviet diplomat (1913-1993)",
+      "url": "https://en.wikipedia.org/wiki/Anatoli_Yatskov",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Anna Wolkoff",
+      "aliases": [],
+      "desc": "Nazi German spy (1902–1973)",
+      "url": "https://en.wikipedia.org/wiki/Anna_Wolkoff",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Arkady Shevchenko",
+      "aliases": [],
+      "desc": "Soviet diplomat and defector to the West (1930–1998)",
+      "url": "https://en.wikipedia.org/wiki/Arkady_Shevchenko",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Boris Gudz",
+      "aliases": [],
+      "desc": "OGPU agent (1902-2006)",
+      "url": "https://en.wikipedia.org/wiki/Boris_Gudz",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Bratislav Živković",
+      "aliases": [],
+      "desc": "Serbian mercenary (1975–2025)",
+      "url": "https://en.wikipedia.org/wiki/Bratislav_%C5%BDivkovi%C4%87_(soldier)",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Caridad Mercader",
+      "aliases": [],
+      "desc": "Spanish communist and NKVD agent (1892-1975)",
+      "url": "https://en.wikipedia.org/wiki/Caridad_Mercader",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Carmelo Borg Pisani",
+      "aliases": [],
+      "desc": "Maltese-born artist and Italian Fascist, who was executed for treason (1915-1942)",
+      "url": "https://en.wikipedia.org/wiki/Carmelo_Borg_Pisani",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Cecily Lefort",
+      "aliases": [],
+      "desc": "French resistance member (1900-1945)",
+      "url": "https://en.wikipedia.org/wiki/Cicely_Lefort",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Christiaan Lindemans",
+      "aliases": [],
+      "desc": "Dutch double agent (1912-1946)",
+      "url": "https://en.wikipedia.org/wiki/Christiaan_Lindemans",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Diana Rowden",
+      "aliases": [],
+      "desc": "WAAF officer and British SOE agent (1915-1944)",
+      "url": "https://en.wikipedia.org/wiki/Diana_Rowden",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Dmitri Bystrolyotov",
+      "aliases": [],
+      "desc": "Soviet spy (1901-1975)",
+      "url": "https://en.wikipedia.org/wiki/Dmitri_Bystrolyotov",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Eliane Plewman",
+      "aliases": [],
+      "desc": "French Resistance member (1917–1944)",
+      "url": "https://en.wikipedia.org/wiki/Eliane_Plewman",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Elisabeth Schragmüller",
+      "aliases": [],
+      "desc": "German spy (1887–1940)",
+      "url": "https://en.wikipedia.org/wiki/Elsbeth_Schragm%C3%BCller",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Erik Hazelhoff Roelfzema",
+      "aliases": [],
+      "desc": "Dutch resistance fighter (1917-2007)",
+      "url": "https://en.wikipedia.org/wiki/Erik_Hazelhoff_Roelfzema",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Ethel Rosenberg",
+      "aliases": [],
+      "desc": "American woman executed for spying for the Soviet Union (1915-1953)",
+      "url": "https://en.wikipedia.org/wiki/Ethel_Rosenberg",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Frank Sturgis",
+      "aliases": [],
+      "desc": "United States military, undercover operative (1924-1993)",
+      "url": "https://en.wikipedia.org/wiki/Frank_Sturgis",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Frederick Marshman Bailey",
+      "aliases": [],
+      "desc": "British political officer in India and naturalist (1882-1967)",
+      "url": "https://en.wikipedia.org/wiki/Frederick_Marshman_Bailey",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Geoffrey Pyke",
+      "aliases": [],
+      "desc": "English inventor & spy (1893–1948)",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Pyke",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Guillaume du Bellay",
+      "aliases": [],
+      "desc": "French captain",
+      "url": "https://en.wikipedia.org/wiki/Guillaume_du_Bellay",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Hans-Thilo Schmidt",
+      "aliases": [],
+      "desc": "German cryptographer (1888–1943)",
+      "url": "https://en.wikipedia.org/wiki/Hans-Thilo_Schmidt",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Heinz Felfe",
+      "aliases": [],
+      "desc": "Soviet double agent (1918–2008)",
+      "url": "https://en.wikipedia.org/wiki/Heinz_Felfe",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Hilde Krüger",
+      "aliases": [],
+      "desc": "German actress (1912-1991)",
+      "url": "https://en.wikipedia.org/wiki/Hilde_Kr%C3%BCger",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Igor Bezler",
+      "aliases": [],
+      "desc": "Pro-Russian rebel in Eastern Ukraine (born 1965)",
+      "url": "https://en.wikipedia.org/wiki/Igor_Bezler",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Ilse Stöbe",
+      "aliases": [],
+      "desc": "German journalist and anti-Nazi resistance fighter (1911-1942)",
+      "url": "https://en.wikipedia.org/wiki/Ilse_St%C3%B6be",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Israel Beer",
+      "aliases": [],
+      "desc": "Austrian-Israeli spy (1912-1966)",
+      "url": "https://en.wikipedia.org/wiki/Israel_Beer",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Jan Valtin",
+      "aliases": [],
+      "desc": "German spy, Communist spy, Writer, American Soldier (1905–1951)",
+      "url": "https://en.wikipedia.org/wiki/Jan_Valtin",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Juliette Dodu",
+      "aliases": [],
+      "desc": "heroine of the Franco-Prussian War of 1870 and the first woman to be awarded the Legion of Honor",
+      "url": "https://en.wikipedia.org/wiki/Juliette_Dodu",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Karl Koch",
+      "aliases": [],
+      "desc": "German hacker (1965–1989)",
+      "url": "https://en.wikipedia.org/wiki/Karl_Koch_(hacker)",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Karl Koecher",
+      "aliases": [],
+      "desc": "Czechoslovak spy",
+      "url": "https://en.wikipedia.org/wiki/Karl_Koecher",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Linn Farrish",
+      "aliases": [],
+      "desc": "American rugby union player and spy (1901–1944)",
+      "url": "https://en.wikipedia.org/wiki/Linn_Farrish",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Pearl Witherington",
+      "aliases": [],
+      "desc": "British SOE leader (1914–2008)",
+      "url": "https://en.wikipedia.org/wiki/Pearl_Witherington",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "R. H. Bruce Lockhart",
+      "aliases": [],
+      "desc": "British writer, spy and diplomat (1887-1970)",
+      "url": "https://en.wikipedia.org/wiki/R._H._Bruce_Lockhart",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Reino Häyhänen",
+      "aliases": [],
+      "desc": "KGB officer",
+      "url": "https://en.wikipedia.org/wiki/Reino_H%C3%A4yh%C3%A4nen",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Richard Moore",
+      "aliases": [],
+      "desc": "British spy, chief of Secret Intelligence Service",
+      "url": "https://en.wikipedia.org/wiki/Richard_Moore_(diplomat)",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Richard Welch",
+      "aliases": [],
+      "desc": "American spy (1929-1975)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Welch",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Rose O'Neal Greenhow",
+      "aliases": [],
+      "desc": "American spy (1814–1864)",
+      "url": "https://en.wikipedia.org/wiki/Rose_O%27Neal_Greenhow",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Shabtai Kalmanovich",
+      "aliases": [],
+      "desc": "Soviet spy and Russian/Lithuanian businessman (1947–2009)",
+      "url": "https://en.wikipedia.org/wiki/Shabtai_Kalmanovich",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Toto Koopman",
+      "aliases": [],
+      "desc": "Dutch model (1908-1991)",
+      "url": "https://en.wikipedia.org/wiki/Toto_Koopman",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Walter Nicolai",
+      "aliases": [],
+      "desc": "German intelligence officer (1873-1947)",
+      "url": "https://en.wikipedia.org/wiki/Walter_Nicolai",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Yamazaki Susumu",
+      "aliases": [],
+      "desc": "Japanese spy",
+      "url": "https://en.wikipedia.org/wiki/Yamazaki_Susumu",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Yosef Lishansky",
+      "aliases": [],
+      "desc": "Ukrainian-born British spy",
+      "url": "https://en.wikipedia.org/wiki/Yosef_Lishansky",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Zvi Aharoni",
+      "aliases": [],
+      "desc": "Israeli Mossad agent (1921-2012)",
+      "url": "https://en.wikipedia.org/wiki/Zvi_Aharoni",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Abdelhafid Boussouf",
+      "aliases": [],
+      "desc": "Algerian politician (1926-1980)",
+      "url": "https://en.wikipedia.org/wiki/Abdelhafid_Boussouf",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Anatoly Gurevich",
+      "aliases": [],
+      "desc": "Russian spy (1913-2009)",
+      "url": "https://en.wikipedia.org/wiki/Anatoly_Gurevich",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Annie Machon",
+      "aliases": [],
+      "desc": "British activist",
+      "url": "https://en.wikipedia.org/wiki/Annie_Machon",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Augustina Stridsberg",
+      "aliases": [],
+      "desc": "American writer and Soviet spy (1892–1978)",
+      "url": "https://en.wikipedia.org/wiki/Augustina_Stridsberg",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Benita von Falkenhayn",
+      "aliases": [],
+      "desc": "German baroness (1900–1935)",
+      "url": "https://en.wikipedia.org/wiki/Benita_von_Falkenhayn",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Branko Vukelić",
+      "aliases": [],
+      "desc": "Yugoslav spy",
+      "url": "https://en.wikipedia.org/wiki/Branko_Vukeli%C4%87_(spy)",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Charles Théveneau de Morande",
+      "aliases": [],
+      "desc": "French journalist",
+      "url": "https://en.wikipedia.org/wiki/Charles_Th%C3%A9veneau_de_Morande",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Eliyahu Ben-Elissar",
+      "aliases": [],
+      "desc": "Israeli diplomat (1932-2000)",
+      "url": "https://en.wikipedia.org/wiki/Eliyahu_Ben-Elissar",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Elizabeth Maitland, Duchess of Lauderdale",
+      "aliases": [],
+      "desc": "Scottish noblewoman (1626-1698)",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Maitland,_Duchess_of_Lauderdale",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Elizabeth Van Lew",
+      "aliases": [],
+      "desc": "American civil war spy (1818-1900)",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Van_Lew",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Erika von Brockdorff",
+      "aliases": [],
+      "desc": "German resistance fighter against the Nazi régime (1911–1943)",
+      "url": "https://en.wikipedia.org/wiki/Erika_von_Brockdorff",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Giacomo Carboni",
+      "aliases": [],
+      "desc": "Italian general and intelligence agent (1889-1973)",
+      "url": "https://en.wikipedia.org/wiki/Giacomo_Carboni",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Gustavo Durán",
+      "aliases": [],
+      "desc": "Spanish composer and military commander",
+      "url": "https://en.wikipedia.org/wiki/Gustavo_Dur%C3%A1n",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Herman Simm",
+      "aliases": [],
+      "desc": "Estonian civil official, convicted spy for Russia (born 1947)",
+      "url": "https://en.wikipedia.org/wiki/Herman_Simm",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Ignace Reiss",
+      "aliases": [],
+      "desc": "Soviet spy (1899–1937)",
+      "url": "https://en.wikipedia.org/wiki/Ignace_Reiss",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Igor Sutyagin",
+      "aliases": [],
+      "desc": "Russian physicist",
+      "url": "https://en.wikipedia.org/wiki/Igor_Sutyagin",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Ilya Starinov",
+      "aliases": [],
+      "desc": "Soviet partisan (1900–2000)",
+      "url": "https://en.wikipedia.org/wiki/Ilya_Starinov",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "James Armistead Lafayette",
+      "aliases": [],
+      "desc": "African American double agent for American rebels in the American Revolutionary War",
+      "url": "https://en.wikipedia.org/wiki/James_Armistead_Lafayette",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "John E. McLaughlin",
+      "aliases": [],
+      "desc": "Director of the CIA",
+      "url": "https://en.wikipedia.org/wiki/John_E._McLaughlin",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "John Scarlett",
+      "aliases": [],
+      "desc": "former chief of the British Secret Intelligence Service (born 1948)",
+      "url": "https://en.wikipedia.org/wiki/John_Scarlett",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Josef Jakobs",
+      "aliases": [],
+      "desc": "German spy executed at the Tower of London (1898–1941)",
+      "url": "https://en.wikipedia.org/wiki/Josef_Jakobs",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Karolina Sobańska",
+      "aliases": [],
+      "desc": "Polish spy (1795-1885)",
+      "url": "https://en.wikipedia.org/wiki/Karolina_Soba%C5%84ska",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Kermit Roosevelt Jr.",
+      "aliases": [],
+      "desc": "American intelligence officer (1916–2000)",
+      "url": "https://en.wikipedia.org/wiki/Kermit_Roosevelt_Jr.",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Lea Niako",
+      "aliases": [],
+      "desc": "German dancer and actress",
+      "url": "https://en.wikipedia.org/wiki/Lea_Niako",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Madeleine Damerment",
+      "aliases": [],
+      "desc": "French spy and SOE agent (1917–1944)",
+      "url": "https://en.wikipedia.org/wiki/Madeleine_Damerment",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Mario Fiorentini",
+      "aliases": [],
+      "desc": "Italian partisan and mathematician (1918–2022)",
+      "url": "https://en.wikipedia.org/wiki/Mario_Fiorentini",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Mathilde Carré",
+      "aliases": [],
+      "desc": "French resistance agent (1908-2007)",
+      "url": "https://en.wikipedia.org/wiki/Mathilde_Carr%C3%A9",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Mikhail Ryumin",
+      "aliases": [],
+      "desc": "KGB officer (1913-1954)",
+      "url": "https://en.wikipedia.org/wiki/Mikhail_Ryumin",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Morton Sobell",
+      "aliases": [],
+      "desc": "American spy for the Soviet Union (1917-2018)",
+      "url": "https://en.wikipedia.org/wiki/Morton_Sobell",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Petro Dyachenko",
+      "aliases": [],
+      "desc": "Ukrainian general",
+      "url": "https://en.wikipedia.org/wiki/Petro_Dyachenko",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Philipp Bobkov",
+      "aliases": [],
+      "desc": "KGB officer (1925-2019)",
+      "url": "https://en.wikipedia.org/wiki/Filipp_Bobkov",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Phyllis Latour",
+      "aliases": [],
+      "desc": "Special Operations Executive agent (1921–2023)",
+      "url": "https://en.wikipedia.org/wiki/Phyllis_Latour",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Pierre-François Hugues d'Hancarville",
+      "aliases": [],
+      "desc": "art historian and historian of ideas (1719–1805)",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Hugues_d%27Hancarville",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Pilar Millán-Astray",
+      "aliases": [],
+      "desc": "Spanish writer and playwright (1879-1949)",
+      "url": "https://en.wikipedia.org/wiki/Pilar_Mill%C3%A1n_Astray",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Pyotr Sokolov",
+      "aliases": [],
+      "desc": "Russian footballer and spy (1891–1971)",
+      "url": "https://en.wikipedia.org/wiki/Pyotr_Sokolov_(footballer)",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Ram Ben-Barak",
+      "aliases": [],
+      "desc": "Israeli politician",
+      "url": "https://en.wikipedia.org/wiki/Ram_Ben-Barak",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Rudolf Hamburger",
+      "aliases": [],
+      "desc": "German architect (1903–1980)",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Hamburger",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Sidney Cotton",
+      "aliases": [],
+      "desc": "Australian inventor, photographer and aviator (1894-1969)",
+      "url": "https://en.wikipedia.org/wiki/Sidney_Cotton",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Sigismund Payne Best",
+      "aliases": [],
+      "desc": "British intelligence agent (1885-1978)",
+      "url": "https://en.wikipedia.org/wiki/Sigismund_Payne_Best",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Sonya Olschanezky",
+      "aliases": [],
+      "desc": "German member of the French Resistance and SOE (1923–1944)",
+      "url": "https://en.wikipedia.org/wiki/Sonia_Olschanezky",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Thomas Jordan",
+      "aliases": [],
+      "desc": "Confederate Army general (1819–1895)",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Jordan_(general)",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Tim Ballard",
+      "aliases": [],
+      "desc": "American anti-human trafficking business man",
+      "url": "https://en.wikipedia.org/wiki/Tim_Ballard",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Vasili Oshchepkov",
+      "aliases": [],
+      "desc": "Russian martial artist (1892–1937)",
+      "url": "https://en.wikipedia.org/wiki/Vasili_Oshchepkov",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Werner Grossmann",
+      "aliases": [],
+      "desc": "German politician (1929–2022)",
+      "url": "https://en.wikipedia.org/wiki/Werner_Gro%C3%9Fmann",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Willi Lehmann",
+      "aliases": [],
+      "desc": "SS officer (1884-1942)",
+      "url": "https://en.wikipedia.org/wiki/Willi_Lehmann",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "William Forbes-Sempill, 19th Lord Sempill",
+      "aliases": [],
+      "desc": "British spy for Japan",
+      "url": "https://en.wikipedia.org/wiki/William_Forbes-Sempill,_19th_Lord_Sempill",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Xiong Xianghui",
+      "aliases": [],
+      "desc": "Chinese spy (1919-2005)",
+      "url": "https://en.wikipedia.org/wiki/Xiong_Xianghui",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Albertine Elisabeth de Champcenetz",
+      "aliases": [],
+      "desc": "Dutch and French aristocrat and spy",
+      "url": "https://en.wikipedia.org/wiki/Albertine-Elisabeth_Pater",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Aleksandr Korotkov",
+      "aliases": [],
+      "desc": "Russian intelligence operative (1909-1961)",
+      "url": "https://en.wikipedia.org/wiki/Aleksandr_Mikhaylovich_Korotkov",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Alexander Gregory Barmine",
+      "aliases": [],
+      "desc": "GRU officer (1899-1987)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Gregory_Barmine",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Alexander Mishkin",
+      "aliases": [],
+      "desc": "Russian spy, military doctor",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Mishkin",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Aline Griffith, Countess of Romanones",
+      "aliases": [],
+      "desc": "Aristocrat, socialite and writer",
+      "url": "https://en.wikipedia.org/wiki/Aline_Griffith,_Countess_of_Romanones",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Amy Elizabeth Thorpe",
+      "aliases": [],
+      "desc": "American spy (1910-1963)",
+      "url": "https://en.wikipedia.org/wiki/Amy_Elizabeth_Thorpe",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Andrés Révész",
+      "aliases": [],
+      "desc": "Hungarian-Spanish writer (1890–1970)",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A1s_R%C3%A9v%C3%A9sz",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Auguste Charlotte von Kielmannsegge",
+      "aliases": [],
+      "desc": "napoleon's secret agent",
+      "url": "https://en.wikipedia.org/wiki/Auguste_Charlotte_von_Kielmannsegge",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Avraham Sinai",
+      "aliases": [],
+      "desc": "Shiite Muslim and a former Hezbollah member who spied for Israel and later fled from Lebanon to Israel and converted to Judaism",
+      "url": "https://en.wikipedia.org/wiki/Avraham_Sinai",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Benjamin Church",
+      "aliases": [],
+      "desc": "American Revolution spy (1734 – 1778)",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Church_(physician)",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Brita Tott",
+      "aliases": [],
+      "desc": "Swedish spy",
+      "url": "https://en.wikipedia.org/wiki/Brita_Tott",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Charles McCarry",
+      "aliases": [],
+      "desc": "American author (1930 – 2019) of spy fiction",
+      "url": "https://en.wikipedia.org/wiki/Charles_McCarry",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Cheryl Bentov",
+      "aliases": [],
+      "desc": "American businessman",
+      "url": "https://en.wikipedia.org/wiki/Cheryl_Bentov",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "Christel Boom",
+      "aliases": [],
+      "desc": "German agent (1927–2004)",
+      "url": "https://en.wikipedia.org/wiki/Christel_Boom",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Clara Stauffer",
+      "aliases": [],
+      "desc": "Spanish Falangist militant (1904-1984)",
+      "url": "https://en.wikipedia.org/wiki/Clara_Stauffer",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Despina Storch",
+      "aliases": [],
+      "desc": "Ottoman spy for Germany",
+      "url": "https://en.wikipedia.org/wiki/Despina_Storch",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Eileen Nearne",
+      "aliases": [],
+      "desc": "British World War II spy (1921–2010)",
+      "url": "https://en.wikipedia.org/wiki/Eileen_Nearne",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Ernst Lemmer",
+      "aliases": [],
+      "desc": "German journalist and politician (1898-1970)",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Lemmer",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Félix Sanz Roldán",
+      "aliases": [],
+      "desc": "Spanish military personnel",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Sanz_Rold%C3%A1n",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Georg Branting",
+      "aliases": [],
+      "desc": "Politician, fencer",
+      "url": "https://en.wikipedia.org/wiki/Georg_Branting",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "Georgios Iwanow-Szajnowicz",
+      "aliases": [],
+      "desc": "Greek association football player (1911-1943)",
+      "url": "https://en.wikipedia.org/wiki/Jerzy_Iwanow-Szajnowicz",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "Gilbert Renault",
+      "aliases": [],
+      "desc": "French resistance member",
+      "url": "https://en.wikipedia.org/wiki/Gilbert_Renault",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

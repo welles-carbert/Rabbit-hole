@@ -1,0 +1,3120 @@
+{
+  "id": "internet-memes",
+  "prompt": "Name an internet meme",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "Polandball",
+      "aliases": [],
+      "desc": "user-generated Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Polandball",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Labubu",
+      "aliases": [],
+      "desc": "brand of collectible plush toys",
+      "url": "https://en.wikipedia.org/wiki/Labubu",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "brainrot",
+      "aliases": [],
+      "desc": "low-quality online content",
+      "url": "https://en.wikipedia.org/wiki/Brain_rot",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "2012 phenomenon",
+      "aliases": [],
+      "desc": "eschatological beliefs surrounding 21 December 2012",
+      "url": "https://en.wikipedia.org/wiki/2012_phenomenon",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Godwin's law",
+      "aliases": [],
+      "desc": "Godwin's Law is known to be the oldest meme on the Internet, made by Mike Godwin. The memes meaning is to say: The longer an on...",
+      "url": "https://en.wikipedia.org/wiki/Godwin%27s_law",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Ice Bucket Challenge",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "6-7",
+      "aliases": [],
+      "desc": "2025-2026 Internet meme",
+      "url": "https://en.wikipedia.org/wiki/6-7",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "The Backrooms",
+      "aliases": [],
+      "desc": "urban legend and creepypasta",
+      "url": "https://en.wikipedia.org/wiki/The_Backrooms",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Skibidi Toilet",
+      "aliases": [],
+      "desc": "YouTube web series by Alexey Gerasimov",
+      "url": "https://en.wikipedia.org/wiki/Skibidi_Toilet",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Invisible Pink Unicorn",
+      "aliases": [],
+      "desc": "goddess of a parody religion",
+      "url": "https://en.wikipedia.org/wiki/Invisible_Pink_Unicorn",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Rickrolling",
+      "aliases": [],
+      "desc": "Internet meme and prank",
+      "url": "https://en.wikipedia.org/wiki/Rickrolling",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Italian brainrot",
+      "aliases": [],
+      "desc": "series of 2025 Internet memes and characters",
+      "url": "https://en.wikipedia.org/wiki/Italian_brainrot",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Russian warship, go fuck yourself",
+      "aliases": [],
+      "desc": "phrase of a Ukrainian soldier during the 2022 Battle of Snake Island, which spread as an Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Russian_warship,_go_fuck_yourself",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "All your base are belong to us",
+      "aliases": [],
+      "desc": "Internet meme about the poor translation from Japanese to English of a quote from a video game",
+      "url": "https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us",
+      "rank": 14,
+      "tier": "gem",
+      "fact": "A 1991 Sega Genesis mistranslation from Zero Wing sparked one of the web's earliest viral remixes."
+    },
+    {
+      "name": "Nyan Cat",
+      "aliases": [],
+      "desc": "internet meme that emerged in 2011",
+      "url": "https://en.wikipedia.org/wiki/Nyan_Cat",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "vaporwave",
+      "aliases": [],
+      "desc": "online musical genre and visual aesthetic",
+      "url": "https://en.wikipedia.org/wiki/Vaporwave",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "On the Internet, nobody knows you're a dog",
+      "aliases": [],
+      "desc": "adage and meme about internet anonymity",
+      "url": "https://en.wikipedia.org/wiki/On_the_Internet,_nobody_knows_you%27re_a_dog",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "lolcat",
+      "aliases": [],
+      "desc": "image combining a photograph of a cat with subjectively humorous and idiosyncratic text in broken English",
+      "url": "https://en.wikipedia.org/wiki/Lolcat",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Barbenheimer",
+      "aliases": [],
+      "desc": "Internet meme about the competition between the 2023 films Barbie and Oppenheimer",
+      "url": "https://en.wikipedia.org/wiki/Barbenheimer",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "facepalm",
+      "aliases": [],
+      "desc": "gesture and internet term",
+      "url": "https://en.wikipedia.org/wiki/Facepalm",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "No Nut November",
+      "aliases": [],
+      "desc": "annual internet challenge of male sexual abstinence during November",
+      "url": "https://en.wikipedia.org/wiki/No_Nut_November",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Pepe the Frog",
+      "aliases": [],
+      "desc": "comic character and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Pepe_the_Frog",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Doge",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Doge_(meme)",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "anime music video",
+      "aliases": [],
+      "desc": "fan-made music video consisting of clips from Japanese anime",
+      "url": "https://en.wikipedia.org/wiki/Anime_music_video",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "¿Por qué no te callas?",
+      "aliases": [],
+      "desc": "rebuke by Juan Carlos I to Hugo Chavez",
+      "url": "https://en.wikipedia.org/wiki/%C2%BFPor_qu%C3%A9_no_te_callas%3F",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Bielefeld conspiracy",
+      "aliases": [],
+      "desc": "popular satire about the city of Bielefeld",
+      "url": "https://en.wikipedia.org/wiki/Bielefeld_conspiracy",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Wojak",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Wojak",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "John Titor",
+      "aliases": [],
+      "desc": "alleged time-traveler; fictional human described on bulletin boards",
+      "url": "https://en.wikipedia.org/wiki/John_Titor",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "social justice warrior",
+      "aliases": [],
+      "desc": "pejorative term for an extremist person expressing or promoting socially progressive views, including advocacy of feminism and...",
+      "url": "https://en.wikipedia.org/wiki/Social_justice_warrior",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Pedobear",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Pedobear",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Trollface",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Trollface",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Waluigi",
+      "aliases": [],
+      "desc": "fictional video game character from the Mario franchise",
+      "url": "https://en.wikipedia.org/wiki/Waluigi",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "420",
+      "aliases": [],
+      "desc": "natural number",
+      "url": "https://en.wikipedia.org/wiki/420_(number)",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "ahegao",
+      "aliases": [],
+      "desc": "facial expression during orgasm in pornographic animation and manga, distinguished by crossed and/or rolled-back eyes and a stu...",
+      "url": "https://en.wikipedia.org/wiki/Ahegao",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "planking",
+      "aliases": [],
+      "desc": "2011 fad",
+      "url": "https://en.wikipedia.org/wiki/Planking_(fad)",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Serbia Strong",
+      "aliases": [],
+      "desc": "1995 song",
+      "url": "https://en.wikipedia.org/wiki/Serbia_Strong",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Brandolini's law",
+      "aliases": [],
+      "desc": "difficulty of refuting false or misleading information",
+      "url": "https://en.wikipedia.org/wiki/Brandolini%27s_law",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "shock site",
+      "aliases": [],
+      "desc": "website intended to offend and/or disgust its viewers",
+      "url": "https://en.wikipedia.org/wiki/Shock_site",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Baldi's Basics in Education and Learning",
+      "aliases": [],
+      "desc": "2018 video game",
+      "url": "https://en.wikipedia.org/wiki/Baldi%27s_Basics_in_Education_and_Learning",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "@world_record_egg",
+      "aliases": [],
+      "desc": "viral photo of an egg posted on Instagram",
+      "url": "https://en.wikipedia.org/wiki/Instagram_egg",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "alternative facts",
+      "aliases": [],
+      "desc": "expression associated with political misinformation established in 2017",
+      "url": "https://en.wikipedia.org/wiki/Alternative_facts",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Amabie",
+      "aliases": [],
+      "desc": "legendary Japanese mermaid or merman",
+      "url": "https://en.wikipedia.org/wiki/Amabie",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Mandela effect",
+      "aliases": [],
+      "desc": "phenomenon in which a group of people share a collective false memory of a past event",
+      "url": "https://en.wikipedia.org/wiki/Mandela_effect",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Poppy Playtime",
+      "aliases": [],
+      "desc": "2021 episodic horror video game developed and published by Mob Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Poppy_Playtime",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Chuck Norris facts",
+      "aliases": [],
+      "desc": "satirical factoids about American martial artist and actor Chuck Norris",
+      "url": "https://en.wikipedia.org/wiki/Chuck_Norris_facts",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "lean",
+      "aliases": [],
+      "desc": "recreational drug combining prescription-grade cough syrup with a soft drink and hard candy",
+      "url": "https://en.wikipedia.org/wiki/Lean_(drug)",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Listenbourg",
+      "aliases": [],
+      "desc": "fictional country in Europe and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Listenbourg",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "OK boomer",
+      "aliases": [],
+      "desc": "ageist catchphrase and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/OK_boomer",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "The dress",
+      "aliases": [],
+      "desc": "viral phenomenon regarding the colour of a dress",
+      "url": "https://en.wikipedia.org/wiki/The_dress",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "YouTube Poop",
+      "aliases": [],
+      "desc": "video genre consisting of edited pre-existing media",
+      "url": "https://en.wikipedia.org/wiki/YouTube_Poop",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "citation needed",
+      "aliases": [],
+      "desc": "wiki tag added to unsourced statements",
+      "url": "https://en.wikipedia.org/wiki/Citation_needed",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Coffin Dance",
+      "aliases": [],
+      "desc": "Ghanaian dancing pallbearers",
+      "url": "https://en.wikipedia.org/wiki/Dancing_Pallbearers",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Saint Javelin",
+      "aliases": [],
+      "desc": "Russo-Ukrainian War meme",
+      "url": "https://en.wikipedia.org/wiki/Saint_Javelin",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "covfefe",
+      "aliases": [],
+      "desc": "word used by Donald Trump on Twitter, probably resulting from a typo",
+      "url": "https://en.wikipedia.org/wiki/Covfefe",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Karen",
+      "aliases": [],
+      "desc": "Meme criticising white women who show a specific behavior",
+      "url": "https://en.wikipedia.org/wiki/Karen_(slang)",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Mannequin Challenge",
+      "aliases": [],
+      "desc": "viral Internet video trend which became popular in November 2016",
+      "url": "https://en.wikipedia.org/wiki/Mannequin_Challenge",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Netflix and chill",
+      "aliases": [],
+      "desc": "Internet slang term",
+      "url": "https://en.wikipedia.org/wiki/Netflix_and_chill",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "rage comic",
+      "aliases": [],
+      "desc": "internet meme where stories a story is told in web comic format using characters that are sometimes referred to as \"rage faces\"",
+      "url": "https://en.wikipedia.org/wiki/Rage_comic",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "duck face",
+      "aliases": [],
+      "desc": "type of facial expression",
+      "url": "https://en.wikipedia.org/wiki/Duck_face",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Will Smith–Chris Rock slapping incident",
+      "aliases": [],
+      "desc": "controversial incident at the 2022 Academy Awards",
+      "url": "https://en.wikipedia.org/wiki/Will_Smith%E2%80%93Chris_Rock_slapping_incident",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Cats That Look Like Hitler",
+      "aliases": [],
+      "desc": "satirical website featuring photographs of cats resembling Adolf Hitler",
+      "url": "https://en.wikipedia.org/wiki/Cats_That_Look_Like_Hitler!",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Milk Tea Alliance",
+      "aliases": [],
+      "desc": "Online democratic solidarity movement",
+      "url": "https://en.wikipedia.org/wiki/Milk_Tea_Alliance",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "otokonoko",
+      "aliases": [],
+      "desc": "Japanese slang for male-to-female crossdressing and its associated culture",
+      "url": "https://en.wikipedia.org/wiki/Otokonoko",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Storm Area 51",
+      "aliases": [],
+      "desc": "Facebook event to breach the military base Area 51 in Nevada, United States",
+      "url": "https://en.wikipedia.org/wiki/Storm_Area_51",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "We Are Charlie Kirk",
+      "aliases": [],
+      "desc": "AI-generated song and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/We_Are_Charlie_Kirk",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "doomer",
+      "aliases": [],
+      "desc": "person who believes global problems will cause the collapse of civilization",
+      "url": "https://en.wikipedia.org/wiki/Doomer",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Hotel Mario",
+      "aliases": [],
+      "desc": "1994 video game",
+      "url": "https://en.wikipedia.org/wiki/Hotel_Mario",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Merkel-Raute",
+      "aliases": [],
+      "desc": "hand gesture in what has become known as the signature gesture of German Chancellor Angela Merkel",
+      "url": "https://en.wikipedia.org/wiki/Merkel-Raute",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "NPC",
+      "aliases": [],
+      "desc": "political Internet meme",
+      "url": "https://en.wikipedia.org/wiki/NPC_(meme)",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "O RLY?",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/O_RLY%3F",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "T-pose",
+      "aliases": [],
+      "desc": "default pose of a 3D model before it is animated",
+      "url": "https://en.wikipedia.org/wiki/T-pose",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Trump Always Chickens Out",
+      "aliases": [],
+      "desc": "acronym that gained prominence in May 2025 after many threats and reversals during the trade war initiated by Donald Trump",
+      "url": "https://en.wikipedia.org/wiki/Trump_Always_Chickens_Out",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "First World problem",
+      "aliases": [],
+      "desc": "frustration experienced by a privileged person in a First World country",
+      "url": "https://en.wikipedia.org/wiki/First_World_problem",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "intelligent falling",
+      "aliases": [],
+      "desc": "parody of intelligent design",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_falling",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "NAFO",
+      "aliases": [],
+      "desc": "2022 Internet meme",
+      "url": "https://en.wikipedia.org/wiki/NAFO_(group)",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "choking game",
+      "aliases": [],
+      "desc": "dangerous game of trying to faint",
+      "url": "https://en.wikipedia.org/wiki/Choking_game",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Harambe",
+      "aliases": [],
+      "desc": "captive gorilla which was shot dead in Cincinatti Zoo (1999–2016)",
+      "url": "https://en.wikipedia.org/wiki/Harambe",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Homunculus Loxodontus",
+      "aliases": [],
+      "desc": "2016 sculpture by Margriet van Breevoort and an Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Homunculus_loxodontus",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Josh fight",
+      "aliases": [],
+      "desc": "mock fight at Air Park in Lincoln, Nebraska on April 24, 2021",
+      "url": "https://en.wikipedia.org/wiki/Josh_fight",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Královec Region",
+      "aliases": [],
+      "desc": "satirical Czech annexation of Kaliningrad Oblast",
+      "url": "https://en.wikipedia.org/wiki/Kr%C3%A1lovec_Region",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tung Tung Tung Sahur",
+      "aliases": [],
+      "desc": "AI-generated internet meme",
+      "url": "https://en.wikipedia.org/wiki/Tung_Tung_Tung_Sahur",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vladimir Putin's meeting table",
+      "aliases": [],
+      "desc": "social distancing furniture",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin%27s_meeting_table",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chad",
+      "aliases": [],
+      "desc": "sexually active \"alpha male\"",
+      "url": "https://en.wikipedia.org/wiki/Chad_(slang)",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Epstein didn't kill himself",
+      "aliases": [],
+      "desc": "meme and conspiracy theory about Jeffrey Epstein",
+      "url": "https://en.wikipedia.org/wiki/Epstein_didn%27t_kill_himself",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Florida Man",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Florida_Man",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "aliases": [],
+      "desc": "World of Warcraft character",
+      "url": "https://en.wikipedia.org/wiki/Leeroy_Jenkins",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "splinternet",
+      "aliases": [],
+      "desc": "characterization of the Internet as splintering and dividing",
+      "url": "https://en.wikipedia.org/wiki/Splinternet",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Webdriver Torso",
+      "aliases": [],
+      "desc": "YouTube automated channel",
+      "url": "https://en.wikipedia.org/wiki/Webdriver_Torso",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yanny or Laurel",
+      "aliases": [],
+      "desc": "2007 voice recording containing an auditory illusion and made popular in May 2018",
+      "url": "https://en.wikipedia.org/wiki/Yanny_or_Laurel",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Angry German Kid",
+      "aliases": [],
+      "desc": "web video from 2006",
+      "url": "https://en.wikipedia.org/wiki/Angry_German_Kid",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "bottle flipping",
+      "aliases": [],
+      "desc": "flipping a bottle with the intent of having it land right side up",
+      "url": "https://en.wikipedia.org/wiki/Bottle_flipping",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Floppa",
+      "aliases": [],
+      "desc": "an Internet meme with a caracal called Gregory",
+      "url": "https://en.wikipedia.org/wiki/Big_Floppa",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lion of Gripsholm Castle",
+      "aliases": [],
+      "desc": "Badly-stuffed lion in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Lion_of_Gripsholm_Castle",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "lurkmore.to",
+      "aliases": [],
+      "desc": "online encyclopedia focusing on Internet subcultures, folklore, and memes",
+      "url": "https://en.wikipedia.org/wiki/Lurkmore",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Press F to Pay Respects",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Press_F_to_pay_respects",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Verity",
+      "aliases": [],
+      "desc": "2026 horror web series",
+      "url": "https://en.wikipedia.org/wiki/Verity_(web_series)",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "bardcore",
+      "aliases": [],
+      "desc": "musical genre where modern pop music is performed in medieval style",
+      "url": "https://en.wikipedia.org/wiki/Bardcore",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elon Musk salute controversy",
+      "aliases": [],
+      "desc": "controversy involving Elon Musk",
+      "url": "https://en.wikipedia.org/wiki/Elon_Musk_salute_controversy",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Goncharov",
+      "aliases": [],
+      "desc": "Internet meme about fictitious film",
+      "url": "https://en.wikipedia.org/wiki/Goncharov_(meme)",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Grass Mud Horse",
+      "aliases": [],
+      "desc": "Chinese slang and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Grass_Mud_Horse",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "gyat",
+      "aliases": [],
+      "desc": "internet slang term",
+      "url": "https://en.wikipedia.org/wiki/Gyatt",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Keyboard Cat",
+      "aliases": [],
+      "desc": "viral video and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Keyboard_Cat",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nuclear Gandhi",
+      "aliases": [],
+      "desc": "urban legend software bug in the video game Civilization",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_Gandhi",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "soy boy",
+      "aliases": [],
+      "desc": "pejorative term for men perceived as non-masculine",
+      "url": "https://en.wikipedia.org/wiki/Soy_boy",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "All men are created equal",
+      "aliases": [],
+      "desc": "phrase from U.S. Declaration of Independence",
+      "url": "https://en.wikipedia.org/wiki/All_men_are_created_equal",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Balltze",
+      "aliases": [],
+      "desc": "Shiba Inu featured in the Cheems Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Cheems",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "campaign for \"santorum\" neologism",
+      "aliases": [],
+      "desc": "campaign to create the neologism \"santorum\" started in 2003 by LGBT rights activist Dan Savage",
+      "url": "https://en.wikipedia.org/wiki/Campaign_for_the_neologism_%22santorum%22",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Disaster Girl",
+      "aliases": [],
+      "desc": "photograph that became a meme",
+      "url": "https://en.wikipedia.org/wiki/Disaster_Girl",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "distracted boyfriend meme",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Distracted_boyfriend",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Grammar Nazi",
+      "aliases": [],
+      "desc": "pejorative term for a person who habitually corrects or criticizes the language usage and spelling of others, demonstrating a s...",
+      "url": "https://en.wikipedia.org/wiki/Grammar_Nazi",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Loituma Girl",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Loituma_Girl",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Numa Numa",
+      "aliases": [],
+      "desc": "Internet phenomenon based on a video by Gary Brolsma made for the song \"Dragostea din tei\" as performed by O-Zone",
+      "url": "https://en.wikipedia.org/wiki/Numa_Numa",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "photobombing",
+      "aliases": [],
+      "desc": "purposeful unsolicited appearance in a photograph",
+      "url": "https://en.wikipedia.org/wiki/Photobombing",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "resting bitch face",
+      "aliases": [],
+      "desc": "facial expression",
+      "url": "https://en.wikipedia.org/wiki/Resting_bitch_face",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The cake is a lie",
+      "aliases": [],
+      "desc": "Internet meme from the video game Portal",
+      "url": "https://en.wikipedia.org/wiki/The_cake_is_a_lie",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Truck-kun",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Truck-kun",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "We Are Number One",
+      "aliases": [],
+      "desc": "2014 song from children's show LazyTown",
+      "url": "https://en.wikipedia.org/wiki/We_Are_Number_One",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Free Speech Flag",
+      "aliases": [],
+      "desc": "a flag symbolizing the freedom of speech, designed by John Marcotte in 2007, encoding a cryptographic key (09 F9 11 02 9D 74 E3...",
+      "url": "https://en.wikipedia.org/wiki/Free_Speech_Flag",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "grimdark",
+      "aliases": [],
+      "desc": "trope or meme regarding overly dark fiction",
+      "url": "https://en.wikipedia.org/wiki/Grimdark",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kunekune",
+      "aliases": [],
+      "desc": "fictional being",
+      "url": "https://en.wikipedia.org/wiki/Kunekune_(urban_legend)",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lighthouse and naval vessel urban legend",
+      "aliases": [],
+      "desc": "Maritime urban legend related to the dangers of hubris and inflexibility",
+      "url": "https://en.wikipedia.org/wiki/Lighthouse_and_naval_vessel_urban_legend",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rule 63",
+      "aliases": [],
+      "desc": "Internet meme involving gender reversal of an existing male/female character",
+      "url": "https://en.wikipedia.org/wiki/Rule_63",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "‘No Way To Prevent This,’ Says Only Nation Where This Regularly Happens",
+      "aliases": [],
+      "desc": "recurring headline of articles published by the American news satire organization The Onion after mass shootings in the United...",
+      "url": "https://en.wikipedia.org/wiki/%27No_Way_to_Prevent_This,%27_Says_Only_Nation_Where_This_Regularly_Happens",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "And now I will show you where the attack on Belarus was prepared from",
+      "aliases": [],
+      "desc": "Russian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/And_now_I_will_show_you_where_the_attack_on_Belarus_was_prepared_from",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aura farming",
+      "aliases": [],
+      "desc": "2025 internet trend",
+      "url": "https://en.wikipedia.org/wiki/Aura_farming",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Badger Badger Badger",
+      "aliases": [],
+      "desc": "2003 music video by Jonti \"Weebl\" Picking",
+      "url": "https://en.wikipedia.org/wiki/Badgers_(animation)",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charlie Charlie Challenge",
+      "aliases": [],
+      "desc": "game and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Charlie_challenge",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "cursed image",
+      "aliases": [],
+      "desc": "images perceived as mysterious or disturbing",
+      "url": "https://en.wikipedia.org/wiki/Cursed_image",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jesusland map",
+      "aliases": [],
+      "desc": "joke map of North America popular after 2004 United States presidential election",
+      "url": "https://en.wikipedia.org/wiki/Jesusland_map",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kirkification",
+      "aliases": [],
+      "desc": "2025 AI-generated meme",
+      "url": "https://en.wikipedia.org/wiki/Kirkification",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "seapunk",
+      "aliases": [],
+      "desc": "subculture that originated on Tumblr in 2011",
+      "url": "https://en.wikipedia.org/wiki/Seapunk",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "sigma male",
+      "aliases": [],
+      "desc": "slang term for independent men",
+      "url": "https://en.wikipedia.org/wiki/Sigma_male",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Techno Viking",
+      "aliases": [],
+      "desc": "man who became internet phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Techno_Viking",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ty kto takoy? Davay, do svidaniya!",
+      "aliases": [],
+      "desc": "Azerbaijan viral video in Russian",
+      "url": "https://en.wikipedia.org/wiki/Ty_kto_takoy%3F_Davay,_do_svidaniya!",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yi Jian Mei",
+      "aliases": [],
+      "desc": "1983 Song by Fei Yu-Ching",
+      "url": "https://en.wikipedia.org/wiki/Yi_Jian_Mei_(song)",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bernie Sanders mittens meme",
+      "aliases": [],
+      "desc": "viral Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Bernie_Sanders_mittens_meme",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "duang",
+      "aliases": [],
+      "desc": "Internet meme about Jackie Chan in Mainland China",
+      "url": "https://en.wikipedia.org/wiki/Duang",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gachimuchi",
+      "aliases": [],
+      "desc": "Internet meme and cultural phenomenon based on low-budget gay porn movies featuring muscular men",
+      "url": "https://en.wikipedia.org/wiki/Gachimuchi",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "horse head mask",
+      "aliases": [],
+      "desc": "rubber mask resembling a horse, a fad of the early 2010s",
+      "url": "https://en.wikipedia.org/wiki/Horse_head_mask",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "I Can Eat Glass",
+      "aliases": [],
+      "desc": "linguistic project",
+      "url": "https://en.wikipedia.org/wiki/I_Can_Eat_Glass",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "omission of New Zealand from maps",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Omission_of_New_Zealand_from_maps",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robbie Rotten",
+      "aliases": [],
+      "desc": "main antagonist of the Icelandic children's program LazyTown",
+      "url": "https://en.wikipedia.org/wiki/Robbie_Rotten",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zoombombing",
+      "aliases": [],
+      "desc": "Unwanted intrusion into video conference calls",
+      "url": "https://en.wikipedia.org/wiki/Zoombombing",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "100 men versus a gorilla",
+      "aliases": [],
+      "desc": "thought experiment, debate, and internet meme",
+      "url": "https://en.wikipedia.org/wiki/100_men_versus_a_gorilla",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Be like Bill",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Be_like_Bill",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bongo Cat",
+      "aliases": [],
+      "desc": "2010s Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Bongo_Cat",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "cenzopapa",
+      "aliases": [],
+      "desc": "Polish Internet meme in the form of mockery of Pope John Paul II",
+      "url": "https://en.wikipedia.org/wiki/Cenzopapa",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "goblin mode",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Goblin_mode",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Grandmother with red flag",
+      "aliases": [],
+      "desc": "Russian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Grandmother_Z",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hawk tuah",
+      "aliases": [],
+      "desc": "2024 Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Hawk_tuah",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ISIS-chan",
+      "aliases": [],
+      "desc": "fictional manga character which was created in 2015 after a series of incidents in which Japanese nationals were kidnapped and...",
+      "url": "https://en.wikipedia.org/wiki/ISIS-chan",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "It's okay to be white",
+      "aliases": [],
+      "desc": "slogan based on a campaign on the website 4chan's discussion board /pol/ in 2017",
+      "url": "https://en.wikipedia.org/wiki/It%27s_okay_to_be_white",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Liz Truss lettuce",
+      "aliases": [],
+      "desc": "vegetable used as political commentary",
+      "url": "https://en.wikipedia.org/wiki/Liz_Truss_lettuce",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PC Master Race",
+      "aliases": [],
+      "desc": "tongue-in-cheek term of superiority for PC gaming used among gamers",
+      "url": "https://en.wikipedia.org/wiki/PC_Master_Race",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "performative male",
+      "aliases": [],
+      "desc": "2025 internet meme about an alleged archetype of man involving performative displays of progressivism, feminism, as well as emo...",
+      "url": "https://en.wikipedia.org/wiki/Performative_male",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Publius Enigma",
+      "aliases": [],
+      "desc": "internet phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Publius_Enigma",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "pwn",
+      "aliases": [],
+      "desc": "Internet slang term",
+      "url": "https://en.wikipedia.org/wiki/Pwn",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salil al-Sawarim",
+      "aliases": [],
+      "desc": "nasheed from Islamic State",
+      "url": "https://en.wikipedia.org/wiki/Salil_al-Sawarim",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "tier list",
+      "aliases": [],
+      "desc": "ranked list of related concepts according to personal opinion",
+      "url": "https://en.wikipedia.org/wiki/Tier_list",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Time Cube",
+      "aliases": [],
+      "desc": "American conspiracy website",
+      "url": "https://en.wikipedia.org/wiki/Time_Cube",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Where have you been for eight years?",
+      "aliases": [],
+      "desc": "Russian propagandist slogan",
+      "url": "https://en.wikipedia.org/wiki/Where_have_you_been_for_eight_years%3F",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "woman yelling at a cat",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Woman_yelling_at_a_cat",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arrow in the knee",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Arrow_in_the_knee",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bavovna",
+      "aliases": [],
+      "desc": "Ukrainian neologism",
+      "url": "https://en.wikipedia.org/wiki/Bavovna",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bismillah c'est les ténèbres",
+      "aliases": [],
+      "desc": "2026 French protest slogan originating from alleged police infiltration",
+      "url": "https://en.wikipedia.org/wiki/Bismillah_c%27est_les_t%C3%A9n%C3%A8bres",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HyperCam",
+      "aliases": [],
+      "desc": "screen recording software",
+      "url": "https://en.wikipedia.org/wiki/HyperCam",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "I am Error",
+      "aliases": [],
+      "desc": "quote from Zelda II: The Adventure of Link",
+      "url": "https://en.wikipedia.org/wiki/I_am_Error",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Krymnash",
+      "aliases": [],
+      "desc": "Russian neologism",
+      "url": "https://en.wikipedia.org/wiki/Krymnash",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Loss",
+      "aliases": [],
+      "desc": "2008 webcomic and internet meme",
+      "url": "https://en.wikipedia.org/wiki/Loss_(Ctrl%2BAlt%2BDel)",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pacu Jalur",
+      "aliases": [],
+      "desc": "Melayu Riau traditional race",
+      "url": "https://en.wikipedia.org/wiki/Pacu_Jalur",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Photoshop contest",
+      "aliases": [],
+      "desc": "online game",
+      "url": "https://en.wikipedia.org/wiki/Photoshop_contest",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salt and ice challenge",
+      "aliases": [],
+      "desc": "Internet challenge",
+      "url": "https://en.wikipedia.org/wiki/Salt_and_ice_challenge",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Soyjak",
+      "aliases": [],
+      "desc": "Variant of the Wojak meme",
+      "url": "https://en.wikipedia.org/wiki/Soyjak",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows 93",
+      "aliases": [],
+      "desc": "joke web operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_93",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2026 is the new 2016",
+      "aliases": [],
+      "desc": "social media trend focused on 2016 culture",
+      "url": "https://en.wikipedia.org/wiki/2026_is_the_new_2016",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "AACS encryption key controversy",
+      "aliases": [],
+      "desc": "attempts by MPAA and AACS-LA to prevent the distribution of a cryptographic key",
+      "url": "https://en.wikipedia.org/wiki/AACS_encryption_key_controversy",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baidu 10 Mythical Creatures",
+      "aliases": [],
+      "desc": "Internet meme in China",
+      "url": "https://en.wikipedia.org/wiki/Baidu_10_Mythical_Creatures",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Buddy Christ",
+      "aliases": [],
+      "desc": "parody religious icon",
+      "url": "https://en.wikipedia.org/wiki/Buddy_Christ",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Celebrity Number Six",
+      "aliases": [],
+      "desc": "solved lost media mystery",
+      "url": "https://en.wikipedia.org/wiki/Celebrity_Number_Six",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dramatic Chipmunk",
+      "aliases": [],
+      "desc": "Internet meme YouTube video",
+      "url": "https://en.wikipedia.org/wiki/Dramatic_Chipmunk",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Draw My Life",
+      "aliases": [],
+      "desc": "type of internet video",
+      "url": "https://en.wikipedia.org/wiki/Draw_My_Life",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ebola-chan",
+      "aliases": [],
+      "desc": "moe anthropomorphic character of the Ebola virus disease and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Ebola-chan",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Graggle Simpson",
+      "aliases": [],
+      "desc": "fictional character, hoax, and meme",
+      "url": "https://en.wikipedia.org/wiki/Graggle_Simpson",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hinomoto Oniko",
+      "aliases": [],
+      "desc": "moe anthropomorphic character of the pejorative term riben guizi (Japanese devils)",
+      "url": "https://en.wikipedia.org/wiki/Hinomoto_Oniko",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "hodl",
+      "aliases": [],
+      "desc": "Internet slang and meme related to holding bitcoin cryptocurrency",
+      "url": "https://en.wikipedia.org/wiki/Hodl",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Illegal flower tribute",
+      "aliases": [],
+      "desc": "Chinese Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Illegal_flower_tribute",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kekistan",
+      "aliases": [],
+      "desc": "fictional country",
+      "url": "https://en.wikipedia.org/wiki/Kekistan",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lufsig",
+      "aliases": [],
+      "desc": "IKEA plush wolf",
+      "url": "https://en.wikipedia.org/wiki/Lufsig",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Meme Man",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Meme_Man",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "moha culture",
+      "aliases": [],
+      "desc": "Internet meme spoofing Jiang Zemin, former General Secretary of the Chinese Communist Party and paramount leader",
+      "url": "https://en.wikipedia.org/wiki/Moha_(meme)",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Overly Attached Girlfriend",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Overly_Attached_Girlfriend",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "skuf",
+      "aliases": [],
+      "desc": "offensive meme originating from the Russian-language internet",
+      "url": "https://en.wikipedia.org/wiki/Skuf",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "soft grunge",
+      "aliases": [],
+      "desc": "fashion trend and internet aesthetic",
+      "url": "https://en.wikipedia.org/wiki/Soft_grunge",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tralalero Tralala",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Tralalero_Tralala",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Venezuelan Poodle Moth",
+      "aliases": [],
+      "desc": "common name for an unknown species, and according to some a hoax",
+      "url": "https://en.wikipedia.org/wiki/Venezuelan_poodle_moth",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "You think you just fell out of a coconut tree?",
+      "aliases": [],
+      "desc": "2023 remarks by Vice President Kamala Harris",
+      "url": "https://en.wikipedia.org/wiki/You_think_you_just_fell_out_of_a_coconut_tree%3F",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "Zalgo text",
+      "aliases": [],
+      "desc": "distorted text containing an excess of unusual and non-meaningful combining characters, with no other goal than to obscure it w...",
+      "url": "https://en.wikipedia.org/wiki/Zalgo_text",
+      "rank": 197,
+      "tier": "rare"
+    },
+    {
+      "name": "Banana Sprite challenge",
+      "aliases": [],
+      "desc": "type of challenge involving eating large amounts of food, often in a short amount of time",
+      "url": "https://en.wikipedia.org/wiki/Food_challenge",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "Belgorod People's Republic",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Belgorod_People%27s_Republic",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "Bing Chilling",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Bing_Chilling",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "consumption of Tide Pods",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Consumption_of_Tide_Pods",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Corona-chan",
+      "aliases": [],
+      "desc": "moe anthropomorphic character of the COVID-19 virus and Internet meme.",
+      "url": "https://en.wikipedia.org/wiki/Corona-chan",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Giga Chad",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Gigachad",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "horsemaning",
+      "aliases": [],
+      "desc": "posing for a photograph such that the subject appears to have been beheaded, their head resting on the ground or on a surface",
+      "url": "https://en.wikipedia.org/wiki/Horsemaning",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "I would rather cry in a BMW",
+      "aliases": [],
+      "desc": "Quotation that became an online sensation",
+      "url": "https://en.wikipedia.org/wiki/I_would_rather_cry_in_a_BMW",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "It's Over 9000!",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/It%27s_Over_9000!",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Kyle Craven",
+      "aliases": [],
+      "desc": "American Internet celebrity and meme (born 1989)",
+      "url": "https://en.wikipedia.org/wiki/Bad_Luck_Brian",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Luiza que está no Canadá",
+      "aliases": [],
+      "desc": "Brazilian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Luiza_que_est%C3%A1_no_Canad%C3%A1",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "More Cowbell",
+      "aliases": [],
+      "desc": "Saturday Night Live sketch",
+      "url": "https://en.wikipedia.org/wiki/More_Cowbell",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Moye moye",
+      "aliases": [],
+      "desc": "internet meme",
+      "url": "https://en.wikipedia.org/wiki/Moye_moye",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Obsession: The Sugar-Coated Trap",
+      "aliases": [],
+      "desc": "2026 anti-drug video",
+      "url": "https://en.wikipedia.org/wiki/Obsession:_The_Sugar-Coated_Trap",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "pilk",
+      "aliases": [],
+      "desc": "beverage combining milk and Pepsi",
+      "url": "https://en.wikipedia.org/wiki/Pilk",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Pirates versus Ninjas",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Pirates_versus_Ninjas",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Roblox oof",
+      "aliases": [],
+      "desc": "sound effect",
+      "url": "https://en.wikipedia.org/wiki/Roblox_oof",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Rubao culture",
+      "aliases": [],
+      "desc": "Internet meme humiliating Xi Jinping",
+      "url": "https://en.wikipedia.org/wiki/Rubao_culture",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Runxue",
+      "aliases": [],
+      "desc": "Internet slang for emigration from China",
+      "url": "https://en.wikipedia.org/wiki/R%C3%B9n_(meme)",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Sleeveface",
+      "aliases": [],
+      "desc": "internet phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Sleeveface",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Soviet brainrot",
+      "aliases": [],
+      "desc": "Russian AI-generated Internet memes",
+      "url": "https://en.wikipedia.org/wiki/Soviet_brainrot",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "typoglycemia",
+      "aliases": [],
+      "desc": "neologism",
+      "url": "https://en.wikipedia.org/wiki/Typoglycemia",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "very erotic very violent",
+      "aliases": [],
+      "desc": "Mainland Chinese Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Very_erotic_very_violent",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Vitaly Nalivkin",
+      "aliases": [],
+      "desc": "fictional character",
+      "url": "https://en.wikipedia.org/wiki/Vitaly_Nalivkin",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Will It Blend?",
+      "aliases": [],
+      "desc": "2006 viral marketing webseries",
+      "url": "https://en.wikipedia.org/wiki/Will_It_Blend%3F",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "animutation",
+      "aliases": [],
+      "desc": "form of web-based computer animation",
+      "url": "https://en.wikipedia.org/wiki/Animutation",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Barack Obama \"Joker\" poster",
+      "aliases": [],
+      "desc": "digitally manipulated image of former United States President Barack Obama",
+      "url": "https://en.wikipedia.org/wiki/Barack_Obama_%22Joker%22_poster",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Big Enough",
+      "aliases": [],
+      "desc": "2017 song, music video and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Big_Enough",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "British scientists",
+      "aliases": [],
+      "desc": "Russian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/British_scientists_(meme)",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Burger King foot lettuce",
+      "aliases": [],
+      "desc": "2012 meme",
+      "url": "https://en.wikipedia.org/wiki/Burger_King_foot_lettuce",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Captain Obvious",
+      "aliases": [],
+      "desc": "fictitious character whose main super-power is the ability to state self-evident facts",
+      "url": "https://en.wikipedia.org/wiki/Captain_Obvious",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Cillit Bang",
+      "aliases": [],
+      "desc": "Range of cleaning product",
+      "url": "https://en.wikipedia.org/wiki/Cillit_Bang",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Combining Cyrillic Millions",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Combining_Cyrillic_Millions",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Cristal",
+      "aliases": [],
+      "desc": "Chilean beer brand",
+      "url": "https://en.wikipedia.org/wiki/Cerveza_Cristal",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Do you condemn Hamas?",
+      "aliases": [],
+      "desc": "binary question about condemnation of Palestinian military organization",
+      "url": "https://en.wikipedia.org/wiki/Do_you_condemn_Hamas%3F",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "dumb law",
+      "aliases": [],
+      "desc": "laws that are perceived to be useless, humorous, or obsolete",
+      "url": "https://en.wikipedia.org/wiki/Strange_laws",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Fashwave",
+      "aliases": [],
+      "desc": "Music and art genre",
+      "url": "https://en.wikipedia.org/wiki/Fashwave",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Grape surgery",
+      "aliases": [],
+      "desc": "use of grapes in surgical simulation",
+      "url": "https://en.wikipedia.org/wiki/Grape_surgery",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Guiana Brasileira",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Guiana_Brasileira_(meme)",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "HeadOn",
+      "aliases": [],
+      "desc": "topical product claimed to relieve headaches",
+      "url": "https://en.wikipedia.org/wiki/HeadOn",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Jiang Zemin slamming Hong Kong journalists",
+      "aliases": [],
+      "desc": "27 October 2000 interview",
+      "url": "https://en.wikipedia.org/wiki/Jiang_Zemin_Hong_Kong_journalist_incident",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Ligma joke",
+      "aliases": [],
+      "desc": "Internet meme and joke",
+      "url": "https://en.wikipedia.org/wiki/Ligma_joke",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Longcat",
+      "aliases": [],
+      "desc": "cat depicted in Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Longcat",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Makankosappo",
+      "aliases": [],
+      "desc": "Internet meme where people take photos of jumping, making it appear as if the person was blown away by an anime or manga fighti...",
+      "url": "https://en.wikipedia.org/wiki/Makankosappo",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Math Lady",
+      "aliases": [],
+      "desc": "Brazilian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Math_Lady",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "milk crate challenge",
+      "aliases": [],
+      "desc": "viral Internet video trend",
+      "url": "https://en.wikipedia.org/wiki/Milk_crate_challenge",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Muslim meme",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Muslim_meme",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "PC LOAD LETTER",
+      "aliases": [],
+      "desc": "printer error message",
+      "url": "https://en.wikipedia.org/wiki/PC_LOAD_LETTER",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Preved",
+      "aliases": [],
+      "desc": "meme in the Russian-speaking Internet",
+      "url": "https://en.wikipedia.org/wiki/Preved",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "proposed Danish acquisition of California",
+      "aliases": [],
+      "desc": "satirical political campaign",
+      "url": "https://en.wikipedia.org/wiki/Proposed_Danish_acquisition_of_California",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "reality shifting",
+      "aliases": [],
+      "desc": "belief in self-induced consciousness transfer to alternate realities",
+      "url": "https://en.wikipedia.org/wiki/Reality_shifting",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Ted Cruz–Zodiac meme",
+      "aliases": [],
+      "desc": "mock conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Ted_Cruz%E2%80%93Zodiac_Killer_meme",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "To bomb Voronezh",
+      "aliases": [],
+      "desc": "Russian political idiom",
+      "url": "https://en.wikipedia.org/wiki/To_bomb_Voronezh",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Tumblr sexyman",
+      "aliases": [],
+      "desc": "fictional character that gains popularity as a sex symbol",
+      "url": "https://en.wikipedia.org/wiki/Tumblr_Sexyman",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Unexpected John Cena",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Unexpected_John_Cena",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Yolka",
+      "aliases": [],
+      "desc": "slip-of-tongue by former Ukrainian president Victor Yanukovich",
+      "url": "https://en.wikipedia.org/wiki/Yolka_(gaffe)",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "(Don't) touch me on my studio",
+      "aliases": [],
+      "desc": "South African meme",
+      "url": "https://en.wikipedia.org/wiki/(Don%27t)_touch_me_on_my_studio",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "2015 Hong Kong electoral reform voting",
+      "aliases": [],
+      "desc": "18 June 2015 Hong Kong Legislative Council vote",
+      "url": "https://en.wikipedia.org/wiki/Waiting_for_Uncle_Fat",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Backbone cabal",
+      "aliases": [],
+      "desc": "group of administrators on Usenet in the late 80s to early 90s",
+      "url": "https://en.wikipedia.org/wiki/Backbone_cabal",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "banhammer",
+      "aliases": [],
+      "desc": "notional tool used to implement Internet blocks",
+      "url": "https://en.wikipedia.org/wiki/Banhammer",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Battle of Techno House 2022",
+      "aliases": [],
+      "desc": "Internet meme based on an incident in the Russo-Ukrainian War",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Techno_House_2022",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Becoming Chinese",
+      "aliases": [],
+      "desc": "social media trend",
+      "url": "https://en.wikipedia.org/wiki/Becoming_Chinese",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "big dick energy",
+      "aliases": [],
+      "desc": "slang term denoting charisma and confidence",
+      "url": "https://en.wikipedia.org/wiki/Big_dick_energy",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Bostil",
+      "aliases": [],
+      "desc": "pejorative term used to refer to Brazil",
+      "url": "https://en.wikipedia.org/wiki/Bostil",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Bouzebal",
+      "aliases": [],
+      "desc": "Moroccan cartoon",
+      "url": "https://en.wikipedia.org/wiki/Bouzebal",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Brazilian politicians on political campaign eating pastel de feira",
+      "aliases": [],
+      "desc": "Political campaign practice in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Past%C3%A9is_in_Brazilian_political_campaigns",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Chinazes",
+      "aliases": [],
+      "desc": "Ukrainian slang interjection",
+      "url": "https://en.wikipedia.org/wiki/Chinazes",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Chmonya",
+      "aliases": [],
+      "desc": "Internet meme during the 2022 Russian invasion of Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Chmonya",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "devious lick",
+      "aliases": [],
+      "desc": "2021 Internet trend involving the theft of items, typically from schools",
+      "url": "https://en.wikipedia.org/wiki/Devious_lick",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "Dunesday",
+      "aliases": [],
+      "desc": "Internet meme about the competition between the 2026 films Dune: Part Three and Avengers: Doomsday",
+      "url": "https://en.wikipedia.org/wiki/Dunesday",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Eul-Yong Ta",
+      "aliases": [],
+      "desc": "South Korean internet phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Eul-yong_Ta",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Every Second Counts",
+      "aliases": [],
+      "desc": "video contest",
+      "url": "https://en.wikipedia.org/wiki/Every_Second_Counts_(video_parodies)",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Everything will be all right",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/%C3%87a_va_bien_aller",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Fei hua qing han",
+      "aliases": [],
+      "desc": "Chinese poem",
+      "url": "https://en.wikipedia.org/wiki/Fei_hua_qing_han",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Fofudja",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Fofudja",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Food Cube Rule",
+      "aliases": [],
+      "desc": "popular internet theory for food classification",
+      "url": "https://en.wikipedia.org/wiki/Cube_Rule_(food)",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "from stability to prosperity",
+      "aliases": [],
+      "desc": "term in Hong Kong",
+      "url": "https://en.wikipedia.org/wiki/From_stability_to_prosperity",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Heartbreaking: The Worst Person You Know Just Made A Great Point",
+      "aliases": [],
+      "desc": "2018 satirical article by Clickhole",
+      "url": "https://en.wikipedia.org/wiki/Heartbreaking:_The_Worst_Person_You_Know_Just_Made_a_Great_Point",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Hipster PDA",
+      "aliases": [],
+      "desc": "pen and paper pad created as a way of criticising the modern obsession with digital organisers",
+      "url": "https://en.wikipedia.org/wiki/Hipster_PDA",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "i am lonely will anyone speak to me",
+      "aliases": [],
+      "desc": "thread posted in an Internet forum on Moviecodec.com",
+      "url": "https://en.wikipedia.org/wiki/I_am_lonely_will_anyone_speak_to_me",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Internets",
+      "aliases": [],
+      "desc": "Bushism-turned-catchphrase",
+      "url": "https://en.wikipedia.org/wiki/Internets",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Is this a pigeon?",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Is_this_a_pigeon%3F",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "It ain't much, but it's honest work",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/It_ain%27t_much,_but_it%27s_honest_work",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Jia Junpeng",
+      "aliases": [],
+      "desc": "Chinese Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Jia_Junpeng",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "kuha",
+      "aliases": [],
+      "desc": "Finnish Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Kuha_(Internet_meme)",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Lenny Face",
+      "aliases": [],
+      "desc": "emoticon named and popularized on 4chan",
+      "url": "https://en.wikipedia.org/wiki/Lenny_face",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Luke Johnson Phone Experiment",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Luke_Johnson_Phone_Experiment",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Miguxês",
+      "aliases": [],
+      "desc": "Portuguese Internet slang",
+      "url": "https://en.wikipedia.org/wiki/Migux%C3%AAs",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Milkshake Duck",
+      "aliases": [],
+      "desc": "Internet meme describing phenomena that go from being seen as positive to deeply flawed",
+      "url": "https://en.wikipedia.org/wiki/Milkshake_Duck",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "mobile harassment",
+      "aliases": [],
+      "desc": "bullying in mobile phone communications",
+      "url": "https://en.wikipedia.org/wiki/Mobile_harassment",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Mong Kok Pop",
+      "aliases": [],
+      "desc": "musical subgenre from Hong Kong",
+      "url": "https://en.wikipedia.org/wiki/MK_pop",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "none pizza with left beef",
+      "aliases": [],
+      "desc": "2007 Internet meme",
+      "url": "https://en.wikipedia.org/wiki/None_Pizza_with_Left_Beef",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Obama chmo!",
+      "aliases": [],
+      "desc": "Russian-language slogan used to mock the 44th US President Barack Obama",
+      "url": "https://en.wikipedia.org/wiki/Obama_is_a_schmuck",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Om telolet om",
+      "aliases": [],
+      "desc": "social media meme",
+      "url": "https://en.wikipedia.org/wiki/Om_Telolet_Om",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Operation Leakspin",
+      "aliases": [],
+      "desc": "project coordinated by the hacker group Anonymous",
+      "url": "https://en.wikipedia.org/wiki/Operation_Leakspin",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Partido da Imprensa Golpista",
+      "aliases": [],
+      "desc": "Political term used in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Partido_da_Imprensa_Golpista",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Party Parrot",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Party_parrot",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Pizza Rat",
+      "aliases": [],
+      "desc": "Internet meme about a rat",
+      "url": "https://en.wikipedia.org/wiki/Pizza_Rat",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Post turtle",
+      "aliases": [],
+      "desc": "Political joke",
+      "url": "https://en.wikipedia.org/wiki/Post_turtle",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Ruguanism",
+      "aliases": [],
+      "desc": "Chinese Internet anti-USA meme",
+      "url": "https://en.wikipedia.org/wiki/Ruguanxue",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Scientology Speedrunning",
+      "aliases": [],
+      "desc": "2026 TikTok trend",
+      "url": "https://en.wikipedia.org/wiki/Scientology_speedrunning",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Shrek fandom",
+      "aliases": [],
+      "desc": "fandom of the Shrek franchise",
+      "url": "https://en.wikipedia.org/wiki/Shrek_fandom",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Strong Bad",
+      "aliases": [],
+      "desc": "fictional character from Homestar Runner",
+      "url": "https://en.wikipedia.org/wiki/Strong_Bad",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Taiwan number one",
+      "aliases": [],
+      "desc": "statement made by livestreamer Angrypug while playing the video game H1Z1/Just Survive, causing outrage among viewers in mainla...",
+      "url": "https://en.wikipedia.org/wiki/Taiwan_Number_One",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Texts from Hillary",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Texts_from_Hillary",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Thanks, Obama",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Thanks,_Obama",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "The Burger King",
+      "aliases": [],
+      "desc": "mascot of American food chain Burger King",
+      "url": "https://en.wikipedia.org/wiki/Burger_King_(mascot)",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "There Is No Cabal",
+      "aliases": [],
+      "desc": "catchphrase used among members of Usenet",
+      "url": "https://en.wikipedia.org/wiki/There_Is_No_Cabal",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Truck patriot",
+      "aliases": [],
+      "desc": "2022 Internet meme in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Truck_patriot",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Über",
+      "aliases": [],
+      "desc": "Lojser",
+      "url": "https://en.wikipedia.org/wiki/%C3%9Cber",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Village Super League",
+      "aliases": [],
+      "desc": "A grassroots football initiative originated in Guizhou, China",
+      "url": "https://en.wikipedia.org/wiki/Village_Super_League",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Weird Soundcloud",
+      "aliases": [],
+      "desc": "genre of parody music, usually associated with SoundCloud",
+      "url": "https://en.wikipedia.org/wiki/Weird_SoundCloud",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "A drive into deep left field by Castellanos",
+      "aliases": [],
+      "desc": "internet meme",
+      "url": "https://en.wikipedia.org/wiki/A_drive_into_deep_left_field_by_Castellanos",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Anontune",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Anontune",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "apology video",
+      "aliases": [],
+      "desc": "video that contains or is expected to contain an apology, often in response to a public controversy",
+      "url": "https://en.wikipedia.org/wiki/Apology_video",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Ate my balls",
+      "aliases": [],
+      "desc": "early Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Ate_my_balls",
+      "rank": 313,
+      "tier": "deep"
+    },
+    {
+      "name": "Awesome Face",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Awesome_Face",
+      "rank": 314,
+      "tier": "deep"
+    },
+    {
+      "name": "Azirivka",
+      "aliases": [],
+      "desc": "broken Ukrainian of Mykola Azarov",
+      "url": "https://en.wikipedia.org/wiki/Azirivka",
+      "rank": 315,
+      "tier": "deep"
+    },
+    {
+      "name": "Bad Lip Reading",
+      "aliases": [],
+      "desc": "YouTube channel",
+      "url": "https://en.wikipedia.org/wiki/Bad_Lip_Reading",
+      "rank": 316,
+      "tier": "deep"
+    },
+    {
+      "name": "Bad Times",
+      "aliases": [],
+      "desc": "computer virus hoax",
+      "url": "https://en.wikipedia.org/wiki/Bad_Times",
+      "rank": 317,
+      "tier": "deep"
+    },
+    {
+      "name": "Barry B. Benson",
+      "aliases": [],
+      "desc": "fictional bee",
+      "url": "https://en.wikipedia.org/wiki/Barry_B._Benson",
+      "rank": 318,
+      "tier": "deep"
+    },
+    {
+      "name": "Beezin'",
+      "aliases": [],
+      "desc": "application of lip balm to eyelids",
+      "url": "https://en.wikipedia.org/wiki/Beezin%27",
+      "rank": 319,
+      "tier": "deep"
+    },
+    {
+      "name": "Benadryl challenge",
+      "aliases": [],
+      "desc": "Internet challenge",
+      "url": "https://en.wikipedia.org/wiki/Benadryl_challenge",
+      "rank": 320,
+      "tier": "deep"
+    },
+    {
+      "name": "Binod",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Binod_(meme)",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Boykisser",
+      "aliases": [],
+      "desc": "fictional cat and internet meme",
+      "url": "https://en.wikipedia.org/wiki/Boykisser",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Brünnhilde",
+      "aliases": [],
+      "desc": "famous cat",
+      "url": "https://en.wikipedia.org/wiki/Br%C3%BCnnhilde_(cat)",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Choque da Uva",
+      "aliases": [],
+      "desc": "Brazilian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Choque_da_Uva",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Christmas ni wa Shake wo Kue",
+      "aliases": [],
+      "desc": "Japanese internet meme",
+      "url": "https://en.wikipedia.org/wiki/Eat_Salmon_on_Christmas!",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Cop slide",
+      "aliases": [],
+      "desc": "internet phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Cop_slide",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "copium",
+      "aliases": [],
+      "desc": "metaphorical opiate",
+      "url": "https://en.wikipedia.org/wiki/Copium_(internet_meme)",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "crabcore",
+      "aliases": [],
+      "desc": "music genre",
+      "url": "https://en.wikipedia.org/wiki/Crabcore",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Crichton Leprechaun",
+      "aliases": [],
+      "desc": "supposed leprechaun sighting in Mobile, Alabama",
+      "url": "https://en.wikipedia.org/wiki/Crichton_Leprechaun",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Crying Jordan",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Crying_Jordan",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Cyber Black Friday",
+      "aliases": [],
+      "desc": "Internet version of Black Friday",
+      "url": "https://en.wikipedia.org/wiki/Cyber_Black_Friday",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "dabloon",
+      "aliases": [],
+      "desc": "fictional currency from TikTok",
+      "url": "https://en.wikipedia.org/wiki/Dabloons",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Damn Daniel",
+      "aliases": [],
+      "desc": "2016 viral video",
+      "url": "https://en.wikipedia.org/wiki/Damn_Daniel",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Dancing Hot Dog",
+      "aliases": [],
+      "desc": "virtual character, originated in 2017 as an Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Dancing_Hot_Dog",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Dat Boi",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Dat_Boi",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "David After Dentist",
+      "aliases": [],
+      "desc": "2009 viral video",
+      "url": "https://en.wikipedia.org/wiki/David_After_Dentist",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "development of Duke Nukem Forever",
+      "aliases": [],
+      "desc": "protracted video game development period",
+      "url": "https://en.wikipedia.org/wiki/Development_of_Duke_Nukem_Forever",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Don't talk to me or my son ever again",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Don%27t_talk_to_me_or_my_son_ever_again",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Flashback",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Flashback_(Flash_animation)",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Fuck her right in the pussy",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Fuck_her_right_in_the_pussy",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Goodtimes virus",
+      "aliases": [],
+      "desc": "Internet hoax",
+      "url": "https://en.wikipedia.org/wiki/Goodtimes_virus",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Huehuehue",
+      "aliases": [],
+      "desc": "Brazilian joke about a laugh written and spread across various online videos games chat rooms",
+      "url": "https://en.wikipedia.org/wiki/Huehuehue",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "I don't know her",
+      "aliases": [],
+      "desc": "phrase and meme",
+      "url": "https://en.wikipedia.org/wiki/I_don%27t_know_her",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "I Sexually Identify as an Attack Helicopter",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/I_Sexually_Identify_as_an_Attack_Helicopter_(meme)",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "I'm really excited about the opening of the Tuen Ma line",
+      "aliases": [],
+      "desc": "The viral meme in Hong Kong",
+      "url": "https://en.wikipedia.org/wiki/I%27m_really_excited_about_the_opening_of_the_Tuen_Ma_line",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "It's dangerous to go alone!",
+      "aliases": [],
+      "desc": "quote from The Legend of Zelda",
+      "url": "https://en.wikipedia.org/wiki/It%27s_dangerous_to_go_alone!",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Joever",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Joever",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Left Shark",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Left_Shark",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Little Fatty",
+      "aliases": [],
+      "desc": "Internet meme originating from China",
+      "url": "https://en.wikipedia.org/wiki/Little_Fatty",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Little Moon Moon",
+      "aliases": [],
+      "desc": "Chinese hoax internet celebrity",
+      "url": "https://en.wikipedia.org/wiki/Little_Moon_Moon",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Mais qui ?",
+      "aliases": [],
+      "desc": "anti-Semitic slogan, appeared in 2021 in France",
+      "url": "https://en.wikipedia.org/wiki/Mais_qui%3F",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Makmende",
+      "aliases": [],
+      "desc": "Kenyan superhero character",
+      "url": "https://en.wikipedia.org/wiki/Makmende",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Mayoreo",
+      "aliases": [],
+      "desc": "a fake product image created in 2021",
+      "url": "https://en.wikipedia.org/wiki/Mayoreo",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Miss Me Yet?",
+      "aliases": [],
+      "desc": "series of billboards",
+      "url": "https://en.wikipedia.org/wiki/Miss_Me_Yet%3F",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Mister Splashy Pants",
+      "aliases": [],
+      "desc": "Humpback whale popular online",
+      "url": "https://en.wikipedia.org/wiki/Mister_Splashy_Pants",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Morshu",
+      "aliases": [],
+      "desc": "The Legend of Zelda character",
+      "url": "https://en.wikipedia.org/wiki/Morshu",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Nihilist Penguin",
+      "aliases": [],
+      "desc": "internet meme",
+      "url": "https://en.wikipedia.org/wiki/Nihilistic_penguin",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "No horny!",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/No_horny",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "No zuo no die",
+      "aliases": [],
+      "desc": "Internet slang",
+      "url": "https://en.wikipedia.org/wiki/No_zuo_no_die",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Omae wa mou shindeiru",
+      "aliases": [],
+      "desc": "Internet meme, quote from Fist of the North Star",
+      "url": "https://en.wikipedia.org/wiki/Omae_wa_mou_shindeiru",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Only in Ohio",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Ohio_(meme)",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Oto Wakka",
+      "aliases": [],
+      "desc": "Japanese otoMAD and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Oto_Wakka",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Pé de Chinesa",
+      "aliases": [],
+      "desc": "fictional Brazilian soap opera",
+      "url": "https://en.wikipedia.org/wiki/P%C3%A9_de_Chinesa",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Pé de Fava",
+      "aliases": [],
+      "desc": "Brazilian restaurant",
+      "url": "https://en.wikipedia.org/wiki/P%C3%A9_de_Fava",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Please, come to Brazil",
+      "aliases": [],
+      "desc": "Brazilian internet meme",
+      "url": "https://en.wikipedia.org/wiki/Please,_come_to_Brazil",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Pray for Nesamani",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Pray_for_Nesamani",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Puta falta de sacanagem",
+      "aliases": [],
+      "desc": "Brazilian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Puta_falta_de_sacanagem",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Rare Pepe",
+      "aliases": [],
+      "desc": "type of crypto art",
+      "url": "https://en.wikipedia.org/wiki/Rare_Pepe",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Sanduíche-iche",
+      "aliases": [],
+      "desc": "Brazilian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Sandu%C3%ADche-iche",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Scumbag Steve",
+      "aliases": [],
+      "desc": "internet meme and fictional character",
+      "url": "https://en.wikipedia.org/wiki/Scumbag_Steve",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Senhora?",
+      "aliases": [],
+      "desc": "Brazilian Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Senhora%3F",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Shinshu University of International",
+      "aliases": [],
+      "desc": "fictional Japanese university located in Nagano prefecture",
+      "url": "https://en.wikipedia.org/wiki/Shinshu_University_of_International",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Shrimp Jesus",
+      "aliases": [],
+      "desc": "trope in AI generated fake images",
+      "url": "https://en.wikipedia.org/wiki/Shrimp_Jesus",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Skinner & the Superintendent",
+      "aliases": [],
+      "desc": "segment of The Simpsons: 22 Short Films About Springfield",
+      "url": "https://en.wikipedia.org/wiki/Skinner_%26_the_Superintendent",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "starter pack",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Starter_pack_(meme)",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Stay Woke",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Stay_Woke_(disambiguation)",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "stoned fox",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Stoned_Fox",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Success Kid",
+      "aliases": [],
+      "desc": "Famous baby",
+      "url": "https://en.wikipedia.org/wiki/Success_Kid",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Super Straight",
+      "aliases": [],
+      "desc": "sexual identity describing the exclusive attraction to cisgender people of the opposite sex.",
+      "url": "https://en.wikipedia.org/wiki/Superstraight",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "The Man Who Slipped on the Ice",
+      "aliases": [],
+      "desc": "2010 viral video",
+      "url": "https://en.wikipedia.org/wiki/The_Man_Who_Slipped_on_the_Ice",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "This Is Fine",
+      "aliases": [],
+      "desc": "meme where a dog surrounded by fire assures itself that everything is fine. Mostly used to illustrate situations where people b...",
+      "url": "https://en.wikipedia.org/wiki/This_is_fine",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Three Wolf Moon",
+      "aliases": [],
+      "desc": "T-shirt featuring three wolves howling at the moon",
+      "url": "https://en.wikipedia.org/wiki/Three_Wolf_Moon",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "VDub",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/VDub",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Very good very mighty",
+      "aliases": [],
+      "desc": "catch phrase and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Very_good_very_mighty",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Videobombing",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Videobombing",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "West Maple Omaha Rock",
+      "aliases": [],
+      "desc": "landscaping boulder in Omaha, Nebraska",
+      "url": "https://en.wikipedia.org/wiki/West_Maple_Omaha_Rock",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Why didn't you invest in Eastern Poland?",
+      "aliases": [],
+      "desc": "Polish advertising campaign",
+      "url": "https://en.wikipedia.org/wiki/Why_didn%27t_you_invest_in_Eastern_Poland%3F",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Wide Putin",
+      "aliases": [],
+      "desc": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Wide_Putin_Walking",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Yax Lizard",
+      "aliases": [],
+      "desc": "Chinese internet phenomenon; supposedly a Komodo dragon",
+      "url": "https://en.wikipedia.org/wiki/Yax_Lizard",
+      "rank": 389,
+      "tier": "deep"
+    }
+  ]
+}

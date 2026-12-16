@@ -1,0 +1,2120 @@
+{
+  "id": "cryptographers",
+  "prompt": "Name a famous cryptographer",
+  "topic": "Secrets & Spies",
+  "answers": [
+    {
+      "name": "Thomas Jefferson",
+      "aliases": [],
+      "desc": "Founding Father, U.S. president from 1801 to 1809 (1743–1826)",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Alan Turing",
+      "aliases": [],
+      "desc": "English computer scientist (1912–1954)",
+      "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "rank": 2,
+      "tier": "gem",
+      "fact": "He helped crack the naval Enigma cipher and formalized modern computing theory."
+    },
+    {
+      "name": "Claude Shannon",
+      "aliases": [],
+      "desc": "American mathematician and information theorist (1916–2001)",
+      "url": "https://en.wikipedia.org/wiki/Claude_Shannon",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Subhash Kak",
+      "aliases": [],
+      "desc": "Indian computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Subhash_Kak",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Charles Wheatstone",
+      "aliases": [],
+      "desc": "British scientist and inventor (1802–1875)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Wheatstone",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Shafrira Goldwasser",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Shafi_Goldwasser",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Jim Simons",
+      "aliases": [],
+      "desc": "American mathematician and hedge fund manager (1938–2024)",
+      "url": "https://en.wikipedia.org/wiki/Jim_Simons",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Giambattista della Porta",
+      "aliases": [],
+      "desc": "Italian alchemist and dramatist (1535-1615)",
+      "url": "https://en.wikipedia.org/wiki/Giambattista_della_Porta",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Leonard Adleman",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Leonard_Adleman",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Whitfield Diffie",
+      "aliases": [],
+      "desc": "American cryptographer (born 1944)",
+      "url": "https://en.wikipedia.org/wiki/Whitfield_Diffie",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Johannes Trithemius",
+      "aliases": [],
+      "desc": "German writer (1462-1516)",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Trithemius",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Martin Edward Hellman",
+      "aliases": [],
+      "desc": "American cryptologist (born 1945)",
+      "url": "https://en.wikipedia.org/wiki/Martin_Hellman",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Bruce Schneier",
+      "aliases": [],
+      "desc": "American computer scientist (born 1963)",
+      "url": "https://en.wikipedia.org/wiki/Bruce_Schneier",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Michael O. Rabin",
+      "aliases": [],
+      "desc": "Israeli computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Michael_O._Rabin",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Al-Khalil ibn Ahmad al-Farahidi",
+      "aliases": [],
+      "desc": "Iraqi lexicographer, philologist and poet (718 – 786 CE)",
+      "url": "https://en.wikipedia.org/wiki/Al-Khalil_ibn_Ahmad_al-Farahidi",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Phil Zimmermann",
+      "aliases": [],
+      "desc": "creator of Pretty Good Privacy",
+      "url": "https://en.wikipedia.org/wiki/Phil_Zimmermann",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Blaise de Vigenère",
+      "aliases": [],
+      "desc": "French cryptographer (1523-1596)",
+      "url": "https://en.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Silvio Micali",
+      "aliases": [],
+      "desc": "Italian-American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Silvio_Micali",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Charles H. Bennett",
+      "aliases": [],
+      "desc": "American physicist, information theorist and IBM Research fellow",
+      "url": "https://en.wikipedia.org/wiki/Charles_H._Bennett_(physicist)",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Gilles Brassard",
+      "aliases": [],
+      "desc": "Canadian computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Gilles_Brassard",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Auguste Kerckhoffs",
+      "aliases": [],
+      "desc": "Dutch linguist and cryptographer (1835–1903)",
+      "url": "https://en.wikipedia.org/wiki/Auguste_Kerckhoffs",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Augustus the Younger, Duke of Brunswick-Lüneburg",
+      "aliases": [],
+      "desc": "Duke of Brunswick-Lüneburg and Prince of Wolfenbüttel (1579-1666)",
+      "url": "https://en.wikipedia.org/wiki/Augustus_II_of_Brunswick",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "I. J. Good",
+      "aliases": [],
+      "desc": "British statistician and cryptographer (1916–2009)",
+      "url": "https://en.wikipedia.org/wiki/I._J._Good",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Conel Hugh O'Donel Alexander",
+      "aliases": [],
+      "desc": "British cryptanalyst, chess player, and chess writer (1909–1974)",
+      "url": "https://en.wikipedia.org/wiki/Conel_Hugh_O%27Donel_Alexander",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Hal Finney",
+      "aliases": [],
+      "desc": "American software developer (1956-2014)",
+      "url": "https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Henryk Zygalski",
+      "aliases": [],
+      "desc": "Polish mathematician and cryptologist (1908–1978)",
+      "url": "https://en.wikipedia.org/wiki/Henryk_Zygalski",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Abraham Lempel",
+      "aliases": [],
+      "desc": "Israeli computer scientist (1936–2023)",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Lempel",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Harry Golombek",
+      "aliases": [],
+      "desc": "British chess player, author (1911–1995)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Golombek",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Jerzy Różycki",
+      "aliases": [],
+      "desc": "Polish cryptographer (1909-1942)",
+      "url": "https://en.wikipedia.org/wiki/Jerzy_R%C3%B3%C5%BCycki",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Max Newman",
+      "aliases": [],
+      "desc": "British mathematician (1897–1984)",
+      "url": "https://en.wikipedia.org/wiki/Max_Newman",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Ralph Merkle",
+      "aliases": [],
+      "desc": "American cryptographer and cryonicist (born 1952)",
+      "url": "https://en.wikipedia.org/wiki/Ralph_Merkle",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Adam Back",
+      "aliases": [],
+      "desc": "British cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Adam_Back",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Andrew Gleason",
+      "aliases": [],
+      "desc": "American mathematician (1921-2008)",
+      "url": "https://en.wikipedia.org/wiki/Andrew_M._Gleason",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Nick Szabo",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Nick_Szabo",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Elizebeth Smith Friedman",
+      "aliases": [],
+      "desc": "American cryptanalyst and author (1892-1980)",
+      "url": "https://en.wikipedia.org/wiki/Elizebeth_Smith_Friedman",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Jon Lech Johansen",
+      "aliases": [],
+      "desc": "Norwegian programmer, one of the three DeCSS developers",
+      "url": "https://en.wikipedia.org/wiki/Jon_Lech_Johansen",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Philips of Marnix, Lord of Saint-Aldegonde",
+      "aliases": [],
+      "desc": "Flemish writer and noble (1540-1598)",
+      "url": "https://en.wikipedia.org/wiki/Philips_of_Marnix,_Lord_of_Saint-Aldegonde",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Georg Hamel",
+      "aliases": [],
+      "desc": "German mathematician (1877-1954)",
+      "url": "https://en.wikipedia.org/wiki/Georg_Hamel",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Werner Koch",
+      "aliases": [],
+      "desc": "German free software developer",
+      "url": "https://en.wikipedia.org/wiki/Werner_Koch",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Charles Barbier de La Serre",
+      "aliases": [],
+      "desc": "inventor of raised-point writing",
+      "url": "https://en.wikipedia.org/wiki/Charles_Barbier",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Agnes Meyer Driscoll",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Agnes_Meyer_Driscoll",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Arne Beurling",
+      "aliases": [],
+      "desc": "Swedish mathematician (1905–1986)",
+      "url": "https://en.wikipedia.org/wiki/Arne_Beurling",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "David Chaum",
+      "aliases": [],
+      "desc": "American computer scientist and cryptographer",
+      "url": "https://en.wikipedia.org/wiki/David_Chaum",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "David Kahn",
+      "aliases": [],
+      "desc": "American historian, journalist and writer (1930-2024)",
+      "url": "https://en.wikipedia.org/wiki/David_Kahn_(writer)",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Friedrich Kasiski",
+      "aliases": [],
+      "desc": "German cryptographer and archaeologist (1805-1881)",
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Kasiski",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Herbert Yardley",
+      "aliases": [],
+      "desc": "American cryptographer (1889–1958)",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Yardley",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Vincent Rijmen",
+      "aliases": [],
+      "desc": "Belgian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Vincent_Rijmen",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Dan Boneh",
+      "aliases": [],
+      "desc": "Israeli cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Dan_Boneh",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Dilly Knox",
+      "aliases": [],
+      "desc": "British cryptographer (1884-1943)",
+      "url": "https://en.wikipedia.org/wiki/Dilly_Knox",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Frank Adcock",
+      "aliases": [],
+      "desc": "British classical historian (1886–1968)",
+      "url": "https://en.wikipedia.org/wiki/Frank_Adcock",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Taher Elgamal",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Taher_Elgamal",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Wang Xiaoyun",
+      "aliases": [],
+      "desc": "Chinese computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Wang_Xiaoyun",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Gerhard Frey",
+      "aliases": [],
+      "desc": "German mathematician",
+      "url": "https://en.wikipedia.org/wiki/Gerhard_Frey_(mathematician)",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Horst Feistel",
+      "aliases": [],
+      "desc": "German cryptographer (1915–1990)",
+      "url": "https://en.wikipedia.org/wiki/Horst_Feistel",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alastair Denniston",
+      "aliases": [],
+      "desc": "British cryptographer and Royal Navy Commander (1881-1961)",
+      "url": "https://en.wikipedia.org/wiki/Alastair_Denniston",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cicco Simonetta",
+      "aliases": [],
+      "desc": "Italian statesman (1410-1480)",
+      "url": "https://en.wikipedia.org/wiki/Cicco_Simonetta",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gilbert Vernam",
+      "aliases": [],
+      "desc": "American cryptographer (1890–1960)",
+      "url": "https://en.wikipedia.org/wiki/Gilbert_Vernam",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joseph Rochefort",
+      "aliases": [],
+      "desc": "American cryptographer (1900–1976)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Rochefort",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kristin Lauter",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Kristin_Lauter",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peter Montgomery",
+      "aliases": [],
+      "desc": "American mathematician (1947–2020)",
+      "url": "https://en.wikipedia.org/wiki/Peter_Montgomery_(mathematician)",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Timothy Christopher May",
+      "aliases": [],
+      "desc": "American writer, engineer and scientist (1951–2018)",
+      "url": "https://en.wikipedia.org/wiki/Timothy_C._May",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "William Edward Binney",
+      "aliases": [],
+      "desc": "former U.S. intelligence official and cryptoanalyst; whistleblower",
+      "url": "https://en.wikipedia.org/wiki/William_Binney_(intelligence_official)",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Don Coppersmith",
+      "aliases": [],
+      "desc": "Cryptographer and mathematician",
+      "url": "https://en.wikipedia.org/wiki/Don_Coppersmith",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hugo Hadwiger",
+      "aliases": [],
+      "desc": "Swiss cryptographer (1908-1981)",
+      "url": "https://en.wikipedia.org/wiki/Hugo_Hadwiger",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Len Sassaman",
+      "aliases": [],
+      "desc": "US computer systems engineer",
+      "url": "https://en.wikipedia.org/wiki/Len_Sassaman",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Meredith Gardner",
+      "aliases": [],
+      "desc": "American cryptographer (1912-2002)",
+      "url": "https://en.wikipedia.org/wiki/Meredith_Gardner",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moxie Marlinspike",
+      "aliases": [],
+      "desc": "American computer security expert",
+      "url": "https://en.wikipedia.org/wiki/Moxie_Marlinspike",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Neal Koblitz",
+      "aliases": [],
+      "desc": "American mathematician and cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Neal_Koblitz",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oded Goldreich",
+      "aliases": [],
+      "desc": "Israeli computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Oded_Goldreich",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Uriel Feige",
+      "aliases": [],
+      "desc": "Israeli cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Uriel_Feige",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dorian M. Goldfeld",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Dorian_M._Goldfeld",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hugo Koch",
+      "aliases": [],
+      "desc": "Dutch inventor and cryptologist",
+      "url": "https://en.wikipedia.org/wiki/Hugo_Koch",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jan Kowalewski",
+      "aliases": [],
+      "desc": "Officer of the Polish Army, cryptographer (1892–1965)",
+      "url": "https://en.wikipedia.org/wiki/Jan_Kowalewski",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Laurance Safford",
+      "aliases": [],
+      "desc": "American cryptographer (1893–1973)",
+      "url": "https://en.wikipedia.org/wiki/Laurance_Safford",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leo Marks",
+      "aliases": [],
+      "desc": "British cryptographer, playwright and screenwriter (1920-2001)",
+      "url": "https://en.wikipedia.org/wiki/Leo_Marks",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Reino Hallamaa",
+      "aliases": [],
+      "desc": "Finnish Intelligence officer (1899-1979)",
+      "url": "https://en.wikipedia.org/wiki/Reino_Hallamaa",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert J. McEliece",
+      "aliases": [],
+      "desc": "American mathematician (1942–2019)",
+      "url": "https://en.wikipedia.org/wiki/Robert_McEliece",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ann Z. Caracristi",
+      "aliases": [],
+      "desc": "cryptanalyst and National Security Agency official (1921–2016)",
+      "url": "https://en.wikipedia.org/wiki/Ann_Z._Caracristi",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arjen K. Lenstra",
+      "aliases": [],
+      "desc": "Dutch mathematician",
+      "url": "https://en.wikipedia.org/wiki/Arjen_Lenstra",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bart Preneel",
+      "aliases": [],
+      "desc": "Belgian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Bart_Preneel",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Claus P. Schnorr",
+      "aliases": [],
+      "desc": "German cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Claus_P._Schnorr",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elonka Dunin",
+      "aliases": [],
+      "desc": "American video game developer and cryptologist",
+      "url": "https://en.wikipedia.org/wiki/Elonka_Dunin",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Étienne Bazeries",
+      "aliases": [],
+      "desc": "French cryptographer",
+      "url": "https://en.wikipedia.org/wiki/%C3%89tienne_Bazeries",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Genevieve Grotjan Feinstein",
+      "aliases": [],
+      "desc": "American mathematician and cryptanalyst",
+      "url": "https://en.wikipedia.org/wiki/Genevieve_Grotjan_Feinstein",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Georges Painvin",
+      "aliases": [],
+      "desc": "French cryptographer (1886-1980)",
+      "url": "https://en.wikipedia.org/wiki/Georges_Painvin",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Giovan Battista Bellaso",
+      "aliases": [],
+      "desc": "Italian cryptologist",
+      "url": "https://en.wikipedia.org/wiki/Giovan_Battista_Bellaso",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joseph Pellerin",
+      "aliases": [],
+      "desc": "French numismatist",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Pellerin",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Martín Abadi",
+      "aliases": [],
+      "desc": "Argentinian computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Abadi",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Niels Ferguson",
+      "aliases": [],
+      "desc": "Dutch cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Niels_Ferguson",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Raphael Sobiehrd-Mnishovsky",
+      "aliases": [],
+      "desc": "Czech writer",
+      "url": "https://en.wikipedia.org/wiki/Raphael_Sobiehrd-Mnishovsky",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Richard Leibler",
+      "aliases": [],
+      "desc": "American mathematician and cryptanalyst",
+      "url": "https://en.wikipedia.org/wiki/Richard_Leibler",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rosario Candela",
+      "aliases": [],
+      "desc": "Italian American architect (1890–1953)",
+      "url": "https://en.wikipedia.org/wiki/Rosario_Candela",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ross J. Anderson",
+      "aliases": [],
+      "desc": "British computer scientist, cryptographer (1956–2024)",
+      "url": "https://en.wikipedia.org/wiki/Ross_J._Anderson",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Terry Welch",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Terry_Welch",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Victor S. Miller",
+      "aliases": [],
+      "desc": "American mathematician, computer scientist, and cryptographer (born 1947)",
+      "url": "https://en.wikipedia.org/wiki/Victor_S._Miller",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zdzisław Krygowski",
+      "aliases": [],
+      "desc": "Polish mathematician (1872–1955)",
+      "url": "https://en.wikipedia.org/wiki/Zdzis%C5%82aw_Krygowski",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amin Shokrollahi",
+      "aliases": [],
+      "desc": "Iranian mathematician",
+      "url": "https://en.wikipedia.org/wiki/Amin_Shokrollahi",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charles Rackoff",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Charles_Rackoff",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edward Hebern",
+      "aliases": [],
+      "desc": "American cryptographer (1869-1952)",
+      "url": "https://en.wikipedia.org/wiki/Edward_Hebern",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gustavus Simmons",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Gustavus_Simmons",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Halvor Solberg",
+      "aliases": [],
+      "desc": "Norwegian meteorologist",
+      "url": "https://en.wikipedia.org/wiki/Halvor_Solberg",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "James H. Ellis",
+      "aliases": [],
+      "desc": "British cryptographer (1924-1997)",
+      "url": "https://en.wikipedia.org/wiki/James_H._Ellis",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Tiltman",
+      "aliases": [],
+      "desc": "British cryptographer",
+      "url": "https://en.wikipedia.org/wiki/John_Tiltman",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jon Callas",
+      "aliases": [],
+      "desc": "American computer security expert",
+      "url": "https://en.wikipedia.org/wiki/Jon_Callas",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lester S. Hill",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Lester_S._Hill",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oliver Strachey",
+      "aliases": [],
+      "desc": "British cryptographer (1874–1960)",
+      "url": "https://en.wikipedia.org/wiki/Oliver_Strachey",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paul Kocher",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Paul_Carl_Kocher",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peter Gutmann",
+      "aliases": [],
+      "desc": "New Zealand computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Peter_Gutmann_(computer_scientist)",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Robert Morris",
+      "aliases": [],
+      "desc": "cryptographer (1932–2011)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Morris_(cryptographer)",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Russell Impagliazzo",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Russell_Impagliazzo",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alex Biryukov",
+      "aliases": [],
+      "desc": "Israeli computer scientist, cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Alex_Biryukov",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "David Goldschmidt",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/David_M._Goldschmidt",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edna Grossman",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Edna_Grossman",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Félix Delastelle",
+      "aliases": [],
+      "desc": "French cryptographer (1840–1902)",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Delastelle",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hermann Pokorny",
+      "aliases": [],
+      "desc": "Austrian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Hermann_Pokorny",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jane Fawcett",
+      "aliases": [],
+      "desc": "code-breaker, singer, and preservationist (1921-2016)",
+      "url": "https://en.wikipedia.org/wiki/Jane_Fawcett",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "John Kelsey",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/John_Kelsey_(cryptanalyst)",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joseph Mauborgne",
+      "aliases": [],
+      "desc": "United States general (1881–1971)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Mauborgne",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Michael Shub",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Michael_Shub",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mihir Bellare",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Mihir_Bellare",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Moti Yung",
+      "aliases": [],
+      "desc": "Israeli computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Moti_Yung",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nigel Smart",
+      "aliases": [],
+      "desc": "British cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Nigel_Smart_(cryptographer)",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shimon Even",
+      "aliases": [],
+      "desc": "Israeli computer scientist (1935-2004)",
+      "url": "https://en.wikipedia.org/wiki/Shimon_Even",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "William Montgomery",
+      "aliases": [],
+      "desc": "British Presbyterian minister and cryptographer (1871–1930)",
+      "url": "https://en.wikipedia.org/wiki/William_Montgomery_(cryptographer)",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Xuejia Lai",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Xuejia_Lai",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yael Tauman Kalai",
+      "aliases": [],
+      "desc": "cryptographer and theoretical computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Yael_Tauman_Kalai",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ahto Buldas",
+      "aliases": [],
+      "desc": "Estonian computer scientist (born 1967)",
+      "url": "https://en.wikipedia.org/wiki/Ahto_Buldas",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alfred J. Menezes",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Menezes",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alice Silverberg",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Alice_Silverberg",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arne Hestenes",
+      "aliases": [],
+      "desc": "Norwegian journalist",
+      "url": "https://en.wikipedia.org/wiki/Arne_Hestenes",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Charles Pickering Bowditch",
+      "aliases": [],
+      "desc": "American archaeologist and businessman (1842–1921)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Pickering_Bowditch",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Claude Crépeau",
+      "aliases": [],
+      "desc": "Canadian computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Claude_Cr%C3%A9peau",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clifford Cocks",
+      "aliases": [],
+      "desc": "British cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Clifford_Cocks",
+      "rank": 133,
+      "tier": "rare"
+    },
+    {
+      "name": "David A. Wagner",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/David_A._Wagner",
+      "rank": 134,
+      "tier": "rare"
+    },
+    {
+      "name": "David Naccache",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/David_Naccache",
+      "rank": 135,
+      "tier": "rare"
+    },
+    {
+      "name": "Edouard Fleissner von Wostrowitz",
+      "aliases": [],
+      "desc": "Austrian cryptographer (1825–1888)",
+      "url": "https://en.wikipedia.org/wiki/Edouard_Fleissner_von_Wostrowitz",
+      "rank": 136,
+      "tier": "rare"
+    },
+    {
+      "name": "Edward Willes",
+      "aliases": [],
+      "desc": "English Anglican bishop and cryptanalyst",
+      "url": "https://en.wikipedia.org/wiki/Edward_Willes_(bishop)",
+      "rank": 137,
+      "tier": "rare"
+    },
+    {
+      "name": "Elette Boyle",
+      "aliases": [],
+      "desc": "American and Israeli computer scientist and cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Elette_Boyle",
+      "rank": 138,
+      "tier": "rare"
+    },
+    {
+      "name": "Francis Birch",
+      "aliases": [],
+      "desc": "British cryptographer and actor",
+      "url": "https://en.wikipedia.org/wiki/Frank_Birch",
+      "rank": 139,
+      "tier": "rare"
+    },
+    {
+      "name": "Franciszek Pokorny",
+      "aliases": [],
+      "desc": "Officer of the Polish Army, Polish cryptographer (1891-1966)",
+      "url": "https://en.wikipedia.org/wiki/Franciszek_Pokorny",
+      "rank": 140,
+      "tier": "rare"
+    },
+    {
+      "name": "Gwido Langer",
+      "aliases": [],
+      "desc": "Polish cryptographer (1894-1948)",
+      "url": "https://en.wikipedia.org/wiki/Gwido_Langer",
+      "rank": 141,
+      "tier": "rare"
+    },
+    {
+      "name": "Hans Dobbertin",
+      "aliases": [],
+      "desc": "German cryptographer (1952–2006)",
+      "url": "https://en.wikipedia.org/wiki/Hans_Dobbertin",
+      "rank": 142,
+      "tier": "rare"
+    },
+    {
+      "name": "James Milne",
+      "aliases": [],
+      "desc": "New Zealand mathematician",
+      "url": "https://en.wikipedia.org/wiki/James_Milne_(mathematician)",
+      "rank": 143,
+      "tier": "rare"
+    },
+    {
+      "name": "Jean-Jacques Quisquater",
+      "aliases": [],
+      "desc": "Belgian crytographer",
+      "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Quisquater",
+      "rank": 144,
+      "tier": "rare"
+    },
+    {
+      "name": "Karl H. Borch",
+      "aliases": [],
+      "desc": "Norwegian economist",
+      "url": "https://en.wikipedia.org/wiki/Karl_H._Borch",
+      "rank": 145,
+      "tier": "rare"
+    },
+    {
+      "name": "Kathleen Seidel",
+      "aliases": [],
+      "desc": "American blogger",
+      "url": "https://en.wikipedia.org/wiki/Kathleen_Seidel",
+      "rank": 146,
+      "tier": "rare"
+    },
+    {
+      "name": "Lee Pockriss",
+      "aliases": [],
+      "desc": "American songwriter",
+      "url": "https://en.wikipedia.org/wiki/Lee_Pockriss",
+      "rank": 147,
+      "tier": "rare"
+    },
+    {
+      "name": "Maksymilian Ciężki",
+      "aliases": [],
+      "desc": "Polish cryptologist (1898-1951)",
+      "url": "https://en.wikipedia.org/wiki/Maksymilian_Ci%C4%99%C5%BCki",
+      "rank": 148,
+      "tier": "rare"
+    },
+    {
+      "name": "Malcolm J. Williamson",
+      "aliases": [],
+      "desc": "British mathematician and cryptographer (1950–2015)",
+      "url": "https://en.wikipedia.org/wiki/Malcolm_J._Williamson",
+      "rank": 149,
+      "tier": "rare"
+    },
+    {
+      "name": "Michael Luby",
+      "aliases": [],
+      "desc": "American information theorist and cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Michael_Luby",
+      "rank": 150,
+      "tier": "rare"
+    },
+    {
+      "name": "Mitsuru Matsui",
+      "aliases": [],
+      "desc": "Japanese cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Mitsuru_Matsui",
+      "rank": 151,
+      "tier": "rare"
+    },
+    {
+      "name": "Nadim Kobeissi",
+      "aliases": [],
+      "desc": "Canadian computer programmer and security researcher",
+      "url": "https://en.wikipedia.org/wiki/Nadim_Kobeissi",
+      "rank": 152,
+      "tier": "rare"
+    },
+    {
+      "name": "Paulo Barreto",
+      "aliases": [],
+      "desc": "Brazilian-American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Paulo_S._L._M._Barreto",
+      "rank": 153,
+      "tier": "rare"
+    },
+    {
+      "name": "Richard Schroeppel",
+      "aliases": [],
+      "desc": "American mathematician born in Illinois",
+      "url": "https://en.wikipedia.org/wiki/Richard_Schroeppel",
+      "rank": 154,
+      "tier": "rare"
+    },
+    {
+      "name": "Stafford Emanuel Tavares",
+      "aliases": [],
+      "desc": "American cryptographer (born 1940)",
+      "url": "https://en.wikipedia.org/wiki/Stafford_Tavares",
+      "rank": 155,
+      "tier": "rare"
+    },
+    {
+      "name": "Burt Kaliski",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Burt_Kaliski",
+      "rank": 156,
+      "tier": "rare"
+    },
+    {
+      "name": "Carlisle M. Adams",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Carlisle_Adams",
+      "rank": 157,
+      "tier": "rare"
+    },
+    {
+      "name": "Doug Stinson",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Doug_Stinson",
+      "rank": 158,
+      "tier": "rare"
+    },
+    {
+      "name": "Edward Travis",
+      "aliases": [],
+      "desc": "Director of GCHQ (1888–1956)",
+      "url": "https://en.wikipedia.org/wiki/Edward_Travis",
+      "rank": 159,
+      "tier": "rare"
+    },
+    {
+      "name": "Frank Rowlett",
+      "aliases": [],
+      "desc": "American cryptographer (1908–1998)",
+      "url": "https://en.wikipedia.org/wiki/Frank_Rowlett",
+      "rank": 160,
+      "tier": "rare"
+    },
+    {
+      "name": "George Robert Blakley Jr.",
+      "aliases": [],
+      "desc": "American cryptographer (1932-2018)",
+      "url": "https://en.wikipedia.org/wiki/George_Blakley",
+      "rank": 161,
+      "tier": "rare"
+    },
+    {
+      "name": "George Scovell",
+      "aliases": [],
+      "desc": "British Army general (1774-1861)",
+      "url": "https://en.wikipedia.org/wiki/George_Scovell",
+      "rank": 162,
+      "tier": "rare"
+    },
+    {
+      "name": "Hugh Foss",
+      "aliases": [],
+      "desc": "British cryptographer (1902-1971)",
+      "url": "https://en.wikipedia.org/wiki/Hugh_Foss",
+      "rank": 163,
+      "tier": "rare"
+    },
+    {
+      "name": "Ian Goldberg",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Ian_Goldberg",
+      "rank": 164,
+      "tier": "rare"
+    },
+    {
+      "name": "Ibn al-Durayhim",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Ibn_al-Durayhim",
+      "rank": 165,
+      "tier": "rare"
+    },
+    {
+      "name": "Ivan Damgård",
+      "aliases": [],
+      "desc": "Danish cryptographer (born 1956)",
+      "url": "https://en.wikipedia.org/wiki/Ivan_Damg%C3%A5rd",
+      "rank": 166,
+      "tier": "rare"
+    },
+    {
+      "name": "Jennifer Seberry",
+      "aliases": [],
+      "desc": "Australian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Jennifer_Seberry",
+      "rank": 167,
+      "tier": "rare"
+    },
+    {
+      "name": "Kobbi Nissim",
+      "aliases": [],
+      "desc": "Israeli computer scientist (born 1965)",
+      "url": "https://en.wikipedia.org/wiki/Kobbi_Nissim",
+      "rank": 168,
+      "tier": "rare"
+    },
+    {
+      "name": "Lambros D. Callimahos",
+      "aliases": [],
+      "desc": "American US Army cryptologist and a flute player (1910–1977)",
+      "url": "https://en.wikipedia.org/wiki/Lambros_D._Callimahos",
+      "rank": 169,
+      "tier": "rare"
+    },
+    {
+      "name": "Matthew K. Franklin",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Matthew_K._Franklin",
+      "rank": 170,
+      "tier": "rare"
+    },
+    {
+      "name": "Nicolas Courtois",
+      "aliases": [],
+      "desc": "French and British cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Courtois",
+      "rank": 171,
+      "tier": "rare"
+    },
+    {
+      "name": "Ruth Stokes",
+      "aliases": [],
+      "desc": "American mathematician, cryptologist, and astronomer",
+      "url": "https://en.wikipedia.org/wiki/Ruth_Stokes",
+      "rank": 172,
+      "tier": "rare"
+    },
+    {
+      "name": "Thomas Phelippes",
+      "aliases": [],
+      "desc": "British cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Phelippes",
+      "rank": 173,
+      "tier": "rare"
+    },
+    {
+      "name": "Vlastimil Klíma",
+      "aliases": [],
+      "desc": "Czech cryptologist and computer security expert",
+      "url": "https://en.wikipedia.org/wiki/Vlastimil_Kl%C3%ADma",
+      "rank": 174,
+      "tier": "rare"
+    },
+    {
+      "name": "William Romaine Newbold",
+      "aliases": [],
+      "desc": "American philosopher (1865–1926)",
+      "url": "https://en.wikipedia.org/wiki/William_Romaine_Newbold",
+      "rank": 175,
+      "tier": "rare"
+    },
+    {
+      "name": "Aggelos Kiayias",
+      "aliases": [],
+      "desc": "Greek cryptographer and computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Aggelos_Kiayias",
+      "rank": 176,
+      "tier": "rare"
+    },
+    {
+      "name": "Allen Coombs",
+      "aliases": [],
+      "desc": "British electonics engineer",
+      "url": "https://en.wikipedia.org/wiki/Allen_Coombs",
+      "rank": 177,
+      "tier": "rare"
+    },
+    {
+      "name": "Amit Sahai",
+      "aliases": [],
+      "desc": "American cryptographer and computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Amit_Sahai",
+      "rank": 178,
+      "tier": "rare"
+    },
+    {
+      "name": "Catherine Meadows",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Catherine_Meadows",
+      "rank": 179,
+      "tier": "rare"
+    },
+    {
+      "name": "Daniel Bleichenbacher",
+      "aliases": [],
+      "desc": "Swiss cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Bleichenbacher",
+      "rank": 180,
+      "tier": "rare"
+    },
+    {
+      "name": "Edward Scheidt",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Edward_Scheidt",
+      "rank": 181,
+      "tier": "rare"
+    },
+    {
+      "name": "Ernst Fetterlein",
+      "aliases": [],
+      "desc": "Russian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Fetterlein",
+      "rank": 182,
+      "tier": "rare"
+    },
+    {
+      "name": "Ethel Houston",
+      "aliases": [],
+      "desc": "Solicitor and Enigma code breaker (1924-2017)",
+      "url": "https://en.wikipedia.org/wiki/Ethel_Houston",
+      "rank": 183,
+      "tier": "rare"
+    },
+    {
+      "name": "Florence Newman Trefethen",
+      "aliases": [],
+      "desc": "American codebreaker, historian of operations research, poet",
+      "url": "https://en.wikipedia.org/wiki/Florence_Newman_Trefethen",
+      "rank": 184,
+      "tier": "rare"
+    },
+    {
+      "name": "George B. Purdy",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/George_B._Purdy",
+      "rank": 185,
+      "tier": "rare"
+    },
+    {
+      "name": "Giovanni Soro",
+      "aliases": [],
+      "desc": "Venetian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Soro",
+      "rank": 186,
+      "tier": "rare"
+    },
+    {
+      "name": "Halina Ryffert",
+      "aliases": [],
+      "desc": "Polish cryptographer, mathematician",
+      "url": "https://en.wikipedia.org/wiki/Halina_Ryffert",
+      "rank": 187,
+      "tier": "rare"
+    },
+    {
+      "name": "Howard M. Heys",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Howard_Heys",
+      "rank": 188,
+      "tier": "rare"
+    },
+    {
+      "name": "James Gillogly",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/James_Gillogly",
+      "rank": 189,
+      "tier": "rare"
+    },
+    {
+      "name": "Jan Graliński",
+      "aliases": [],
+      "desc": "Polish cryptographer, major of the Polish Army",
+      "url": "https://en.wikipedia.org/wiki/Jan_Grali%C5%84ski",
+      "rank": 190,
+      "tier": "rare"
+    },
+    {
+      "name": "Jonathan Katz",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Katz_(computer_scientist)",
+      "rank": 191,
+      "tier": "rare"
+    },
+    {
+      "name": "Josh Cooper",
+      "aliases": [],
+      "desc": "British cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Josh_Cooper_(cryptographer)",
+      "rank": 192,
+      "tier": "rare"
+    },
+    {
+      "name": "Kaisa Nyberg",
+      "aliases": [],
+      "desc": "Finnish cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Kaisa_Nyberg",
+      "rank": 193,
+      "tier": "rare"
+    },
+    {
+      "name": "Kevin McCurley",
+      "aliases": [],
+      "desc": "Computer scientist, cryptographer, mathematician",
+      "url": "https://en.wikipedia.org/wiki/Kevin_McCurley_(cryptographer)",
+      "rank": 194,
+      "tier": "rare"
+    },
+    {
+      "name": "Margaret Crosby",
+      "aliases": [],
+      "desc": "American Classical archaeologist",
+      "url": "https://en.wikipedia.org/wiki/Margaret_Crosby",
+      "rank": 195,
+      "tier": "rare"
+    },
+    {
+      "name": "Matt Blaze",
+      "aliases": [],
+      "desc": "American professor of Computer Science and Law",
+      "url": "https://en.wikipedia.org/wiki/Matt_Blaze",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "Maurice Cohen",
+      "aliases": [],
+      "desc": "manager of a post office branch in Israel, who attended to incoming telegrams of the Mossad",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Cohen",
+      "rank": 197,
+      "tier": "rare"
+    },
+    {
+      "name": "Michele Mosca",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Michele_Mosca",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "Nadia Heninger",
+      "aliases": [],
+      "desc": "American cryptographer, computer security expert",
+      "url": "https://en.wikipedia.org/wiki/Nadia_Heninger",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "Orr Dunkelman",
+      "aliases": [],
+      "desc": "Israeli cryptographer and professor",
+      "url": "https://en.wikipedia.org/wiki/Orr_Dunkelman",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "Phillip Rogaway",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Phillip_Rogaway",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Piotr Smoleński",
+      "aliases": [],
+      "desc": "Polish cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Piotr_Smole%C5%84ski",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Rafail Ostrovsky",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Rafail_Ostrovsky",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Ralph Tester",
+      "aliases": [],
+      "desc": "British codebreaker (1901–1998)",
+      "url": "https://en.wikipedia.org/wiki/Ralph_Tester",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Samuel A. Schreiner, Jr.",
+      "aliases": [],
+      "desc": "American writer (1921-2018)",
+      "url": "https://en.wikipedia.org/wiki/Samuel_A._Schreiner_Jr.",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Scott A. Vanstone",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Scott_Vanstone",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Sean Murphy",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Sean_Murphy_(cryptographer)",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Shai Halevi",
+      "aliases": [],
+      "desc": "Israeli cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Shai_Halevi",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Stefan A. Brands",
+      "aliases": [],
+      "desc": "Dutch entrepreneur & mathematician",
+      "url": "https://en.wikipedia.org/wiki/Stefan_Brands",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Stuart Haber",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Stuart_Haber",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Victor Shoup",
+      "aliases": [],
+      "desc": "American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Victor_Shoup",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Vinod Vaikuntanathan",
+      "aliases": [],
+      "desc": "Professor of Computer Science, Massachusetts Institute of Technology",
+      "url": "https://en.wikipedia.org/wiki/Vinod_Vaikuntanathan",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Virginia Dare Aderholdt",
+      "aliases": [],
+      "desc": "(1910-1997)",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Dare_Aderholdt",
+      "rank": 213,
+      "tier": "deep"
+    },
+    {
+      "name": "Wilma Z. Davis",
+      "aliases": [],
+      "desc": "American codebreaker during World War II (1912–2001)",
+      "url": "https://en.wikipedia.org/wiki/Wilma_Z._Davis",
+      "rank": 214,
+      "tier": "deep"
+    },
+    {
+      "name": "Yiqun Lisa Yin",
+      "aliases": [],
+      "desc": "chinese-American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Yiqun_Lisa_Yin",
+      "rank": 215,
+      "tier": "deep"
+    },
+    {
+      "name": "Abel Tasien d'Alonne",
+      "aliases": [],
+      "desc": "Dutch courtier and diplomat (1646–1723)",
+      "url": "https://en.wikipedia.org/wiki/Abel_Tassin_d%27Alonne",
+      "rank": 216,
+      "tier": "deep"
+    },
+    {
+      "name": "Alva B. Lasswell",
+      "aliases": [],
+      "desc": "American linguist and cryptanalyst (1905-1988)",
+      "url": "https://en.wikipedia.org/wiki/Alva_B._Lasswell",
+      "rank": 217,
+      "tier": "deep"
+    },
+    {
+      "name": "Anna Lysyanskaya",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Anna_Lysyanskaya",
+      "rank": 218,
+      "tier": "deep"
+    },
+    {
+      "name": "Antonio Camazón",
+      "aliases": [],
+      "desc": "Spanish cryptographer (1901–1982)",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Camaz%C3%B3n",
+      "rank": 219,
+      "tier": "deep"
+    },
+    {
+      "name": "Arnold Lynch",
+      "aliases": [],
+      "desc": "British electrical engineer",
+      "url": "https://en.wikipedia.org/wiki/Arnold_Lynch",
+      "rank": 220,
+      "tier": "deep"
+    },
+    {
+      "name": "Arthur Bonsall",
+      "aliases": [],
+      "desc": "British intelligence director (1917-2014)",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Bonsall",
+      "rank": 221,
+      "tier": "deep"
+    },
+    {
+      "name": "Brian Tovey",
+      "aliases": [],
+      "desc": "British intelligence analyst (1926-2015)",
+      "url": "https://en.wikipedia.org/wiki/Brian_Tovey",
+      "rank": 222,
+      "tier": "deep"
+    },
+    {
+      "name": "Cetin Kaya Koc",
+      "aliases": [],
+      "desc": "Turkish academic",
+      "url": "https://en.wikipedia.org/wiki/%C3%87etin_Kaya_Ko%C3%A7",
+      "rank": 223,
+      "tier": "deep"
+    },
+    {
+      "name": "Cheon, Jung Hee",
+      "aliases": [],
+      "desc": "South Korean mathematician and cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Jung_Hee_Cheon",
+      "rank": 224,
+      "tier": "deep"
+    },
+    {
+      "name": "Clive Loehnis",
+      "aliases": [],
+      "desc": "Director of GCHQ",
+      "url": "https://en.wikipedia.org/wiki/Clive_Loehnis",
+      "rank": 225,
+      "tier": "deep"
+    },
+    {
+      "name": "David Hagberg",
+      "aliases": [],
+      "desc": "American writer",
+      "url": "https://en.wikipedia.org/wiki/David_Hagberg",
+      "rank": 226,
+      "tier": "deep"
+    },
+    {
+      "name": "David Pointcheval",
+      "aliases": [],
+      "desc": "French cryptographer",
+      "url": "https://en.wikipedia.org/wiki/David_Pointcheval",
+      "rank": 227,
+      "tier": "deep"
+    },
+    {
+      "name": "David Shulman",
+      "aliases": [],
+      "desc": "American cryptographer and lexicographer",
+      "url": "https://en.wikipedia.org/wiki/David_Shulman",
+      "rank": 228,
+      "tier": "deep"
+    },
+    {
+      "name": "Edward H. Deets",
+      "aliases": [],
+      "desc": "United States admiral",
+      "url": "https://en.wikipedia.org/wiki/Edward_H._Deets",
+      "rank": 229,
+      "tier": "deep"
+    },
+    {
+      "name": "Frank A. Stevenson",
+      "aliases": [],
+      "desc": "Norwegian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Frank_A._Stevenson",
+      "rank": 230,
+      "tier": "deep"
+    },
+    {
+      "name": "Frank W. Lewis",
+      "aliases": [],
+      "desc": "American cryptographer and crossword compiler (1912-2010)",
+      "url": "https://en.wikipedia.org/wiki/Frank_W._Lewis",
+      "rank": 231,
+      "tier": "deep"
+    },
+    {
+      "name": "Gilles Van Assche",
+      "aliases": [],
+      "desc": "Belgian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Gilles_Van_Assche",
+      "rank": 232,
+      "tier": "deep"
+    },
+    {
+      "name": "Gregory G. Rose",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Gregory_G._Rose",
+      "rank": 233,
+      "tier": "deep"
+    },
+    {
+      "name": "Guang Gong",
+      "aliases": [],
+      "desc": "Department of Electrical and Computer Engineering, University of Waterloo",
+      "url": "https://en.wikipedia.org/wiki/Guang_Gong",
+      "rank": 234,
+      "tier": "deep"
+    },
+    {
+      "name": "Henri Braquenié",
+      "aliases": [],
+      "desc": "French cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Henri_Braqueni%C3%A9",
+      "rank": 235,
+      "tier": "deep"
+    },
+    {
+      "name": "Hideki Imai",
+      "aliases": [],
+      "desc": "Information Theoretist, Cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Hideki_Imai",
+      "rank": 236,
+      "tier": "deep"
+    },
+    {
+      "name": "Huijia Rachel Lin",
+      "aliases": [],
+      "desc": "Chinese-American computer scientist",
+      "url": "https://en.wikipedia.org/wiki/Huijia_(Rachel)_Lin",
+      "rank": 237,
+      "tier": "deep"
+    },
+    {
+      "name": "Jacopo Silvestri",
+      "aliases": [],
+      "desc": "Italian cryptographer and author",
+      "url": "https://en.wikipedia.org/wiki/Jacopo_Silvestri",
+      "rank": 238,
+      "tier": "deep"
+    },
+    {
+      "name": "Jan Camenisch",
+      "aliases": [],
+      "desc": "editor",
+      "url": "https://en.wikipedia.org/wiki/Jan_Camenisch",
+      "rank": 239,
+      "tier": "deep"
+    },
+    {
+      "name": "Josef Pieprzyk",
+      "aliases": [],
+      "desc": "Polish cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Josef_Pieprzyk",
+      "rank": 240,
+      "tier": "deep"
+    },
+    {
+      "name": "Joseph Finnegan",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Finnegan_(cryptographer)",
+      "rank": 241,
+      "tier": "deep"
+    },
+    {
+      "name": "Juanita Moody",
+      "aliases": [],
+      "desc": "American cryptographer and intelligence analyst",
+      "url": "https://en.wikipedia.org/wiki/Juanita_Moody",
+      "rank": 242,
+      "tier": "deep"
+    },
+    {
+      "name": "Julia Ward",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Julia_Ward",
+      "rank": 243,
+      "tier": "deep"
+    },
+    {
+      "name": "Kenneth G. Paterson",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Kenny_Paterson",
+      "rank": 244,
+      "tier": "deep"
+    },
+    {
+      "name": "Landon Curt Noll",
+      "aliases": [],
+      "desc": "American mathematician",
+      "url": "https://en.wikipedia.org/wiki/Landon_Curt_Noll",
+      "rank": 245,
+      "tier": "deep"
+    },
+    {
+      "name": "Mary D'Imperio",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Mary_D%27Imperio",
+      "rank": 246,
+      "tier": "deep"
+    },
+    {
+      "name": "Mary Louise Prather",
+      "aliases": [],
+      "desc": "American cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Mary_Louise_Prather",
+      "rank": 247,
+      "tier": "deep"
+    },
+    {
+      "name": "Matthew D. Green",
+      "aliases": [],
+      "desc": "American cryptographer and researcher",
+      "url": "https://en.wikipedia.org/wiki/Matthew_D._Green",
+      "rank": 248,
+      "tier": "deep"
+    },
+    {
+      "name": "Melvin Currie",
+      "aliases": [],
+      "desc": "mathematician",
+      "url": "https://en.wikipedia.org/wiki/Melvin_Currie",
+      "rank": 249,
+      "tier": "deep"
+    },
+    {
+      "name": "Niels Provos",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Niels_Provos",
+      "rank": 250,
+      "tier": "deep"
+    },
+    {
+      "name": "Patricia Davies",
+      "aliases": [],
+      "desc": "British World War II code breaker",
+      "url": "https://en.wikipedia.org/wiki/Patricia_Davies_(codebreaker)",
+      "rank": 251,
+      "tier": "deep"
+    },
+    {
+      "name": "Paul van Oorschot",
+      "aliases": [],
+      "desc": "cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Paul_van_Oorschot",
+      "rank": 252,
+      "tier": "deep"
+    },
+    {
+      "name": "Roger Frontenac",
+      "aliases": [],
+      "desc": "French writer and cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Roger_Frontenac",
+      "rank": 253,
+      "tier": "deep"
+    },
+    {
+      "name": "Rudolf Bailovic",
+      "aliases": [],
+      "desc": "serbo-Croatian interpreter and cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Bailovic",
+      "rank": 254,
+      "tier": "deep"
+    },
+    {
+      "name": "Rudolf Schauffler",
+      "aliases": [],
+      "desc": "German mathematician",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Schauffler",
+      "rank": 255,
+      "tier": "deep"
+    },
+    {
+      "name": "Samuel E. Thorne",
+      "aliases": [],
+      "desc": "American legal historian (1907–1994)",
+      "url": "https://en.wikipedia.org/wiki/Samuel_E._Thorne",
+      "rank": 256,
+      "tier": "deep"
+    },
+    {
+      "name": "Serge Vaudenay",
+      "aliases": [],
+      "desc": "French cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Serge_Vaudenay",
+      "rank": 257,
+      "tier": "deep"
+    },
+    {
+      "name": "Souradyuti Paul",
+      "aliases": [],
+      "desc": "Indian ccryptogrpaher",
+      "url": "https://en.wikipedia.org/wiki/Souradyuti_Paul",
+      "rank": 258,
+      "tier": "deep"
+    },
+    {
+      "name": "Vanessa Teague",
+      "aliases": [],
+      "desc": "Australian cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Vanessa_Teague",
+      "rank": 259,
+      "tier": "deep"
+    },
+    {
+      "name": "W. Scott Stornetta",
+      "aliases": [],
+      "desc": "American physicist",
+      "url": "https://en.wikipedia.org/wiki/W._Scott_Stornetta",
+      "rank": 260,
+      "tier": "deep"
+    },
+    {
+      "name": "William Blencowe",
+      "aliases": [],
+      "desc": "English cryptographer",
+      "url": "https://en.wikipedia.org/wiki/William_Blencowe",
+      "rank": 261,
+      "tier": "deep"
+    },
+    {
+      "name": "William Clarke",
+      "aliases": [],
+      "desc": "British intelligence officer and cryptographer (1883–1961)",
+      "url": "https://en.wikipedia.org/wiki/William_Clarke_(cryptographer)",
+      "rank": 262,
+      "tier": "deep"
+    },
+    {
+      "name": "Yehuda Lindell",
+      "aliases": [],
+      "desc": "Israeli cryptographer",
+      "url": "https://en.wikipedia.org/wiki/Yehuda_Lindell",
+      "rank": 263,
+      "tier": "deep"
+    },
+    {
+      "name": "Yuliang Zheng",
+      "aliases": [],
+      "desc": "American educator",
+      "url": "https://en.wikipedia.org/wiki/Yuliang_Zheng",
+      "rank": 264,
+      "tier": "deep"
+    }
+  ]
+}

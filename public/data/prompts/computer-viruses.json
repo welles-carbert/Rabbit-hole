@@ -1,0 +1,384 @@
+{
+  "id": "computer-viruses",
+  "prompt": "Name a famous computer virus or malware",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "Brain",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Brain_(computer_virus)",
+      "rank": 1,
+      "tier": "gem",
+      "fact": "Written by two Pakistani brothers in 1986, it was the first IBM PC boot-sector virus and listed their phone number."
+    },
+    {
+      "name": "Mydoom",
+      "aliases": [],
+      "desc": "2004 DDOS Virus",
+      "url": "https://en.wikipedia.org/wiki/Mydoom",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "CIH",
+      "aliases": [],
+      "desc": "Microsoft Windows computer virus",
+      "url": "https://en.wikipedia.org/wiki/CIH_(computer_virus)",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Elk Cloner",
+      "aliases": [],
+      "desc": "microcomputer virus",
+      "url": "https://en.wikipedia.org/wiki/Elk_Cloner",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Jerusalem",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Jerusalem_(computer_virus)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Pikachu virus",
+      "aliases": [],
+      "desc": "computer email worm geared to children",
+      "url": "https://en.wikipedia.org/wiki/Pikachu_virus",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Cascade",
+      "aliases": [],
+      "desc": "resident computer virus",
+      "url": "https://en.wikipedia.org/wiki/Cascade_(computer_virus)",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Staog",
+      "aliases": [],
+      "desc": "Linux virus",
+      "url": "https://en.wikipedia.org/wiki/Staog",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Ambulance",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Ambulance_(computer_virus)",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Cabir",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Cabir_(computer_worm)",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Acid",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Acid_(computer_virus)",
+      "rank": 11,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ada",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Ada_(computer_virus)",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bliss",
+      "aliases": [],
+      "desc": "Linux computer virus",
+      "url": "https://en.wikipedia.org/wiki/Bliss_(computer_virus)",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Commwarrior-A",
+      "aliases": [],
+      "desc": "mobile phone malware",
+      "url": "https://en.wikipedia.org/wiki/Commwarrior",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mahdi",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Mahdi_(malware)",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ABC",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/ABC_(computer_virus)",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Byte Bandit",
+      "aliases": [],
+      "desc": "Virus by SCA.",
+      "url": "https://en.wikipedia.org/wiki/Byte_Bandit",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Esperanto",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Esperanto_(computer_virus)",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lamer Exterminator",
+      "aliases": [],
+      "desc": "amiga boot block computer virus and malware",
+      "url": "https://en.wikipedia.org/wiki/Lamer_Exterminator",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rombertik",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Rombertik",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shamoon",
+      "aliases": [],
+      "desc": "modular computer virus",
+      "url": "https://en.wikipedia.org/wiki/Shamoon",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Stars virus",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Stars_virus",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1260",
+      "aliases": [],
+      "desc": "IBM PC DOS computer file virus",
+      "url": "https://en.wikipedia.org/wiki/1260_(computer_virus)",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "4K",
+      "aliases": [],
+      "desc": "computer virus which infects COM files and EXE files",
+      "url": "https://en.wikipedia.org/wiki/4K_(computer_virus)",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "5lo",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/5lo",
+      "rank": 25,
+      "tier": "rare"
+    },
+    {
+      "name": "Akbot",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Akbot",
+      "rank": 26,
+      "tier": "rare"
+    },
+    {
+      "name": "Archiveus",
+      "aliases": [],
+      "desc": "2006 computer virus",
+      "url": "https://en.wikipedia.org/wiki/Archiveus",
+      "rank": 27,
+      "tier": "rare"
+    },
+    {
+      "name": "Casino",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Casino_(computer_virus)",
+      "rank": 28,
+      "tier": "rare"
+    },
+    {
+      "name": "SCA",
+      "aliases": [],
+      "desc": "first computer virus for Commodore Amiga",
+      "url": "https://en.wikipedia.org/wiki/SCA_(computer_virus)",
+      "rank": 29,
+      "tier": "rare"
+    },
+    {
+      "name": "Barrotes",
+      "aliases": [],
+      "desc": "computer virus for DOS-based systems",
+      "url": "https://en.wikipedia.org/wiki/Barrotes",
+      "rank": 30,
+      "tier": "rare"
+    },
+    {
+      "name": "Dexter",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Dexter_(malware)",
+      "rank": 31,
+      "tier": "rare"
+    },
+    {
+      "name": "Eliza",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Eliza_(computer_virus)",
+      "rank": 32,
+      "tier": "rare"
+    },
+    {
+      "name": "Kenzero",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Kenzero",
+      "rank": 33,
+      "tier": "rare"
+    },
+    {
+      "name": "MacGag",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/MacMag",
+      "rank": 34,
+      "tier": "rare"
+    },
+    {
+      "name": "Abraxas",
+      "aliases": [],
+      "desc": "computer virus discovered in 1993",
+      "url": "https://en.wikipedia.org/wiki/Abraxas_(computer_virus)",
+      "rank": 35,
+      "tier": "rare"
+    },
+    {
+      "name": "Acme",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Acme_(computer_virus)",
+      "rank": 36,
+      "tier": "rare"
+    },
+    {
+      "name": "Alabama",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/Alabama_(computer_virus)",
+      "rank": 37,
+      "tier": "rare"
+    },
+    {
+      "name": "ANTI",
+      "aliases": [],
+      "desc": "classic Mac OS computer virus",
+      "url": "https://en.wikipedia.org/wiki/ANTI_(computer_virus)",
+      "rank": 38,
+      "tier": "rare"
+    },
+    {
+      "name": "AntiCMOS",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/AntiCMOS",
+      "rank": 39,
+      "tier": "deep"
+    },
+    {
+      "name": "Bizatch",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Bizatch",
+      "rank": 40,
+      "tier": "deep"
+    },
+    {
+      "name": "Bomber",
+      "aliases": [],
+      "desc": "DOS-platform based virus",
+      "url": "https://en.wikipedia.org/wiki/Bomber_(computer_virus)",
+      "rank": 41,
+      "tier": "deep"
+    },
+    {
+      "name": "Ghostball",
+      "aliases": [],
+      "desc": "first discovered multipartite virus",
+      "url": "https://en.wikipedia.org/wiki/Ghostball_(computer_virus)",
+      "rank": 42,
+      "tier": "deep"
+    },
+    {
+      "name": "INIT 1984",
+      "aliases": [],
+      "desc": "computer virus",
+      "url": "https://en.wikipedia.org/wiki/INIT_1984",
+      "rank": 43,
+      "tier": "deep"
+    },
+    {
+      "name": "Scores",
+      "aliases": [],
+      "desc": "computer virus affecting Macintosh computers",
+      "url": "https://en.wikipedia.org/wiki/Scores_(computer_virus)",
+      "rank": 44,
+      "tier": "deep"
+    },
+    {
+      "name": "Simile",
+      "aliases": [],
+      "desc": "Windows virus",
+      "url": "https://en.wikipedia.org/wiki/Simile_(computer_virus)",
+      "rank": 45,
+      "tier": "deep"
+    },
+    {
+      "name": "Strange Brew",
+      "aliases": [],
+      "desc": "first computer virus that infects java code",
+      "url": "https://en.wikipedia.org/wiki/Strange_Brew_(computer_virus)",
+      "rank": 46,
+      "tier": "deep"
+    },
+    {
+      "name": "Zmist",
+      "aliases": [],
+      "desc": "Computer Virus",
+      "url": "https://en.wikipedia.org/wiki/Zmist",
+      "rank": 47,
+      "tier": "deep"
+    }
+  ]
+}

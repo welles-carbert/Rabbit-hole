@@ -1,0 +1,239 @@
+{
+  "id": "home-computers",
+  "prompt": "Name a classic home computer",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "Kenbak-1",
+      "aliases": [],
+      "desc": "very early personal computer",
+      "url": "https://en.wikipedia.org/wiki/Kenbak-1",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "SAM Coupé",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/SAM_Coup%C3%A9",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Jupiter Ace",
+      "aliases": [],
+      "desc": "British home computer of the early 1980s",
+      "url": "https://en.wikipedia.org/wiki/Jupiter_Ace",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "AmigaOne",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/AmigaOne",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Exidy Sorcerer",
+      "aliases": [],
+      "desc": "an early home computer system, released in 1978 by the videogame company Exidy",
+      "url": "https://en.wikipedia.org/wiki/Exidy_Sorcerer",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Camputers Lynx",
+      "aliases": [],
+      "desc": "1980s 8-bit British home computer",
+      "url": "https://en.wikipedia.org/wiki/Camputers_Lynx",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Tatung Einstein",
+      "aliases": [],
+      "desc": "8-bit personal computer",
+      "url": "https://en.wikipedia.org/wiki/Tatung_Einstein",
+      "rank": 7,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Commodore Educator 64",
+      "aliases": [],
+      "desc": "1983 computer",
+      "url": "https://en.wikipedia.org/wiki/Educator_64",
+      "rank": 8,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dell Dimension",
+      "aliases": [],
+      "desc": "former Line of Dell Computers",
+      "url": "https://en.wikipedia.org/wiki/Dell_Dimension",
+      "rank": 9,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MicroBee",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/MicroBee",
+      "rank": 10,
+      "tier": "uncommon"
+    },
+    {
+      "name": "TK 90X",
+      "aliases": [],
+      "desc": "Brazilian ZX Spectrum clone made in 1985 by Microdigital Electrônica,",
+      "url": "https://en.wikipedia.org/wiki/TK90X",
+      "rank": 11,
+      "tier": "uncommon"
+    },
+    {
+      "name": "C-One",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/C-One",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "TK 85",
+      "aliases": [],
+      "desc": "ZX81 clone made by Microdigital Eletrônica in 1983",
+      "url": "https://en.wikipedia.org/wiki/TK85",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yamaha CX5-M",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/Yamaha_CX5M",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Comx-35",
+      "aliases": [],
+      "desc": "Home computer based on the RCA 1802 microprocessor,",
+      "url": "https://en.wikipedia.org/wiki/COMX-35",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Daewoo CPC-300",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/Daewoo_CPC-300",
+      "rank": 16,
+      "tier": "rare"
+    },
+    {
+      "name": "MUPID",
+      "aliases": [],
+      "desc": "a 1981 Bildschirmtext terminal and stand-alone computer",
+      "url": "https://en.wikipedia.org/wiki/MUPID",
+      "rank": 17,
+      "tier": "rare"
+    },
+    {
+      "name": "NMS-8250",
+      "aliases": [],
+      "desc": "professional MSX 2 home computer",
+      "url": "https://en.wikipedia.org/wiki/NMS-8250",
+      "rank": 18,
+      "tier": "rare"
+    },
+    {
+      "name": "Sanyo PHC-25",
+      "aliases": [],
+      "desc": "1982 home computer produced by Sanyo",
+      "url": "https://en.wikipedia.org/wiki/Sanyo_PHC-25",
+      "rank": 19,
+      "tier": "rare"
+    },
+    {
+      "name": "Scorpion",
+      "aliases": [],
+      "desc": "microcomputer",
+      "url": "https://en.wikipedia.org/wiki/Scorpion_ZS-256",
+      "rank": 20,
+      "tier": "rare"
+    },
+    {
+      "name": "VideoBrain Family Computer",
+      "aliases": [],
+      "desc": "Defunct 70s Computer",
+      "url": "https://en.wikipedia.org/wiki/VideoBrain_Family_Computer",
+      "rank": 21,
+      "tier": "rare"
+    },
+    {
+      "name": "AS-1000",
+      "aliases": [],
+      "desc": "Brazilian Sinclair ZX81 clone",
+      "url": "https://en.wikipedia.org/wiki/AS-1000",
+      "rank": 22,
+      "tier": "rare"
+    },
+    {
+      "name": "ECHO IV",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/ECHO_IV",
+      "rank": 23,
+      "tier": "rare"
+    },
+    {
+      "name": "MicroAce",
+      "aliases": [],
+      "desc": "Sinclair ZX80 clone, designed and manufactured by CompShop and distributed in the USA by MicroAce",
+      "url": "https://en.wikipedia.org/wiki/MicroAce",
+      "rank": 24,
+      "tier": "rare"
+    },
+    {
+      "name": "VC50",
+      "aliases": [],
+      "desc": "8-bit computer",
+      "url": "https://en.wikipedia.org/wiki/Varix_VC_50",
+      "rank": 25,
+      "tier": "deep"
+    },
+    {
+      "name": "CyberVision 2001",
+      "aliases": [],
+      "desc": "1978 home computer",
+      "url": "https://en.wikipedia.org/wiki/CyberVision_2001",
+      "rank": 26,
+      "tier": "deep"
+    },
+    {
+      "name": "Geneve 9640",
+      "aliases": [],
+      "desc": "enhanced TI-99/4A clone",
+      "url": "https://en.wikipedia.org/wiki/Geneve_9640",
+      "rank": 27,
+      "tier": "deep"
+    },
+    {
+      "name": "Micro-80",
+      "aliases": [],
+      "desc": "computer",
+      "url": "https://en.wikipedia.org/wiki/Micro-80",
+      "rank": 28,
+      "tier": "deep"
+    },
+    {
+      "name": "Specialist (computer)",
+      "aliases": [],
+      "desc": "home computer",
+      "url": "https://en.wikipedia.org/wiki/Specialist_(computer)",
+      "rank": 29,
+      "tier": "deep"
+    }
+  ]
+}

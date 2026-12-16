@@ -1,5 +1,6 @@
 import React from "react";
 import { DEPTH_LAYERS, getDepthLayer } from "../lib/scoring";
+import { DepthLayer } from "../types/content";
 import { Rabbit, RabbitPose } from "./Rabbit";
 
 interface TunnelProps {
@@ -23,8 +24,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={24}
-          height={24}
+          width={22}
+          height={22}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -38,8 +39,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={24}
-          height={24}
+          width={22}
+          height={22}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -53,8 +54,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={24}
-          height={24}
+          width={22}
+          height={22}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -69,8 +70,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={24}
-          height={24}
+          width={22}
+          height={22}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -85,8 +86,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={24}
-          height={24}
+          width={22}
+          height={22}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -100,8 +101,8 @@ const PixelArtifact: React.FC<{ kind: ArtifactKind }> = ({ kind }) => {
       return (
         <svg
           viewBox="0 0 12 12"
-          width={24}
-          height={24}
+          width={22}
+          height={22}
           shapeRendering="crispEdges"
           aria-hidden="true"
         >
@@ -122,16 +123,25 @@ interface WallArtifactDef {
 }
 
 const WALL_ARTIFACTS: WallArtifactDef[] = [
-  { kind: "folder", side: "left", depthFt: 25 },
-  { kind: "bulb", side: "right", depthFt: 85 },
-  { kind: "key", side: "left", depthFt: 170 },
-  { kind: "cassette", side: "right", depthFt: 270 },
-  { kind: "map", side: "left", depthFt: 380 },
-  { kind: "coil", side: "right", depthFt: 460 },
+  { kind: "folder", side: "left", depthFt: 30 },
+  { kind: "bulb", side: "right", depthFt: 100 },
+  { kind: "key", side: "left", depthFt: 200 },
+  { kind: "cassette", side: "right", depthFt: 310 },
+  { kind: "map", side: "left", depthFt: 450 },
+  { kind: "coil", side: "right", depthFt: 600 },
 ];
 
-// Matches the 5 depth layers: Topsoil (0), Roots (50), Burrow (125), Bedrock (225), The Vault (350..500)
-const LAYER_STOPS = [0, 50, 125, 225, 350, 500];
+// 6 depth layers: Topsoil (0), Roots (60), Burrow (140), Bedrock (250), The Vault (380), The Core (520..700)
+const LAYER_STOPS = [0, 60, 140, 250, 380, 520, 700];
+
+const SHORT_LAYER_LABEL: Record<DepthLayer, string> = {
+  Topsoil: "Topsoil",
+  Roots: "Roots",
+  Burrow: "Burrow",
+  Bedrock: "Bedrock",
+  "The Vault": "Vault",
+  "The Core": "Core",
+};
 
 function getLayerProgressFraction(totalFeet: number): number {
   if (totalFeet <= 0) return 0;
@@ -152,37 +162,51 @@ function getLayerTheme(totalFeet: number): {
   shaftBg: string;
   stoneAccent: string;
   isVault: boolean;
+  isCore: boolean;
 } {
-  if (totalFeet >= 350) {
+  if (totalFeet >= 520) {
+    return {
+      wallBg: "#260B0E",
+      shaftBg: "#140608",
+      stoneAccent: "#C0392B",
+      isVault: false,
+      isCore: true,
+    };
+  }
+  if (totalFeet >= 380) {
     return {
       wallBg: "#16171B",
       shaftBg: "#0D0E12",
       stoneAccent: "#363840",
       isVault: true,
+      isCore: false,
     };
   }
-  if (totalFeet >= 225) {
+  if (totalFeet >= 250) {
     return {
       wallBg: "#343438",
       shaftBg: "#232326",
       stoneAccent: "#4E4E54",
       isVault: false,
+      isCore: false,
     };
   }
-  if (totalFeet >= 125) {
+  if (totalFeet >= 140) {
     return {
       wallBg: "#311F13",
       shaftBg: "#1E120A",
       stoneAccent: "#4B301E",
       isVault: false,
+      isCore: false,
     };
   }
-  if (totalFeet >= 50) {
+  if (totalFeet >= 60) {
     return {
       wallBg: "#442C1A",
       shaftBg: "#28190E",
       stoneAccent: "#634027",
       isVault: false,
+      isCore: false,
     };
   }
   return {
@@ -190,6 +214,7 @@ function getLayerTheme(totalFeet: number): {
     shaftBg: "#362213",
     stoneAccent: "#7A5232",
     isVault: false,
+    isCore: false,
   };
 }
 
@@ -204,27 +229,27 @@ export const Tunnel: React.FC<TunnelProps> = ({
 
   const leftArtifact =
     WALL_ARTIFACTS.filter((a) => a.side === "left").find(
-      (a) => Math.abs(a.depthFt - totalFeet) <= 180
+      (a) => Math.abs(a.depthFt - totalFeet) <= 220
     ) ?? WALL_ARTIFACTS[0];
 
   const rightArtifact =
     WALL_ARTIFACTS.filter((a) => a.side === "right").find(
-      (a) => Math.abs(a.depthFt - totalFeet) <= 180
+      (a) => Math.abs(a.depthFt - totalFeet) <= 220
     ) ?? WALL_ARTIFACTS[1];
 
   const strataShift = (totalFeet * 0.6) % 24;
   const progressFraction = getLayerProgressFraction(totalFeet);
 
   return (
-    <div className="w-full space-y-2">
+    <div className="w-full space-y-1.5">
       <div
         className={`relative w-full overflow-hidden border-2 border-[#1A1612] ${
-          compact ? "h-24" : "h-28"
+          compact ? "h-22" : "h-26"
         } transition-colors duration-500`}
         style={{ backgroundColor: theme.wallBg }}
-        aria-label={`Tunnel depth: ${totalFeet} ft, Level: ${layerName}`}
+        aria-label={`Tunnel depth: ${totalFeet} ft, Layer: ${layerName}`}
       >
-        {totalFeet < 50 && (
+        {totalFeet < 60 && (
           <div
             className="absolute inset-x-0 top-0 h-2 bg-[#4A5D23] border-b-2 border-[#2A1B10]"
             aria-hidden="true"
@@ -257,22 +282,44 @@ export const Tunnel: React.FC<TunnelProps> = ({
 
         {/* Center Tunnel Shaft */}
         <div
-          className="absolute inset-y-0 left-1/4 right-1/4 flex flex-col items-center justify-between py-2 px-2"
+          className="absolute inset-y-0 left-1/4 right-1/4 flex flex-col items-center justify-between py-1.5 px-2"
           style={{ backgroundColor: theme.shaftBg }}
         >
-          {theme.isVault && (
+          {(theme.isVault || theme.isCore) && (
             <div
-              className="pointer-events-none absolute inset-1.5 border border-[#363840] opacity-35 flex flex-col justify-between p-1"
+              className={`pointer-events-none absolute inset-1.5 border ${
+                theme.isCore ? "border-[#C0392B]" : "border-[#363840]"
+              } opacity-40 flex flex-col justify-between p-1`}
               aria-hidden="true"
             >
               <div className="flex justify-between">
-                <span className="w-1.5 h-1.5 bg-[#7E8287]" />
-                <span className="w-1.5 h-1.5 bg-[#7E8287]" />
+                <span
+                  className={`w-1.5 h-1.5 ${
+                    theme.isCore ? "bg-[#E6B85C]" : "bg-[#7E8287]"
+                  }`}
+                />
+                <span
+                  className={`w-1.5 h-1.5 ${
+                    theme.isCore ? "bg-[#E6B85C]" : "bg-[#7E8287]"
+                  }`}
+                />
               </div>
-              <div className="mx-auto w-5 h-5 border-2 border-[#7E8287]" />
+              <div
+                className={`mx-auto w-5 h-5 border-2 ${
+                  theme.isCore ? "border-[#C0392B]" : "border-[#7E8287]"
+                }`}
+              />
               <div className="flex justify-between">
-                <span className="w-1.5 h-1.5 bg-[#7E8287]" />
-                <span className="w-1.5 h-1.5 bg-[#7E8287]" />
+                <span
+                  className={`w-1.5 h-1.5 ${
+                    theme.isCore ? "bg-[#E6B85C]" : "bg-[#7E8287]"
+                  }`}
+                />
+                <span
+                  className={`w-1.5 h-1.5 ${
+                    theme.isCore ? "bg-[#E6B85C]" : "bg-[#7E8287]"
+                  }`}
+                />
               </div>
             </div>
           )}
@@ -290,7 +337,7 @@ export const Tunnel: React.FC<TunnelProps> = ({
           >
             <Rabbit
               pose={pose}
-              size={compact ? 42 : 48}
+              size={compact ? 40 : 46}
               showDirtBurst={showDirtBurst}
             />
           </div>
@@ -327,10 +374,10 @@ export const Tunnel: React.FC<TunnelProps> = ({
         </div>
       </div>
 
-      {/* 5-Level Strata Bar */}
+      {/* 6-Layer Strata Bar */}
       <div
         className="border-2 border-[#1A1612] bg-[#2B1C12] p-1.5 text-[#D4C5A9]"
-        aria-label="5-level depth progression"
+        aria-label="6-layer depth progression"
       >
         <div className="relative h-2 w-full border border-[#1A1612] bg-[#1A1612] overflow-hidden mb-1">
           <div
@@ -338,7 +385,7 @@ export const Tunnel: React.FC<TunnelProps> = ({
             style={{ transform: `scaleX(${progressFraction})` }}
           />
         </div>
-        <div className="grid grid-cols-5 gap-0.5 text-center tabular-nums">
+        <div className="grid grid-cols-6 gap-0.5 text-center tabular-nums">
           {DEPTH_LAYERS.map((l) => {
             const isActive = l.name === layerName;
             const isReached = totalFeet >= l.minFeet;
@@ -353,10 +400,12 @@ export const Tunnel: React.FC<TunnelProps> = ({
                     : "text-[#8B6F4E]"
                 }`}
               >
-                <div className="text-[9px] sm:text-[10px] leading-tight whitespace-nowrap">
-                  {l.name}
+                <div className="text-[8px] sm:text-[9px] leading-tight whitespace-nowrap">
+                  {SHORT_LAYER_LABEL[l.name]}
                 </div>
-                <div className="text-[8px] opacity-80">{l.minFeet}ft</div>
+                <div className="text-[7px] sm:text-[8px] opacity-80">
+                  {l.minFeet}
+                </div>
               </div>
             );
           })}

@@ -1,0 +1,367 @@
+{
+  "id": "pseudosciences",
+  "prompt": "Name a pseudoscience or fringe theory",
+  "topic": "Weird Science",
+  "answers": [
+    {
+      "name": "Ayurveda",
+      "aliases": [],
+      "desc": "pseudoscientific alternative medicine originating from India",
+      "url": "https://en.wikipedia.org/wiki/Ayurveda",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "creationism",
+      "aliases": [],
+      "desc": "religious belief that nature, and aspects such as the universe, Earth, life, and humans, originated with supernatural acts of d...",
+      "url": "https://en.wikipedia.org/wiki/Creationism",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "intelligent design",
+      "aliases": [],
+      "desc": "A pseudoscientific argument for the existence of God",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_design",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "white supremacy",
+      "aliases": [],
+      "desc": "racist belief that white people are superior to people of other racial backgrounds",
+      "url": "https://en.wikipedia.org/wiki/White_supremacy",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Myers-Briggs Type Indicator",
+      "aliases": [],
+      "desc": "model of personality types",
+      "url": "https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "climate change denial",
+      "aliases": [],
+      "desc": "denial, dismissal, or unwarranted doubt about the scientific consensus on the rate and extent of global warming",
+      "url": "https://en.wikipedia.org/wiki/Climate_change_denial",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "scientific racism",
+      "aliases": [],
+      "desc": "misuse of the scientific method to justify racism",
+      "url": "https://en.wikipedia.org/wiki/Scientific_racism",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Socionics",
+      "aliases": [],
+      "desc": "pseudoscience developed in the 1970s and 1980s primarily by Lithuanian researcher Aušra Augustinavičiūtė",
+      "url": "https://en.wikipedia.org/wiki/Socionics",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Lysenkoism",
+      "aliases": [],
+      "desc": "pseudoscientific biological theory in the U.S.S.R.",
+      "url": "https://en.wikipedia.org/wiki/Lysenkoism",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "drapetomania",
+      "aliases": [],
+      "desc": "conjectural mental illness linked to scientific racism",
+      "url": "https://en.wikipedia.org/wiki/Drapetomania",
+      "rank": 10,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bach flowers",
+      "aliases": [],
+      "desc": "alternative medicine without scientific evidence",
+      "url": "https://en.wikipedia.org/wiki/Bach_flower_remedies",
+      "rank": 11,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dianetics",
+      "aliases": [],
+      "desc": "set of ideas and practices created by L. Ron Hubbard",
+      "url": "https://en.wikipedia.org/wiki/Dianetics",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ariosophy",
+      "aliases": [],
+      "desc": "ideological systems of an esoteric nature, pioneered by Guido von List and Jörg Lanz von Liebenfels",
+      "url": "https://en.wikipedia.org/wiki/Ariosophy",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ley line",
+      "aliases": [],
+      "desc": "straight alignments between historic structures and landmarks",
+      "url": "https://en.wikipedia.org/wiki/Ley_line",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "dermatoglyphics",
+      "aliases": [],
+      "desc": "scientific study of finger- and toeprints",
+      "url": "https://en.wikipedia.org/wiki/Dermatoglyphics",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "hundredth monkey effect",
+      "aliases": [],
+      "desc": "fictional story created by biologist Lyall Watson, calling it a biological phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Hundredth_monkey_effect",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "suggestopedia",
+      "aliases": [],
+      "desc": "pseudoscience of suggestion",
+      "url": "https://en.wikipedia.org/wiki/Suggestopedia",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "cymatics",
+      "aliases": [],
+      "desc": "Phenomenon of shapes and patterns formed in various mediums reacting to auditory stimuli",
+      "url": "https://en.wikipedia.org/wiki/Cymatics",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "genetic sexual attraction",
+      "aliases": [],
+      "desc": "concept that a strong sexual attraction develops between close blood relative who only meet as adults",
+      "url": "https://en.wikipedia.org/wiki/Genetic_sexual_attraction",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "blood type personality theory",
+      "aliases": [],
+      "desc": "pseudoscientific theory that a person's ABO blood type is predictive of a person's personality, temperament, and compatibility...",
+      "url": "https://en.wikipedia.org/wiki/Blood_type_personality_theory",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Effective microorganism",
+      "aliases": [],
+      "desc": "trademark",
+      "url": "https://en.wikipedia.org/wiki/Effective_microorganism",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "baraminology",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Baraminology",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "excited delirium",
+      "aliases": [],
+      "desc": "widely rejected diagnosis characterized as a potentially fatal state of extreme agitation and delirium",
+      "url": "https://en.wikipedia.org/wiki/Excited_delirium",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "hexagonal water",
+      "aliases": [],
+      "desc": "pseudoscientific marketing term",
+      "url": "https://en.wikipedia.org/wiki/Hexagonal_water",
+      "rank": 24,
+      "tier": "rare"
+    },
+    {
+      "name": "natal astrology",
+      "aliases": [],
+      "desc": "system of astrology that claims to predict an individual’s life and personality based on the exact date, time, and location of...",
+      "url": "https://en.wikipedia.org/wiki/Natal_astrology",
+      "rank": 25,
+      "tier": "rare"
+    },
+    {
+      "name": "astrometeorology",
+      "aliases": [],
+      "desc": "The pseudo-scientific belief that astrology can be used for weather prognostication",
+      "url": "https://en.wikipedia.org/wiki/Astrometeorology",
+      "rank": 26,
+      "tier": "rare"
+    },
+    {
+      "name": "pyramid power",
+      "aliases": [],
+      "desc": "Pseudoscience belief that pyramids confer impossible powers",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_power",
+      "rank": 27,
+      "tier": "rare"
+    },
+    {
+      "name": "reverse speech",
+      "aliases": [],
+      "desc": "pseudoscientific claim of subconscious hidden messages",
+      "url": "https://en.wikipedia.org/wiki/Reverse_speech",
+      "rank": 28,
+      "tier": "rare"
+    },
+    {
+      "name": "Duluth model",
+      "aliases": [],
+      "desc": "programme developed to reduce domestic violence against women",
+      "url": "https://en.wikipedia.org/wiki/Duluth_model",
+      "rank": 29,
+      "tier": "rare"
+    },
+    {
+      "name": "acquired homosexuality",
+      "aliases": [],
+      "desc": "pseudoscientific theory that homosexuality can be spread",
+      "url": "https://en.wikipedia.org/wiki/Acquired_homosexuality",
+      "rank": 30,
+      "tier": "rare"
+    },
+    {
+      "name": "Melanin theory",
+      "aliases": [],
+      "desc": "pseudoscientific theory of black supremacy",
+      "url": "https://en.wikipedia.org/wiki/Melanin_theory",
+      "rank": 31,
+      "tier": "rare"
+    },
+    {
+      "name": "VAN method",
+      "aliases": [],
+      "desc": "Claimed earthquake prediction method",
+      "url": "https://en.wikipedia.org/wiki/VAN_method",
+      "rank": 32,
+      "tier": "rare"
+    },
+    {
+      "name": "Voice stress analysis",
+      "aliases": [],
+      "desc": "means of measuring stress responses in the human voice",
+      "url": "https://en.wikipedia.org/wiki/Voice_stress_analysis",
+      "rank": 33,
+      "tier": "rare"
+    },
+    {
+      "name": "Atlantology",
+      "aliases": [],
+      "desc": "a hypothetical discipline concerned with the possibility of the historicity of an advanced civilization of the island state or...",
+      "url": "https://en.wikipedia.org/wiki/Atlantology",
+      "rank": 34,
+      "tier": "rare"
+    },
+    {
+      "name": "CEASE therapy",
+      "aliases": [],
+      "desc": "pseudoscientific treatment that claims to cure autism",
+      "url": "https://en.wikipedia.org/wiki/CEASE_therapy",
+      "rank": 35,
+      "tier": "rare"
+    },
+    {
+      "name": "judicial astrology",
+      "aliases": [],
+      "desc": "forecasting events by astrological means",
+      "url": "https://en.wikipedia.org/wiki/Judicial_astrology",
+      "rank": 36,
+      "tier": "rare"
+    },
+    {
+      "name": "metabolic typing",
+      "aliases": [],
+      "desc": "professional certification for a diet-related holistic health care sub-speciality",
+      "url": "https://en.wikipedia.org/wiki/Metabolic_typing",
+      "rank": 37,
+      "tier": "deep"
+    },
+    {
+      "name": "rapid prompting method",
+      "aliases": [],
+      "desc": "scientifically unproven technique aiming to teach people with disabilities to communicate via pointing or typing",
+      "url": "https://en.wikipedia.org/wiki/Rapid_prompting_method",
+      "rank": 38,
+      "tier": "deep"
+    },
+    {
+      "name": "Vedic science",
+      "aliases": [],
+      "desc": "disciplines found in or based in the Vedas",
+      "url": "https://en.wikipedia.org/wiki/Vedic_science",
+      "rank": 39,
+      "tier": "deep"
+    },
+    {
+      "name": "plant perception",
+      "aliases": [],
+      "desc": "unconfirmed hypothesis that plants remotely perceive and respond to traumatic events in their vicinity",
+      "url": "https://en.wikipedia.org/wiki/Plant_perception_(paranormal)",
+      "rank": 40,
+      "tier": "deep"
+    },
+    {
+      "name": "Anglo-Saxonism",
+      "aliases": [],
+      "desc": "Racial belief system developed by British and American individuals in the 19th century",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Saxonism",
+      "rank": 41,
+      "tier": "deep"
+    },
+    {
+      "name": "Attunement",
+      "aliases": [],
+      "desc": "term adopted by practitioners of energy medicine",
+      "url": "https://en.wikipedia.org/wiki/Attunement",
+      "rank": 42,
+      "tier": "deep"
+    },
+    {
+      "name": "Hongcheng Magic Liquid",
+      "aliases": [],
+      "desc": "Chinese scientific fraud incident",
+      "url": "https://en.wikipedia.org/wiki/Hongcheng_Magic_Liquid",
+      "rank": 43,
+      "tier": "deep"
+    },
+    {
+      "name": "Nasology",
+      "aliases": [],
+      "desc": "scientific joke at the expense of phrenology",
+      "url": "https://en.wikipedia.org/wiki/Nasology",
+      "rank": 44,
+      "tier": "deep"
+    },
+    {
+      "name": "Tibetan eye chart",
+      "aliases": [],
+      "desc": "diagram that allegedly is used to correct visual problems",
+      "url": "https://en.wikipedia.org/wiki/Tibetan_eye_chart",
+      "rank": 45,
+      "tier": "deep"
+    }
+  ]
+}

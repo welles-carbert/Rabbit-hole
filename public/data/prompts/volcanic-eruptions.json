@@ -1,0 +1,432 @@
+{
+  "id": "volcanic-eruptions",
+  "prompt": "Name a major volcanic eruption",
+  "topic": "Strange History",
+  "answers": [
+    {
+      "name": "2010 eruptions of Eyjafjallajökull",
+      "aliases": [],
+      "desc": "volcanic events in Iceland",
+      "url": "https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallaj%C3%B6kull",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "2018 Sunda Strait tsunami",
+      "aliases": [],
+      "desc": "tsunami in coastal regions of Banten and Lampung, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "1883 eruption of Krakatoa",
+      "aliases": [],
+      "desc": "catastrophic volcanic eruption",
+      "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+      "rank": 3,
+      "tier": "gem",
+      "fact": "Its shockwave circled the globe seven times and produced blood-red sunsets for years."
+    },
+    {
+      "name": "1815 eruption of Mount Tambora",
+      "aliases": [],
+      "desc": "catastrophic volcanic eruption in present-day Indonesia",
+      "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Armero tragedy",
+      "aliases": [],
+      "desc": "November 1985 volcanic eruption in Colombia",
+      "url": "https://en.wikipedia.org/wiki/Armero_tragedy",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "2021 Semeru eruption",
+      "aliases": [],
+      "desc": "volcanic eruption in East Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/2021_Semeru_eruption",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "youngest Toba eruption",
+      "aliases": [],
+      "desc": "volcanic supereruption 74,000 years ago in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "1257 Samalas eruption",
+      "aliases": [],
+      "desc": "major eruption of the Samalas volcano in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/1257_Samalas_eruption",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "2017–2018 eruptions of Mount Agung",
+      "aliases": [],
+      "desc": "major volcanic eruptions in Bali, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/2017%E2%80%932019_eruptions_of_Mount_Agung",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "2018 Volcán de Fuego eruption",
+      "aliases": [],
+      "desc": "volcanic eruption in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/2018_Volc%C3%A1n_de_Fuego_eruption",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "2020–2022 Taal Volcano eruptions",
+      "aliases": [],
+      "desc": "volcanic eruption in the Philippines",
+      "url": "https://en.wikipedia.org/wiki/2020%E2%80%932022_Taal_Volcano_eruptions",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "2019 Whakaari / White Island eruption",
+      "aliases": [],
+      "desc": "volcanic eruption in New Zealand",
+      "url": "https://en.wikipedia.org/wiki/2019_Whakaari_/_White_Island_eruption",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2023 eruption of Mount Marapi",
+      "aliases": [],
+      "desc": "volcanic eruption in West Sumatra, Indonesia in December 2023",
+      "url": "https://en.wikipedia.org/wiki/2023_eruption_of_Mount_Marapi",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Campanian Ignimbrite eruption",
+      "aliases": [],
+      "desc": "VEI 7 Volcanic eruption around 40,000 years BP",
+      "url": "https://en.wikipedia.org/wiki/Campanian_Ignimbrite_eruption",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oruanui eruption",
+      "aliases": [],
+      "desc": "world's most recent supereruption, of Taupo Volcano, New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Oruanui_eruption",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2014 eruption of Mount Ontake",
+      "aliases": [],
+      "desc": "volcanic eruption in Japan",
+      "url": "https://en.wikipedia.org/wiki/2014_Mount_Ontake_eruption",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "946 eruption of Paektu Mountain",
+      "aliases": [],
+      "desc": "major volcanic eruption in Korea",
+      "url": "https://en.wikipedia.org/wiki/946_eruption_of_Mount_Paektu",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1902 eruption of Mount Pelée",
+      "aliases": [],
+      "desc": "1902 volcanic eruption of Mount Pelée that destroyed the town of Saint Pierre",
+      "url": "https://en.wikipedia.org/wiki/1902_eruption_of_Mount_Pel%C3%A9e",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2010 eruptions of Mount Merapi",
+      "aliases": [],
+      "desc": "eruption in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2023–2025 Sundhnúkur eruptions",
+      "aliases": [],
+      "desc": "volcanic eruptions in Iceland",
+      "url": "https://en.wikipedia.org/wiki/2023%E2%80%932025_Sundhn%C3%BAkur_eruptions",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1669 eruption of Mount Etna",
+      "aliases": [],
+      "desc": "17th-century volcanic eruption in Sicily",
+      "url": "https://en.wikipedia.org/wiki/1669_eruption_of_Mount_Etna",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1886 eruption of Mount Tarawera",
+      "aliases": [],
+      "desc": "1886 volcanic eruption in New Zealand",
+      "url": "https://en.wikipedia.org/wiki/1886_eruption_of_Mount_Tarawera",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2021 Mont Nyiragongo eruption",
+      "aliases": [],
+      "desc": "Province of North Kivu",
+      "url": "https://en.wikipedia.org/wiki/2021_Mount_Nyiragongo_eruption",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2011-2012 El Hierro eruption",
+      "aliases": [],
+      "desc": "submarine volcanic eruption near the Canary Islands",
+      "url": "https://en.wikipedia.org/wiki/2011%E2%80%9312_El_Hierro_eruption",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2018 Hawaiʻi volcanic eruption",
+      "aliases": [],
+      "desc": "Volcanic eruption on Hawaiʻi Island",
+      "url": "https://en.wikipedia.org/wiki/2018_lower_Puna_eruption",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mount Vesuvius eruption of 1631",
+      "aliases": [],
+      "desc": "volcanic eruption",
+      "url": "https://en.wikipedia.org/wiki/1631_eruption_of_Mount_Vesuvius",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1808/1809 mystery eruption",
+      "aliases": [],
+      "desc": "volcanic eruption in southwest Pacific",
+      "url": "https://en.wikipedia.org/wiki/1808_mystery_eruption",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1991 eruption of Mount Unzen",
+      "aliases": [],
+      "desc": "volcanic eruption in Japan",
+      "url": "https://en.wikipedia.org/wiki/1991_Mount_Unzen_eruption",
+      "rank": 28,
+      "tier": "rare"
+    },
+    {
+      "name": "2022 eruption of Mauna Loa",
+      "aliases": [],
+      "desc": "2022 eruption of large Hawaiian volcano",
+      "url": "https://en.wikipedia.org/wiki/2022_eruption_of_Mauna_Loa",
+      "rank": 29,
+      "tier": "rare"
+    },
+    {
+      "name": "2011 Nabro eruption",
+      "aliases": [],
+      "desc": "volcanic eruption in the Southern Red Sea Region of Eritrea",
+      "url": "https://en.wikipedia.org/wiki/2011_Nabro_eruption",
+      "rank": 30,
+      "tier": "rare"
+    },
+    {
+      "name": "2011 Puyehue-Cordón Caulle eruption",
+      "aliases": [],
+      "desc": "Volcanic eruption in Chile",
+      "url": "https://en.wikipedia.org/wiki/2011%E2%80%932012_Puyehue-Cord%C3%B3n_Caulle_eruption",
+      "rank": 31,
+      "tier": "rare"
+    },
+    {
+      "name": "2014 eruption of Bárðarbunga",
+      "aliases": [],
+      "desc": "Icelandic volcano eruption",
+      "url": "https://en.wikipedia.org/wiki/2014%E2%80%932015_eruption_of_B%C3%A1r%C3%B0arbunga",
+      "rank": 32,
+      "tier": "rare"
+    },
+    {
+      "name": "2021 eruption of La Soufrière",
+      "aliases": [],
+      "desc": "volcanic eruption in the Caribbean",
+      "url": "https://en.wikipedia.org/wiki/2021_eruption_of_La_Soufri%C3%A8re",
+      "rank": 33,
+      "tier": "rare"
+    },
+    {
+      "name": "Eruption of Trevejo",
+      "aliases": [],
+      "desc": "Volcano eruption in Tenerife, Spain",
+      "url": "https://en.wikipedia.org/wiki/Eruption_of_Trevejo",
+      "rank": 34,
+      "tier": "rare"
+    },
+    {
+      "name": "1452/1453 mystery eruption",
+      "aliases": [],
+      "desc": "large, unidentified volcanic eruption that may have taken place at Kuwae, Vanuatu",
+      "url": "https://en.wikipedia.org/wiki/1452/1453_mystery_eruption",
+      "rank": 35,
+      "tier": "rare"
+    },
+    {
+      "name": "1871 Ruang eruption and tsunami",
+      "aliases": [],
+      "desc": "volcanic eruption and tsunami in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/1871_Ruang_eruption_and_tsunami",
+      "rank": 36,
+      "tier": "rare"
+    },
+    {
+      "name": "1902 eruption of Santa María",
+      "aliases": [],
+      "desc": "VEI 6 volcanic eruption in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/1902_eruption_of_Santa_Mar%C3%ADa",
+      "rank": 37,
+      "tier": "rare"
+    },
+    {
+      "name": "2012 Kermadec Islands eruption",
+      "aliases": [],
+      "desc": "major undersea volcanic eruption in the Kermadec Islands of New Zealand",
+      "url": "https://en.wikipedia.org/wiki/2012_Kermadec_Islands_eruption",
+      "rank": 38,
+      "tier": "rare"
+    },
+    {
+      "name": "Hekla 3 eruption",
+      "aliases": [],
+      "desc": "the most severe eruption of Hekla circa 1000 BC",
+      "url": "https://en.wikipedia.org/wiki/Hekla_3_eruption",
+      "rank": 39,
+      "tier": "rare"
+    },
+    {
+      "name": "May 2026 eruption of Dukono",
+      "aliases": [],
+      "desc": "Volcano eruption in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/May_2026_eruption_of_Dukono",
+      "rank": 40,
+      "tier": "rare"
+    },
+    {
+      "name": "Mid-Tertiary ignimbrite flare-up",
+      "aliases": [],
+      "desc": "major prehistoric volcanic event",
+      "url": "https://en.wikipedia.org/wiki/Mid-Tertiary_ignimbrite_flare-up",
+      "rank": 41,
+      "tier": "rare"
+    },
+    {
+      "name": "1458 mystery eruption",
+      "aliases": [],
+      "desc": "large volcanic eruption of uncertain location",
+      "url": "https://en.wikipedia.org/wiki/1458_mystery_eruption",
+      "rank": 42,
+      "tier": "rare"
+    },
+    {
+      "name": "1984 eruption of Mauna Loa",
+      "aliases": [],
+      "desc": "volcanic eruption",
+      "url": "https://en.wikipedia.org/wiki/1984_eruption_of_Mauna_Loa",
+      "rank": 43,
+      "tier": "rare"
+    },
+    {
+      "name": "1996 eruption of Gjálp",
+      "aliases": [],
+      "desc": "volcanic eruption in Iceland",
+      "url": "https://en.wikipedia.org/wiki/1996_eruption_of_Gj%C3%A1lp",
+      "rank": 44,
+      "tier": "deep"
+    },
+    {
+      "name": "2022 Fagradalsfjall eruption",
+      "aliases": [],
+      "desc": "volcanic eruption in Iceland",
+      "url": "https://en.wikipedia.org/wiki/2022_Fagradalsfjall_eruption",
+      "rank": 45,
+      "tier": "deep"
+    },
+    {
+      "name": "eruption of the Reykjanes volcano",
+      "aliases": [],
+      "desc": "volcanic eruption in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Reykjanes_fires",
+      "rank": 46,
+      "tier": "deep"
+    },
+    {
+      "name": "Mercato eruption",
+      "aliases": [],
+      "desc": "Volcanic eruption",
+      "url": "https://en.wikipedia.org/wiki/Mercato_eruption",
+      "rank": 47,
+      "tier": "deep"
+    },
+    {
+      "name": "Tierra Blanca Joven eruption",
+      "aliases": [],
+      "desc": "catastrophic volcanic eruption of Lake Ilopango in El Salvador",
+      "url": "https://en.wikipedia.org/wiki/Tierra_Blanca_Joven_eruption",
+      "rank": 48,
+      "tier": "deep"
+    },
+    {
+      "name": "1960 eruption of Kīlauea",
+      "aliases": [],
+      "desc": "1960 volcano eruption",
+      "url": "https://en.wikipedia.org/wiki/1960_eruption_of_K%C4%ABlauea",
+      "rank": 49,
+      "tier": "deep"
+    },
+    {
+      "name": "2014–15 eruption of Fogo",
+      "aliases": [],
+      "desc": "volcanic eruption in Cape Verde",
+      "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Fogo_eruption",
+      "rank": 50,
+      "tier": "deep"
+    },
+    {
+      "name": "Galeras tragedy",
+      "aliases": [],
+      "desc": "1993 volcanic eruption in Colombia, that killed several people",
+      "url": "https://en.wikipedia.org/wiki/Galeras_tragedy",
+      "rank": 51,
+      "tier": "deep"
+    },
+    {
+      "name": "Keanakakoi eruption",
+      "aliases": [],
+      "desc": "1790 volcanic eruption",
+      "url": "https://en.wikipedia.org/wiki/Keanakakoi_eruption",
+      "rank": 52,
+      "tier": "deep"
+    },
+    {
+      "name": "Semilir Eruption",
+      "aliases": [],
+      "desc": "major volcanic event",
+      "url": "https://en.wikipedia.org/wiki/Semilir_eruption",
+      "rank": 53,
+      "tier": "deep"
+    }
+  ]
+}
