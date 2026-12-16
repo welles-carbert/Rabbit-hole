@@ -1,0 +1,1064 @@
+{
+  "id": "supercomputers",
+  "prompt": "Name a famous supercomputer",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "Deep Blue",
+      "aliases": [],
+      "desc": "chess-playing supercomputer built by IBM",
+      "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Watson",
+      "aliases": [],
+      "desc": "artificial intelligence computer system made by IBM",
+      "url": "https://en.wikipedia.org/wiki/IBM_Watson",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "IBM Roadrunner",
+      "aliases": [],
+      "desc": "supercomputer built by IBM",
+      "url": "https://en.wikipedia.org/wiki/Roadrunner_(supercomputer)",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Tianhe-I",
+      "aliases": [],
+      "desc": "former supercomputer 2009-2015",
+      "url": "https://en.wikipedia.org/wiki/Tianhe-1",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Sunway TaihuLight",
+      "aliases": [],
+      "desc": "supercomputer in Jiangsu, China",
+      "url": "https://en.wikipedia.org/wiki/Sunway_TaihuLight",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Tianhe-2",
+      "aliases": [],
+      "desc": "supercomputer in Guangzhou",
+      "url": "https://en.wikipedia.org/wiki/Tianhe-2",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Summit",
+      "aliases": [],
+      "desc": "supercomputer developed by IBM",
+      "url": "https://en.wikipedia.org/wiki/Summit_(supercomputer)",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Titan",
+      "aliases": [],
+      "desc": "supercomputer at Oak Ridge National Laboratory",
+      "url": "https://en.wikipedia.org/wiki/Titan_(supercomputer)",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "K computer",
+      "aliases": [],
+      "desc": "supercomputer in Kobe",
+      "url": "https://en.wikipedia.org/wiki/K_computer",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Blue Brain Project",
+      "aliases": [],
+      "desc": "Swiss brain research initiative",
+      "url": "https://en.wikipedia.org/wiki/Blue_Brain_Project",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Cray-1",
+      "aliases": [],
+      "desc": "supercomputer manufactured by Cray Research",
+      "url": "https://en.wikipedia.org/wiki/Cray-1",
+      "rank": 11,
+      "tier": "gem",
+      "fact": "Its curved bench-like shape minimized wire length so signals could travel faster."
+    },
+    {
+      "name": "Frontier",
+      "aliases": [],
+      "desc": "American supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Frontier_(supercomputer)",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Earth Simulator",
+      "aliases": [],
+      "desc": "highly parallel vector supercomputer system for running global climate models",
+      "url": "https://en.wikipedia.org/wiki/Earth_Simulator",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "IBM Sequoia",
+      "aliases": [],
+      "desc": "codename for an IBM supercomputer at Lawrence Livermore National Laboratory",
+      "url": "https://en.wikipedia.org/wiki/Sequoia_(supercomputer)",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Jaguar",
+      "aliases": [],
+      "desc": "supercomputer that used to be at Oak Ridge National Laboratory",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_(supercomputer)",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "MareNostrum",
+      "aliases": [],
+      "desc": "supercomputer in Barcelona, Catalonia",
+      "url": "https://en.wikipedia.org/wiki/MareNostrum",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "ASCI Red",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/ASCI_Red",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Columbia",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Columbia_(supercomputer)",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "El Capitan",
+      "aliases": [],
+      "desc": "American supercomputer",
+      "url": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "SuperMUC",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/SuperMUC",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "xAI Colossus",
+      "aliases": [],
+      "desc": "xAI supercomputer for training the Grok LLM model family",
+      "url": "https://en.wikipedia.org/wiki/Colossus_(data_center)",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Atlas",
+      "aliases": [],
+      "desc": "supercomputer of the 1960s",
+      "url": "https://en.wikipedia.org/wiki/Atlas_(computer)",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "ILLIAC IV",
+      "aliases": [],
+      "desc": "first massively parallel computer",
+      "url": "https://en.wikipedia.org/wiki/ILLIAC_IV",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Pleiades",
+      "aliases": [],
+      "desc": "NASA supercomputer at Ames Research Center/NAS",
+      "url": "https://en.wikipedia.org/wiki/Pleiades_(supercomputer)",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "LUMI",
+      "aliases": [],
+      "desc": "European supercomputer",
+      "url": "https://en.wikipedia.org/wiki/LUMI",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "ASCI White",
+      "aliases": [],
+      "desc": "former supercomputer in the United States",
+      "url": "https://en.wikipedia.org/wiki/ASCI_White",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Aurora",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Aurora_(supercomputer)",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Connection Machine",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Connection_Machine",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nebulae",
+      "aliases": [],
+      "desc": "supercomputer in China",
+      "url": "https://en.wikipedia.org/wiki/Nebulae_(computer)",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nvidia DGX",
+      "aliases": [],
+      "desc": "deep learning supercomputer system",
+      "url": "https://en.wikipedia.org/wiki/Nvidia_DGX",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anton",
+      "aliases": [],
+      "desc": "supercomputer designed and built by D. E. Shaw Research",
+      "url": "https://en.wikipedia.org/wiki/Anton_(computer)",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ASC Purple",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/ASC_Purple",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cray T3E",
+      "aliases": [],
+      "desc": "1995 supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Cray_T3E",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "RIKEN MDGRAPE-3",
+      "aliases": [],
+      "desc": "supercomputer system",
+      "url": "https://en.wikipedia.org/wiki/RIKEN_MDGRAPE-3",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sierra",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Sierra_(supercomputer)",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PARAM",
+      "aliases": [],
+      "desc": "series of super computers designed and assembled by CDAC by India",
+      "url": "https://en.wikipedia.org/wiki/PARAM",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "UNIVAC LARC",
+      "aliases": [],
+      "desc": "Livermore Advanced Research Computer",
+      "url": "https://en.wikipedia.org/wiki/UNIVAC_LARC",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "EKA",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/EKA_(supercomputer)",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gyoukou",
+      "aliases": [],
+      "desc": "Japanese supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Gyoukou",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HPC Challenge Benchmark",
+      "aliases": [],
+      "desc": "software",
+      "url": "https://en.wikipedia.org/wiki/HPC_Challenge_Benchmark",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "IBM 7950 Harvest",
+      "aliases": [],
+      "desc": "cryptanalysis computer",
+      "url": "https://en.wikipedia.org/wiki/IBM_7950_Harvest",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "JUGENE",
+      "aliases": [],
+      "desc": "former supercomputer in Germany",
+      "url": "https://en.wikipedia.org/wiki/JUGENE",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Piz Daint",
+      "aliases": [],
+      "desc": "supercomputer in Switzerland",
+      "url": "https://en.wikipedia.org/wiki/Piz_Daint_(supercomputer)",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Red Storm",
+      "aliases": [],
+      "desc": "supercomputer architecture designed for the US Department of Energy’s National Nuclear Security Administration Advanced Simulat...",
+      "url": "https://en.wikipedia.org/wiki/Red_Storm_(computing)",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SAGA-220",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/SAGA-220",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Blue Waters",
+      "aliases": [],
+      "desc": "supercomputer at the University of Illinois at Urbana-Champaign, United States",
+      "url": "https://en.wikipedia.org/wiki/Blue_Waters",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cray XC40",
+      "aliases": [],
+      "desc": "supercomputer manufactured by Cray",
+      "url": "https://en.wikipedia.org/wiki/Cray_XC40",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "FROSTBURG",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/FROSTBURG",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "IBM NORC",
+      "aliases": [],
+      "desc": "1950s computer",
+      "url": "https://en.wikipedia.org/wiki/IBM_Naval_Ordnance_Research_Calculator",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Leonardo",
+      "aliases": [],
+      "desc": "Italian supercomputer of the EuroHPC project",
+      "url": "https://en.wikipedia.org/wiki/Leonardo_(supercomputer)",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "LineShine",
+      "aliases": [],
+      "desc": "Chinese supercomputer",
+      "url": "https://en.wikipedia.org/wiki/LineShine",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SGI Onyx",
+      "aliases": [],
+      "desc": "graphics system manufactured by Silicon Graphics",
+      "url": "https://en.wikipedia.org/wiki/SGI_Onyx",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SILLIAC",
+      "aliases": [],
+      "desc": "Sydney version of the Illinois Automatic Computer",
+      "url": "https://en.wikipedia.org/wiki/SILLIAC",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tera 100",
+      "aliases": [],
+      "desc": "EVIDEN's supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Tera_100",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ASCI Blue Mountain",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/ASCI_Blue_Mountain",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BBN Butterfly",
+      "aliases": [],
+      "desc": "massively parallel computer built in 1980s",
+      "url": "https://en.wikipedia.org/wiki/BBN_Butterfly",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "ClearSpeed",
+      "aliases": [],
+      "desc": "UK semiconductor company",
+      "url": "https://en.wikipedia.org/wiki/ClearSpeed",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cray XT4",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Cray_XT4",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cyclops64",
+      "aliases": [],
+      "desc": "IBM supercomputer architecture",
+      "url": "https://en.wikipedia.org/wiki/Cyclops64",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "FinisTerrae",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/FinisTerrae",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Goodyear Massively Parallel Processor",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Goodyear_MPP",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "JUPITER Booster",
+      "aliases": [],
+      "desc": "German supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Jupiter_(supercomputer)",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SeaMicro",
+      "aliases": [],
+      "desc": "business",
+      "url": "https://en.wikipedia.org/wiki/SeaMicro",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SGI Challenge",
+      "aliases": [],
+      "desc": "supercomputer family from Silicon Graphics",
+      "url": "https://en.wikipedia.org/wiki/SGI_Challenge",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SGI Origin 2000",
+      "aliases": [],
+      "desc": "series of mid-range to high-end MIPS-based server computers made by Silicon Graphics",
+      "url": "https://en.wikipedia.org/wiki/SGI_Origin_2000",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trinity",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Trinity_(supercomputer)",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ultracomputer",
+      "aliases": [],
+      "desc": "American processor design",
+      "url": "https://en.wikipedia.org/wiki/Ultracomputer",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "Aitken",
+      "aliases": [],
+      "desc": "NASA supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Aitken_(supercomputer)",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Aquasar",
+      "aliases": [],
+      "desc": "supercomputer system from IBM Research",
+      "url": "https://en.wikipedia.org/wiki/Aquasar",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "Arctur-1",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Arctur-1",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "Arctur-2",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Arctur-2",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "ASCI Blue Pacific",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/ASCI_Blue_Pacific",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "Bright Computing",
+      "aliases": [],
+      "desc": "Software development company",
+      "url": "https://en.wikipedia.org/wiki/Bright_Computing",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Cheyenne",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Cheyenne_(supercomputer)",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "Christofari",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Christofari",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Cray CS6400",
+      "aliases": [],
+      "desc": "multiprocessor server computer system",
+      "url": "https://en.wikipedia.org/wiki/Cray_CS6400",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Cray MTA-2",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Cray_MTA-2",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Cray XC30",
+      "aliases": [],
+      "desc": "supercomputer manufactured by Cray",
+      "url": "https://en.wikipedia.org/wiki/Cray_XC30",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Cray XMT",
+      "aliases": [],
+      "desc": "multithreaded supercomputing architecture, the successor to the Cray MTA-2",
+      "url": "https://en.wikipedia.org/wiki/Cray_XMT",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "Cydrome",
+      "aliases": [],
+      "desc": "American computer company",
+      "url": "https://en.wikipedia.org/wiki/Cydrome",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Deucalion",
+      "aliases": [],
+      "desc": "supercomputer in Portugal",
+      "url": "https://en.wikipedia.org/wiki/Deucalion_(supercomputer)",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Electra",
+      "aliases": [],
+      "desc": "NASA supercomputer from 2018",
+      "url": "https://en.wikipedia.org/wiki/Electra_(supercomputer)",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Fermi",
+      "aliases": [],
+      "desc": "supercomputer located at CINECA",
+      "url": "https://en.wikipedia.org/wiki/Fermi_(supercomputer)",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "IBM Mira",
+      "aliases": [],
+      "desc": "American supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Mira_(supercomputer)",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "iWarp",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/IWarp",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "JUQUEEN",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/JUQUEEN",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "Kan Balam",
+      "aliases": [],
+      "desc": "super computer in Latin America",
+      "url": "https://en.wikipedia.org/wiki/Kan_Balam",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Magerit",
+      "aliases": [],
+      "desc": "supercomputer in Madrid, Spain",
+      "url": "https://en.wikipedia.org/wiki/Magerit",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Multiflow",
+      "aliases": [],
+      "desc": "Computer manufacturer and seller",
+      "url": "https://en.wikipedia.org/wiki/Multiflow",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "PERCS",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/PERCS",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Pratyush",
+      "aliases": [],
+      "desc": "supercomputer in India",
+      "url": "https://en.wikipedia.org/wiki/Pratyush_(supercomputer)",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "SiCortex",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/SiCortex",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Sunway BlueLight",
+      "aliases": [],
+      "desc": "Chinese supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Sunway_BlueLight",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "SX-Aurora TSUBASA",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/NEC_SX-Aurora_TSUBASA",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "System X",
+      "aliases": [],
+      "desc": "supercomputer assembled by Virginia Tech's Advanced Research Computing facility",
+      "url": "https://en.wikipedia.org/wiki/System_X_(supercomputer)",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Taiwania 1",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Taiwania_(supercomputer)",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Wipro Supernova",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Wipro_Supernova",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Yellowstone",
+      "aliases": [],
+      "desc": "IBM supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Yellowstone_(supercomputer)",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "ACS-1",
+      "aliases": [],
+      "desc": "1960s supercomputer architecture",
+      "url": "https://en.wikipedia.org/wiki/IBM_Advanced_Computer_Systems_project",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "AI Bridging Cloud Infrastructure",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/AI_Bridging_Cloud_Infrastructure",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "Anupam",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Anupam_(supercomputer)",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "APE100",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/APE100",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "Cray-3/SSS",
+      "aliases": [],
+      "desc": "supercomputer project",
+      "url": "https://en.wikipedia.org/wiki/Cray-3/SSS",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Cydra-5",
+      "aliases": [],
+      "desc": "1987 supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Cydra-5",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "DEGIMA",
+      "aliases": [],
+      "desc": "high performance computer cluster",
+      "url": "https://en.wikipedia.org/wiki/DEGIMA",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Endeavour",
+      "aliases": [],
+      "desc": "shared memory supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Endeavour_(supercomputer)",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Gravity Pipe",
+      "aliases": [],
+      "desc": "Supercomputing project",
+      "url": "https://en.wikipedia.org/wiki/Gravity_Pipe",
+      "rank": 107,
+      "tier": "deep"
+    },
+    {
+      "name": "gravitySimulator",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/GravitySimulator",
+      "rank": 108,
+      "tier": "deep"
+    },
+    {
+      "name": "Guacolda-Leftrarú",
+      "aliases": [],
+      "desc": "supercomputer owned by the University of Chile",
+      "url": "https://en.wikipedia.org/wiki/Guacolda-Leftraru",
+      "rank": 109,
+      "tier": "deep"
+    },
+    {
+      "name": "ICL Distributed Array Processor",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/ICL_Distributed_Array_Processor",
+      "rank": 110,
+      "tier": "deep"
+    },
+    {
+      "name": "J–Machine",
+      "aliases": [],
+      "desc": "parallel computer",
+      "url": "https://en.wikipedia.org/wiki/J%E2%80%93Machine",
+      "rank": 111,
+      "tier": "deep"
+    },
+    {
+      "name": "JUWELS",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/JUWELS",
+      "rank": 112,
+      "tier": "deep"
+    },
+    {
+      "name": "Kabru super computer",
+      "aliases": [],
+      "desc": "supercomputer at Chennai Institute of Technology, India",
+      "url": "https://en.wikipedia.org/wiki/Kabru_(supercomputer)",
+      "rank": 113,
+      "tier": "deep"
+    },
+    {
+      "name": "Kalpana",
+      "aliases": [],
+      "desc": "supercomputer at NASA Ames Research Center operated by the NASA Advanced Supercomputing (NAS) Division",
+      "url": "https://en.wikipedia.org/wiki/Kalpana_(supercomputer)",
+      "rank": 114,
+      "tier": "deep"
+    },
+    {
+      "name": "Killer micro",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Killer_micro",
+      "rank": 115,
+      "tier": "deep"
+    },
+    {
+      "name": "Kraken",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Kraken_(supercomputer)",
+      "rank": 116,
+      "tier": "deep"
+    },
+    {
+      "name": "MDGRAPE-4",
+      "aliases": [],
+      "desc": "Japanese supercomputer in development",
+      "url": "https://en.wikipedia.org/wiki/MDGRAPE-4",
+      "rank": 117,
+      "tier": "deep"
+    },
+    {
+      "name": "Merope",
+      "aliases": [],
+      "desc": "NASA supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Merope_(supercomputer)",
+      "rank": 118,
+      "tier": "deep"
+    },
+    {
+      "name": "NDMC Supercomputer",
+      "aliases": [],
+      "desc": "military supercomputer in Moscow, Russia",
+      "url": "https://en.wikipedia.org/wiki/NDMC_Supercomputer",
+      "rank": 119,
+      "tier": "deep"
+    },
+    {
+      "name": "Pawsey Supercomputing Centre",
+      "aliases": [],
+      "desc": "HPC facility in Perth, Western Australia",
+      "url": "https://en.wikipedia.org/wiki/Pawsey_Supercomputing_Centre",
+      "rank": 120,
+      "tier": "deep"
+    },
+    {
+      "name": "Perlmutter",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Perlmutter_(supercomputer)",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "QCDOC",
+      "aliases": [],
+      "desc": "supercomputer technology",
+      "url": "https://en.wikipedia.org/wiki/QCDOC",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "QCDPAX",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/QCDPAX",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "QPACE",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/QPACE",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "QPACE2",
+      "aliases": [],
+      "desc": "massively parallel and scalable supercomputer",
+      "url": "https://en.wikipedia.org/wiki/QPACE2",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "SGI Origin 3000",
+      "aliases": [],
+      "desc": "Supercomputer family manufactured by Silicon Graphics",
+      "url": "https://en.wikipedia.org/wiki/SGI_Origin_3000_and_Onyx_3000",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "Shaheen",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Shaheen_(supercomputer)",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Stallo (computer)",
+      "aliases": [],
+      "desc": "supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Stallo_(computer)",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Stone Soupercomputer",
+      "aliases": [],
+      "desc": "computer cluster built at the US Oak Ridge National Laboratory in the late 1990s",
+      "url": "https://en.wikipedia.org/wiki/Stone_Soupercomputer",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "Taipei-1",
+      "aliases": [],
+      "desc": "supercomputer owned by Nvidia, in Kaohsiung Software Park, Taiwan",
+      "url": "https://en.wikipedia.org/wiki/Taipei-1_(supercomputer)",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Taiwania 3",
+      "aliases": [],
+      "desc": "Taiwan made supercomputer",
+      "url": "https://en.wikipedia.org/wiki/Taiwania_3",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "Yahoo M45",
+      "aliases": [],
+      "desc": "supercomputing cluster",
+      "url": "https://en.wikipedia.org/wiki/Yahoo_M45",
+      "rank": 132,
+      "tier": "deep"
+    }
+  ]
+}

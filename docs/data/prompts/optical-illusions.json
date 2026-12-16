@@ -1,0 +1,431 @@
+{
+  "id": "optical-illusions",
+  "prompt": "Name an optical illusion",
+  "topic": "Weird Science",
+  "answers": [
+    {
+      "name": "pareidolia",
+      "aliases": [],
+      "desc": "psychological effect of observing human faces in inanimate objects",
+      "url": "https://en.wikipedia.org/wiki/Pareidolia",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Moon illusion",
+      "aliases": [],
+      "desc": "optical illusion which causes the Moon to appear larger near the horizon than it does higher up in the sky",
+      "url": "https://en.wikipedia.org/wiki/Moon_illusion",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Phi phenomenon",
+      "aliases": [],
+      "desc": "optical illusion of perceiving continuous motion between separate objects viewed rapidly in succession",
+      "url": "https://en.wikipedia.org/wiki/Phi_phenomenon",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "McGurk effect",
+      "aliases": [],
+      "desc": "perceptual phenomenon that occurs when the auditory component of one sound is paired with the visual component of another sound...",
+      "url": "https://en.wikipedia.org/wiki/McGurk_effect",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "checker shadow illusion",
+      "aliases": [],
+      "desc": "optical illusion published by Edward H. Adelson",
+      "url": "https://en.wikipedia.org/wiki/Checker_shadow_illusion",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Ebbinghaus illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Ebbinghaus_illusion",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Thatcher effect",
+      "aliases": [],
+      "desc": "optical illusion technique",
+      "url": "https://en.wikipedia.org/wiki/Thatcher_effect",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "persistence of vision",
+      "aliases": [],
+      "desc": "optical illusion that occurs when visual perception of an object does not cease for some time after the rays of light proceedin...",
+      "url": "https://en.wikipedia.org/wiki/Persistence_of_vision",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "foreshortening",
+      "aliases": [],
+      "desc": "visual effect or optical illusion that causes an object or distance to appear shorter than it actually is because it is angled...",
+      "url": "https://en.wikipedia.org/wiki/Foreshortening",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Müller-Lyer illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/M%C3%BCller-Lyer_illusion",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Jastrow illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Jastrow_illusion",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "stroboscopic effect",
+      "aliases": [],
+      "desc": "visual phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Stroboscopic_effect",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mach bands",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Mach_bands",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "forced perspective",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Forced_perspective",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zöllner illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Z%C3%B6llner_illusion",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wundt illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Wundt_illusion",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Beta movement",
+      "aliases": [],
+      "desc": "illusion of movement where two or more still images are combined by the brain into surmised motion",
+      "url": "https://en.wikipedia.org/wiki/Beta_movement",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "grid illusion",
+      "aliases": [],
+      "desc": "Optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Hermann_grid_illusion",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Troxler's fading",
+      "aliases": [],
+      "desc": "optical illusion affecting visual perception",
+      "url": "https://en.wikipedia.org/wiki/Troxler%27s_fading",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sander illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Sander_illusion",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "barberpole illusion",
+      "aliases": [],
+      "desc": "visual illusion",
+      "url": "https://en.wikipedia.org/wiki/Barberpole_illusion",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bezold effect",
+      "aliases": [],
+      "desc": "optical illusion that a color may appear different depending on its relation to adjacent colors",
+      "url": "https://en.wikipedia.org/wiki/Bezold_effect",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Orbison illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Orbison_illusion",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fraser spiral illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Fraser_spiral_illusion",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Benham's top",
+      "aliases": [],
+      "desc": "a toy that creates an optical illusion when it is turned",
+      "url": "https://en.wikipedia.org/wiki/Benham%27s_top",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "irradiation illusion",
+      "aliases": [],
+      "desc": "type oder illusion",
+      "url": "https://en.wikipedia.org/wiki/Irradiation_illusion",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "wagon-wheel effect",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Wagon-wheel_effect",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Delboeuf illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Delboeuf_illusion",
+      "rank": 28,
+      "tier": "rare"
+    },
+    {
+      "name": "Lunar X",
+      "aliases": [],
+      "desc": "clair-obscur effect in which light and shadow creates the appearance of a letter 'X' on the rim of the Blanchinus, La Caille an...",
+      "url": "https://en.wikipedia.org/wiki/Lunar_X",
+      "rank": 29,
+      "tier": "rare"
+    },
+    {
+      "name": "Cornsweet illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Cornsweet_illusion",
+      "rank": 30,
+      "tier": "rare"
+    },
+    {
+      "name": "McCollough effect",
+      "aliases": [],
+      "desc": "Human visual perception phenomenon",
+      "url": "https://en.wikipedia.org/wiki/McCollough_effect",
+      "rank": 31,
+      "tier": "rare"
+    },
+    {
+      "name": "Chubb illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Chubb_illusion",
+      "rank": 32,
+      "tier": "rare"
+    },
+    {
+      "name": "Ehrenstein illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Ehrenstein_illusion",
+      "rank": 33,
+      "tier": "rare"
+    },
+    {
+      "name": "White's illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/White%27s_illusion",
+      "rank": 34,
+      "tier": "rare"
+    },
+    {
+      "name": "Fechner color",
+      "aliases": [],
+      "desc": "illusion of color seen when looking at certain rapidly changing or moving black-and-white patterns",
+      "url": "https://en.wikipedia.org/wiki/Fechner_color_effect",
+      "rank": 35,
+      "tier": "rare"
+    },
+    {
+      "name": "vertical–horizontal illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Vertical%E2%80%93horizontal_illusion",
+      "rank": 36,
+      "tier": "rare"
+    },
+    {
+      "name": "Chromostereopsis",
+      "aliases": [],
+      "desc": "visual illusion whereby the impression of depth is conveyed in two-dimensional color images",
+      "url": "https://en.wikipedia.org/wiki/Chromostereopsis",
+      "rank": 37,
+      "tier": "rare"
+    },
+    {
+      "name": "flash lag illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Flash_lag_illusion",
+      "rank": 38,
+      "tier": "rare"
+    },
+    {
+      "name": "flashed face distortion effect",
+      "aliases": [],
+      "desc": "visual illusion",
+      "url": "https://en.wikipedia.org/wiki/Flashed_face_distortion_effect",
+      "rank": 39,
+      "tier": "rare"
+    },
+    {
+      "name": "Hollow-Face illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Hollow-Face_illusion",
+      "rank": 40,
+      "tier": "rare"
+    },
+    {
+      "name": "filling-in",
+      "aliases": [],
+      "desc": "Phenomena in vision",
+      "url": "https://en.wikipedia.org/wiki/Filling-in",
+      "rank": 41,
+      "tier": "rare"
+    },
+    {
+      "name": "Motion-induced blindness",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Motion-induced_blindness",
+      "rank": 42,
+      "tier": "rare"
+    },
+    {
+      "name": "watercolor illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Watercolor_illusion",
+      "rank": 43,
+      "tier": "rare"
+    },
+    {
+      "name": "Asahi Illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Asahi_illusion",
+      "rank": 44,
+      "tier": "deep"
+    },
+    {
+      "name": "neon color spreading",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Neon_color_spreading",
+      "rank": 45,
+      "tier": "deep"
+    },
+    {
+      "name": "Vista paradox",
+      "aliases": [],
+      "desc": "optical illusion in which an object seen through an aperture appears to shrink in apparent size as the observer approaches the...",
+      "url": "https://en.wikipedia.org/wiki/Vista_paradox",
+      "rank": 46,
+      "tier": "deep"
+    },
+    {
+      "name": "Bourdon illusion",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Bourdon_illusion",
+      "rank": 47,
+      "tier": "deep"
+    },
+    {
+      "name": "Bullseye Illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Bullseye_illusion",
+      "rank": 48,
+      "tier": "deep"
+    },
+    {
+      "name": "Globe effect",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Globe_effect",
+      "rank": 49,
+      "tier": "deep"
+    },
+    {
+      "name": "Koffka ring",
+      "aliases": [],
+      "desc": "geometric optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Koffka_ring",
+      "rank": 50,
+      "tier": "deep"
+    },
+    {
+      "name": "Scintillating grid illusion",
+      "aliases": [],
+      "desc": "optical illusion",
+      "url": "https://en.wikipedia.org/wiki/Scintillating_grid_illusion",
+      "rank": 51,
+      "tier": "deep"
+    },
+    {
+      "name": "Ternus illusion",
+      "aliases": [],
+      "desc": "illusion of apparent movement",
+      "url": "https://en.wikipedia.org/wiki/Ternus_illusion",
+      "rank": 52,
+      "tier": "deep"
+    },
+    {
+      "name": "Visual tilt effects",
+      "aliases": [],
+      "desc": "optical Illusion",
+      "url": "https://en.wikipedia.org/wiki/Visual_tilt_effects",
+      "rank": 53,
+      "tier": "deep"
+    }
+  ]
+}

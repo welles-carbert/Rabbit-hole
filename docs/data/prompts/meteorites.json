@@ -1,0 +1,1224 @@
+{
+  "id": "meteorites",
+  "prompt": "Name a famous meteorite",
+  "topic": "Weird Science",
+  "answers": [
+    {
+      "name": "Murchison meteorite",
+      "aliases": [],
+      "desc": "meteorite that fell in Murchison, Victoria, Australia.",
+      "url": "https://en.wikipedia.org/wiki/Murchison_meteorite",
+      "rank": 1,
+      "tier": "gem",
+      "fact": "Falling in Australia in 1969, it carried over 90 amino acids older than the Solar System."
+    },
+    {
+      "name": "Sylacauga meteorite",
+      "aliases": [],
+      "desc": "meteorite which broke into pieces over Alabama, one of which hit Ann Elizabeth Fowler Hodges",
+      "url": "https://en.wikipedia.org/wiki/Sylacauga_(meteorite)",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Allende meteorite",
+      "aliases": [],
+      "desc": "CV3 carbonaceous chondrite meteorite",
+      "url": "https://en.wikipedia.org/wiki/Allende_meteorite",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Willamette Meteorite",
+      "aliases": [],
+      "desc": "iron-nickel meteorite from the state of Oregon, largest found in North America",
+      "url": "https://en.wikipedia.org/wiki/Willamette_Meteorite",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Brahin",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Brahin_(meteorite)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Cape York meteorite",
+      "aliases": [],
+      "desc": "very large iron meteorite from Greenland",
+      "url": "https://en.wikipedia.org/wiki/Cape_York_meteorite",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Campo del Cielo",
+      "aliases": [],
+      "desc": "meteorite discovered in the province of Chaco, Argentina",
+      "url": "https://en.wikipedia.org/wiki/Campo_del_Cielo",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Ensisheim",
+      "aliases": [],
+      "desc": "Meteorite",
+      "url": "https://en.wikipedia.org/wiki/Ensisheim_meteorite",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Fukang",
+      "aliases": [],
+      "desc": "pallasite meteorite found near Fukang, China",
+      "url": "https://en.wikipedia.org/wiki/Fukang_meteorite",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Gibeon",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Gibeon_(meteorite)",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Kaidun meteorite",
+      "aliases": [],
+      "desc": "Meteorite found in Yemen",
+      "url": "https://en.wikipedia.org/wiki/Kaidun_meteorite",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Heat Shield Rock",
+      "aliases": [],
+      "desc": "basketball-sized iron-nickel meteorite found on Mars",
+      "url": "https://en.wikipedia.org/wiki/Heat_Shield_Rock",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "L'Aigle",
+      "aliases": [],
+      "desc": "meteorite fallen in April 1803",
+      "url": "https://en.wikipedia.org/wiki/L%27Aigle_(meteorite)",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Aarhus",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Aarhus_(meteorite)",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "El Ali meteorite",
+      "aliases": [],
+      "desc": "Somali meteorite",
+      "url": "https://en.wikipedia.org/wiki/El_Ali_meteorite",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Hraschina meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Hraschina_meteorite",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Krasnojarsk",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Krasnojarsk_(meteorite)",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Muonionalusta",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Muonionalusta",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Toluca meteorite",
+      "aliases": [],
+      "desc": "iron, coarse octahedite (IAB, Og)",
+      "url": "https://en.wikipedia.org/wiki/Toluca_(meteorite)",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Peekskill meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Peekskill_meteorite",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Albareto meteorite",
+      "aliases": [],
+      "desc": "olivine-hypersthene chondrite L4",
+      "url": "https://en.wikipedia.org/wiki/Albareto_(meteorite)",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Bench Crater meteorite",
+      "aliases": [],
+      "desc": "meteorite found on the Moon",
+      "url": "https://en.wikipedia.org/wiki/Bench_Crater_meteorite",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Chinga meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Chinga_meteorite",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Eagle Station meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Eagle_Station_meteorite",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Gao-Guenie meteorite",
+      "aliases": [],
+      "desc": "meteorite that fell in 1960",
+      "url": "https://en.wikipedia.org/wiki/Gao%E2%80%93Guenie_meteorite",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Hadley Rille meteorite",
+      "aliases": [],
+      "desc": "meteorite on the Moon",
+      "url": "https://en.wikipedia.org/wiki/Hadley_Rille_meteorite",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Mackinac Island meteorite",
+      "aliases": [],
+      "desc": "meteorite found on Mars",
+      "url": "https://en.wikipedia.org/wiki/Mackinac_Island_meteorite",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Mbosi meteorite",
+      "aliases": [],
+      "desc": "meteorite in Tanzania",
+      "url": "https://en.wikipedia.org/wiki/Mbosi_meteorite",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Sutter's Mill meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Sutter%27s_Mill_meteorite",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Yardymly meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Yardymly_(meteorite)",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Agen",
+      "aliases": [],
+      "desc": "meteorite landing on Earth",
+      "url": "https://en.wikipedia.org/wiki/Agen_(meteorite)",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Erg Chech 002",
+      "aliases": [],
+      "desc": "ancient meteorite discovered in the Erg Chech region of Algeria",
+      "url": "https://en.wikipedia.org/wiki/Erg_Chech_002",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Imilac",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Imilac",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Itqiy meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Itqiy_meteorite",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Neuschwanstein",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Neuschwanstein_(meteorite)",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Northwest Africa 7325",
+      "aliases": [],
+      "desc": "First meteorite believed to have originated from Mercury. Found in a marketplace in Erfoud, Morocco in 2012",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Africa_7325",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Old Woman meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Old_Woman_meteorite",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shelter Island meteorite",
+      "aliases": [],
+      "desc": "meteorite on Mars",
+      "url": "https://en.wikipedia.org/wiki/Shelter_Island_meteorite",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tenham meteorite",
+      "aliases": [],
+      "desc": "chondritic meteorite that fell in 1879 in a remote area of Australia near the Tenham station, South Gregory, in western Queensland",
+      "url": "https://en.wikipedia.org/wiki/Tenham_(meteorite)",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Akbarpur",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Akbarpur_(meteorite)",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Allegan",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Allegan_(meteorite)",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Angra dos Reis meteorite",
+      "aliases": [],
+      "desc": "meteorite found in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Angra_dos_Reis_meteorite",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Anlong",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Anlong_(meteorite)",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Avanhandava",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Avanhandava_(meteorite)",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elbogen",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Elbogen_(meteorite)",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Esquel",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Esquel_(meteorite)",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Goose Lake meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Goose_Lake_meteorite",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Karoonda meteorite",
+      "aliases": [],
+      "desc": "1930 South Australian meteorite",
+      "url": "https://en.wikipedia.org/wiki/Karoonda_meteorite",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kesen meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Kesen_meteorite",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mineo",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Mineo_(meteorite)",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Park Forest",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Park_Forest_(meteorite)",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Patos de Minas",
+      "aliases": [],
+      "desc": "meteorite found in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Patos_de_Minas_(meteorite)",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Weston meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Weston_meteorite",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Winona meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Winona_meteorite",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zabrodje",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Zabrodje_meteorite",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adzhi-Bogdo",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Adzhi-Bogdo",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Andura",
+      "aliases": [],
+      "desc": "human settlement in India",
+      "url": "https://en.wikipedia.org/wiki/Andura_meteorite",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Angers",
+      "aliases": [],
+      "desc": "meteorite fallen in June 1822 in France",
+      "url": "https://en.wikipedia.org/wiki/Angers_(meteorite)",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Appley Bridge",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Appley_Bridge_meteorite",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brachina meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Brachina_meteorite",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brenham",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Brenham_(meteorite)",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Buzzard Coulee meteorite",
+      "aliases": [],
+      "desc": "November 20, 2008 Canadian meteorites",
+      "url": "https://en.wikipedia.org/wiki/Buzzard_Coulee_meteorite",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kainsaz meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Kainsaz_meteorite",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Omolon",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Omolon_(meteorite)",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ornans",
+      "aliases": [],
+      "desc": "carbonaceous chondrite",
+      "url": "https://en.wikipedia.org/wiki/Ornans_(meteorite)",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Richardton meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Richardton_meteorite",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Winchcombe meteorite",
+      "aliases": [],
+      "desc": "meteorite that hit England in 2021",
+      "url": "https://en.wikipedia.org/wiki/Winchcombe_meteorite",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wold Cottage",
+      "aliases": [],
+      "desc": "meteorite that fell in 1795 nesr Wold Cottage farm",
+      "url": "https://en.wikipedia.org/wiki/Wold_Cottage_meteorite",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adhi Kot",
+      "aliases": [],
+      "desc": "meteorite landing on Earth",
+      "url": "https://en.wikipedia.org/wiki/Adhi_Kot_(meteorite)",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Alais",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Alais_meteorite",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ambapur Nagla",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Ambapur_Nagla_meteorite",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Annaheim meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Annaheim_meteorite",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arbol Solo",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Arbol_Solo_(meteorite)",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Assisi",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Assisi_(meteorite)",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bassikounou Meteorite",
+      "aliases": [],
+      "desc": "meteorite that fell in 2006 in Mauritania",
+      "url": "https://en.wikipedia.org/wiki/Bassikounou_meteorite",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bear Creek",
+      "aliases": [],
+      "desc": "meteorite found in the United States",
+      "url": "https://en.wikipedia.org/wiki/Bear_Creek_(meteorite)",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bovedy",
+      "aliases": [],
+      "desc": "meteorite that impacted Northern Ireland",
+      "url": "https://en.wikipedia.org/wiki/Bovedy_(meteorite)",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Braunschweig",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Braunschweig_meteorite",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Chinguetti meteorite",
+      "aliases": [],
+      "desc": "1916 alleged stony-iron mesosiderite find near Chinguetti, Mauritania",
+      "url": "https://en.wikipedia.org/wiki/Chinguetti_meteorite",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "Claxton meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Claxton_meteorite",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Coahuila meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Coahuila_meteorite",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Gancedo Meteorite",
+      "aliases": [],
+      "desc": "Meteorite that fell in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Gancedo_(meteorite)",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Gebel Kamil",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Gebel_Kamil_(meteorite)",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Grant meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Grant_meteorite",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Homestead",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Homestead_(meteorite)",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Ivuna",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Ivuna_meteorite",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "Khatyrka meteorite",
+      "aliases": [],
+      "desc": "CV3 carbonaceous chondrite meteorite in Russia",
+      "url": "https://en.wikipedia.org/wiki/Khatyrka_meteorite",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Lake Murray Meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Lake_Murray_meteorite",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Middlesbrough meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Middlesbrough_meteorite",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Monte Milone (meteorite)",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Monte_Milone_(meteorite)",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Norton County meteorite",
+      "aliases": [],
+      "desc": "aubrite, brecciated meteorite",
+      "url": "https://en.wikipedia.org/wiki/Norton_County_(meteorite)",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "Novato meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Novato_meteorite",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Oesel meteorite",
+      "aliases": [],
+      "desc": "meteorite in Estonia",
+      "url": "https://en.wikipedia.org/wiki/Oesel_meteorite",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "Padvarninkai",
+      "aliases": [],
+      "desc": "meteorite in Lithuania",
+      "url": "https://en.wikipedia.org/wiki/Padvarninkai_meteorite",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "Qidong",
+      "aliases": [],
+      "desc": "meteorite that fell in Qidong, Jiangsu in 1982",
+      "url": "https://en.wikipedia.org/wiki/Qidong_(meteorite)",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Santa Rosa de Viterbo Meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Santa_Rosa_de_Viterbo_meteorite",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Seymchan",
+      "aliases": [],
+      "desc": "meteorite found in 1967 in Russia",
+      "url": "https://en.wikipedia.org/wiki/Seymchan_(meteorite)",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Springwater meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Springwater_meteorite",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "Tucson ring meteorite",
+      "aliases": [],
+      "desc": "iron meteorite",
+      "url": "https://en.wikipedia.org/wiki/Tucson_Ring_meteorite",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "Wedderburn meteorite",
+      "aliases": [],
+      "desc": "iron meteorite discovered in 1951 in Victoria, Australia",
+      "url": "https://en.wikipedia.org/wiki/Wedderburn_meteorite",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "Yamato 691",
+      "aliases": [],
+      "desc": "enstatite chondrite, meteorite found in Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Yamato_691",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "Zaisho",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Zaisho",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "Žemaitkiemis meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/%C5%BDemaitkiemis_meteorite",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Aletai meteorite",
+      "aliases": [],
+      "desc": "large iron meteorite from China",
+      "url": "https://en.wikipedia.org/wiki/Aletai_meteorite",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "Ankober",
+      "aliases": [],
+      "desc": "meteorite found in Ethiopia",
+      "url": "https://en.wikipedia.org/wiki/Ankober_(meteorite)",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "Archie",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Archie_(meteorite)",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "Arroyo Aguiar",
+      "aliases": [],
+      "desc": "meteorite found in Santa Fe, Argentina",
+      "url": "https://en.wikipedia.org/wiki/Arroyo_Aguiar_(meteorite)",
+      "rank": 107,
+      "tier": "rare"
+    },
+    {
+      "name": "Atoka meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Atoka_meteorite",
+      "rank": 108,
+      "tier": "rare"
+    },
+    {
+      "name": "Auckland meteorite",
+      "aliases": [],
+      "desc": "2004 meteorite in New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Auckland_(meteorite)",
+      "rank": 109,
+      "tier": "rare"
+    },
+    {
+      "name": "Beardsley",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Beardsley_meteorite",
+      "rank": 110,
+      "tier": "rare"
+    },
+    {
+      "name": "Benton meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Benton_meteorite",
+      "rank": 111,
+      "tier": "rare"
+    },
+    {
+      "name": "Blithfield meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Blithfield_meteorite",
+      "rank": 112,
+      "tier": "rare"
+    },
+    {
+      "name": "Chergach",
+      "aliases": [],
+      "desc": "meteorite found in Mali",
+      "url": "https://en.wikipedia.org/wiki/Chergach",
+      "rank": 113,
+      "tier": "rare"
+    },
+    {
+      "name": "Cranbourne meteorite",
+      "aliases": [],
+      "desc": "second largest meteorite found in Australia",
+      "url": "https://en.wikipedia.org/wiki/Cranbourne_meteorite",
+      "rank": 114,
+      "tier": "rare"
+    },
+    {
+      "name": "D'Orbigny meteorite",
+      "aliases": [],
+      "desc": "angrite, volcanic meteorite",
+      "url": "https://en.wikipedia.org/wiki/D%27Orbigny_meteorite",
+      "rank": 115,
+      "tier": "rare"
+    },
+    {
+      "name": "Huckitta",
+      "aliases": [],
+      "desc": "meteorite found in Northern Territory, Australia",
+      "url": "https://en.wikipedia.org/wiki/Huckitta_(meteorite)",
+      "rank": 116,
+      "tier": "rare"
+    },
+    {
+      "name": "Jodzie",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Jodzie",
+      "rank": 117,
+      "tier": "rare"
+    },
+    {
+      "name": "Kaba meteorite",
+      "aliases": [],
+      "desc": "Meteorite that hit Kaba, Hungary in 1857",
+      "url": "https://en.wikipedia.org/wiki/Kaba_meteorite",
+      "rank": 118,
+      "tier": "rare"
+    },
+    {
+      "name": "Moss meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Moss_meteorite",
+      "rank": 119,
+      "tier": "rare"
+    },
+    {
+      "name": "Northwest Africa 3009",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Africa_3009",
+      "rank": 120,
+      "tier": "rare"
+    },
+    {
+      "name": "Paragould meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Paragould_meteorite",
+      "rank": 121,
+      "tier": "rare"
+    },
+    {
+      "name": "Pavlovka",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Pavlovka_(meteorite)",
+      "rank": 122,
+      "tier": "rare"
+    },
+    {
+      "name": "Peace River meteorite",
+      "aliases": [],
+      "desc": "hypersthene-olivine chondrite",
+      "url": "https://en.wikipedia.org/wiki/Peace_River_(meteorite)",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "Santa Vitoria do Palmar meteorite",
+      "aliases": [],
+      "desc": "meteorite found in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Santa_Vitoria_do_Palmar_meteorite",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "Serra Pelada",
+      "aliases": [],
+      "desc": "meteorite found in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Serra_Pelada_(meteorite)",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "St-Robert meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/St-Robert_meteorite",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "Tamdakht meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Tamdakht_meteorite",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "Vermillion meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Vermillion_meteorite",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "2026 Koblenz meteor",
+      "aliases": [],
+      "desc": "meteor fireball in Germany",
+      "url": "https://en.wikipedia.org/wiki/2026_Koblenz_meteor",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "Ackerly meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Ackerly_meteorite",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Bunburra Rockhole",
+      "aliases": [],
+      "desc": "meteorite found in South Australia",
+      "url": "https://en.wikipedia.org/wiki/Bunburra_Rockhole_(meteorite)",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "Charlottetown meteorite",
+      "aliases": [],
+      "desc": "meteorite fall in Prince Edward Island, Canada",
+      "url": "https://en.wikipedia.org/wiki/Charlottetown_meteorite",
+      "rank": 132,
+      "tier": "deep"
+    },
+    {
+      "name": "Dimmitt (meteorite)",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Dimmitt_(meteorite)",
+      "rank": 133,
+      "tier": "deep"
+    },
+    {
+      "name": "Dingle Dell Meteorite",
+      "aliases": [],
+      "desc": "meteorite found in Western Australia",
+      "url": "https://en.wikipedia.org/wiki/Dingle_Dell_meteorite",
+      "rank": 134,
+      "tier": "deep"
+    },
+    {
+      "name": "Faith",
+      "aliases": [],
+      "desc": "meteorite found in the United States",
+      "url": "https://en.wikipedia.org/wiki/Faith_(meteorite)",
+      "rank": 135,
+      "tier": "deep"
+    },
+    {
+      "name": "Lac Dodon",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Lac_Dodon",
+      "rank": 136,
+      "tier": "deep"
+    },
+    {
+      "name": "Loreto",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Loreto_(meteorite)",
+      "rank": 137,
+      "tier": "deep"
+    },
+    {
+      "name": "Marilia",
+      "aliases": [],
+      "desc": "meteorite found in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Mar%C3%ADlia_(meteorite)",
+      "rank": 138,
+      "tier": "deep"
+    },
+    {
+      "name": "Maryborough meteorite",
+      "aliases": [],
+      "desc": "meteorite found in Victoria, Australia",
+      "url": "https://en.wikipedia.org/wiki/Maryborough_meteorite",
+      "rank": 139,
+      "tier": "deep"
+    },
+    {
+      "name": "Mason Gully",
+      "aliases": [],
+      "desc": "meteorite found in Western Australia",
+      "url": "https://en.wikipedia.org/wiki/Mason_Gully",
+      "rank": 140,
+      "tier": "deep"
+    },
+    {
+      "name": "Murray",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Murray_meteorite",
+      "rank": 141,
+      "tier": "deep"
+    },
+    {
+      "name": "Northwest Africa 11789",
+      "aliases": [],
+      "desc": "meteorite found in Mauritania",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Africa_11789",
+      "rank": 142,
+      "tier": "deep"
+    },
+    {
+      "name": "Northwest Africa 16788",
+      "aliases": [],
+      "desc": "meteorite found in Niger",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Africa_16788",
+      "rank": 143,
+      "tier": "deep"
+    },
+    {
+      "name": "Northwest Africa 801",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Africa_801",
+      "rank": 144,
+      "tier": "deep"
+    },
+    {
+      "name": "Ogi",
+      "aliases": [],
+      "desc": "Meteorite",
+      "url": "https://en.wikipedia.org/wiki/Ogi_(meteorite)",
+      "rank": 145,
+      "tier": "deep"
+    },
+    {
+      "name": "Ourique (meteorite)",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Ourique_(meteorite)",
+      "rank": 146,
+      "tier": "deep"
+    },
+    {
+      "name": "Pallasovka",
+      "aliases": [],
+      "desc": "pallasite meteorite",
+      "url": "https://en.wikipedia.org/wiki/Pallasovka_(meteorite)",
+      "rank": 147,
+      "tier": "deep"
+    },
+    {
+      "name": "São Julião de Moreira",
+      "aliases": [],
+      "desc": "meteorite discovered in Portugal",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Juli%C3%A3o_de_Moreira_(meteorite)",
+      "rank": 148,
+      "tier": "deep"
+    },
+    {
+      "name": "Strathmore meteorite",
+      "aliases": [],
+      "desc": "meteorite landed in Perthshire in 1917",
+      "url": "https://en.wikipedia.org/wiki/Strathmore_meteorite",
+      "rank": 149,
+      "tier": "deep"
+    },
+    {
+      "name": "Sulagiri",
+      "aliases": [],
+      "desc": "meteorite found in India",
+      "url": "https://en.wikipedia.org/wiki/Sulagiri_(meteorite)",
+      "rank": 150,
+      "tier": "deep"
+    },
+    {
+      "name": "Tlacotepec meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Tlacotepec_meteorite",
+      "rank": 151,
+      "tier": "deep"
+    },
+    {
+      "name": "Varre-Sai meteorite",
+      "aliases": [],
+      "desc": "meteorite",
+      "url": "https://en.wikipedia.org/wiki/Varre-Sai_meteorite",
+      "rank": 152,
+      "tier": "deep"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "ancient-pyramids",
+  "prompt": "Name an ancient pyramid",
+  "topic": "Mysteries",
+  "answers": [
+    {
+      "name": "Tomb of Askia",
+      "aliases": [],
+      "desc": "tomb in Gao, Mali",
+      "url": "https://en.wikipedia.org/wiki/Tomb_of_Askia",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Pyramid of Khafre",
+      "aliases": [],
+      "desc": "smooth-sided pyramid in Giza, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Pyramid of the Sun",
+      "aliases": [],
+      "desc": "Mesoamerica structure in Teotihuacan, first built in 100 CE",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Louvre Pyramid",
+      "aliases": [],
+      "desc": "glass and metal pyramid in the main courtyard of the Louvre Palace",
+      "url": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Temple of Kukulcan",
+      "aliases": [],
+      "desc": "pyramid in Chichén Itzá",
+      "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Bosnian pyramid claims",
+      "aliases": [],
+      "desc": "a pseudoarchaeological notion in Bosnia and Herzegovina",
+      "url": "https://en.wikipedia.org/wiki/Bosnian_pyramid_claims",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Pyramid of Cestius",
+      "aliases": [],
+      "desc": "Ancient pyramid in Rome, Italy, near the Porta San Paolo and the Protestant Cemetery",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Cestius",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Pyramid of the Moon",
+      "aliases": [],
+      "desc": "second largest pyramid in Teotihuacan (Mexico), built by a Mesoamerican culture",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Moon",
+      "rank": 8,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Templo Mayor",
+      "aliases": [],
+      "desc": "main Temple of Tenochtitlan",
+      "url": "https://en.wikipedia.org/wiki/Templo_Mayor",
+      "rank": 9,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Great Pyramid of Cholula",
+      "aliases": [],
+      "desc": "huge complex located in Cholula, Puebla, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula",
+      "rank": 10,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pyramid of Tirana",
+      "aliases": [],
+      "desc": "building in Tirana",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Tirana",
+      "rank": 11,
+      "tier": "uncommon"
+    },
+    {
+      "name": "White Pyramid",
+      "aliases": [],
+      "desc": "smooth-sided pyramid",
+      "url": "https://en.wikipedia.org/wiki/White_Pyramid",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Huaca de la Luna",
+      "aliases": [],
+      "desc": "archaeological site in Peru",
+      "url": "https://en.wikipedia.org/wiki/Huaca_de_la_Luna",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pyramid of the Magician",
+      "aliases": [],
+      "desc": "Mayan pyramid in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Elliniko pyramid",
+      "aliases": [],
+      "desc": "pyramidal structure in Argolida, Greece",
+      "url": "https://en.wikipedia.org/wiki/Greek_pyramids",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Huaca Rajada",
+      "aliases": [],
+      "desc": "archaeological site in northern Peru",
+      "url": "https://en.wikipedia.org/wiki/Huaca_Rajada",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pyramide van Austerlitz",
+      "aliases": [],
+      "desc": "pyramid in Woudenberg, the Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Austerlitz",
+      "rank": 17,
+      "tier": "rare"
+    },
+    {
+      "name": "Karlsruhe Pyramid",
+      "aliases": [],
+      "desc": "tomb in Germany",
+      "url": "https://en.wikipedia.org/wiki/Karlsruhe_Pyramid",
+      "rank": 18,
+      "tier": "rare"
+    },
+    {
+      "name": "Akapana",
+      "aliases": [],
+      "desc": "terraced platform mound of the Tiwanaku culture",
+      "url": "https://en.wikipedia.org/wiki/Akapana",
+      "rank": 19,
+      "tier": "rare"
+    },
+    {
+      "name": "Castillo de Teayo",
+      "aliases": [],
+      "desc": "fortification",
+      "url": "https://en.wikipedia.org/wiki/Castillo_de_Teayo_(Mesoamerican_site)",
+      "rank": 20,
+      "tier": "rare"
+    },
+    {
+      "name": "Meta Romuli",
+      "aliases": [],
+      "desc": "former monument in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Meta_Romuli",
+      "rank": 21,
+      "tier": "rare"
+    },
+    {
+      "name": "French pyramids",
+      "aliases": [],
+      "desc": "monument in France",
+      "url": "https://en.wikipedia.org/wiki/Falicon_pyramid",
+      "rank": 22,
+      "tier": "rare"
+    },
+    {
+      "name": "Kamouh el Hermel",
+      "aliases": [],
+      "desc": "archaeological site in Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Kamouh_el_Hermel",
+      "rank": 23,
+      "tier": "rare"
+    },
+    {
+      "name": "Huaca Huallamarca",
+      "aliases": [],
+      "desc": "cultural heritage site in Peru",
+      "url": "https://en.wikipedia.org/wiki/Huaca_Huallamarca",
+      "rank": 24,
+      "tier": "rare"
+    },
+    {
+      "name": "Ballandean Pyramid",
+      "aliases": [],
+      "desc": "stone pyramid near Ballandean, Queensland, Australia",
+      "url": "https://en.wikipedia.org/wiki/Ballandean_Pyramid",
+      "rank": 25,
+      "tier": "rare"
+    },
+    {
+      "name": "Ha! Ha! Pyramid",
+      "aliases": [],
+      "desc": "art monument in Quebec",
+      "url": "https://en.wikipedia.org/wiki/Ha!_Ha!_Pyramid",
+      "rank": 26,
+      "tier": "deep"
+    },
+    {
+      "name": "Howard Mausoleum",
+      "aliases": [],
+      "desc": "pyramidal tomb near Arklow, County Wicklow, Ireland",
+      "url": "https://en.wikipedia.org/wiki/Howard_Mausoleum",
+      "rank": 27,
+      "tier": "deep"
+    },
+    {
+      "name": "Hunt's Tomb",
+      "aliases": [],
+      "desc": "tomb of former governor of Arizona, United States",
+      "url": "https://en.wikipedia.org/wiki/Hunt%27s_Tomb",
+      "rank": 28,
+      "tier": "deep"
+    },
+    {
+      "name": "Ngundeng Pyramid",
+      "aliases": [],
+      "desc": "Pyramid in Nuerland (1870-1928)",
+      "url": "https://en.wikipedia.org/wiki/Ngundeng_Pyramid",
+      "rank": 29,
+      "tier": "deep"
+    },
+    {
+      "name": "Summum Pyramid",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Summum_Pyramid",
+      "rank": 30,
+      "tier": "deep"
+    },
+    {
+      "name": "The Point",
+      "aliases": [],
+      "desc": "entertainment complex and former movie theater in Milton Keynes, England, United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/The_Point,_Milton_Keynes",
+      "rank": 31,
+      "tier": "deep"
+    }
+  ]
+}

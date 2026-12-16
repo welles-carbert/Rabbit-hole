@@ -1,0 +1,3207 @@
+{
+  "id": "stone-circles",
+  "prompt": "Name a famous archaeological site",
+  "topic": "Mysteries",
+  "answers": [
+    {
+      "name": "Machu Picchu",
+      "aliases": [],
+      "desc": "15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Colosseum",
+      "aliases": [],
+      "desc": "ancient Roman amphitheatre, a landmark of Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Colosseum",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Angkor Wat",
+      "aliases": [],
+      "desc": "Hindu-Buddhist temple complex in Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Angkor_Wat",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Stonehenge",
+      "aliases": [],
+      "desc": "Neolithic henge monument in Amesbury, Wiltshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Stonehenge",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Babylon",
+      "aliases": [],
+      "desc": "capital city of Babylonia and an archaeological site in modern-day Iraq",
+      "url": "https://en.wikipedia.org/wiki/Babylon",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Great Pyramid of Giza",
+      "aliases": [],
+      "desc": "oldest and largest of the three pyramids in the Giza Necropolis; one of the seven ancient wonders of the world",
+      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Pompeii",
+      "aliases": [],
+      "desc": "ancient Roman city near modern Naples, Italy",
+      "url": "https://en.wikipedia.org/wiki/Pompeii",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Petra",
+      "aliases": [],
+      "desc": "ancient rock-cut historical city in Jordan",
+      "url": "https://en.wikipedia.org/wiki/Petra",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Chichen Itza",
+      "aliases": [],
+      "desc": "pre-Columbian Maya city in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Chichen_Itza",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Palmyra",
+      "aliases": [],
+      "desc": "ancient city in Homs Governorate, Syria",
+      "url": "https://en.wikipedia.org/wiki/Palmyra",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Borobudur",
+      "aliases": [],
+      "desc": "Buddhist temple in Java, Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Borobudur",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Persepolis",
+      "aliases": [],
+      "desc": "ancient city in Marvdasht County, Iranian national heritage site and World heritage site",
+      "url": "https://en.wikipedia.org/wiki/Persepolis",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Abu Simbel",
+      "aliases": [],
+      "desc": "UNESCO World Heritage Site in southern Egypt",
+      "url": "https://en.wikipedia.org/wiki/Abu_Simbel",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Samarra",
+      "aliases": [],
+      "desc": "city in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Samarra",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Terracotta Army",
+      "aliases": [],
+      "desc": "collection of ancient Chinese military statues",
+      "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Angkor",
+      "aliases": [],
+      "desc": "former capital city; region of Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Angkor",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Valley of the Kings",
+      "aliases": [],
+      "desc": "necropolis in ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Baalbek",
+      "aliases": [],
+      "desc": "city in Baalbek-Hermel, Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Baalbek",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Tower of London",
+      "aliases": [],
+      "desc": "castle in central London, United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Tower_of_London",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Buddhas of Bamiyan",
+      "aliases": [],
+      "desc": "sculptures in Afghanistan before 2001",
+      "url": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Nineveh",
+      "aliases": [],
+      "desc": "ancient Assyrian city, capital of the Neo-Assyrian Empire",
+      "url": "https://en.wikipedia.org/wiki/Nineveh",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Ur",
+      "aliases": [],
+      "desc": "ancient Mesopotamian city-state",
+      "url": "https://en.wikipedia.org/wiki/Ur",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Byblos",
+      "aliases": [],
+      "desc": "Mediterranean city in the Mount Lebanon Governorate, Lebanon, a main Canaanite-Phoenician city",
+      "url": "https://en.wikipedia.org/wiki/Byblos",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "The Great Sphinx",
+      "aliases": [],
+      "desc": "ancient Egyptian monumental sculpture",
+      "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Western Wall",
+      "aliases": [],
+      "desc": "holy site of Judaism in Jerusalem",
+      "url": "https://en.wikipedia.org/wiki/Western_Wall",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Thebes",
+      "aliases": [],
+      "desc": "ancient Egyptian city",
+      "url": "https://en.wikipedia.org/wiki/Thebes,_Egypt",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Anuradhapura",
+      "aliases": [],
+      "desc": "city in North Central Province, Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Anuradhapura",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Assur",
+      "aliases": [],
+      "desc": "archaeological site in Iraq, former capital of Assyria",
+      "url": "https://en.wikipedia.org/wiki/Assur",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Bagan",
+      "aliases": [],
+      "desc": "ancient city in Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Bagan",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Susa",
+      "aliases": [],
+      "desc": "ancient city in Iran, World Heritage site in Iran",
+      "url": "https://en.wikipedia.org/wiki/Susa",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "moai",
+      "aliases": [],
+      "desc": "monolithic humanoid figures",
+      "url": "https://en.wikipedia.org/wiki/Moai",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Teotihuacan",
+      "aliases": [],
+      "desc": "ancient Mesoamerican city",
+      "url": "https://en.wikipedia.org/wiki/Teotihuacan",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Ellora Caves",
+      "aliases": [],
+      "desc": "ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India",
+      "url": "https://en.wikipedia.org/wiki/Ellora_Caves",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Harappa",
+      "aliases": [],
+      "desc": "archaeological site in Punjab, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Harappa",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Minaret of Jam",
+      "aliases": [],
+      "desc": "minaret in Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Minaret_of_Jam",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Ctesiphon",
+      "aliases": [],
+      "desc": "capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq",
+      "url": "https://en.wikipedia.org/wiki/Ctesiphon",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Cyrene",
+      "aliases": [],
+      "desc": "ancient Greek and Roman city near present-day Shahhat, Libya",
+      "url": "https://en.wikipedia.org/wiki/Cyrene,_Libya",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Great Zimbabwe",
+      "aliases": [],
+      "desc": "ruined city in the south-eastern hills of Zimbabwe near Lake Mutirikwe and the town of Masvingo, was once the capital of the Ki...",
+      "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Taxila",
+      "aliases": [],
+      "desc": "archaeological site of the ancient Indian subcontinent, at Taxila, Punjab, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Taxila",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Tikal",
+      "aliases": [],
+      "desc": "ruins of major ancient Maya city",
+      "url": "https://en.wikipedia.org/wiki/Tikal",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Uruk",
+      "aliases": [],
+      "desc": "ancient city of Sumer and Babylonia",
+      "url": "https://en.wikipedia.org/wiki/Uruk",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Asyut",
+      "aliases": [],
+      "desc": "city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Asyut",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Miletus",
+      "aliases": [],
+      "desc": "ancient city of Ionia, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Miletus",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Nalanda mahavihara",
+      "aliases": [],
+      "desc": "ancient Hindu-Buddhist monastery in present-day Bihar, India",
+      "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Hattusa",
+      "aliases": [],
+      "desc": "capital of Hittite empire",
+      "url": "https://en.wikipedia.org/wiki/Hattusa",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Herculaneum",
+      "aliases": [],
+      "desc": "Roman town destroyed by eruption of Mount Vesuvius",
+      "url": "https://en.wikipedia.org/wiki/Herculaneum",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Masada",
+      "aliases": [],
+      "desc": "archaeological site in southeastern Israel",
+      "url": "https://en.wikipedia.org/wiki/Masada",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Merv",
+      "aliases": [],
+      "desc": "archaeological site in Turkmenistan",
+      "url": "https://en.wikipedia.org/wiki/Merv",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Roman Forum",
+      "aliases": [],
+      "desc": "Ancient Roman center of the city, a landmark of Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Roman_Forum",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Hampi",
+      "aliases": [],
+      "desc": "ancient and medieval monuments, a UNESCO World Heritage Site in Karnataka, India",
+      "url": "https://en.wikipedia.org/wiki/Hampi",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "Tassili n'Ajjer",
+      "aliases": [],
+      "desc": "Sandstone massif in Algeria’s central Sahara Desert",
+      "url": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Tiwanaku",
+      "aliases": [],
+      "desc": "archaeological site in Bolivia",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Leptis Magna",
+      "aliases": [],
+      "desc": "ancient city in modern Libya",
+      "url": "https://en.wikipedia.org/wiki/Leptis_Magna",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Platonic Academy",
+      "aliases": [],
+      "desc": "ancient philosophical, research and educative center, founded by Plato in Athens",
+      "url": "https://en.wikipedia.org/wiki/Platonic_Academy",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Aysén Region",
+      "aliases": [],
+      "desc": "administrative division of Chile",
+      "url": "https://en.wikipedia.org/wiki/Ays%C3%A9n_Region",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Capernaum",
+      "aliases": [],
+      "desc": "village at Lake Tiberias in the north of historical Judea, associated with Jesus",
+      "url": "https://en.wikipedia.org/wiki/Capernaum",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Chogha Zanbil",
+      "aliases": [],
+      "desc": "complex in Khuzestan Province, Iran",
+      "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Nazca Lines",
+      "aliases": [],
+      "desc": "large geoglyphs made in the soil of the Nazca Desert in Peru",
+      "url": "https://en.wikipedia.org/wiki/Nazca_lines",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Nippur",
+      "aliases": [],
+      "desc": "ancient city in modern day Iraq",
+      "url": "https://en.wikipedia.org/wiki/Nippur",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Karnak Temple Complex",
+      "aliases": [],
+      "desc": "ancient Egyptian temple complex",
+      "url": "https://en.wikipedia.org/wiki/Karnak",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Palenque",
+      "aliases": [],
+      "desc": "former Maya city state in southern Mexico",
+      "url": "https://en.wikipedia.org/wiki/Palenque",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Pasargadae",
+      "aliases": [],
+      "desc": "ancient city and archaeological site in Fars Province, Iranian national heritage site",
+      "url": "https://en.wikipedia.org/wiki/Pasargadae",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "Leshan Giant Buddha",
+      "aliases": [],
+      "desc": "monumental sculpture",
+      "url": "https://en.wikipedia.org/wiki/Leshan_Giant_Buddha",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Mogao Caves",
+      "aliases": [],
+      "desc": "caves in Dunhuang City, Gansu, China",
+      "url": "https://en.wikipedia.org/wiki/Mogao_Caves",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "Saqqara",
+      "aliases": [],
+      "desc": "village in Giza Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Saqqara",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "Chersonesus",
+      "aliases": [],
+      "desc": "ancient city in today's Sevastopol, Crimea",
+      "url": "https://en.wikipedia.org/wiki/Chersonesus",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "Abu Mena",
+      "aliases": [],
+      "desc": "town, monastery complex and Christian pilgrimage center in Late Antique Egypt. WHS#90",
+      "url": "https://en.wikipedia.org/wiki/Abu_Mena",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "Hatra",
+      "aliases": [],
+      "desc": "ancient city in northern Iraq",
+      "url": "https://en.wikipedia.org/wiki/Hatra",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Uxmal",
+      "aliases": [],
+      "desc": "pre-Columbian Maya city in Yucatán, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Uxmal",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "Bosra",
+      "aliases": [],
+      "desc": "town in Daraa, Syria",
+      "url": "https://en.wikipedia.org/wiki/Bosra",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Heliopolis",
+      "aliases": [],
+      "desc": "city of ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "Köneürgenç",
+      "aliases": [],
+      "desc": "city in Daşoguz Province, Turkménistan",
+      "url": "https://en.wikipedia.org/wiki/Konye-Urgench",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Palatine Hill",
+      "aliases": [],
+      "desc": "centremost of the seven hills of Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Palatine_Hill",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Mount Nemrut",
+      "aliases": [],
+      "desc": "mountain and UNESCO World Heritage Site in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Mount_Nemrut",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "Mesa Verde National Park",
+      "aliases": [],
+      "desc": "national park in Montezuma County, Colorado, United States",
+      "url": "https://en.wikipedia.org/wiki/Mesa_Verde_National_Park",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "Nimrud",
+      "aliases": [],
+      "desc": "ancient Assyrian city",
+      "url": "https://en.wikipedia.org/wiki/Nimrud",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "Epidaurus",
+      "aliases": [],
+      "desc": "ancient city in Argolis, Greece",
+      "url": "https://en.wikipedia.org/wiki/Epidaurus",
+      "rank": 77,
+      "tier": "common"
+    },
+    {
+      "name": "Timgad",
+      "aliases": [],
+      "desc": "Roman ruins in Algeria",
+      "url": "https://en.wikipedia.org/wiki/Timgad",
+      "rank": 78,
+      "tier": "common"
+    },
+    {
+      "name": "Ani",
+      "aliases": [],
+      "desc": "ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Ani",
+      "rank": 79,
+      "tier": "common"
+    },
+    {
+      "name": "Bhimbetka rock shelters",
+      "aliases": [],
+      "desc": "30,000+ years old archaeological World Heritage site in Madhya Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+      "rank": 80,
+      "tier": "common"
+    },
+    {
+      "name": "Hegra",
+      "aliases": [],
+      "desc": "Ancient settlement in Saudi Arabia",
+      "url": "https://en.wikipedia.org/wiki/Hegra",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Karakorum",
+      "aliases": [],
+      "desc": "first capital of the Mongol empire, established in 1220",
+      "url": "https://en.wikipedia.org/wiki/Karakorum",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Luxor Temple",
+      "aliases": [],
+      "desc": "ancient Egyptian temple",
+      "url": "https://en.wikipedia.org/wiki/Luxor_Temple",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sardis",
+      "aliases": [],
+      "desc": "ancient city in Anatolia, today an archaeological site at Sart, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Sardis",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amarna",
+      "aliases": [],
+      "desc": "Egyptian archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Amarna",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Edinburgh Castle",
+      "aliases": [],
+      "desc": "castle in Edinburgh, Scotland, UK",
+      "url": "https://en.wikipedia.org/wiki/Edinburgh_Castle",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thermopylae",
+      "aliases": [],
+      "desc": "ancient fortified passage in central Greece",
+      "url": "https://en.wikipedia.org/wiki/Thermopylae",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Abydos",
+      "aliases": [],
+      "desc": "city in ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Copán",
+      "aliases": [],
+      "desc": "maya archaeological site in western Honduras",
+      "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mari",
+      "aliases": [],
+      "desc": "ancient Sumerian and Amorite city",
+      "url": "https://en.wikipedia.org/wiki/Mari,_Syria",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Paestum",
+      "aliases": [],
+      "desc": "ancient Greek city in present-day village Paestum, Italy",
+      "url": "https://en.wikipedia.org/wiki/Paestum",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Djemila",
+      "aliases": [],
+      "desc": "archaeological site of ancient Cuicul in Algeria",
+      "url": "https://en.wikipedia.org/wiki/Dj%C3%A9mila",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pyramid of Djoser",
+      "aliases": [],
+      "desc": "Archeological site in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Trajan's Column",
+      "aliases": [],
+      "desc": "ancient Roman victory column, a landmark of Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Trajan%27s_Column",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Angkor Thom",
+      "aliases": [],
+      "desc": "archaeological site and Hindu empire in Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Angkor_Thom",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hierapolis",
+      "aliases": [],
+      "desc": "ancient city of Phrygia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Hierapolis",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Königsberg",
+      "aliases": [],
+      "desc": "historic capital of East Prussia, since 1945 Russian territory",
+      "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberg",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "L'Anse aux Meadows",
+      "aliases": [],
+      "desc": "archaeological site on the island of Newfoundland, Canada",
+      "url": "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lake Bled",
+      "aliases": [],
+      "desc": "lake in Slovenia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Bled",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mehrgarh",
+      "aliases": [],
+      "desc": "Neolithic archaeological site in Balochistan, Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Mehrgarh",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mỹ Sơn Sanctuary",
+      "aliases": [],
+      "desc": "Hindu temple complex in Vietnam",
+      "url": "https://en.wikipedia.org/wiki/M%E1%BB%B9_S%C6%A1n_Sanctuary",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Poggiomarino",
+      "aliases": [],
+      "desc": "Italian comune in the Province of Naples",
+      "url": "https://en.wikipedia.org/wiki/Poggiomarino",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tadrart Acacus",
+      "aliases": [],
+      "desc": "mountain range in the desert of the Ghat District in western Libya",
+      "url": "https://en.wikipedia.org/wiki/Acacus_Mountains",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tel Megiddo",
+      "aliases": [],
+      "desc": "site of an ancient city in northern Israel's Jezreel valley",
+      "url": "https://en.wikipedia.org/wiki/Tel_Megiddo",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tiryns",
+      "aliases": [],
+      "desc": "ancient city and archaeological site in Argolis, Greece",
+      "url": "https://en.wikipedia.org/wiki/Tiryns",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cahokia",
+      "aliases": [],
+      "desc": "archaeological site near East St. Louis, Illinois, USA",
+      "url": "https://en.wikipedia.org/wiki/Cahokia",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cavern of the Patriarchs",
+      "aliases": [],
+      "desc": "series of caves located in the heart of the old city of Hebron",
+      "url": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mystras",
+      "aliases": [],
+      "desc": "fortified medieval city in Laconia, Peloponnese, Greece",
+      "url": "https://en.wikipedia.org/wiki/Mystras",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Suwayda",
+      "aliases": [],
+      "desc": "city in Syria",
+      "url": "https://en.wikipedia.org/wiki/Suwayda",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Calakmul",
+      "aliases": [],
+      "desc": "Maya archaeological site in Campeche, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Calakmul",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chan Chan",
+      "aliases": [],
+      "desc": "archaeological site in Peru",
+      "url": "https://en.wikipedia.org/wiki/Chan_Chan",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Eridu",
+      "aliases": [],
+      "desc": "archaeological site in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Eridu",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nan Madol",
+      "aliases": [],
+      "desc": "ruined city of Federated States of Micronesesia",
+      "url": "https://en.wikipedia.org/wiki/Nan_Madol",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pella",
+      "aliases": [],
+      "desc": "capital of the ancient kingdom of Macedon",
+      "url": "https://en.wikipedia.org/wiki/Pella",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Preah Vihear Temple",
+      "aliases": [],
+      "desc": "Khmer Temple that has territorial conflict between Cambodia and Thailand",
+      "url": "https://en.wikipedia.org/wiki/Preah_Vihear",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pyramid of Khafre",
+      "aliases": [],
+      "desc": "smooth-sided pyramid in Giza, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tsodilo",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Tsodilo",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Circus Maximus",
+      "aliases": [],
+      "desc": "Ancient Roman circus in Rome",
+      "url": "https://en.wikipedia.org/wiki/Circus_Maximus",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hadrian's Villa",
+      "aliases": [],
+      "desc": "archaeological complex in Tivoli, Italy",
+      "url": "https://en.wikipedia.org/wiki/Hadrian%27s_Villa",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Halicarnassus",
+      "aliases": [],
+      "desc": "ancient Greek city in Caria, present day Bodrum in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Halicarnassus",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Postojna Cave",
+      "aliases": [],
+      "desc": "karst cave system in Slovenia",
+      "url": "https://en.wikipedia.org/wiki/Postojna_Cave",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Salt",
+      "aliases": [],
+      "desc": "city in Jordan",
+      "url": "https://en.wikipedia.org/wiki/As-Salt",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Birka",
+      "aliases": [],
+      "desc": "archaeological site on the island of Björkö in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Birka",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Monte Albán",
+      "aliases": [],
+      "desc": "pre-Columbian archaeological site in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Philippi",
+      "aliases": [],
+      "desc": "ancient city in eastern Macedonia, in the Edonis region",
+      "url": "https://en.wikipedia.org/wiki/Philippi",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qal’at al Bahrain",
+      "aliases": [],
+      "desc": "archaeological site in Bahrain",
+      "url": "https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qal'at Bani Hammad",
+      "aliases": [],
+      "desc": "fortified palatine city in Algeria",
+      "url": "https://en.wikipedia.org/wiki/Qal%27at_Bani_Hammad",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Quiriguá",
+      "aliases": [],
+      "desc": "ancient Maya archaeological site in south-eastern Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qumran",
+      "aliases": [],
+      "desc": "archaeological site in the Palestinian Authority, West Bank",
+      "url": "https://en.wikipedia.org/wiki/Qumran",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shahr-e Sukhteh",
+      "aliases": [],
+      "desc": "archaeological site in Sistan and Baluchistan Province, Iran",
+      "url": "https://en.wikipedia.org/wiki/Shahr-e_Sukhteh",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Takht-e Soleyman",
+      "aliases": [],
+      "desc": "archaeological site in Takab County, Iranian national heritage site",
+      "url": "https://en.wikipedia.org/wiki/Takht-e_Soleym%C4%81n",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arch of Constantine",
+      "aliases": [],
+      "desc": "triumphal arch in Rome",
+      "url": "https://en.wikipedia.org/wiki/Arch_of_Constantine",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ecbatana",
+      "aliases": [],
+      "desc": "ancient city that was the capital of the Median empire",
+      "url": "https://en.wikipedia.org/wiki/Ecbatana",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Erechtheion",
+      "aliases": [],
+      "desc": "ancient Greek temple on the north side of the Acropolis of Athens",
+      "url": "https://en.wikipedia.org/wiki/Erechtheion",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Naqsh-e Rustam",
+      "aliases": [],
+      "desc": "necropolis in Fars Province, Iranian national heritage site",
+      "url": "https://en.wikipedia.org/wiki/Naqsh-e_Rostam",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nisa",
+      "aliases": [],
+      "desc": "capital of Parthian Empire",
+      "url": "https://en.wikipedia.org/wiki/Nisa,_Turkmenistan",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pyramid of the Sun",
+      "aliases": [],
+      "desc": "Mesoamerica structure in Teotihuacan, first built in 100 CE",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sais",
+      "aliases": [],
+      "desc": "village in Gharbia Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Sais,_Egypt",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bethsaida",
+      "aliases": [],
+      "desc": "archaeological site in Israel",
+      "url": "https://en.wikipedia.org/wiki/Bethsaida",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cumae",
+      "aliases": [],
+      "desc": "ancient Roman city near Naples, Italy",
+      "url": "https://en.wikipedia.org/wiki/Cumae",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dahshur",
+      "aliases": [],
+      "desc": "village in Giza Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Dahshur",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ġgantija",
+      "aliases": [],
+      "desc": "megalithic temple complex from the Neolithic on the Mediterranean island of Gozo",
+      "url": "https://en.wikipedia.org/wiki/%C4%A0gantija",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Khirokitia",
+      "aliases": [],
+      "desc": "archaeological site in Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Khirokitia",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lothal",
+      "aliases": [],
+      "desc": "prominent city of the ancient Indus valley civilization (present-day Gujarat, India)",
+      "url": "https://en.wikipedia.org/wiki/Lothal",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maaloula",
+      "aliases": [],
+      "desc": "town near Damascus in Syria",
+      "url": "https://en.wikipedia.org/wiki/Maaloula",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Manbij",
+      "aliases": [],
+      "desc": "city in Aleppo Governorate, Syria",
+      "url": "https://en.wikipedia.org/wiki/Manbij",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ostia",
+      "aliases": [],
+      "desc": "ancient Roman city and colony",
+      "url": "https://en.wikipedia.org/wiki/Ostia_Antica",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pattadakal",
+      "aliases": [],
+      "desc": "World Heritage site with 7th and 8th century temples",
+      "url": "https://en.wikipedia.org/wiki/Pattadakal",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Skara Brae",
+      "aliases": [],
+      "desc": "Neolithic archaeological site in Scotland",
+      "url": "https://en.wikipedia.org/wiki/Skara_Brae",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tanis",
+      "aliases": [],
+      "desc": "village and ancient city in Sharqia Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Tanis",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aurelian Walls",
+      "aliases": [],
+      "desc": "historic line of walls built around the city of Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Aurelian_Walls",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dendera",
+      "aliases": [],
+      "desc": "village in Qena Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Dendera",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Esna",
+      "aliases": [],
+      "desc": "city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Esna",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Grand Palace",
+      "aliases": [],
+      "desc": "official residence of the King of Thailand since 1782",
+      "url": "https://en.wikipedia.org/wiki/Grand_Palace",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Independence Hall",
+      "aliases": [],
+      "desc": "historic building in Philadelphia, Pennsylvania, USA",
+      "url": "https://en.wikipedia.org/wiki/Independence_Hall",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kadesh",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Kadesh_(Syria)",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Plain of Jars",
+      "aliases": [],
+      "desc": "megalithic archaeological landscape in Laos, consisting of thousands of stone jars scattered around the upland valleys and the...",
+      "url": "https://en.wikipedia.org/wiki/Plain_of_Jars",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Shangdu",
+      "aliases": [],
+      "desc": "former summer capital of Kublai Khan's Yuan Dynasty",
+      "url": "https://en.wikipedia.org/wiki/Shangdu",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Takht-i-Bahi",
+      "aliases": [],
+      "desc": "archaeological site of an ancient Buddhist monastery in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Takht-i-Bahi",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Villa Romana del Casale",
+      "aliases": [],
+      "desc": "building in Piazza Armerina, Italy",
+      "url": "https://en.wikipedia.org/wiki/Villa_Romana_del_Casale",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yinxu",
+      "aliases": [],
+      "desc": "archeological site of the last capital of China's Shang dynasty",
+      "url": "https://en.wikipedia.org/wiki/Yinxu",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Abusir",
+      "aliases": [],
+      "desc": "village in Giza Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Abusir",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dead Cities",
+      "aliases": [],
+      "desc": "group of abandoned settlements in northwest Syria",
+      "url": "https://en.wikipedia.org/wiki/Dead_Cities",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dholavira",
+      "aliases": [],
+      "desc": "archaeological site in Kutch, Gujarat in western India",
+      "url": "https://en.wikipedia.org/wiki/Dholavira",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dur-Sharrukin",
+      "aliases": [],
+      "desc": "Assyrian capital in the time of Sargon II",
+      "url": "https://en.wikipedia.org/wiki/Dur-Sharrukin",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hypogeum of Ħal Saflieni",
+      "aliases": [],
+      "desc": "Neolithic subterranean structure in Malta",
+      "url": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jebel Barkal",
+      "aliases": [],
+      "desc": "mountain",
+      "url": "https://en.wikipedia.org/wiki/Jebel_Barkal",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Larsa",
+      "aliases": [],
+      "desc": "human settlement",
+      "url": "https://en.wikipedia.org/wiki/Larsa",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "M'zab",
+      "aliases": [],
+      "desc": "Valley in the north of Algerian Sahara, in the Ghardaïa province",
+      "url": "https://en.wikipedia.org/wiki/M%27zab",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Temple of Edfu",
+      "aliases": [],
+      "desc": "ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arwad",
+      "aliases": [],
+      "desc": "island in Syria",
+      "url": "https://en.wikipedia.org/wiki/Arwad",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Deir el-Bahari",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Deir_el-Bahari",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Isin",
+      "aliases": [],
+      "desc": "ancient city in Mesopotamia",
+      "url": "https://en.wikipedia.org/wiki/Isin",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joya de Cerén",
+      "aliases": [],
+      "desc": "archaeological site in La Libertad Department, El Salvador",
+      "url": "https://en.wikipedia.org/wiki/Joya_de_Cer%C3%A9n",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maya Ruins of Tulum",
+      "aliases": [],
+      "desc": "protected area in Quintana Roo, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Tulum",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Megalithic Temples of Malta",
+      "aliases": [],
+      "desc": "several prehistoric temples on the Maltese Islands",
+      "url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Napata",
+      "aliases": [],
+      "desc": "city",
+      "url": "https://en.wikipedia.org/wiki/Napata",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nicomedia",
+      "aliases": [],
+      "desc": "ancient city of Bithynia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Nicomedia",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pyramid of Menkaure",
+      "aliases": [],
+      "desc": "smallest of the three main Pyramids of Giza, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Seleucia",
+      "aliases": [],
+      "desc": "capital of the Seleucid Empire",
+      "url": "https://en.wikipedia.org/wiki/Seleucia",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Valley of the Queens",
+      "aliases": [],
+      "desc": "ancient Egyptian necropolis",
+      "url": "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ambohimanga",
+      "aliases": [],
+      "desc": "Royal hill and fortified royal settlement in Madagascar",
+      "url": "https://en.wikipedia.org/wiki/Ambohimanga",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Citadel of Salah Ed-Din",
+      "aliases": [],
+      "desc": "medieval castle in northwestern Syria",
+      "url": "https://en.wikipedia.org/wiki/Sahyun_Castle",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dazu Rock Carvings",
+      "aliases": [],
+      "desc": "rock carvings in Dazu, Chongqing, China",
+      "url": "https://en.wikipedia.org/wiki/Dazu_Rock_Carvings",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Golconda",
+      "aliases": [],
+      "desc": "fortified citadel and former city in central Hyderabad, Telangana, India",
+      "url": "https://en.wikipedia.org/wiki/Golconda",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kerkouane",
+      "aliases": [],
+      "desc": "archaeological site in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Kerkouane",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sippar",
+      "aliases": [],
+      "desc": "archaeological site in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Sippar",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sirmium",
+      "aliases": [],
+      "desc": "Roman and Byzantine city in Serbia",
+      "url": "https://en.wikipedia.org/wiki/Sirmium",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zhoukoudian Peking Man Site",
+      "aliases": [],
+      "desc": "archaeological site in Fangshan, Beijing, China",
+      "url": "https://en.wikipedia.org/wiki/Zhoukoudian_Peking_Man_Site",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Avebury",
+      "aliases": [],
+      "desc": "Neolithic henge monument in Wiltshire, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Avebury",
+      "rank": 190,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bayon",
+      "aliases": [],
+      "desc": "Khmer temple in Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Bayon",
+      "rank": 191,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bolghar Gord",
+      "aliases": [],
+      "desc": "Gord of Volga Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Bolghar",
+      "rank": 192,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brú na Bóinne",
+      "aliases": [],
+      "desc": "Neolithic monuments in County Meath, Ireland",
+      "url": "https://en.wikipedia.org/wiki/Br%C3%BA_na_B%C3%B3inne",
+      "rank": 193,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bubastis",
+      "aliases": [],
+      "desc": "archaeological site in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Bubastis",
+      "rank": 194,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Carchemish",
+      "aliases": [],
+      "desc": "ancient city in Turkey / Syria",
+      "url": "https://en.wikipedia.org/wiki/Carchemish",
+      "rank": 195,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chang'an",
+      "aliases": [],
+      "desc": "ancient capital and city of China",
+      "url": "https://en.wikipedia.org/wiki/Chang%27an",
+      "rank": 196,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chavin de Huantar",
+      "aliases": [],
+      "desc": "archaeological site in Peru",
+      "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar",
+      "rank": 197,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Colossi of Memnon",
+      "aliases": [],
+      "desc": "two Ancient Egyptian statues near Luxor",
+      "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon",
+      "rank": 198,
+      "tier": "uncommon"
+    },
+    {
+      "name": "iron pillar of Delhi",
+      "aliases": [],
+      "desc": "7.2 m pillar in the Qutb complex, Mehrauli, Delhi, India, erected in the 5th century CE",
+      "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+      "rank": 199,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ma'arrat Nu'man",
+      "aliases": [],
+      "desc": "City in Syria",
+      "url": "https://en.wikipedia.org/wiki/Maarat_al-Numan",
+      "rank": 200,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Tanbaly",
+      "aliases": [],
+      "desc": "archaeological site in Kazakhstan",
+      "url": "https://en.wikipedia.org/wiki/Tanbaly",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Umma",
+      "aliases": [],
+      "desc": "ancient Human Settlement",
+      "url": "https://en.wikipedia.org/wiki/Umma",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Vaishali",
+      "aliases": [],
+      "desc": "ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant e...",
+      "url": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Verona Arena",
+      "aliases": [],
+      "desc": "Roman amphitheatre in Verona, Italy",
+      "url": "https://en.wikipedia.org/wiki/Verona_Arena",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Akhmim",
+      "aliases": [],
+      "desc": "city in the Sohag Governorate of Upper Egypt",
+      "url": "https://en.wikipedia.org/wiki/Akhmim",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Aphrodisias",
+      "aliases": [],
+      "desc": "ancient city in Geyre, Aydın, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Aphrodisias",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Aquincum",
+      "aliases": [],
+      "desc": "historical settlement in the Roman Empire",
+      "url": "https://en.wikipedia.org/wiki/Aquincum",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Arch of Titus",
+      "aliases": [],
+      "desc": "triumphal arch in Rome (constructed c. 81 AD)",
+      "url": "https://en.wikipedia.org/wiki/Arch_of_Titus",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "Ban Chiang",
+      "aliases": [],
+      "desc": "archaeological site in north-east Thailand",
+      "url": "https://en.wikipedia.org/wiki/Ban_Chiang",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Baths of Caracalla",
+      "aliases": [],
+      "desc": "public baths in ancient Rome",
+      "url": "https://en.wikipedia.org/wiki/Baths_of_Caracalla",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Carnuntum",
+      "aliases": [],
+      "desc": "Roman city in Austria",
+      "url": "https://en.wikipedia.org/wiki/Carnuntum",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Edessa",
+      "aliases": [],
+      "desc": "ancient city in upper Mesopotamia, modern day Urfa, Southeast Turkey",
+      "url": "https://en.wikipedia.org/wiki/Edessa",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "Garni Temple",
+      "aliases": [],
+      "desc": "sacred architecture",
+      "url": "https://en.wikipedia.org/wiki/Garni_Temple",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Great Mosque of Samarra",
+      "aliases": [],
+      "desc": "mosque in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "Hedeby",
+      "aliases": [],
+      "desc": "historic fortified Viking town south of present-day Schleswig town in North Germany",
+      "url": "https://en.wikipedia.org/wiki/Hedeby",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "Imperial Citadel of Thăng Long",
+      "aliases": [],
+      "desc": "imperial citadel in Hanoi, Vietnam",
+      "url": "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Th%C4%83ng_Long",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Library of Celsus",
+      "aliases": [],
+      "desc": "library constructed over the burial of the Roman senator Ti. Iulius Celsus Polemaeanus in Ephesus",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Lyceum",
+      "aliases": [],
+      "desc": "public meeting place in Classical Athens",
+      "url": "https://en.wikipedia.org/wiki/Lyceum_(classical)",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "Nekhen",
+      "aliases": [],
+      "desc": "religious and political capital of Upper Egypt in Ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Hierakonpolis",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "Red Pyramid",
+      "aliases": [],
+      "desc": "smooth-sided pyramid",
+      "url": "https://en.wikipedia.org/wiki/Red_Pyramid",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Athena Nike",
+      "aliases": [],
+      "desc": "ancient Greek temple built in the fifth century CE on the Acropolis of Athens in honor of Athena as the goddess of victory, loc...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Athena_Nike",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "Xanthos",
+      "aliases": [],
+      "desc": "ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Xanthos",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Zubarah",
+      "aliases": [],
+      "desc": "ruined and deserted town in Qatar",
+      "url": "https://en.wikipedia.org/wiki/Zubarah",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "Ajloun",
+      "aliases": [],
+      "desc": "city",
+      "url": "https://en.wikipedia.org/wiki/Ajloun",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "Al Maghtas",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Al-Maghtas",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "Bent Pyramid",
+      "aliases": [],
+      "desc": "ancient tomb in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Bent_Pyramid",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "Dura-Europos",
+      "aliases": [],
+      "desc": "ancient Syrian city",
+      "url": "https://en.wikipedia.org/wiki/Dura-Europos",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "El-Fustat",
+      "aliases": [],
+      "desc": "first capital of Islamic Egypt, in Old Cairo",
+      "url": "https://en.wikipedia.org/wiki/Fustat",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Eshnunna",
+      "aliases": [],
+      "desc": "Sumerian city-state",
+      "url": "https://en.wikipedia.org/wiki/Eshnunna",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "Maison carrée",
+      "aliases": [],
+      "desc": "ancient Roman temple in Nîmes, southern France",
+      "url": "https://en.wikipedia.org/wiki/Maison_carr%C3%A9e",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Sangiran",
+      "aliases": [],
+      "desc": "archaeological excavation site in Java in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Sangiran",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Shanidar Cave",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Shanidar_Cave",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Stone spheres of Costa Rica",
+      "aliases": [],
+      "desc": "Assortment of over three hundred precolumbian petrospheres in Costa Rica",
+      "url": "https://en.wikipedia.org/wiki/Stone_spheres_of_Costa_Rica",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Tel Hazor",
+      "aliases": [],
+      "desc": "Archeological site in Israel",
+      "url": "https://en.wikipedia.org/wiki/Tel_Hazor",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Apamea",
+      "aliases": [],
+      "desc": "ancient city in Al-Suqaylabiyah, Syria",
+      "url": "https://en.wikipedia.org/wiki/Apamea,_Syria",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Ara Pacis",
+      "aliases": [],
+      "desc": "ancient Roman monument in Rome",
+      "url": "https://en.wikipedia.org/wiki/Ara_Pacis",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "El Tajín",
+      "aliases": [],
+      "desc": "archaeological site in Mexico",
+      "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Erebuni Fortress",
+      "aliases": [],
+      "desc": "Fortress",
+      "url": "https://en.wikipedia.org/wiki/Erebuni_Fortress",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Herakleopolis Magna",
+      "aliases": [],
+      "desc": "archaeological site in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Heracleopolis_Magna",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Hermopolis",
+      "aliases": [],
+      "desc": "major city in antiquity and village in Minya Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Hermopolis",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Las Médulas",
+      "aliases": [],
+      "desc": "cultural property in Borrenes y Carucedo, Spain",
+      "url": "https://en.wikipedia.org/wiki/Las_M%C3%A9dulas",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Myra",
+      "aliases": [],
+      "desc": "ancient city of Lycia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Myra",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Sicyon",
+      "aliases": [],
+      "desc": "ancient Greek city state Sicyon situated in the northern Peloponnesus",
+      "url": "https://en.wikipedia.org/wiki/Sicyon",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Stari Ras",
+      "aliases": [],
+      "desc": "archaeological site in Serbia",
+      "url": "https://en.wikipedia.org/wiki/Stari_Ras",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Umm ar-Rasas",
+      "aliases": [],
+      "desc": "Jordanian archeological site",
+      "url": "https://en.wikipedia.org/wiki/Umm_ar-Rasas",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "Xochicalco",
+      "aliases": [],
+      "desc": "pre-Columbian archaeological site in Morelos, Mexico",
+      "url": "https://en.wikipedia.org/wiki/Xochicalco",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Anshan Persia",
+      "aliases": [],
+      "desc": "ancient city of Elam",
+      "url": "https://en.wikipedia.org/wiki/Anshan_(Persia)",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "Avaris",
+      "aliases": [],
+      "desc": "archaeological site in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Avaris",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "Gordion",
+      "aliases": [],
+      "desc": "capital city of ancient Phrygia",
+      "url": "https://en.wikipedia.org/wiki/Gordion",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "Madinat al-Zahra",
+      "aliases": [],
+      "desc": "archeological site of Moorish palace in Spain",
+      "url": "https://en.wikipedia.org/wiki/Madinat_al-Zahra",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "Mausoleum of Augustus",
+      "aliases": [],
+      "desc": "building in Campo Marzio, Italy",
+      "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Augustus",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "Sammallahdenmäki",
+      "aliases": [],
+      "desc": "Bronze Age archaeological site in Rauma, Finland",
+      "url": "https://en.wikipedia.org/wiki/Sammallahdenm%C3%A4ki",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "Sarazm",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Sarazm",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "Shuruppak",
+      "aliases": [],
+      "desc": "archaeological site in Iraq",
+      "url": "https://en.wikipedia.org/wiki/Shuruppak",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Vesta",
+      "aliases": [],
+      "desc": "ancient religious monument in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Vesta",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "Veii",
+      "aliases": [],
+      "desc": "Etruscan city",
+      "url": "https://en.wikipedia.org/wiki/Veii",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "Ai-Khanoum",
+      "aliases": [],
+      "desc": "ruined Hellenistic city in Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Ai-Khanoum",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "Caernarfon Castle",
+      "aliases": [],
+      "desc": "castle in Caernarfon, North Wales",
+      "url": "https://en.wikipedia.org/wiki/Caernarfon_Castle",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "Deir el-Medina",
+      "aliases": [],
+      "desc": "ancient Egyptian village in the Valley of the Kings",
+      "url": "https://en.wikipedia.org/wiki/Deir_el-Medina",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Gračanica monastery",
+      "aliases": [],
+      "desc": "cultural heritage monument of Kosovo",
+      "url": "https://en.wikipedia.org/wiki/Gra%C4%8Danica_Monastery",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "Khami",
+      "aliases": [],
+      "desc": "ruined city and capital of the Kingdom of Butua",
+      "url": "https://en.wikipedia.org/wiki/Khami",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Oxyrhynchus",
+      "aliases": [],
+      "desc": "city in Ptolemaic/Roman Egypt",
+      "url": "https://en.wikipedia.org/wiki/Oxyrhynchus",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "Ramesseum",
+      "aliases": [],
+      "desc": "memorial temple of Ramesses II",
+      "url": "https://en.wikipedia.org/wiki/Ramesseum",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Sutton Hoo",
+      "aliases": [],
+      "desc": "archaeological site near Woodbridge, Suffolk, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Sutton_Hoo",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "Visoki Dečani",
+      "aliases": [],
+      "desc": "Serbian Orthodox monastery and cultural heritage monument in Kosovo",
+      "url": "https://en.wikipedia.org/wiki/Visoki_De%C4%8Dani",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Arch of Septimius Severus (Roman Forum)",
+      "aliases": [],
+      "desc": "Celebratory monument/triumphal arch in the Roman Forum",
+      "url": "https://en.wikipedia.org/wiki/Arch_of_Septimius_Severus",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "El Fuerte de Samaipata",
+      "aliases": [],
+      "desc": "archaeological site in Santa Cruz province, Bolivia",
+      "url": "https://en.wikipedia.org/wiki/El_Fuerte_de_Samaipata",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "Goguryeo tombs",
+      "aliases": [],
+      "desc": "building complex in North Korea",
+      "url": "https://en.wikipedia.org/wiki/Goguryeo_tombs",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Göreme National Park",
+      "aliases": [],
+      "desc": "national park in Turkey",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6reme_Historical_National_Park",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "Hill of Tara",
+      "aliases": [],
+      "desc": "archaeological complex between Navan and Dunshaughlin in County Meath, Leinster, Ireland",
+      "url": "https://en.wikipedia.org/wiki/Hill_of_Tara",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Iwami Ginzan Silver Mine",
+      "aliases": [],
+      "desc": "silver mine in Ōda, Shimane Prefecture, Japan",
+      "url": "https://en.wikipedia.org/wiki/Iwami_Ginzan_Silver_Mine",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Jarmo",
+      "aliases": [],
+      "desc": "archeological site located in northern Iraq",
+      "url": "https://en.wikipedia.org/wiki/Jarmo",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "Letoon",
+      "aliases": [],
+      "desc": "Ancient Lycian city and part of UNESCO World Heritage site in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Letoon",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "Mausoleum of Qin Shi Huang",
+      "aliases": [],
+      "desc": "mausoleum near Xi'an, Shaanxi, China",
+      "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Phaistos",
+      "aliases": [],
+      "desc": "ancient Greek city in Crete",
+      "url": "https://en.wikipedia.org/wiki/Phaistos",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Samaria",
+      "aliases": [],
+      "desc": "ancient city in the West Bank, Palestine",
+      "url": "https://en.wikipedia.org/wiki/Samaria_(ancient_city)",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Saqsaywaman",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "Shulgan-Tash Cave",
+      "aliases": [],
+      "desc": "cave in Bashkortostan, Russia",
+      "url": "https://en.wikipedia.org/wiki/Shulgan-Tash_Cave",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "Su Nuraxi",
+      "aliases": [],
+      "desc": "nuraghe in Barumini, Sardinia, Italy",
+      "url": "https://en.wikipedia.org/wiki/Su_Nuraxi_(Barumini)",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "Temple of Olympian Zeus",
+      "aliases": [],
+      "desc": "ancient Greek temple in Athens",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "Twyfelfontein",
+      "aliases": [],
+      "desc": "rock art in Namibia",
+      "url": "https://en.wikipedia.org/wiki/Twyfelfontein",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "Valle dei Templi",
+      "aliases": [],
+      "desc": "archaeological site in Sicily, Italy",
+      "url": "https://en.wikipedia.org/wiki/Valle_dei_Templi",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Acrocorinth",
+      "aliases": [],
+      "desc": "fortified rocky hill, the acropolis of the ancient city of Corinth, Greece",
+      "url": "https://en.wikipedia.org/wiki/Acrocorinth",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Beni Hasan",
+      "aliases": [],
+      "desc": "village and archaeological site in Middle Egypt",
+      "url": "https://en.wikipedia.org/wiki/Beni_Hasan",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Carnac stones",
+      "aliases": [],
+      "desc": "stone rows in Carnac, France",
+      "url": "https://en.wikipedia.org/wiki/Carnac_stones",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "Chufut-Kale",
+      "aliases": [],
+      "desc": "historic fortress in Crimea",
+      "url": "https://en.wikipedia.org/wiki/Chufut-Kale",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "Cloaca Maxima",
+      "aliases": [],
+      "desc": "sewerage system",
+      "url": "https://en.wikipedia.org/wiki/Cloaca_Maxima",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Danevirke",
+      "aliases": [],
+      "desc": "system of Danish fortifications in Schleswig-Holstein, Germany",
+      "url": "https://en.wikipedia.org/wiki/Danevirke",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Dodona",
+      "aliases": [],
+      "desc": "ancient Greek sanctuary and oracle",
+      "url": "https://en.wikipedia.org/wiki/Dodona",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "Domus Aurea",
+      "aliases": [],
+      "desc": "domus, palace of Roman emperor Nero, \"Golden house\"",
+      "url": "https://en.wikipedia.org/wiki/Domus_Aurea",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Elis",
+      "aliases": [],
+      "desc": "ancient city-state, capital city of the district of Elis",
+      "url": "https://en.wikipedia.org/wiki/Elis_(city)",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "Gorham's Cave",
+      "aliases": [],
+      "desc": "natural sea cave in the British Overseas Territory of Gibraltar; one of the last known habitations of the Neanderthals in Europe",
+      "url": "https://en.wikipedia.org/wiki/Gorham%27s_Cave",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Heraion of Samos",
+      "aliases": [],
+      "desc": "ancient sanctuary of Hera on Samos",
+      "url": "https://en.wikipedia.org/wiki/Heraion_of_Samos",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "House of the Virgin Mary",
+      "aliases": [],
+      "desc": "Catholic and Muslim shrine located on Mt. Koressos",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Virgin_Mary",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "Hovgården",
+      "aliases": [],
+      "desc": "archaeological site on the island of Adelsö in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Hovg%C3%A5rden",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Imperial fora",
+      "aliases": [],
+      "desc": "archaeological sites in Rome",
+      "url": "https://en.wikipedia.org/wiki/Imperial_fora",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Mangup",
+      "aliases": [],
+      "desc": "medieval cave town and former capital of the Principality of Theodoro in Crimea",
+      "url": "https://en.wikipedia.org/wiki/Mangup",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "Pula Arena",
+      "aliases": [],
+      "desc": "Roman amphitheatre in Pula, Croatia",
+      "url": "https://en.wikipedia.org/wiki/Pula_Arena",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "Servian Wall",
+      "aliases": [],
+      "desc": "defensive barrier around the ancient city of Rome",
+      "url": "https://en.wikipedia.org/wiki/Servian_Wall",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Stageira",
+      "aliases": [],
+      "desc": "ancient city in Macedonia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Stagira_(ancient_city)",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "Tigranocerta",
+      "aliases": [],
+      "desc": "capital of the ancient Kingdom of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Tigranocerta",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Alodia",
+      "aliases": [],
+      "desc": "medieval Nubian kingdom",
+      "url": "https://en.wikipedia.org/wiki/Alodia",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Chongoni Rock Art Area",
+      "aliases": [],
+      "desc": "rock art in the Central Region of Malawi",
+      "url": "https://en.wikipedia.org/wiki/Chongoni_Rock_Art_Area",
+      "rank": 303,
+      "tier": "rare"
+    },
+    {
+      "name": "Dover Castle",
+      "aliases": [],
+      "desc": "medieval castle in Dover, Kent, England, UK",
+      "url": "https://en.wikipedia.org/wiki/Dover_Castle",
+      "rank": 304,
+      "tier": "rare"
+    },
+    {
+      "name": "Dvin",
+      "aliases": [],
+      "desc": "capital of early medieval Armenia",
+      "url": "https://en.wikipedia.org/wiki/Dvin_(ancient_city)",
+      "rank": 305,
+      "tier": "rare"
+    },
+    {
+      "name": "Head-Smashed-In Buffalo Jump",
+      "aliases": [],
+      "desc": "buffalo jump located at the foothills of the Rocky Mountains in Canada",
+      "url": "https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump",
+      "rank": 306,
+      "tier": "rare"
+    },
+    {
+      "name": "Italica",
+      "aliases": [],
+      "desc": "ancient city of Hispania Baetica",
+      "url": "https://en.wikipedia.org/wiki/Italica",
+      "rank": 307,
+      "tier": "rare"
+    },
+    {
+      "name": "Kültepe",
+      "aliases": [],
+      "desc": "important Bronze Age administrative center in Turkey",
+      "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe",
+      "rank": 308,
+      "tier": "rare"
+    },
+    {
+      "name": "Nemea",
+      "aliases": [],
+      "desc": "ancient sanctuary of Zeus in Corinthia, Greece",
+      "url": "https://en.wikipedia.org/wiki/Nemea",
+      "rank": 309,
+      "tier": "rare"
+    },
+    {
+      "name": "Phanagoria",
+      "aliases": [],
+      "desc": "ancient Greek settlement in Russia",
+      "url": "https://en.wikipedia.org/wiki/Phanagoria",
+      "rank": 310,
+      "tier": "rare"
+    },
+    {
+      "name": "Pi-Ramesses",
+      "aliases": [],
+      "desc": "The capital city of the ancient Egyptian 19th dynasty.",
+      "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+      "rank": 311,
+      "tier": "rare"
+    },
+    {
+      "name": "Priene",
+      "aliases": [],
+      "desc": "ancient city of Ionia, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Priene",
+      "rank": 312,
+      "tier": "rare"
+    },
+    {
+      "name": "Shravasti",
+      "aliases": [],
+      "desc": "archaeological site in Uttar Pradesh, India",
+      "url": "https://en.wikipedia.org/wiki/Shravasti",
+      "rank": 313,
+      "tier": "rare"
+    },
+    {
+      "name": "Theatre of Marcellus",
+      "aliases": [],
+      "desc": "an ancient open-air theatre in Rome, Italy, built in the closing years of the Roman Republic",
+      "url": "https://en.wikipedia.org/wiki/Theatre_of_Marcellus",
+      "rank": 314,
+      "tier": "rare"
+    },
+    {
+      "name": "Theatre of Thorikos",
+      "aliases": [],
+      "desc": "oldest Greek theatre still standing, located in Thorikos, Greece",
+      "url": "https://en.wikipedia.org/wiki/Theatre_of_Thorikos",
+      "rank": 315,
+      "tier": "rare"
+    },
+    {
+      "name": "Al-Hirah",
+      "aliases": [],
+      "desc": "ancient city in Mesopotamia",
+      "url": "https://en.wikipedia.org/wiki/Al-Hira",
+      "rank": 316,
+      "tier": "rare"
+    },
+    {
+      "name": "Ancient Agora of Athens",
+      "aliases": [],
+      "desc": "major archaeological site of Athens",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Agora_of_Athens",
+      "rank": 317,
+      "tier": "rare"
+    },
+    {
+      "name": "Badari culture",
+      "aliases": [],
+      "desc": "culture in Upper Egypt during the Predynastic Era",
+      "url": "https://en.wikipedia.org/wiki/Badarian_culture",
+      "rank": 318,
+      "tier": "rare"
+    },
+    {
+      "name": "Borsippa",
+      "aliases": [],
+      "desc": "ancient Babylonian city",
+      "url": "https://en.wikipedia.org/wiki/Borsippa",
+      "rank": 319,
+      "tier": "rare"
+    },
+    {
+      "name": "Catacombs of Rome",
+      "aliases": [],
+      "desc": "underground burial sites in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Catacombs_of_Rome",
+      "rank": 320,
+      "tier": "rare"
+    },
+    {
+      "name": "Derinkuyu underground city",
+      "aliases": [],
+      "desc": "ancient city in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Girga",
+      "aliases": [],
+      "desc": "city in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Girga",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "Girsu",
+      "aliases": [],
+      "desc": "ancient Sumerian city",
+      "url": "https://en.wikipedia.org/wiki/Girsu",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "Meidum",
+      "aliases": [],
+      "desc": "village in Beni Suef Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Meidum",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "Mozia",
+      "aliases": [],
+      "desc": "ancient Phoenician and later Greek island city",
+      "url": "https://en.wikipedia.org/wiki/Motya",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "Naucratis",
+      "aliases": [],
+      "desc": "city of Ancient Egypt, on the Canopic branch of the Nile river",
+      "url": "https://en.wikipedia.org/wiki/Naucratis",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "Old Summer Palace",
+      "aliases": [],
+      "desc": "razed Qing-era complex of palaces and gardens in Beijing which were made up of three gardens",
+      "url": "https://en.wikipedia.org/wiki/Old_Summer_Palace",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Perge",
+      "aliases": [],
+      "desc": "ancient city of Pamphylia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Perga",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Pyramid of Cestius",
+      "aliases": [],
+      "desc": "Ancient pyramid in Rome, Italy, near the Porta San Paolo and the Protestant Cemetery",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_Cestius",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Shechem",
+      "aliases": [],
+      "desc": "ancient Canaanite and Israelite city in central Samaria in the West Bank",
+      "url": "https://en.wikipedia.org/wiki/Shechem",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Songo Mnara",
+      "aliases": [],
+      "desc": "ruins of a stone town in Tanzania",
+      "url": "https://en.wikipedia.org/wiki/Songo_Mnara",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Sümela Monastery",
+      "aliases": [],
+      "desc": "Greek Orthodox monastery and Tentative UNESCO World Heritage Site in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Sumela_Monastery",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Sybaris",
+      "aliases": [],
+      "desc": "important ancient city of Magna Graecia",
+      "url": "https://en.wikipedia.org/wiki/Sybaris",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "Tanais",
+      "aliases": [],
+      "desc": "ancient Greek city in the Don river delta, Russia",
+      "url": "https://en.wikipedia.org/wiki/Tanais",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "Aelia Capitolina",
+      "aliases": [],
+      "desc": "former Roman colony",
+      "url": "https://en.wikipedia.org/wiki/Aelia_Capitolina",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Alesia",
+      "aliases": [],
+      "desc": "antique Gallo-Roman town",
+      "url": "https://en.wikipedia.org/wiki/Alesia_(city)",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "Balasagun",
+      "aliases": [],
+      "desc": "ancient Sogdian city in modern-day Kyrgyzstan",
+      "url": "https://en.wikipedia.org/wiki/Balasagun",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "Etemenanki",
+      "aliases": [],
+      "desc": "ruined ziggurat",
+      "url": "https://en.wikipedia.org/wiki/Etemenanki",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Fort Ross",
+      "aliases": [],
+      "desc": "former Russian establishment in the United States of America",
+      "url": "https://en.wikipedia.org/wiki/Fort_Ross,_California",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "Isker",
+      "aliases": [],
+      "desc": "medieval Tatar fortress in Russia",
+      "url": "https://en.wikipedia.org/wiki/Qashliq",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "Istakhr",
+      "aliases": [],
+      "desc": "An ancient city in Fars Province, Iran, a monument registered in the National Monuments List of Iran",
+      "url": "https://en.wikipedia.org/wiki/Istakhr",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "Kondoa Rock Art Sites",
+      "aliases": [],
+      "desc": "cave in Tanzania",
+      "url": "https://en.wikipedia.org/wiki/Kondoa_Rock-Art_Sites",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "Laodicea on the Lycus",
+      "aliases": [],
+      "desc": "ancient city of Phrygia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Laodicea_on_the_Lycus",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "Odeon of Herodes Atticus",
+      "aliases": [],
+      "desc": "ancient theater in Athens Acropolis",
+      "url": "https://en.wikipedia.org/wiki/Odeon_of_Herodes_Atticus",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "Pembroke Castle",
+      "aliases": [],
+      "desc": "medieval castle in Wales",
+      "url": "https://en.wikipedia.org/wiki/Pembroke_Castle",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "Pool of Bethesda",
+      "aliases": [],
+      "desc": "reservoir in Jerusalem",
+      "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "Pyramids of Güímar",
+      "aliases": [],
+      "desc": "19th-century pyramids in Tenerife, Canary Islands, Spain",
+      "url": "https://en.wikipedia.org/wiki/Pyramids_of_G%C3%BC%C3%ADmar",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Salona",
+      "aliases": [],
+      "desc": "ancient Roman city on the Dalmatian coast, in present Croatia",
+      "url": "https://en.wikipedia.org/wiki/Salona",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "Shiloh",
+      "aliases": [],
+      "desc": "Biblical city",
+      "url": "https://en.wikipedia.org/wiki/Shiloh_(biblical_city)",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Stabiae",
+      "aliases": [],
+      "desc": "ancient city, located near the current Castellammare di Stabia",
+      "url": "https://en.wikipedia.org/wiki/Stabiae",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Tabularium",
+      "aliases": [],
+      "desc": "the official records office of Ancient Rome",
+      "url": "https://en.wikipedia.org/wiki/Tabularium",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Bel",
+      "aliases": [],
+      "desc": "ruins of a temple to Bel located in Palmyra, Syria",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Bel",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "Theatre of Dionysus",
+      "aliases": [],
+      "desc": "ancient theater in the Acropolis of Athens",
+      "url": "https://en.wikipedia.org/wiki/Theatre_of_Dionysus",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Tmutarakan",
+      "aliases": [],
+      "desc": "medieval city",
+      "url": "https://en.wikipedia.org/wiki/Tmutarakan",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Adab",
+      "aliases": [],
+      "desc": "city in Sumer",
+      "url": "https://en.wikipedia.org/wiki/Adab_(city)",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "Arslantepe",
+      "aliases": [],
+      "desc": "archeological site in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Arslantepe",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "Basilica of Maxentius",
+      "aliases": [],
+      "desc": "ancient building in the Roman Forum, Rome",
+      "url": "https://en.wikipedia.org/wiki/Basilica_of_Maxentius",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "Cyzicus",
+      "aliases": [],
+      "desc": "ancient city of Mysia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Cyzicus",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Forum of Augustus",
+      "aliases": [],
+      "desc": "second of the so-called imperial fora at Rome, built by Augustus.",
+      "url": "https://en.wikipedia.org/wiki/Forum_of_Augustus",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "Jebel Irhoud",
+      "aliases": [],
+      "desc": "archaeological site in Morocco",
+      "url": "https://en.wikipedia.org/wiki/Jebel_Irhoud",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "Knidos",
+      "aliases": [],
+      "desc": "ancient city of Caria in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Knidos",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "Kuk Swamp",
+      "aliases": [],
+      "desc": "archaeological site",
+      "url": "https://en.wikipedia.org/wiki/Kuk_Swamp",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Mayapan",
+      "aliases": [],
+      "desc": "pre-Columbian Maya site in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Mayapan",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Mnajdra",
+      "aliases": [],
+      "desc": "megalithic temple complex in Malta",
+      "url": "https://en.wikipedia.org/wiki/Mnajdra",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "Nicopolis",
+      "aliases": [],
+      "desc": "ancient city founded by Augustus after the battle of Actium",
+      "url": "https://en.wikipedia.org/wiki/Nicopolis",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "Prehistoric Rock Art Sites in the Côa Valley and Siega Verde",
+      "aliases": [],
+      "desc": "paleolithic archaeological site in Portugal",
+      "url": "https://en.wikipedia.org/wiki/Prehistoric_Rock_Art_Sites_in_the_C%C3%B4a_Valley_and_Siega_Verde",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "Rock Carvings in Tanum",
+      "aliases": [],
+      "desc": "archaeological site in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Rock_Carvings_in_Tanum",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Rock Paintings of Hua Mountain",
+      "aliases": [],
+      "desc": "rock paintings on cliffs in Ningming County, Guangxi, China",
+      "url": "https://en.wikipedia.org/wiki/Zuojiang_Huashan_Rock_Art",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Sambor Prei Kuk",
+      "aliases": [],
+      "desc": "6th–7th century Archaeological Park in Kampong Thom, Cambodia",
+      "url": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "Seri Bahlol",
+      "aliases": [],
+      "desc": "archaeological site in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Seri_Bahlol",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Shahba",
+      "aliases": [],
+      "desc": "Historical City in Syria",
+      "url": "https://en.wikipedia.org/wiki/Shahba",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Sounion",
+      "aliases": [],
+      "desc": "cape and archaeological site in Lavreotiki municipality, Attica, Greece",
+      "url": "https://en.wikipedia.org/wiki/Sounion",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Sterkfontein",
+      "aliases": [],
+      "desc": "archaeological site in South Africa",
+      "url": "https://en.wikipedia.org/wiki/Sterkfontein",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Takalik Abaj",
+      "aliases": [],
+      "desc": "pre-Columbian archaeological site in Guatemala",
+      "url": "https://en.wikipedia.org/wiki/Takalik_Abaj",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Taq-i Kisra",
+      "aliases": [],
+      "desc": "Sassanid-era Persian monument in modern Iraq",
+      "url": "https://en.wikipedia.org/wiki/Taq_Kasra",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Antoninus and Faustina",
+      "aliases": [],
+      "desc": "2nd century Roman temple in Rome which was later converted into a Roman Catholic church, the Chiesa di San Lorenzo in Miranda o...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Antoninus_and_Faustina",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Portunus",
+      "aliases": [],
+      "desc": "Roman temple in Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Portunus",
+      "rank": 377,
+      "tier": "deep"
+    },
+    {
+      "name": "Temple of Zeus in Olympia",
+      "aliases": [],
+      "desc": "ancient Greek temple in Olympia, Greece, dedicated to the Greek god Zeus, built in the second quarter of the 5th century BC in...",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Zeus,_Olympia",
+      "rank": 378,
+      "tier": "deep"
+    },
+    {
+      "name": "Utica",
+      "aliases": [],
+      "desc": "archaeological site in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Utica,_Tunisia",
+      "rank": 379,
+      "tier": "deep"
+    },
+    {
+      "name": "Vilcabamba",
+      "aliases": [],
+      "desc": "the capital of the Neo-Inca State",
+      "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru",
+      "rank": 380,
+      "tier": "deep"
+    },
+    {
+      "name": "Vindobona",
+      "aliases": [],
+      "desc": "former Celtic settlement and Roman military camp on the site of Vienna",
+      "url": "https://en.wikipedia.org/wiki/Vindobona",
+      "rank": 381,
+      "tier": "deep"
+    },
+    {
+      "name": "Akrotiri",
+      "aliases": [],
+      "desc": "Bronze Age settlement on the volcanic Greek island of Santorini (Thera)",
+      "url": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)",
+      "rank": 382,
+      "tier": "deep"
+    },
+    {
+      "name": "Alacahöyük",
+      "aliases": [],
+      "desc": "ancient Hittite site in northern Turkey",
+      "url": "https://en.wikipedia.org/wiki/Alaca_H%C3%B6y%C3%BCk",
+      "rank": 383,
+      "tier": "deep"
+    },
+    {
+      "name": "Alalakh",
+      "aliases": [],
+      "desc": "archaeological site in Reyhanlı, Hatay, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Alalakh",
+      "rank": 384,
+      "tier": "deep"
+    },
+    {
+      "name": "Banteay Srei",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Banteay_Srei",
+      "rank": 385,
+      "tier": "deep"
+    },
+    {
+      "name": "Baphuon",
+      "aliases": [],
+      "desc": "temple",
+      "url": "https://en.wikipedia.org/wiki/Baphuon",
+      "rank": 386,
+      "tier": "deep"
+    },
+    {
+      "name": "Baths of Diocletian",
+      "aliases": [],
+      "desc": "ancient Roman bath, a landmark of Rome, Italy",
+      "url": "https://en.wikipedia.org/wiki/Baths_of_Diocletian",
+      "rank": 387,
+      "tier": "deep"
+    },
+    {
+      "name": "Cannae",
+      "aliases": [],
+      "desc": "frazione of Italy",
+      "url": "https://en.wikipedia.org/wiki/Cannae",
+      "rank": 388,
+      "tier": "deep"
+    },
+    {
+      "name": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
+      "aliases": [],
+      "desc": "UNESCO World Heritage Site in China",
+      "url": "https://en.wikipedia.org/wiki/Capital_Cities_and_Tombs_of_the_Ancient_Koguryo_Kingdom",
+      "rank": 389,
+      "tier": "deep"
+    },
+    {
+      "name": "Coba",
+      "aliases": [],
+      "desc": "archeological site of Pre-Columbian Maya",
+      "url": "https://en.wikipedia.org/wiki/Coba",
+      "rank": 390,
+      "tier": "deep"
+    },
+    {
+      "name": "Dendera Temple complex",
+      "aliases": [],
+      "desc": "ancient Egyptian temple complex",
+      "url": "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+      "rank": 391,
+      "tier": "deep"
+    },
+    {
+      "name": "El-Quseir",
+      "aliases": [],
+      "desc": "city in Red Sea, Egypt",
+      "url": "https://en.wikipedia.org/wiki/El_Qoseir",
+      "rank": 392,
+      "tier": "deep"
+    },
+    {
+      "name": "Heraclea Pontica",
+      "aliases": [],
+      "desc": "ancient city of Bithynia in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Heraclea_Pontica",
+      "rank": 393,
+      "tier": "deep"
+    },
+    {
+      "name": "Koh Ker",
+      "aliases": [],
+      "desc": "capital of the Khmer Empire",
+      "url": "https://en.wikipedia.org/wiki/Koh_Ker",
+      "rank": 394,
+      "tier": "deep"
+    },
+    {
+      "name": "Lisht",
+      "aliases": [],
+      "desc": "village in Giza Governorate, Egypt",
+      "url": "https://en.wikipedia.org/wiki/Lisht",
+      "rank": 395,
+      "tier": "deep"
+    },
+    {
+      "name": "Phocaea",
+      "aliases": [],
+      "desc": "ancient city of Ionia, in modern-day Turkey",
+      "url": "https://en.wikipedia.org/wiki/Phocaea",
+      "rank": 396,
+      "tier": "deep"
+    },
+    {
+      "name": "Qift",
+      "aliases": [],
+      "desc": "town in Egypt",
+      "url": "https://en.wikipedia.org/wiki/Qift",
+      "rank": 397,
+      "tier": "deep"
+    },
+    {
+      "name": "Roman amphitheatre of Durrës",
+      "aliases": [],
+      "desc": "Roman amphitheatre in Durrës, Albania",
+      "url": "https://en.wikipedia.org/wiki/Amphitheatre_of_Durr%C3%ABs",
+      "rank": 398,
+      "tier": "deep"
+    },
+    {
+      "name": "San Ignacio Miní",
+      "aliases": [],
+      "desc": "UNESCO World Heritage Site in Misiones Province, Argentina",
+      "url": "https://en.wikipedia.org/wiki/San_Ignacio_Min%C3%AD",
+      "rank": 399,
+      "tier": "deep"
+    },
+    {
+      "name": "Sarmizegetusa Regia",
+      "aliases": [],
+      "desc": "ancient Dacian settlement",
+      "url": "https://en.wikipedia.org/wiki/Sarmizegetusa_Regia",
+      "rank": 400,
+      "tier": "deep"
+    }
+  ]
+}

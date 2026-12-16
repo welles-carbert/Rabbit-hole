@@ -1,0 +1,488 @@
+{
+  "id": "norse-deities",
+  "prompt": "Name a Norse god or goddess",
+  "topic": "Myths & Lore",
+  "answers": [
+    {
+      "name": "Thor",
+      "aliases": [],
+      "desc": "hammer-wielding Norse god associated with thunder, lightning, storms, oaks, strength, and fertility",
+      "url": "https://en.wikipedia.org/wiki/Thor",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Odin",
+      "aliases": [],
+      "desc": "widely attested deity in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Odin",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Freyja",
+      "aliases": [],
+      "desc": "goddess associated with love, beauty, fertility, sex, war, gold, and seiðr in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Freyja",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Loki",
+      "aliases": [],
+      "desc": "Norse god of mischief, trickery, and deception",
+      "url": "https://en.wikipedia.org/wiki/Loki",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Frigg",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Frigg",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Baldur",
+      "aliases": [],
+      "desc": "Norse god associated with light, beauty, love and happiness",
+      "url": "https://en.wikipedia.org/wiki/Baldr",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Tyr",
+      "aliases": [],
+      "desc": "Germanic deity",
+      "url": "https://en.wikipedia.org/wiki/T%C3%BDr",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Hel",
+      "aliases": [],
+      "desc": "goddess of the underworld in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Hel_(mythological_being)",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Heimdall",
+      "aliases": [],
+      "desc": "Watchman of the gods, and the guardian of the gods' stronghold in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Heimdall",
+      "rank": 9,
+      "tier": "gem",
+      "fact": "Guardian of the Bifrost rainbow bridge, he could hear grass growing on Earth and wool on sheep."
+    },
+    {
+      "name": "Njord",
+      "aliases": [],
+      "desc": "one of the Vanir, a group of gods within Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Nj%C3%B6r%C3%B0r",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Freyr",
+      "aliases": [],
+      "desc": "Norse god associated with kingship, fertility, peace, prosperity, fair weather, and good harvest",
+      "url": "https://en.wikipedia.org/wiki/Freyr",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Bragi",
+      "aliases": [],
+      "desc": "skaldic god of poetry in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Bragi",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Ægir",
+      "aliases": [],
+      "desc": "sea giant, god of the ocean and king of the sea in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/%C3%86gir",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Forseti",
+      "aliases": [],
+      "desc": "Norse god of peace, truth, and justice",
+      "url": "https://en.wikipedia.org/wiki/Forseti",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Höðr",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/H%C3%B6%C3%B0r",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iðunn",
+      "aliases": [],
+      "desc": "Norse goddess",
+      "url": "https://en.wikipedia.org/wiki/I%C3%B0unn",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ull",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Ullr",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Víðarr",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/V%C3%AD%C3%B0arr",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mímir",
+      "aliases": [],
+      "desc": "Norse god of wisdom",
+      "url": "https://en.wikipedia.org/wiki/M%C3%ADmir",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Skaði",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Ska%C3%B0i",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hœnir",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/H%C5%93nir",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sól",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/S%C3%B3l_(Germanic_mythology)",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Jörð",
+      "aliases": [],
+      "desc": "Earth goddess in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/J%C3%B6r%C3%B0",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rán",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/R%C3%A1n",
+      "rank": 24,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Váli",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/V%C3%A1li",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hermod",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Herm%C3%B3%C3%B0r",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Nanna",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Nanna_(Norse_deity)",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sigyn",
+      "aliases": [],
+      "desc": "mythical wife of Loki",
+      "url": "https://en.wikipedia.org/wiki/Sigyn",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kvasir",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Kvasir",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gerðr",
+      "aliases": [],
+      "desc": "Norse deity; giantess",
+      "url": "https://en.wikipedia.org/wiki/Ger%C3%B0r",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fulla",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Fulla",
+      "rank": 31,
+      "tier": "rare"
+    },
+    {
+      "name": "Gefjon",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Gefjon",
+      "rank": 32,
+      "tier": "rare"
+    },
+    {
+      "name": "Dellingr",
+      "aliases": [],
+      "desc": "Norse god",
+      "url": "https://en.wikipedia.org/wiki/Dellingr",
+      "rank": 33,
+      "tier": "rare"
+    },
+    {
+      "name": "Vili",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Vili",
+      "rank": 34,
+      "tier": "rare"
+    },
+    {
+      "name": "Óðr",
+      "aliases": [],
+      "desc": "nordic god",
+      "url": "https://en.wikipedia.org/wiki/%C3%93%C3%B0r",
+      "rank": 35,
+      "tier": "rare"
+    },
+    {
+      "name": "Hlín",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Hl%C3%ADn",
+      "rank": 36,
+      "tier": "rare"
+    },
+    {
+      "name": "Snotra",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Snotra",
+      "rank": 37,
+      "tier": "rare"
+    },
+    {
+      "name": "Lóðurr",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/L%C3%B3%C3%B0urr",
+      "rank": 38,
+      "tier": "rare"
+    },
+    {
+      "name": "Eir",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Eir",
+      "rank": 39,
+      "tier": "rare"
+    },
+    {
+      "name": "Vár",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/V%C3%A1r",
+      "rank": 40,
+      "tier": "rare"
+    },
+    {
+      "name": "Lofn",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Lofn",
+      "rank": 41,
+      "tier": "rare"
+    },
+    {
+      "name": "Meili",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Meili",
+      "rank": 42,
+      "tier": "rare"
+    },
+    {
+      "name": "Vör",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6r",
+      "rank": 43,
+      "tier": "rare"
+    },
+    {
+      "name": "Gná",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Gn%C3%A1",
+      "rank": 44,
+      "tier": "rare"
+    },
+    {
+      "name": "Sjöfn",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Sj%C3%B6fn",
+      "rank": 45,
+      "tier": "rare"
+    },
+    {
+      "name": "Syn",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Syn_(goddess)",
+      "rank": 46,
+      "tier": "rare"
+    },
+    {
+      "name": "Sága",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1ga",
+      "rank": 47,
+      "tier": "rare"
+    },
+    {
+      "name": "Móði",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/M%C3%B3%C3%B0i",
+      "rank": 48,
+      "tier": "rare"
+    },
+    {
+      "name": "Gaut",
+      "aliases": [],
+      "desc": "deity",
+      "url": "https://en.wikipedia.org/wiki/Gaut",
+      "rank": 49,
+      "tier": "deep"
+    },
+    {
+      "name": "Njörun",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Nj%C3%B6run",
+      "rank": 50,
+      "tier": "deep"
+    },
+    {
+      "name": "Ríg",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/R%C3%ADg_(Norse_god)",
+      "rank": 51,
+      "tier": "deep"
+    },
+    {
+      "name": "Annar",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Annar",
+      "rank": 52,
+      "tier": "deep"
+    },
+    {
+      "name": "Fjörgyn",
+      "aliases": [],
+      "desc": "Norse godess",
+      "url": "https://en.wikipedia.org/wiki/Fj%C3%B6rgyn",
+      "rank": 53,
+      "tier": "deep"
+    },
+    {
+      "name": "Glenr",
+      "aliases": [],
+      "desc": "Norse god",
+      "url": "https://en.wikipedia.org/wiki/Glenr",
+      "rank": 54,
+      "tier": "deep"
+    },
+    {
+      "name": "Ilmr",
+      "aliases": [],
+      "desc": "Norse deity",
+      "url": "https://en.wikipedia.org/wiki/Ilmr",
+      "rank": 55,
+      "tier": "deep"
+    },
+    {
+      "name": "Fjörgynn",
+      "aliases": [],
+      "desc": "Norse god",
+      "url": "https://en.wikipedia.org/wiki/Fj%C3%B6rgynn",
+      "rank": 56,
+      "tier": "deep"
+    },
+    {
+      "name": "Nepr",
+      "aliases": [],
+      "desc": "father of the goddess Nanna in Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Nepr",
+      "rank": 57,
+      "tier": "deep"
+    },
+    {
+      "name": "Almáttki áss",
+      "aliases": [],
+      "desc": "norse God",
+      "url": "https://en.wikipedia.org/wiki/Alm%C3%A1ttki_%C3%A1ss",
+      "rank": 58,
+      "tier": "deep"
+    },
+    {
+      "name": "Ingunar-Freyr",
+      "aliases": [],
+      "desc": "figure of Norse mythology",
+      "url": "https://en.wikipedia.org/wiki/Ingunar-Freyr",
+      "rank": 59,
+      "tier": "deep"
+    },
+    {
+      "name": "sister-wife of Njörðr",
+      "aliases": [],
+      "desc": "Norse mythological character",
+      "url": "https://en.wikipedia.org/wiki/Sister-wife_of_Nj%C3%B6r%C3%B0r",
+      "rank": 60,
+      "tier": "deep"
+    }
+  ]
+}

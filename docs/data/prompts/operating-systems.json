@@ -1,0 +1,3024 @@
+{
+  "id": "operating-systems",
+  "prompt": "Name an operating system",
+  "topic": "Internet & Tech",
+  "answers": [
+    {
+      "name": "Windows 7",
+      "aliases": [],
+      "desc": "personal computer operating system by Microsoft that was released in 2009",
+      "url": "https://en.wikipedia.org/wiki/Windows_7",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 10",
+      "aliases": [],
+      "desc": "personal computer operating system by Microsoft that was released in 2015",
+      "url": "https://en.wikipedia.org/wiki/Windows_10",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 8",
+      "aliases": [],
+      "desc": "personal computer operating system by Microsoft that was released in 2012",
+      "url": "https://en.wikipedia.org/wiki/Windows_8",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "GNU",
+      "aliases": [],
+      "desc": "Unix-like operating system",
+      "url": "https://en.wikipedia.org/wiki/GNU",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 95",
+      "aliases": [],
+      "desc": "personal computer operating system by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_95",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 1.0",
+      "aliases": [],
+      "desc": "first version of Microsoft Windows desktop operating system by Microsoft released on November 20, 1985",
+      "url": "https://en.wikipedia.org/wiki/Windows_1.0",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 2.0",
+      "aliases": [],
+      "desc": "16-bit Microsoft Windows GUI-based operating environment",
+      "url": "https://en.wikipedia.org/wiki/Windows_2.0",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 8.1",
+      "aliases": [],
+      "desc": "personal computer operating system by Microsoft that was released in 2013",
+      "url": "https://en.wikipedia.org/wiki/Windows_8.1",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Server 2003",
+      "aliases": [],
+      "desc": "version of the Windows Server line of server operating systems, based on Windows XP",
+      "url": "https://en.wikipedia.org/wiki/Windows_Server_2003",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "BeOS",
+      "aliases": [],
+      "desc": "operating system designed for multimedia, personal desktop use, and multiprocessor computers",
+      "url": "https://en.wikipedia.org/wiki/BeOS",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Mobile",
+      "aliases": [],
+      "desc": "discontinued family of mobile operating systems by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_Mobile",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Windows NT 4.0",
+      "aliases": [],
+      "desc": "pre-emptive, graphical operating system by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_NT_4.0",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Haiku",
+      "aliases": [],
+      "desc": "free/libre/open source operating system inspired by BeOS and compatible with its version 5",
+      "url": "https://en.wikipedia.org/wiki/Haiku_(operating_system)",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Server 2008",
+      "aliases": [],
+      "desc": "version of the Windows Server line of server operating systems, based on Windows Vista and released in 2008",
+      "url": "https://en.wikipedia.org/wiki/Windows_Server_2008",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 3.0",
+      "aliases": [],
+      "desc": "third major release of Microsoft Windows",
+      "url": "https://en.wikipedia.org/wiki/Windows_3.0",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "CP/M",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/CP/M",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Android Nougat",
+      "aliases": [],
+      "desc": "seventh major version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Nougat",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "FreeDOS",
+      "aliases": [],
+      "desc": "freely-licensed PC-compatible DOS clone",
+      "url": "https://en.wikipedia.org/wiki/FreeDOS",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 10 Mobile",
+      "aliases": [],
+      "desc": "mobile operating system developed by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_10_Mobile",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Android Marshmallow",
+      "aliases": [],
+      "desc": "sixth major version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Marshmallow",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Android Oreo",
+      "aliases": [],
+      "desc": "version of the Android mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Oreo",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Android Lollipop",
+      "aliases": [],
+      "desc": "version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Lollipop",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Embedded Compact",
+      "aliases": [],
+      "desc": "operating system subfamily by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_CE",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Android TV",
+      "aliases": [],
+      "desc": "smart TV platform developed by Google",
+      "url": "https://en.wikipedia.org/wiki/Android_TV",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Windows NT 3.1",
+      "aliases": [],
+      "desc": "32-bit cross-platform operating system developed by Microsoft and the first member of the Windows NT family that was released o...",
+      "url": "https://en.wikipedia.org/wiki/Windows_NT_3.1",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "AmigaOS",
+      "aliases": [],
+      "desc": "operating system of Amiga computers",
+      "url": "https://en.wikipedia.org/wiki/AmigaOS",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "OpenVMS",
+      "aliases": [],
+      "desc": "computer operating system",
+      "url": "https://en.wikipedia.org/wiki/OpenVMS",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Multics",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Multics",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Android Auto",
+      "aliases": [],
+      "desc": "Google app for use in conjunction with a modern car Head Unit or standalone",
+      "url": "https://en.wikipedia.org/wiki/Android_Auto",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "Palm OS",
+      "aliases": [],
+      "desc": "mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Palm_OS",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 3.1x",
+      "aliases": [],
+      "desc": "family of operating systems made by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_3.1x",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Fundamentals for Legacy PCs",
+      "aliases": [],
+      "desc": "thin client operating system from Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_Fundamentals_for_Legacy_PCs",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Home Server",
+      "aliases": [],
+      "desc": "variant of Windows Server 2003 for home servers, released on 30 January 2007",
+      "url": "https://en.wikipedia.org/wiki/Windows_Home_Server",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Neptune",
+      "aliases": [],
+      "desc": "codename for a version of Microsoft Windows under development in 1999",
+      "url": "https://en.wikipedia.org/wiki/Windows_Neptune",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Android 11",
+      "aliases": [],
+      "desc": "11th major release of the Android mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_11",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Android KitKat",
+      "aliases": [],
+      "desc": "eleventh version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_KitKat",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Bada",
+      "aliases": [],
+      "desc": "discontinued mobile operating system developed by Samsung Electronics for devices such as mid-end to high-end smartphones and t...",
+      "url": "https://en.wikipedia.org/wiki/Bada_(operating_system)",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Fuchsia",
+      "aliases": [],
+      "desc": "capability-based, real-time operating system (RTOS) being developed by Google",
+      "url": "https://en.wikipedia.org/wiki/Fuchsia_(operating_system)",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 3.x",
+      "aliases": [],
+      "desc": "released since 1990, is also known as Windows Version 3 and can refer to either an individual or all of the following versions...",
+      "url": "https://en.wikipedia.org/wiki/Windows_3.x",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Windows 8 RT",
+      "aliases": [],
+      "desc": "discontinued mobile operating system developed by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_RT",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Android 10",
+      "aliases": [],
+      "desc": "10th major release of the Android mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_10",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Android Ice Cream Sandwich",
+      "aliases": [],
+      "desc": "version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Ice_Cream_Sandwich",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "webOS",
+      "aliases": [],
+      "desc": "Linux-based mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/WebOS",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Windows Server 2016",
+      "aliases": [],
+      "desc": "eighth version of Windows Server, released in 2016",
+      "url": "https://en.wikipedia.org/wiki/Windows_Server_2016",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "BlackBerry OS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_OS",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Classic Mac OS",
+      "aliases": [],
+      "desc": "Apple Macintosh’s original operating system (1984–2002)",
+      "url": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X Leopard",
+      "aliases": [],
+      "desc": "sixth major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Leopard",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X Lion",
+      "aliases": [],
+      "desc": "eighth major release of Mac OS X",
+      "url": "https://en.wikipedia.org/wiki/OS_X_Lion",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "NetWare",
+      "aliases": [],
+      "desc": "computer network operating system developed by Novell, Inc",
+      "url": "https://en.wikipedia.org/wiki/NetWare",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "QNX",
+      "aliases": [],
+      "desc": "Unix-like, real-time, embedded operating system",
+      "url": "https://en.wikipedia.org/wiki/QNX",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "TempleOS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/TempleOS",
+      "rank": 51,
+      "tier": "gem",
+      "fact": "Programmer Terry Davis spent over a decade coding a 64-bit OS with a flight simulator from scratch."
+    },
+    {
+      "name": "Windows 2.1",
+      "aliases": [],
+      "desc": "16-bit Microsoft Windows GUI-based operating environment",
+      "url": "https://en.wikipedia.org/wiki/Windows_2.1",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "EMUI",
+      "aliases": [],
+      "desc": "Mobile operating system interface by Huawei",
+      "url": "https://en.wikipedia.org/wiki/EMUI",
+      "rank": 53,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X 10.0",
+      "aliases": [],
+      "desc": "operating system by Apple",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_10.0",
+      "rank": 54,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X Snow Leopard",
+      "aliases": [],
+      "desc": "seventh major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Snow_Leopard",
+      "rank": 55,
+      "tier": "common"
+    },
+    {
+      "name": "Windows NT 3.5",
+      "aliases": [],
+      "desc": "32-bit cross-platform operating system developed by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_NT_3.5",
+      "rank": 56,
+      "tier": "common"
+    },
+    {
+      "name": "Android Cupcake",
+      "aliases": [],
+      "desc": "version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Cupcake",
+      "rank": 57,
+      "tier": "common"
+    },
+    {
+      "name": "Android Gingerbread",
+      "aliases": [],
+      "desc": "version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Gingerbread",
+      "rank": 58,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS 9",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_9",
+      "rank": 59,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X 10.1",
+      "aliases": [],
+      "desc": "second major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_10.1",
+      "rank": 60,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X 10.2",
+      "aliases": [],
+      "desc": "thirth major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Jaguar",
+      "rank": 61,
+      "tier": "common"
+    },
+    {
+      "name": "Windows NT 3.51",
+      "aliases": [],
+      "desc": "32-bit cross-platform operating system developed by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_NT_3.51",
+      "rank": 62,
+      "tier": "common"
+    },
+    {
+      "name": "KolibriOS",
+      "aliases": [],
+      "desc": "operating system written completely in assembly",
+      "url": "https://en.wikipedia.org/wiki/KolibriOS",
+      "rank": 63,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X Tiger",
+      "aliases": [],
+      "desc": "fifth major release of Mac OS X",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Tiger",
+      "rank": 64,
+      "tier": "common"
+    },
+    {
+      "name": "macOS Big Sur",
+      "aliases": [],
+      "desc": "17th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_Big_Sur",
+      "rank": 65,
+      "tier": "common"
+    },
+    {
+      "name": "MenuetOS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/MenuetOS",
+      "rank": 66,
+      "tier": "common"
+    },
+    {
+      "name": "OS X Mountain Lion",
+      "aliases": [],
+      "desc": "ninth major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/OS_X_Mountain_Lion",
+      "rank": 67,
+      "tier": "common"
+    },
+    {
+      "name": "UNIX System V",
+      "aliases": [],
+      "desc": "most-referenced Unix version and starting point for the first versions of POSIX and the Single UNIX Specification",
+      "url": "https://en.wikipedia.org/wiki/UNIX_System_V",
+      "rank": 68,
+      "tier": "common"
+    },
+    {
+      "name": "Android Honeycomb",
+      "aliases": [],
+      "desc": "version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Honeycomb",
+      "rank": 69,
+      "tier": "common"
+    },
+    {
+      "name": "IBM PC DOS",
+      "aliases": [],
+      "desc": "discontinued computer operating system",
+      "url": "https://en.wikipedia.org/wiki/IBM_PC_DOS",
+      "rank": 70,
+      "tier": "common"
+    },
+    {
+      "name": "Mac OS X Panther",
+      "aliases": [],
+      "desc": "fourth major release of macOS",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Panther",
+      "rank": 71,
+      "tier": "common"
+    },
+    {
+      "name": "OS X El Capitan",
+      "aliases": [],
+      "desc": "twelfth major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/OS_X_El_Capitan",
+      "rank": 72,
+      "tier": "common"
+    },
+    {
+      "name": "Android Eclair",
+      "aliases": [],
+      "desc": "Android version 2.0 (Android API Level 5)",
+      "url": "https://en.wikipedia.org/wiki/Android_Eclair",
+      "rank": 73,
+      "tier": "common"
+    },
+    {
+      "name": "Android-x86",
+      "aliases": [],
+      "desc": "Mobile device Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Android-x86",
+      "rank": 74,
+      "tier": "common"
+    },
+    {
+      "name": "OS X Mavericks",
+      "aliases": [],
+      "desc": "tenth major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/OS_X_Mavericks",
+      "rank": 75,
+      "tier": "common"
+    },
+    {
+      "name": "86-DOS",
+      "aliases": [],
+      "desc": "early version of Seattle Computer Products 86-DOS, which later evolved into MS-DOS",
+      "url": "https://en.wikipedia.org/wiki/86-DOS",
+      "rank": 76,
+      "tier": "common"
+    },
+    {
+      "name": "antiX",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/AntiX",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "GhostBSD",
+      "aliases": [],
+      "desc": "Unix-like, desktop-oriented operating system",
+      "url": "https://en.wikipedia.org/wiki/GhostBSD",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Proxmox Virtual Environment",
+      "aliases": [],
+      "desc": "Linux distribution for server virtualization",
+      "url": "https://en.wikipedia.org/wiki/Proxmox_Virtual_Environment",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Android Donut",
+      "aliases": [],
+      "desc": "version of the Android operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Donut",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Android Froyo",
+      "aliases": [],
+      "desc": "Android mobile operating system version",
+      "url": "https://en.wikipedia.org/wiki/Android_Froyo",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cairo",
+      "aliases": [],
+      "desc": "codename for a Microsoft software project",
+      "url": "https://en.wikipedia.org/wiki/Cairo_(operating_system)",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "KDE neon",
+      "aliases": [],
+      "desc": "Linux distribution with KDE Plasma, based on Ubuntu",
+      "url": "https://en.wikipedia.org/wiki/KDE_neon",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS Sierra",
+      "aliases": [],
+      "desc": "13th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_Sierra",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "OS X Yosemite",
+      "aliases": [],
+      "desc": "eleventh major release of OS X",
+      "url": "https://en.wikipedia.org/wiki/OS_X_Yosemite",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Samsung Experience",
+      "aliases": [],
+      "desc": "software overlay developed by Samsung Electronics",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Experience",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Nashville",
+      "aliases": [],
+      "desc": "cancelled operating system based on Windows 95",
+      "url": "https://en.wikipedia.org/wiki/Windows_Nashville",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mac OS 8",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_8",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS Catalina",
+      "aliases": [],
+      "desc": "16th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_Catalina",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "OxygenOS",
+      "aliases": [],
+      "desc": "mobile user interface by OnePlus",
+      "url": "https://en.wikipedia.org/wiki/OxygenOS",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "RISC OS",
+      "aliases": [],
+      "desc": "computer operating system",
+      "url": "https://en.wikipedia.org/wiki/RISC_OS",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "TrueNAS",
+      "aliases": [],
+      "desc": "open-source operating system designed for file sharing",
+      "url": "https://en.wikipedia.org/wiki/TrueNAS",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BlackBerry 10",
+      "aliases": [],
+      "desc": "discontinued proprietary mobile operating system by BlackBerry",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_10",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "DR-DOS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/DR-DOS",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "iOS 27",
+      "aliases": [],
+      "desc": "major release of mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/IOS_27",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS High Sierra",
+      "aliases": [],
+      "desc": "14th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_High_Sierra",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS Sonoma",
+      "aliases": [],
+      "desc": "20th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_Sonoma",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS Ventura",
+      "aliases": [],
+      "desc": "19th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_Ventura",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Odyssey",
+      "aliases": [],
+      "desc": "Cancelled operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Odyssey",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS Mojave",
+      "aliases": [],
+      "desc": "15th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_Mojave",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS Monterey",
+      "aliases": [],
+      "desc": "18th major version of the macOS operating system",
+      "url": "https://en.wikipedia.org/wiki/MacOS_Monterey",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Preinstallation Environment",
+      "aliases": [],
+      "desc": "lightweight version of Microsoft Windows for deployment",
+      "url": "https://en.wikipedia.org/wiki/Windows_Preinstallation_Environment",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "macOS Server",
+      "aliases": [],
+      "desc": "Applications provided for macOS",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Server",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows IoT",
+      "aliases": [],
+      "desc": "embedded operating system by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_IoT",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Server 2025",
+      "aliases": [],
+      "desc": "11th major version of Windows Server, released in 2024",
+      "url": "https://en.wikipedia.org/wiki/Windows_Server_2025",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "DesktopBSD",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/DesktopBSD",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mac OS X Public Beta",
+      "aliases": [],
+      "desc": "OS",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Public_Beta",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Series 40",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Series_40",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Singularity",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Singularity_(operating_system)",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ubuntu GNOME",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Ubuntu_GNOME",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Server 2012 R2",
+      "aliases": [],
+      "desc": "server operating system by Microsoft released in 2013",
+      "url": "https://en.wikipedia.org/wiki/Windows_Server_2012_R2",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "A/UX",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/A/UX",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "System 7",
+      "aliases": [],
+      "desc": "Apple Macintosh operating system version series",
+      "url": "https://en.wikipedia.org/wiki/System_7",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows XP Professional x64 Edition",
+      "aliases": [],
+      "desc": "an operating system derived from Windows Server 2003 for personal computers with the x64 CPU architecture",
+      "url": "https://en.wikipedia.org/wiki/Windows_XP_Professional_x64_Edition",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Compatible Time-Sharing System",
+      "aliases": [],
+      "desc": "early and influential timesharing operating system developed at MIT in early 1960s for IBM 7090 mainframe",
+      "url": "https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "FreeSBIE",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/FreeSBIE",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Joli OS",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Joli_OS",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Redox",
+      "aliases": [],
+      "desc": "operating system written in Rust",
+      "url": "https://en.wikipedia.org/wiki/Redox_(operating_system)",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rockbox",
+      "aliases": [],
+      "desc": "custom firmware for digital media players",
+      "url": "https://en.wikipedia.org/wiki/Rockbox",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Home Server 2011",
+      "aliases": [],
+      "desc": "home server operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Home_Server_2011",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows XP Media Center Edition",
+      "aliases": [],
+      "desc": "Microsoft Windows operating system released in 2001",
+      "url": "https://en.wikipedia.org/wiki/Windows_XP_Media_Center_Edition",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Apple DOS",
+      "aliases": [],
+      "desc": "family of disk operating systems",
+      "url": "https://en.wikipedia.org/wiki/Apple_DOS",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Apple ProDOS",
+      "aliases": [],
+      "desc": "operating system on Apple II and III series computers",
+      "url": "https://en.wikipedia.org/wiki/Apple_ProDOS",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "AtheOS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/AtheOS",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "iPadOS 15",
+      "aliases": [],
+      "desc": "2021 iPad operating system",
+      "url": "https://en.wikipedia.org/wiki/IPadOS_15",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "iPadOS 16",
+      "aliases": [],
+      "desc": "fourth major release of iPadOS, the tablet operating system developed by Apple Inc.",
+      "url": "https://en.wikipedia.org/wiki/IPadOS_16",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kylin",
+      "aliases": [],
+      "desc": "Chinese computer operating system",
+      "url": "https://en.wikipedia.org/wiki/Kylin_(operating_system)",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Midori",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Midori_(operating_system)",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MINIX 3",
+      "aliases": [],
+      "desc": "Unix-like operating system",
+      "url": "https://en.wikipedia.org/wiki/Minix_3",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "OS/360",
+      "aliases": [],
+      "desc": "Operating system for IBM S/360 and later mainframes",
+      "url": "https://en.wikipedia.org/wiki/OS/360_and_successors",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "System 6",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/System_6",
+      "rank": 131,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Embedded CE 6.0",
+      "aliases": [],
+      "desc": "embedded operating system by Microsoft released in 2006",
+      "url": "https://en.wikipedia.org/wiki/Windows_Embedded_CE_6.0",
+      "rank": 132,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Android Automotive",
+      "aliases": [],
+      "desc": "Android operating system version for car infotainment systems",
+      "url": "https://en.wikipedia.org/wiki/Android_Automotive",
+      "rank": 133,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Atari TOS",
+      "aliases": [],
+      "desc": "operating system of the Atari ST range of computers",
+      "url": "https://en.wikipedia.org/wiki/Atari_TOS",
+      "rank": 134,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MVS",
+      "aliases": [],
+      "desc": "Operating system for IBM mainframes",
+      "url": "https://en.wikipedia.org/wiki/MVS",
+      "rank": 135,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Rhapsody",
+      "aliases": [],
+      "desc": "Apple's developer transition operating system from Classic Mac OS to Mac OS X",
+      "url": "https://en.wikipedia.org/wiki/Rhapsody_(operating_system)",
+      "rank": 136,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ultrix",
+      "aliases": [],
+      "desc": "DEC operating system",
+      "url": "https://en.wikipedia.org/wiki/Ultrix",
+      "rank": 137,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Essential Business Server 2008",
+      "aliases": [],
+      "desc": "server operating system by Microsoft released in 2008",
+      "url": "https://en.wikipedia.org/wiki/Windows_Essential_Business_Server_2008",
+      "rank": 138,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Android Things",
+      "aliases": [],
+      "desc": "embedded operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_Things",
+      "rank": 139,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CP/M-86",
+      "aliases": [],
+      "desc": "discontinued computer operating system for x86 processors",
+      "url": "https://en.wikipedia.org/wiki/CP/M-86",
+      "rank": 140,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Googlebook OS",
+      "aliases": [],
+      "desc": "desktop operating system based on Android and ChromeOS",
+      "url": "https://en.wikipedia.org/wiki/Googlebook_OS",
+      "rank": 141,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Linux for PlayStation 2",
+      "aliases": [],
+      "desc": "Linux distribution for the PlayStation 2",
+      "url": "https://en.wikipedia.org/wiki/Linux_for_PlayStation_2",
+      "rank": 142,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mac OS X Server 1.0",
+      "aliases": [],
+      "desc": "operating system developed by Apple",
+      "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Server_1.0",
+      "rank": 143,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Microsoft Forefront",
+      "aliases": [],
+      "desc": "line-of-business security software by Microsoft Corporation",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Forefront",
+      "rank": 144,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MidnightBSD",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/MidnightBSD",
+      "rank": 145,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Parsix",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Parsix",
+      "rank": 146,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PlayStation 3 system software",
+      "aliases": [],
+      "desc": "system software for the PlayStation 3",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_3_system_software",
+      "rank": 147,
+      "tier": "uncommon"
+    },
+    {
+      "name": "SunOS",
+      "aliases": [],
+      "desc": "version of the Unix operating system developed by Sun Microsystems for their workstation and server computer systems",
+      "url": "https://en.wikipedia.org/wiki/SunOS",
+      "rank": 148,
+      "tier": "uncommon"
+    },
+    {
+      "name": "TOPS-20",
+      "aliases": [],
+      "desc": "operating system by Digital Equipment Corporation",
+      "url": "https://en.wikipedia.org/wiki/TOPS-20",
+      "rank": 149,
+      "tier": "uncommon"
+    },
+    {
+      "name": "UNIX System III",
+      "aliases": [],
+      "desc": "early commercial version of the Unix operating system by AT&T",
+      "url": "https://en.wikipedia.org/wiki/UNIX_System_III",
+      "rank": 150,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zeta",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/ZETA_(operating_system)",
+      "rank": 151,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BlackBerry Tablet OS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Tablet_OS",
+      "rank": 152,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Copland",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Copland_(operating_system)",
+      "rank": 153,
+      "tier": "uncommon"
+    },
+    {
+      "name": "eCos",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/ECos",
+      "rank": 154,
+      "tier": "uncommon"
+    },
+    {
+      "name": "iPadOS 17",
+      "aliases": [],
+      "desc": "fifth major release of iPadOS, the tablet operating system developed by Apple Inc.",
+      "url": "https://en.wikipedia.org/wiki/IPadOS_17",
+      "rank": 155,
+      "tier": "uncommon"
+    },
+    {
+      "name": "iPadOS 18",
+      "aliases": [],
+      "desc": "sixth major release of iPadOS, the tablet operating system developed by Apple Inc.",
+      "url": "https://en.wikipedia.org/wiki/IPadOS_18",
+      "rank": 156,
+      "tier": "uncommon"
+    },
+    {
+      "name": "MkLinux",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/MkLinux",
+      "rank": 157,
+      "tier": "uncommon"
+    },
+    {
+      "name": "openMosix",
+      "aliases": [],
+      "desc": "comouter operating system",
+      "url": "https://en.wikipedia.org/wiki/OpenMosix",
+      "rank": 158,
+      "tier": "uncommon"
+    },
+    {
+      "name": "THE multiprogramming system",
+      "aliases": [],
+      "desc": "Operating system",
+      "url": "https://en.wikipedia.org/wiki/THE_multiprogramming_system",
+      "rank": 159,
+      "tier": "uncommon"
+    },
+    {
+      "name": "TOPS-10",
+      "aliases": [],
+      "desc": "operating system for DEC PDP-10",
+      "url": "https://en.wikipedia.org/wiki/TOPS-10",
+      "rank": 160,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ubuntu for Android",
+      "aliases": [],
+      "desc": "Ubuntu for Android devices",
+      "url": "https://en.wikipedia.org/wiki/Ubuntu_for_Android",
+      "rank": 161,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Version 7 Unix",
+      "aliases": [],
+      "desc": "7th Edition of Research Unix alias UNIX Time-Sharing System",
+      "url": "https://en.wikipedia.org/wiki/Version_7_Unix",
+      "rank": 162,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows CE 5.0",
+      "aliases": [],
+      "desc": "embedded operating system by Microsoft released in 2004",
+      "url": "https://en.wikipedia.org/wiki/Windows_CE_5.0",
+      "rank": 163,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Embedded Compact 7",
+      "aliases": [],
+      "desc": "Seventh major release of the Windows Embedded CE operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Embedded_Compact_7",
+      "rank": 164,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows XP Embedded",
+      "aliases": [],
+      "desc": "operating system for embedded systems",
+      "url": "https://en.wikipedia.org/wiki/Windows_XP_Embedded",
+      "rank": 165,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cosmos",
+      "aliases": [],
+      "desc": "open-source operating system building kit",
+      "url": "https://en.wikipedia.org/wiki/Cosmos_(operating_system)",
+      "rank": 166,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Newton OS",
+      "aliases": [],
+      "desc": "operating system for apple newton PDA",
+      "url": "https://en.wikipedia.org/wiki/Newton_OS",
+      "rank": 167,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Oberon",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Oberon_(operating_system)",
+      "rank": 168,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PTS-DOS",
+      "aliases": [],
+      "desc": "computer operating system for x86 processors",
+      "url": "https://en.wikipedia.org/wiki/PTS-DOS",
+      "rank": 169,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Qt Extended",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Qt_Extended",
+      "rank": 170,
+      "tier": "uncommon"
+    },
+    {
+      "name": "UNICOS",
+      "aliases": [],
+      "desc": "Operating system for Cray supercomputers",
+      "url": "https://en.wikipedia.org/wiki/UNICOS",
+      "rank": 171,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windows Embedded Industry",
+      "aliases": [],
+      "desc": "industrial embedded operating system by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_Embedded_Industry",
+      "rank": 172,
+      "tier": "uncommon"
+    },
+    {
+      "name": "AmigaOS 4",
+      "aliases": [],
+      "desc": "line of Amiga operating systems",
+      "url": "https://en.wikipedia.org/wiki/AmigaOS_4",
+      "rank": 173,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Apple GS/OS",
+      "aliases": [],
+      "desc": "Apple IIGS operating system",
+      "url": "https://en.wikipedia.org/wiki/Apple_GS/OS",
+      "rank": 174,
+      "tier": "uncommon"
+    },
+    {
+      "name": "BeIA",
+      "aliases": [],
+      "desc": "Embedded operating system",
+      "url": "https://en.wikipedia.org/wiki/BeIA",
+      "rank": 175,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HarmonyOS NEXT",
+      "aliases": [],
+      "desc": "HarmonyOS core distributed operating system",
+      "url": "https://en.wikipedia.org/wiki/HarmonyOS_5",
+      "rank": 176,
+      "tier": "uncommon"
+    },
+    {
+      "name": "HelenOS",
+      "aliases": [],
+      "desc": "multiserver, microkernel-based operating system from Charles University in Prague",
+      "url": "https://en.wikipedia.org/wiki/HelenOS",
+      "rank": 177,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Incompatible Timesharing System",
+      "aliases": [],
+      "desc": "time-sharing operating system developed by MIT",
+      "url": "https://en.wikipedia.org/wiki/Incompatible_Timesharing_System",
+      "rank": 178,
+      "tier": "uncommon"
+    },
+    {
+      "name": "JavaOS",
+      "aliases": [],
+      "desc": "operating system with a Java virtual machine as a fundamental component",
+      "url": "https://en.wikipedia.org/wiki/JavaOS",
+      "rank": 179,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Open Enterprise Server",
+      "aliases": [],
+      "desc": "computing platform for delivery of shared network services",
+      "url": "https://en.wikipedia.org/wiki/Open_Enterprise_Server",
+      "rank": 180,
+      "tier": "uncommon"
+    },
+    {
+      "name": "OS/390",
+      "aliases": [],
+      "desc": "31-bit operating system for IBM mainframes",
+      "url": "https://en.wikipedia.org/wiki/OS/390",
+      "rank": 181,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PlayStation 4 system software",
+      "aliases": [],
+      "desc": "system software",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_4_system_software",
+      "rank": 182,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PlayStation Portable system software",
+      "aliases": [],
+      "desc": "system software for PlayStation Portable",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_Portable_system_software",
+      "rank": 183,
+      "tier": "uncommon"
+    },
+    {
+      "name": "PocketPC 2000",
+      "aliases": [],
+      "desc": "version of the Windows Mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Pocket_PC_2000",
+      "rank": 184,
+      "tier": "uncommon"
+    },
+    {
+      "name": "RSX-11",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/RSX-11",
+      "rank": 185,
+      "tier": "uncommon"
+    },
+    {
+      "name": "RT-11",
+      "aliases": [],
+      "desc": "single-user real-time operating system for DEC PDP-11 minicomputers",
+      "url": "https://en.wikipedia.org/wiki/RT-11",
+      "rank": 186,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Visopsys",
+      "aliases": [],
+      "desc": "32-bit operating system for PC",
+      "url": "https://en.wikipedia.org/wiki/Visopsys",
+      "rank": 187,
+      "tier": "uncommon"
+    },
+    {
+      "name": "z/VM",
+      "aliases": [],
+      "desc": "64-bit hypervisor and virtual machine-based operating system for IBM mainframes",
+      "url": "https://en.wikipedia.org/wiki/Z/VM",
+      "rank": 188,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Amiga Unix",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Amiga_Unix",
+      "rank": 189,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Android XR",
+      "aliases": [],
+      "desc": "extended reality operating system",
+      "url": "https://en.wikipedia.org/wiki/Android_XR",
+      "rank": 190,
+      "tier": "rare"
+    },
+    {
+      "name": "Atari DOS",
+      "aliases": [],
+      "desc": "disk operating system",
+      "url": "https://en.wikipedia.org/wiki/Atari_DOS",
+      "rank": 191,
+      "tier": "rare"
+    },
+    {
+      "name": "General Comprehensive Operating System",
+      "aliases": [],
+      "desc": "mainframe operating system originally developed by General Electric in 1962; now owned by Groupe Bull",
+      "url": "https://en.wikipedia.org/wiki/General_Comprehensive_Operating_System",
+      "rank": 192,
+      "tier": "rare"
+    },
+    {
+      "name": "GEOS",
+      "aliases": [],
+      "desc": "graphical operating system (16-bit)",
+      "url": "https://en.wikipedia.org/wiki/GEOS_(16-bit_operating_system)",
+      "rank": 193,
+      "tier": "rare"
+    },
+    {
+      "name": "Junos",
+      "aliases": [],
+      "desc": "real-time operating system (RTOS) software",
+      "url": "https://en.wikipedia.org/wiki/Junos_OS",
+      "rank": 194,
+      "tier": "rare"
+    },
+    {
+      "name": "machine code monitor",
+      "aliases": [],
+      "desc": "primitive operating system and application software",
+      "url": "https://en.wikipedia.org/wiki/Machine_code_monitor",
+      "rank": 195,
+      "tier": "rare"
+    },
+    {
+      "name": "MP/M",
+      "aliases": [],
+      "desc": "multi-user version of the CP/M operating system",
+      "url": "https://en.wikipedia.org/wiki/MP/M",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "MuLinux",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/MuLinux",
+      "rank": 197,
+      "tier": "rare"
+    },
+    {
+      "name": "Nintendo 3DS system software",
+      "aliases": [],
+      "desc": "operating system for the Nintendo 3DS handheld game console",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_3DS_system_software",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "OS-9",
+      "aliases": [],
+      "desc": "Operating system",
+      "url": "https://en.wikipedia.org/wiki/OS-9",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "Series 30+",
+      "aliases": [],
+      "desc": "mobile operating system for Nokia feature phones",
+      "url": "https://en.wikipedia.org/wiki/Series_30%2B",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "System 1",
+      "aliases": [],
+      "desc": "first version of Apple Macintosh operating system",
+      "url": "https://en.wikipedia.org/wiki/System_1",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "TRIPOS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/TRIPOS",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Windows Embedded Automotive",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Windows_Embedded_Automotive",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "xv6",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Xv6",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "Apple SOS",
+      "aliases": [],
+      "desc": "8-bit Apple III operating system",
+      "url": "https://en.wikipedia.org/wiki/Apple_SOS",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "Armbian Linux",
+      "aliases": [],
+      "desc": "Linux OS for ARM development boards",
+      "url": "https://en.wikipedia.org/wiki/Armbian",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "CAINE Linux",
+      "aliases": [],
+      "desc": "Italian Linux live distribution that centers digital forensics and incidence response",
+      "url": "https://en.wikipedia.org/wiki/CAINE_Linux",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "ChibiOS/RT",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/ChibiOS/RT",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "ChorusOS",
+      "aliases": [],
+      "desc": "Microkernel real-time operating system",
+      "url": "https://en.wikipedia.org/wiki/ChorusOS",
+      "rank": 209,
+      "tier": "rare"
+    },
+    {
+      "name": "Feather Linux",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Feather_Linux",
+      "rank": 210,
+      "tier": "rare"
+    },
+    {
+      "name": "Mastercam",
+      "aliases": [],
+      "desc": "CAD/CAM software by CNC Software",
+      "url": "https://en.wikipedia.org/wiki/Mastercam",
+      "rank": 211,
+      "tier": "rare"
+    },
+    {
+      "name": "Nokia X",
+      "aliases": [],
+      "desc": "Line of Android-based mobile phones designed and marketed by Nokia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_X_platform",
+      "rank": 212,
+      "tier": "rare"
+    },
+    {
+      "name": "TinyOS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/TinyOS",
+      "rank": 213,
+      "tier": "rare"
+    },
+    {
+      "name": "Vinux",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Vinux",
+      "rank": 214,
+      "tier": "rare"
+    },
+    {
+      "name": "VM",
+      "aliases": [],
+      "desc": "family of IBM virtual machine operating systems",
+      "url": "https://en.wikipedia.org/wiki/VM_(operating_system)",
+      "rank": 215,
+      "tier": "rare"
+    },
+    {
+      "name": "VSE",
+      "aliases": [],
+      "desc": "IBM mainframe operating system, originally designed for smaller mainframes, successor to DOS/360",
+      "url": "https://en.wikipedia.org/wiki/VSE_(operating_system)",
+      "rank": 216,
+      "tier": "rare"
+    },
+    {
+      "name": "Windows Mobile 6.0",
+      "aliases": [],
+      "desc": "mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Mobile_6.0",
+      "rank": 217,
+      "tier": "rare"
+    },
+    {
+      "name": "Xinu",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Xinu",
+      "rank": 218,
+      "tier": "rare"
+    },
+    {
+      "name": "ArcaOS",
+      "aliases": [],
+      "desc": "computer operating system based on IBM's OS/2 Warp",
+      "url": "https://en.wikipedia.org/wiki/ArcaOS",
+      "rank": 219,
+      "tier": "rare"
+    },
+    {
+      "name": "audioOS",
+      "aliases": [],
+      "desc": "operating system of the Apple HomePod",
+      "url": "https://en.wikipedia.org/wiki/AudioOS",
+      "rank": 220,
+      "tier": "rare"
+    },
+    {
+      "name": "Banyan VINES",
+      "aliases": [],
+      "desc": "Network operating system (obsoleted)",
+      "url": "https://en.wikipedia.org/wiki/Banyan_VINES",
+      "rank": 221,
+      "tier": "rare"
+    },
+    {
+      "name": "BSD/OS",
+      "aliases": [],
+      "desc": "proprietary version of the BSD operating system",
+      "url": "https://en.wikipedia.org/wiki/BSD/OS",
+      "rank": 222,
+      "tier": "rare"
+    },
+    {
+      "name": "Dartmouth Time Sharing System",
+      "aliases": [],
+      "desc": "time-sharing operating system",
+      "url": "https://en.wikipedia.org/wiki/Dartmouth_Time-Sharing_System",
+      "rank": 223,
+      "tier": "rare"
+    },
+    {
+      "name": "LibreELEC",
+      "aliases": [],
+      "desc": "operating system - lightweight Linux distribution forked from OpenELEC as Media center",
+      "url": "https://en.wikipedia.org/wiki/LibreELEC",
+      "rank": 224,
+      "tier": "rare"
+    },
+    {
+      "name": "OpenGEU",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/OpenGEU",
+      "rank": 225,
+      "tier": "rare"
+    },
+    {
+      "name": "OPhone",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/OPhone",
+      "rank": 226,
+      "tier": "rare"
+    },
+    {
+      "name": "PlayStation Vita system software",
+      "aliases": [],
+      "desc": "system software for the PlayStation Vita and PlayStation TV video game consoles",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_Vita_system_software",
+      "rank": 227,
+      "tier": "rare"
+    },
+    {
+      "name": "Pocket PC 2002",
+      "aliases": [],
+      "desc": "version of the Windows Mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Pocket_PC_2002",
+      "rank": 228,
+      "tier": "rare"
+    },
+    {
+      "name": "Poseidon Linux",
+      "aliases": [],
+      "desc": "Scientific Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Poseidon_Linux",
+      "rank": 229,
+      "tier": "rare"
+    },
+    {
+      "name": "RSTS/E",
+      "aliases": [],
+      "desc": "timesharing operating system for DEC PDP-11 minicomputers",
+      "url": "https://en.wikipedia.org/wiki/RSTS/E",
+      "rank": 230,
+      "tier": "rare"
+    },
+    {
+      "name": "Sinclair QDOS",
+      "aliases": [],
+      "desc": "multitasking operating system",
+      "url": "https://en.wikipedia.org/wiki/Sinclair_QDOS",
+      "rank": 231,
+      "tier": "rare"
+    },
+    {
+      "name": "Transaction Processing Facility",
+      "aliases": [],
+      "desc": "IBM mainframe operating system used for transaction processing",
+      "url": "https://en.wikipedia.org/wiki/Transaction_Processing_Facility",
+      "rank": 232,
+      "tier": "rare"
+    },
+    {
+      "name": "Venix",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Venix",
+      "rank": 233,
+      "tier": "rare"
+    },
+    {
+      "name": "Webconverger",
+      "aliases": [],
+      "desc": "discontinued Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Webconverger",
+      "rank": 234,
+      "tier": "rare"
+    },
+    {
+      "name": "Windows for Workgroups 3.11",
+      "aliases": [],
+      "desc": "16-bit operating system produced by Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Windows_for_Workgroups_3.11",
+      "rank": 235,
+      "tier": "rare"
+    },
+    {
+      "name": "Windows Mobile 2003",
+      "aliases": [],
+      "desc": "version of the Windows Mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Mobile_2003",
+      "rank": 236,
+      "tier": "rare"
+    },
+    {
+      "name": "Windows Mobile 5.0",
+      "aliases": [],
+      "desc": "version of the Windows Mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Mobile_5.0",
+      "rank": 237,
+      "tier": "rare"
+    },
+    {
+      "name": "Windows Mobile 6.5",
+      "aliases": [],
+      "desc": "version of Microsoft's Windows mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Mobile_6.5",
+      "rank": 238,
+      "tier": "rare"
+    },
+    {
+      "name": "Zeroshell",
+      "aliases": [],
+      "desc": "Linux distribution for servers and embedded systems",
+      "url": "https://en.wikipedia.org/wiki/Zeroshell",
+      "rank": 239,
+      "tier": "rare"
+    },
+    {
+      "name": "Android Open Source Project",
+      "aliases": [],
+      "desc": "open source software and corresponding open source project led by Google",
+      "url": "https://en.wikipedia.org/wiki/Android_Open_Source_Project",
+      "rank": 240,
+      "tier": "rare"
+    },
+    {
+      "name": "Barrelfish",
+      "aliases": [],
+      "desc": "experimental computer operating system",
+      "url": "https://en.wikipedia.org/wiki/Barrelfish_(operating_system)",
+      "rank": 241,
+      "tier": "rare"
+    },
+    {
+      "name": "Caldera OpenLinux",
+      "aliases": [],
+      "desc": "defunct Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Caldera_OpenLinux",
+      "rank": 242,
+      "tier": "rare"
+    },
+    {
+      "name": "Coherent",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Coherent_(operating_system)",
+      "rank": 243,
+      "tier": "rare"
+    },
+    {
+      "name": "Elastix",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Elastix",
+      "rank": 244,
+      "tier": "rare"
+    },
+    {
+      "name": "Embeddable Linux Kernel Subset",
+      "aliases": [],
+      "desc": "operating system kernel",
+      "url": "https://en.wikipedia.org/wiki/Embeddable_Linux_Kernel_Subset",
+      "rank": 245,
+      "tier": "rare"
+    },
+    {
+      "name": "FlexOS",
+      "aliases": [],
+      "desc": "discontinued modular real-time multiuser multitasking operating system",
+      "url": "https://en.wikipedia.org/wiki/FlexOS",
+      "rank": 246,
+      "tier": "rare"
+    },
+    {
+      "name": "Funtouch OS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Funtouch_OS",
+      "rank": 247,
+      "tier": "rare"
+    },
+    {
+      "name": "FydeOS",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/FydeOS",
+      "rank": 248,
+      "tier": "rare"
+    },
+    {
+      "name": "ISIS",
+      "aliases": [],
+      "desc": "Operating system",
+      "url": "https://en.wikipedia.org/wiki/ISIS_(operating_system)",
+      "rank": 249,
+      "tier": "rare"
+    },
+    {
+      "name": "KERNAL",
+      "aliases": [],
+      "desc": "Commodore operating system",
+      "url": "https://en.wikipedia.org/wiki/KERNAL",
+      "rank": 250,
+      "tier": "rare"
+    },
+    {
+      "name": "leJOS",
+      "aliases": [],
+      "desc": "LEGO Mind Storm Java Operating System",
+      "url": "https://en.wikipedia.org/wiki/LeJOS",
+      "rank": 251,
+      "tier": "rare"
+    },
+    {
+      "name": "LG UX",
+      "aliases": [],
+      "desc": "Android-based operating system by LG Electronics",
+      "url": "https://en.wikipedia.org/wiki/LG_UX",
+      "rank": 252,
+      "tier": "rare"
+    },
+    {
+      "name": "MiNT",
+      "aliases": [],
+      "desc": "alternative operating system kernel for the Atari ST system and its successors",
+      "url": "https://en.wikipedia.org/wiki/MiNT",
+      "rank": 253,
+      "tier": "rare"
+    },
+    {
+      "name": "OpenHarmony",
+      "aliases": [],
+      "desc": "open-source project launched by the OpenAtom Foundation",
+      "url": "https://en.wikipedia.org/wiki/OpenHarmony",
+      "rank": 254,
+      "tier": "rare"
+    },
+    {
+      "name": "PixelExperience",
+      "aliases": [],
+      "desc": "mobile operating system based on Android",
+      "url": "https://en.wikipedia.org/wiki/PixelExperience",
+      "rank": 255,
+      "tier": "rare"
+    },
+    {
+      "name": "PWB/UNIX",
+      "aliases": [],
+      "desc": "early variant of Unix (1977) created by Bell Labs",
+      "url": "https://en.wikipedia.org/wiki/PWB/UNIX",
+      "rank": 256,
+      "tier": "rare"
+    },
+    {
+      "name": "RMX",
+      "aliases": [],
+      "desc": "real-time operating system, originally developed by Intel, for use with 8080 and 8086 systems",
+      "url": "https://en.wikipedia.org/wiki/RMX_(operating_system)",
+      "rank": 257,
+      "tier": "rare"
+    },
+    {
+      "name": "SINIX",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/SINIX",
+      "rank": 258,
+      "tier": "rare"
+    },
+    {
+      "name": "StartOS",
+      "aliases": [],
+      "desc": "Chinese Linux distribution developed by YLMF",
+      "url": "https://en.wikipedia.org/wiki/StartOS",
+      "rank": 259,
+      "tier": "rare"
+    },
+    {
+      "name": "Version 6 Unix",
+      "aliases": [],
+      "desc": "6th Edition of Research Unix alias UNIX Time-Sharing System",
+      "url": "https://en.wikipedia.org/wiki/Version_6_Unix",
+      "rank": 260,
+      "tier": "rare"
+    },
+    {
+      "name": "VyOS",
+      "aliases": [],
+      "desc": "Linux-based network operating system",
+      "url": "https://en.wikipedia.org/wiki/VyOS",
+      "rank": 261,
+      "tier": "rare"
+    },
+    {
+      "name": "Wii U system software",
+      "aliases": [],
+      "desc": "operating system for Nintendo's Wii U home video game console",
+      "url": "https://en.wikipedia.org/wiki/Wii_U_system_software",
+      "rank": 262,
+      "tier": "rare"
+    },
+    {
+      "name": "ANDOS",
+      "aliases": [],
+      "desc": "Russian operating system",
+      "url": "https://en.wikipedia.org/wiki/ANDOS",
+      "rank": 263,
+      "tier": "rare"
+    },
+    {
+      "name": "Apple Pascal",
+      "aliases": [],
+      "desc": "Apple II operating system and language interpreter",
+      "url": "https://en.wikipedia.org/wiki/Apple_Pascal",
+      "rank": 264,
+      "tier": "rare"
+    },
+    {
+      "name": "BESYS",
+      "aliases": [],
+      "desc": "1950s era IBM mainframe operating system developed by Bell Labs",
+      "url": "https://en.wikipedia.org/wiki/BESYS",
+      "rank": 265,
+      "tier": "rare"
+    },
+    {
+      "name": "Dynix",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/DYNIX",
+      "rank": 266,
+      "tier": "rare"
+    },
+    {
+      "name": "FLEX",
+      "aliases": [],
+      "desc": "single-tasking operating system for the Motorola 6800",
+      "url": "https://en.wikipedia.org/wiki/FLEX_(operating_system)",
+      "rank": 267,
+      "tier": "rare"
+    },
+    {
+      "name": "GM-NAA I/O",
+      "aliases": [],
+      "desc": "1956 operating system for IBM 704 computer",
+      "url": "https://en.wikipedia.org/wiki/GM-NAA_I/O",
+      "rank": 268,
+      "tier": "rare"
+    },
+    {
+      "name": "Hikarunix",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Hikarunix",
+      "rank": 269,
+      "tier": "rare"
+    },
+    {
+      "name": "L4Linux",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/L4Linux",
+      "rank": 270,
+      "tier": "rare"
+    },
+    {
+      "name": "Linux Unified Kernel",
+      "aliases": [],
+      "desc": "Linux kernel with Windows features",
+      "url": "https://en.wikipedia.org/wiki/Longene",
+      "rank": 271,
+      "tier": "rare"
+    },
+    {
+      "name": "Multiuser DOS",
+      "aliases": [],
+      "desc": "family of CP/M- and DOS-compatible multi-user multi-tasking operating systems",
+      "url": "https://en.wikipedia.org/wiki/Multiuser_DOS",
+      "rank": 272,
+      "tier": "rare"
+    },
+    {
+      "name": "MULTOS",
+      "aliases": [],
+      "desc": "multi-application smart card operating system",
+      "url": "https://en.wikipedia.org/wiki/MULTOS",
+      "rank": 273,
+      "tier": "rare"
+    },
+    {
+      "name": "MUSIC/SP",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/MUSIC/SP",
+      "rank": 274,
+      "tier": "rare"
+    },
+    {
+      "name": "Nintendo DSi system software",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_DSi_system_software",
+      "rank": 275,
+      "tier": "rare"
+    },
+    {
+      "name": "Origin OS",
+      "aliases": [],
+      "desc": "Android-based mobile operating system developed by Vivo",
+      "url": "https://en.wikipedia.org/wiki/Origin_OS",
+      "rank": 276,
+      "tier": "rare"
+    },
+    {
+      "name": "Phantom OS",
+      "aliases": [],
+      "desc": "orthogonally persistent managed-code general purpose operating system",
+      "url": "https://en.wikipedia.org/wiki/Phantom_OS",
+      "rank": 277,
+      "tier": "rare"
+    },
+    {
+      "name": "SUPER-UX",
+      "aliases": [],
+      "desc": "a supercomputer operating system",
+      "url": "https://en.wikipedia.org/wiki/SUPER-UX",
+      "rank": 278,
+      "tier": "rare"
+    },
+    {
+      "name": "TENEX",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/TENEX_(operating_system)",
+      "rank": 279,
+      "tier": "rare"
+    },
+    {
+      "name": "TR-DOS",
+      "aliases": [],
+      "desc": "disk operating system for the ZX Spectrum",
+      "url": "https://en.wikipedia.org/wiki/TR-DOS",
+      "rank": 280,
+      "tier": "rare"
+    },
+    {
+      "name": "UNIX System Services",
+      "aliases": [],
+      "desc": "implementation of UNIX on the z/OS operating system",
+      "url": "https://en.wikipedia.org/wiki/UNIX_System_Services",
+      "rank": 281,
+      "tier": "rare"
+    },
+    {
+      "name": "V operating system",
+      "aliases": [],
+      "desc": "microkernel operating system",
+      "url": "https://en.wikipedia.org/wiki/V_(operating_system)",
+      "rank": 282,
+      "tier": "rare"
+    },
+    {
+      "name": "Windows Mobile 6.1",
+      "aliases": [],
+      "desc": "version of the Windows Mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/Windows_Mobile_6.1",
+      "rank": 283,
+      "tier": "rare"
+    },
+    {
+      "name": "Xbox 360 system software",
+      "aliases": [],
+      "desc": "updatable software and operating system",
+      "url": "https://en.wikipedia.org/wiki/Xbox_360_system_software",
+      "rank": 284,
+      "tier": "rare"
+    },
+    {
+      "name": "Xbox One and Xbox Series X/S system software",
+      "aliases": [],
+      "desc": "system software for the Xbox One",
+      "url": "https://en.wikipedia.org/wiki/Xbox_One_system_software",
+      "rank": 285,
+      "tier": "rare"
+    },
+    {
+      "name": "BS2000",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/BS2000",
+      "rank": 286,
+      "tier": "rare"
+    },
+    {
+      "name": "BSD",
+      "aliases": [],
+      "desc": "Unix-like operating system based on or descended from the Berkeley Software Distribution (BSD) series of Unix variant options",
+      "url": "https://en.wikipedia.org/wiki/BSD-based",
+      "rank": 287,
+      "tier": "rare"
+    },
+    {
+      "name": "Burroughs MCP",
+      "aliases": [],
+      "desc": "mainframe operating system",
+      "url": "https://en.wikipedia.org/wiki/Burroughs_MCP",
+      "rank": 288,
+      "tier": "rare"
+    },
+    {
+      "name": "Cobalt Qube",
+      "aliases": [],
+      "desc": "modified Red Hat Linux, GUI for server management",
+      "url": "https://en.wikipedia.org/wiki/Cobalt_Qube",
+      "rank": 289,
+      "tier": "rare"
+    },
+    {
+      "name": "CP/CMS",
+      "aliases": [],
+      "desc": "IBM operating system specializing in virtualization",
+      "url": "https://en.wikipedia.org/wiki/CP/CMS",
+      "rank": 290,
+      "tier": "rare"
+    },
+    {
+      "name": "Data General AOS",
+      "aliases": [],
+      "desc": "series of operating systems for Data General Eclipse minicomputers",
+      "url": "https://en.wikipedia.org/wiki/Data_General_AOS",
+      "rank": 291,
+      "tier": "rare"
+    },
+    {
+      "name": "DEMOS",
+      "aliases": [],
+      "desc": "UNIX-like operating system",
+      "url": "https://en.wikipedia.org/wiki/DEMOS",
+      "rank": 292,
+      "tier": "rare"
+    },
+    {
+      "name": "Element OS",
+      "aliases": [],
+      "desc": "home theater operating system",
+      "url": "https://en.wikipedia.org/wiki/Element_OS",
+      "rank": 293,
+      "tier": "rare"
+    },
+    {
+      "name": "Fiwix",
+      "aliases": [],
+      "desc": "Operating system",
+      "url": "https://en.wikipedia.org/wiki/Fiwix",
+      "rank": 294,
+      "tier": "rare"
+    },
+    {
+      "name": "HomeOS",
+      "aliases": [],
+      "desc": "operative system",
+      "url": "https://en.wikipedia.org/wiki/HomeOS",
+      "rank": 295,
+      "tier": "rare"
+    },
+    {
+      "name": "Idris",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Idris_(operating_system)",
+      "rank": 296,
+      "tier": "rare"
+    },
+    {
+      "name": "Interactive Unix",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Interactive_Unix",
+      "rank": 297,
+      "tier": "rare"
+    },
+    {
+      "name": "JX",
+      "aliases": [],
+      "desc": "Java operating system",
+      "url": "https://en.wikipedia.org/wiki/JX_(operating_system)",
+      "rank": 298,
+      "tier": "rare"
+    },
+    {
+      "name": "LANtastic",
+      "aliases": [],
+      "desc": "personal computer networking system",
+      "url": "https://en.wikipedia.org/wiki/LANtastic",
+      "rank": 299,
+      "tier": "rare"
+    },
+    {
+      "name": "Miracle Linux",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Miracle_Linux",
+      "rank": 300,
+      "tier": "rare"
+    },
+    {
+      "name": "MirOS BSD",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/MirOS_BSD",
+      "rank": 301,
+      "tier": "rare"
+    },
+    {
+      "name": "Molinux",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Molinux",
+      "rank": 302,
+      "tier": "rare"
+    },
+    {
+      "name": "Motoblur",
+      "aliases": [],
+      "desc": "custom Android UI developed by Motorola",
+      "url": "https://en.wikipedia.org/wiki/Motoblur",
+      "rank": 303,
+      "tier": "deep"
+    },
+    {
+      "name": "Online OS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Online_OS",
+      "rank": 304,
+      "tier": "deep"
+    },
+    {
+      "name": "OS/8",
+      "aliases": [],
+      "desc": "primary operating system used in the DEC PDP-8 minicomputer",
+      "url": "https://en.wikipedia.org/wiki/OS/8",
+      "rank": 305,
+      "tier": "deep"
+    },
+    {
+      "name": "Proxmox Backup Server",
+      "aliases": [],
+      "desc": "Linux distribution for backup of virtual machines, containers, and physical hosts",
+      "url": "https://en.wikipedia.org/wiki/Proxmox_Backup_Server",
+      "rank": 306,
+      "tier": "deep"
+    },
+    {
+      "name": "puredyne",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Puredyne",
+      "rank": 307,
+      "tier": "deep"
+    },
+    {
+      "name": "RTX",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/RTX_(operating_system)",
+      "rank": 308,
+      "tier": "deep"
+    },
+    {
+      "name": "Siemens Sinumerik",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Sinumerik",
+      "rank": 309,
+      "tier": "deep"
+    },
+    {
+      "name": "Sunwah Linux",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Sunwah_Linux",
+      "rank": 310,
+      "tier": "deep"
+    },
+    {
+      "name": "SymbOS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/SymbOS",
+      "rank": 311,
+      "tier": "deep"
+    },
+    {
+      "name": "TRSDOS",
+      "aliases": [],
+      "desc": "operating system for the Tandy TRS-80 line",
+      "url": "https://en.wikipedia.org/wiki/TRSDOS",
+      "rank": 312,
+      "tier": "deep"
+    },
+    {
+      "name": "UNIX/32V",
+      "aliases": [],
+      "desc": "Unix operating system port for DEC VAX architecture",
+      "url": "https://en.wikipedia.org/wiki/UNIX/32V",
+      "rank": 313,
+      "tier": "deep"
+    },
+    {
+      "name": "Versatile Real-Time Executive",
+      "aliases": [],
+      "desc": "real-time operating system",
+      "url": "https://en.wikipedia.org/wiki/Versatile_Real-Time_Executive",
+      "rank": 314,
+      "tier": "deep"
+    },
+    {
+      "name": "watchOS 1",
+      "aliases": [],
+      "desc": "version of Apple watchOS mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/WatchOS_1",
+      "rank": 315,
+      "tier": "deep"
+    },
+    {
+      "name": "watchOS 2",
+      "aliases": [],
+      "desc": "version of Apple watchOS mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/WatchOS_2",
+      "rank": 316,
+      "tier": "deep"
+    },
+    {
+      "name": "watchOS 3",
+      "aliases": [],
+      "desc": "version of Apple watchOS mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/WatchOS_3",
+      "rank": 317,
+      "tier": "deep"
+    },
+    {
+      "name": "watchOS 4",
+      "aliases": [],
+      "desc": "version of Apple watchOS mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/WatchOS_4",
+      "rank": 318,
+      "tier": "deep"
+    },
+    {
+      "name": "watchOS 5",
+      "aliases": [],
+      "desc": "version of Apple watchOS mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/WatchOS_5",
+      "rank": 319,
+      "tier": "deep"
+    },
+    {
+      "name": "watchOS 6",
+      "aliases": [],
+      "desc": "Apple Watch OS",
+      "url": "https://en.wikipedia.org/wiki/WatchOS_6",
+      "rank": 320,
+      "tier": "deep"
+    },
+    {
+      "name": "watchOS 7",
+      "aliases": [],
+      "desc": "version of Apple watchOS mobile operating system",
+      "url": "https://en.wikipedia.org/wiki/WatchOS_7",
+      "rank": 321,
+      "tier": "deep"
+    },
+    {
+      "name": "Xebian",
+      "aliases": [],
+      "desc": "Xfce Debian based operating system",
+      "url": "https://en.wikipedia.org/wiki/Xebian",
+      "rank": 322,
+      "tier": "deep"
+    },
+    {
+      "name": "XOS",
+      "aliases": [],
+      "desc": "android-based operating system for Infinix smartphones",
+      "url": "https://en.wikipedia.org/wiki/XOS_(operating_system)",
+      "rank": 323,
+      "tier": "deep"
+    },
+    {
+      "name": "A2",
+      "aliases": [],
+      "desc": "Bluebottle OS, AOS",
+      "url": "https://en.wikipedia.org/wiki/A2_(operating_system)",
+      "rank": 324,
+      "tier": "deep"
+    },
+    {
+      "name": "AMSDOS",
+      "aliases": [],
+      "desc": "type of disk operating system.",
+      "url": "https://en.wikipedia.org/wiki/AMSDOS",
+      "rank": 325,
+      "tier": "deep"
+    },
+    {
+      "name": "BareMetal",
+      "aliases": [],
+      "desc": "exokernel-based computer operating system",
+      "url": "https://en.wikipedia.org/wiki/BareMetal",
+      "rank": 326,
+      "tier": "deep"
+    },
+    {
+      "name": "BioSLAX",
+      "aliases": [],
+      "desc": "Linux distro",
+      "url": "https://en.wikipedia.org/wiki/BioSLAX",
+      "rank": 327,
+      "tier": "deep"
+    },
+    {
+      "name": "Black Lab Linux",
+      "aliases": [],
+      "desc": "free software Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Black_Lab_Linux",
+      "rank": 328,
+      "tier": "deep"
+    },
+    {
+      "name": "Cherry OS",
+      "aliases": [],
+      "desc": "Android-based mobile User interface developed by Cherry Mobile",
+      "url": "https://en.wikipedia.org/wiki/Cherry_OS_(operating_system)",
+      "rank": 329,
+      "tier": "deep"
+    },
+    {
+      "name": "Cloud OS",
+      "aliases": [],
+      "desc": "browser-based operating system",
+      "url": "https://en.wikipedia.org/wiki/Cloud_(operating_system)",
+      "rank": 330,
+      "tier": "deep"
+    },
+    {
+      "name": "Control Program Facility",
+      "aliases": [],
+      "desc": "operating system of the IBM System/38 minicomputer",
+      "url": "https://en.wikipedia.org/wiki/Control_Program_Facility",
+      "rank": 331,
+      "tier": "deep"
+    },
+    {
+      "name": "Convergent Technologies Operating System",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Convergent_Technologies_Operating_System",
+      "rank": 332,
+      "tier": "deep"
+    },
+    {
+      "name": "Cray Operating System",
+      "aliases": [],
+      "desc": "operating system for the Cray-1 and Cray X-MP supercomputers",
+      "url": "https://en.wikipedia.org/wiki/Cray_Operating_System",
+      "rank": 333,
+      "tier": "deep"
+    },
+    {
+      "name": "DEC BATCH-11/DOS-11",
+      "aliases": [],
+      "desc": "computer operating system developed by Digital Equipment Corporation",
+      "url": "https://en.wikipedia.org/wiki/DEC_BATCH-11/DOS-11",
+      "rank": 334,
+      "tier": "deep"
+    },
+    {
+      "name": "DG/UX",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/DG/UX",
+      "rank": 335,
+      "tier": "deep"
+    },
+    {
+      "name": "Domain/OS",
+      "aliases": [],
+      "desc": "discontinued operating system",
+      "url": "https://en.wikipedia.org/wiki/Domain/OS",
+      "rank": 336,
+      "tier": "deep"
+    },
+    {
+      "name": "GalliumOS",
+      "aliases": [],
+      "desc": "a fast and lightweight Linux distribution for ChromeOS devices",
+      "url": "https://en.wikipedia.org/wiki/GalliumOS",
+      "rank": 337,
+      "tier": "deep"
+    },
+    {
+      "name": "GeckOS",
+      "aliases": [],
+      "desc": "Unix-like operating system for 6502 processor",
+      "url": "https://en.wikipedia.org/wiki/GeckOS",
+      "rank": 338,
+      "tier": "deep"
+    },
+    {
+      "name": "Gentoo/FreeBSD",
+      "aliases": [],
+      "desc": "A free operating system based on FreeBSD",
+      "url": "https://en.wikipedia.org/wiki/Gentoo/FreeBSD",
+      "rank": 339,
+      "tier": "deep"
+    },
+    {
+      "name": "GNU-Darwin",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/GNU-Darwin",
+      "rank": 340,
+      "tier": "deep"
+    },
+    {
+      "name": "HDOS",
+      "aliases": [],
+      "desc": "early microcomputer operating system",
+      "url": "https://en.wikipedia.org/wiki/HDOS",
+      "rank": 341,
+      "tier": "deep"
+    },
+    {
+      "name": "IBM 7090/94 IBSYS",
+      "aliases": [],
+      "desc": "early-to-mid 1960s operating system for the scientific line of IBM mainframes",
+      "url": "https://en.wikipedia.org/wiki/IBM_7090/94_IBSYS",
+      "rank": 342,
+      "tier": "deep"
+    },
+    {
+      "name": "IBM TopView",
+      "aliases": [],
+      "desc": "former front-end to DOS",
+      "url": "https://en.wikipedia.org/wiki/TopView",
+      "rank": 343,
+      "tier": "deep"
+    },
+    {
+      "name": "IS-DOS",
+      "aliases": [],
+      "desc": "disk operating system",
+      "url": "https://en.wikipedia.org/wiki/IS-DOS",
+      "rank": 344,
+      "tier": "deep"
+    },
+    {
+      "name": "K42",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/K42",
+      "rank": 345,
+      "tier": "deep"
+    },
+    {
+      "name": "LeWa OS",
+      "aliases": [],
+      "desc": "operating system for mobile phones",
+      "url": "https://en.wikipedia.org/wiki/LeWa_OS",
+      "rank": 346,
+      "tier": "deep"
+    },
+    {
+      "name": "MagiC",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/MagiC",
+      "rank": 347,
+      "tier": "deep"
+    },
+    {
+      "name": "Magic Cap",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Magic_Cap",
+      "rank": 348,
+      "tier": "deep"
+    },
+    {
+      "name": "MEDINA",
+      "aliases": [],
+      "desc": "universal pre-/postprocessor for finite element analysis",
+      "url": "https://en.wikipedia.org/wiki/MEDINA",
+      "rank": 349,
+      "tier": "deep"
+    },
+    {
+      "name": "Meta Horizon OS",
+      "aliases": [],
+      "desc": "operating system for the Meta Quest product line",
+      "url": "https://en.wikipedia.org/wiki/Meta_Horizon_OS",
+      "rank": 350,
+      "tier": "deep"
+    },
+    {
+      "name": "Michigan Terminal System",
+      "aliases": [],
+      "desc": "mainframe operating system",
+      "url": "https://en.wikipedia.org/wiki/Michigan_Terminal_System",
+      "rank": 351,
+      "tier": "deep"
+    },
+    {
+      "name": "Minerva",
+      "aliases": [],
+      "desc": "reimplementation of Sinclair QDOS",
+      "url": "https://en.wikipedia.org/wiki/Minerva_(QDOS_reimplementation)",
+      "rank": 352,
+      "tier": "deep"
+    },
+    {
+      "name": "MOS",
+      "aliases": [],
+      "desc": "Soviet Unix clone",
+      "url": "https://en.wikipedia.org/wiki/MOS_(operating_system)",
+      "rank": 353,
+      "tier": "deep"
+    },
+    {
+      "name": "Nokia Fastlane",
+      "aliases": [],
+      "desc": "হুমায়ুন খালিদ",
+      "url": "https://en.wikipedia.org/wiki/Nokia_Fastlane",
+      "rank": 354,
+      "tier": "deep"
+    },
+    {
+      "name": "Nokia IPSO",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Check_Point_IPSO",
+      "rank": 355,
+      "tier": "deep"
+    },
+    {
+      "name": "NOS",
+      "aliases": [],
+      "desc": "primary operating system for a line of mainframe computers",
+      "url": "https://en.wikipedia.org/wiki/NOS_(operating_system)",
+      "rank": 356,
+      "tier": "deep"
+    },
+    {
+      "name": "PC-UX",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/PC-UX",
+      "rank": 357,
+      "tier": "deep"
+    },
+    {
+      "name": "PelicanHPC",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/PelicanHPC",
+      "rank": 358,
+      "tier": "deep"
+    },
+    {
+      "name": "Pilot",
+      "aliases": [],
+      "desc": "operating system designed by Xerox PARC in early 1977",
+      "url": "https://en.wikipedia.org/wiki/Pilot_(operating_system)",
+      "rank": 359,
+      "tier": "deep"
+    },
+    {
+      "name": "QP",
+      "aliases": [],
+      "desc": "software frameworks",
+      "url": "https://en.wikipedia.org/wiki/QP_(framework)",
+      "rank": 360,
+      "tier": "deep"
+    },
+    {
+      "name": "RDOS",
+      "aliases": [],
+      "desc": "operating System developed for Data Genrals' Nova",
+      "url": "https://en.wikipedia.org/wiki/Data_General_RDOS",
+      "rank": 361,
+      "tier": "deep"
+    },
+    {
+      "name": "RedSleeve",
+      "aliases": [],
+      "desc": "operating system distribution",
+      "url": "https://en.wikipedia.org/wiki/RedSleeve",
+      "rank": 362,
+      "tier": "deep"
+    },
+    {
+      "name": "Rodos",
+      "aliases": [],
+      "desc": "real-time operating system",
+      "url": "https://en.wikipedia.org/wiki/Rodos_(operating_system)",
+      "rank": 363,
+      "tier": "deep"
+    },
+    {
+      "name": "Russian Fedora Remix",
+      "aliases": [],
+      "desc": "a remix of the Fedora Linux distribution adapted for Russia",
+      "url": "https://en.wikipedia.org/wiki/Russian_Fedora_Remix",
+      "rank": 364,
+      "tier": "deep"
+    },
+    {
+      "name": "ScreenOS",
+      "aliases": [],
+      "desc": "embedded computer operating system in firewall network devices",
+      "url": "https://en.wikipedia.org/wiki/ScreenOS",
+      "rank": 365,
+      "tier": "deep"
+    },
+    {
+      "name": "SHARE Operating System",
+      "aliases": [],
+      "desc": "IBM operating system",
+      "url": "https://en.wikipedia.org/wiki/SHARE_Operating_System",
+      "rank": 366,
+      "tier": "deep"
+    },
+    {
+      "name": "SONiC",
+      "aliases": [],
+      "desc": "Microsoft open source network operating system",
+      "url": "https://en.wikipedia.org/wiki/SONiC_(operating_system)",
+      "rank": 367,
+      "tier": "deep"
+    },
+    {
+      "name": "Splashtop OS",
+      "aliases": [],
+      "desc": "operating system",
+      "url": "https://en.wikipedia.org/wiki/Splashtop_OS",
+      "rank": 368,
+      "tier": "deep"
+    },
+    {
+      "name": "Spring",
+      "aliases": [],
+      "desc": "1990s research operating system",
+      "url": "https://en.wikipedia.org/wiki/Spring_(operating_system)",
+      "rank": 369,
+      "tier": "deep"
+    },
+    {
+      "name": "SuperGamer",
+      "aliases": [],
+      "desc": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/SuperGamer",
+      "rank": 370,
+      "tier": "deep"
+    },
+    {
+      "name": "Trix",
+      "aliases": [],
+      "desc": "Unix variant",
+      "url": "https://en.wikipedia.org/wiki/TRIX_(operating_system)",
+      "rank": 371,
+      "tier": "deep"
+    },
+    {
+      "name": "Visi On",
+      "aliases": [],
+      "desc": "Visi On was a graphical User Interface for MS-DOS from the software producer Visicorp.",
+      "url": "https://en.wikipedia.org/wiki/Visi_On",
+      "rank": 372,
+      "tier": "deep"
+    },
+    {
+      "name": "Wii system software",
+      "aliases": [],
+      "desc": "operating system (OS) for the Wii console, developed by Nintendo",
+      "url": "https://en.wikipedia.org/wiki/Wii_system_software",
+      "rank": 373,
+      "tier": "deep"
+    },
+    {
+      "name": "Windows 10 Version 1607",
+      "aliases": [],
+      "desc": "update of Windows 10",
+      "url": "https://en.wikipedia.org/wiki/Windows_10,_version_1607",
+      "rank": 374,
+      "tier": "deep"
+    },
+    {
+      "name": "Xbox system software",
+      "aliases": [],
+      "desc": "system software for the Xbox",
+      "url": "https://en.wikipedia.org/wiki/Xbox_system_software",
+      "rank": 375,
+      "tier": "deep"
+    },
+    {
+      "name": "Genera",
+      "aliases": [],
+      "desc": "Operating System (OS)",
+      "url": "https://en.wikipedia.org/wiki/Genera_(software)",
+      "rank": 376,
+      "tier": "deep"
+    },
+    {
+      "name": "IBM Airline Control Program",
+      "aliases": [],
+      "desc": "IBM mainframe operating system",
+      "url": "https://en.wikipedia.org/wiki/IBM_Airline_Control_Program",
+      "rank": 377,
+      "tier": "deep"
+    }
+  ]
+}

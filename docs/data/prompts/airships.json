@@ -1,0 +1,367 @@
+{
+  "id": "airships",
+  "prompt": "Name a famous airship or zeppelin",
+  "topic": "Strange History",
+  "answers": [
+    {
+      "name": "mystery airship",
+      "aliases": [],
+      "desc": "class of unidentified flying objects best known from a series of newspaper reports originating in the western United States and...",
+      "url": "https://en.wikipedia.org/wiki/Mystery_airship",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "USS Shenandoah",
+      "aliases": [],
+      "desc": "United States Navy rigid airship",
+      "url": "https://en.wikipedia.org/wiki/USS_Shenandoah_(ZR-1)",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "La France",
+      "aliases": [],
+      "desc": "French Army airship",
+      "url": "https://en.wikipedia.org/wiki/La_France_(airship)",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "thermal airship",
+      "aliases": [],
+      "desc": "airship",
+      "url": "https://en.wikipedia.org/wiki/Thermal_airship",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Roma",
+      "aliases": [],
+      "desc": "Italian semi-rigid airship",
+      "url": "https://en.wikipedia.org/wiki/Roma_(airship)",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "23 class airship",
+      "aliases": [],
+      "desc": "type of aircraft",
+      "url": "https://en.wikipedia.org/wiki/23-class_airship",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Giffard dirigible",
+      "aliases": [],
+      "desc": "French airship",
+      "url": "https://en.wikipedia.org/wiki/Giffard_dirigible",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "British Army Dirigible No 1",
+      "aliases": [],
+      "desc": "type of aircraft",
+      "url": "https://en.wikipedia.org/wiki/British_Army_Dirigible_No_1",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Lebaudy Patrie",
+      "aliases": [],
+      "desc": "1900s French airship",
+      "url": "https://en.wikipedia.org/wiki/Patrie_(airship)",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Lebaudy République",
+      "aliases": [],
+      "desc": "1900s French airship",
+      "url": "https://en.wikipedia.org/wiki/La_R%C3%A9publique_(airship)",
+      "rank": 10,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Airship Industries Skyship 600",
+      "aliases": [],
+      "desc": "British non-rigid airship",
+      "url": "https://en.wikipedia.org/wiki/Airship_Industries_Skyship_600",
+      "rank": 11,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Berkut",
+      "aliases": [],
+      "desc": "Russian airship",
+      "url": "https://en.wikipedia.org/wiki/Cl%C3%A9ment-Bayard_No.1",
+      "rank": 12,
+      "tier": "uncommon"
+    },
+    {
+      "name": "C class",
+      "aliases": [],
+      "desc": "US Navy Airship classification",
+      "url": "https://en.wikipedia.org/wiki/C-class_blimp",
+      "rank": 13,
+      "tier": "uncommon"
+    },
+    {
+      "name": "L-8",
+      "aliases": [],
+      "desc": "L class blimp of the US Navy that turned up without its crew over Daly City, California in 1942",
+      "url": "https://en.wikipedia.org/wiki/L-8",
+      "rank": 14,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Airship Industries Skyship 500",
+      "aliases": [],
+      "desc": "British non-rigid airship",
+      "url": "https://en.wikipedia.org/wiki/Airship_Industries_Skyship_500",
+      "rank": 15,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Geostationary Banana Over Texas",
+      "aliases": [],
+      "desc": "proposed work of art that received funding from the Canadian government but was never created",
+      "url": "https://en.wikipedia.org/wiki/Geostationary_Banana_Over_Texas",
+      "rank": 16,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lebaudy Morning Post",
+      "aliases": [],
+      "desc": "French airship",
+      "url": "https://en.wikipedia.org/wiki/Lebaudy_Morning_Post",
+      "rank": 17,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lech",
+      "aliases": [],
+      "desc": "airship",
+      "url": "https://en.wikipedia.org/wiki/Lech_(airship)",
+      "rank": 18,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lockheed Martin P-791",
+      "aliases": [],
+      "desc": "experimental hybrid airship",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_P-791",
+      "rank": 19,
+      "tier": "uncommon"
+    },
+    {
+      "name": "M.2 Città di Ferrara",
+      "aliases": [],
+      "desc": "marine airship of Royal Italian Navy",
+      "url": "https://en.wikipedia.org/wiki/M.2_Citt%C3%A0_di_Ferrara",
+      "rank": 20,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Parseval PL25",
+      "aliases": [],
+      "desc": "German WW1 airship",
+      "url": "https://en.wikipedia.org/wiki/Parseval_PL25",
+      "rank": 21,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Zeppelin LZ 102",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_102",
+      "rank": 22,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Astra-Torres",
+      "aliases": [],
+      "desc": "non-rigid airships built by Société Astra in France",
+      "url": "https://en.wikipedia.org/wiki/Astra-Torres_airship",
+      "rank": 23,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Atmotic Ship",
+      "aliases": [],
+      "desc": "Proposed airship design from 1851",
+      "url": "https://en.wikipedia.org/wiki/Atmotic_airship",
+      "rank": 24,
+      "tier": "rare"
+    },
+    {
+      "name": "Delta",
+      "aliases": [],
+      "desc": "airship",
+      "url": "https://en.wikipedia.org/wiki/Delta_(airship)",
+      "rank": 25,
+      "tier": "rare"
+    },
+    {
+      "name": "Eta",
+      "aliases": [],
+      "desc": "British airship",
+      "url": "https://en.wikipedia.org/wiki/Eta_(airship)",
+      "rank": 26,
+      "tier": "rare"
+    },
+    {
+      "name": "LZ 49",
+      "aliases": [],
+      "desc": "German military airship",
+      "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_49",
+      "rank": 27,
+      "tier": "rare"
+    },
+    {
+      "name": "LZ 51",
+      "aliases": [],
+      "desc": "German Zeppelin military airship",
+      "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_51",
+      "rank": 28,
+      "tier": "rare"
+    },
+    {
+      "name": "M.III Körting",
+      "aliases": [],
+      "desc": "Austrian airship",
+      "url": "https://en.wikipedia.org/wiki/M.III_K%C3%B6rting",
+      "rank": 29,
+      "tier": "rare"
+    },
+    {
+      "name": "Metal-clad airship",
+      "aliases": [],
+      "desc": "type of non-rigid airship",
+      "url": "https://en.wikipedia.org/wiki/Metal-clad_airship",
+      "rank": 30,
+      "tier": "rare"
+    },
+    {
+      "name": "Parseval PL 13 Yuhi",
+      "aliases": [],
+      "desc": "1913 Japanese airship of British origin",
+      "url": "https://en.wikipedia.org/wiki/Parseval_PL_13",
+      "rank": 31,
+      "tier": "rare"
+    },
+    {
+      "name": "SSZ-class blimp",
+      "aliases": [],
+      "desc": "aircraft model",
+      "url": "https://en.wikipedia.org/wiki/SSZ_class_airship",
+      "rank": 32,
+      "tier": "rare"
+    },
+    {
+      "name": "Stratospheric airship",
+      "aliases": [],
+      "desc": "powered airship designed to fly at very high altitudes",
+      "url": "https://en.wikipedia.org/wiki/Stratospheric_airship",
+      "rank": 33,
+      "tier": "rare"
+    },
+    {
+      "name": "TC-class blimp",
+      "aliases": [],
+      "desc": "type of blimp",
+      "url": "https://en.wikipedia.org/wiki/TC-class_blimp",
+      "rank": 34,
+      "tier": "rare"
+    },
+    {
+      "name": "USSR V-1",
+      "aliases": [],
+      "desc": "soviet non-rigid airship first flown in 1932",
+      "url": "https://en.wikipedia.org/wiki/USSR_V-1",
+      "rank": 35,
+      "tier": "rare"
+    },
+    {
+      "name": "V.1 Città di Jesi",
+      "aliases": [],
+      "desc": "Italian Royal Navy airship",
+      "url": "https://en.wikipedia.org/wiki/V.1_Citt%C3%A0_di_Jesi",
+      "rank": 36,
+      "tier": "rare"
+    },
+    {
+      "name": "Zeppelin LZ 50",
+      "aliases": [],
+      "desc": "type of aircraft",
+      "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_50",
+      "rank": 37,
+      "tier": "deep"
+    },
+    {
+      "name": "Erbslöh",
+      "aliases": [],
+      "desc": "German airship in service 1909–1910",
+      "url": "https://en.wikipedia.org/wiki/Erbsl%C3%B6h",
+      "rank": 38,
+      "tier": "deep"
+    },
+    {
+      "name": "Gelatine",
+      "aliases": [],
+      "desc": "American airship",
+      "url": "https://en.wikipedia.org/wiki/Gelatine_(airship)",
+      "rank": 39,
+      "tier": "deep"
+    },
+    {
+      "name": "Gross-Basenach",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Gross-Basenach",
+      "rank": 40,
+      "tier": "deep"
+    },
+    {
+      "name": "LZ 100 / L 53",
+      "aliases": [],
+      "desc": "Zeppelin LZ 100",
+      "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_100",
+      "rank": 41,
+      "tier": "deep"
+    },
+    {
+      "name": "Parseval PL 9",
+      "aliases": [],
+      "desc": "german-made Ottoman airship",
+      "url": "https://en.wikipedia.org/wiki/Parseval_PL_9",
+      "rank": 42,
+      "tier": "deep"
+    },
+    {
+      "name": "Pathfinder 1",
+      "aliases": [],
+      "desc": "American rigid airship",
+      "url": "https://en.wikipedia.org/wiki/Pathfinder_1_(airship)",
+      "rank": 43,
+      "tier": "deep"
+    },
+    {
+      "name": "Schütte-Lanz SL 11",
+      "aliases": [],
+      "desc": "German airship in the First World War",
+      "url": "https://en.wikipedia.org/wiki/Sch%C3%BCtte-Lanz_SL_11",
+      "rank": 44,
+      "tier": "deep"
+    },
+    {
+      "name": "Sky Sentinel",
+      "aliases": [],
+      "desc": "unmanned airship",
+      "url": "https://en.wikipedia.org/wiki/Sky_Sentinel",
+      "rank": 45,
+      "tier": "deep"
+    }
+  ]
+}

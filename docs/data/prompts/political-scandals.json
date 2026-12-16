@@ -1,0 +1,2087 @@
+{
+  "id": "political-scandals",
+  "prompt": "Name a political scandal",
+  "topic": "Secrets & Spies",
+  "answers": [
+    {
+      "name": "Watergate scandal",
+      "aliases": [],
+      "desc": "political scandal that occurred in the United States (1972–1974)",
+      "url": "https://en.wikipedia.org/wiki/Watergate_scandal",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Dreyfus affair",
+      "aliases": [],
+      "desc": "1894–1906 political scandal in France",
+      "url": "https://en.wikipedia.org/wiki/Dreyfus_affair",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Iran–Contra affair",
+      "aliases": [],
+      "desc": "The arms scandal about secret deal between the Islamic Republic of Iran and the United States in 1980s",
+      "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Clinton–Lewinsky scandal",
+      "aliases": [],
+      "desc": "relationship between U.S. president Bill Clinton and Monica Lewinsky",
+      "url": "https://en.wikipedia.org/wiki/Clinton%E2%80%93Lewinsky_scandal",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Mani pulite",
+      "aliases": [],
+      "desc": "Italian political corruption scandal in the 1990s",
+      "url": "https://en.wikipedia.org/wiki/Mani_pulite",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "Abu Ghraib torture and prisoner abuse",
+      "aliases": [],
+      "desc": "2004 American military atrocity during the Iraq War",
+      "url": "https://en.wikipedia.org/wiki/Abu_Ghraib_torture_and_prisoner_abuse",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Profumo Affair",
+      "aliases": [],
+      "desc": "British political scandal",
+      "url": "https://en.wikipedia.org/wiki/Profumo_affair",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Russian interference in the 2016 United States elections",
+      "aliases": [],
+      "desc": "foreign meddling campaign",
+      "url": "https://en.wikipedia.org/wiki/Russian_interference_in_the_2016_United_States_elections",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Leningrad Affair",
+      "aliases": [],
+      "desc": "series of criminal cases in the Soviet Union",
+      "url": "https://en.wikipedia.org/wiki/Leningrad_affair",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Blomberg–Fritsch Affair",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Blomberg%E2%80%93Fritsch_affair",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Facebook–Cambridge Analytica data scandal",
+      "aliases": [],
+      "desc": "scandal involving unconsented use of personal information on Facebook for political propaganda",
+      "url": "https://en.wikipedia.org/wiki/Facebook%E2%80%93Cambridge_Analytica_data_scandal",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Ibiza affair",
+      "aliases": [],
+      "desc": "2019 political scandal in Austria",
+      "url": "https://en.wikipedia.org/wiki/Ibiza_affair",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Qatargate",
+      "aliases": [],
+      "desc": "corruption scandal at the European Parliament",
+      "url": "https://en.wikipedia.org/wiki/Qatar_corruption_scandal_at_the_European_Parliament",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Operation Lava Jato",
+      "aliases": [],
+      "desc": "operation that has led to numerous investigations into Petrobras regarding alleged corruption and payment of kickbacks",
+      "url": "https://en.wikipedia.org/wiki/Operation_Car_Wash",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Spiegel scandal",
+      "aliases": [],
+      "desc": "major political scandal in West Germany",
+      "url": "https://en.wikipedia.org/wiki/Spiegel_affair",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "United States government group chat leaks",
+      "aliases": [],
+      "desc": "March 2025 United States national security controversy",
+      "url": "https://en.wikipedia.org/wiki/United_States_government_group_chat_leaks",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Lockheed bribery scandals",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_bribery_scandals",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Stavisky Affair",
+      "aliases": [],
+      "desc": "financial scandal in France (1934)",
+      "url": "https://en.wikipedia.org/wiki/Stavisky_affair",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Bofors scandal",
+      "aliases": [],
+      "desc": "Corruption scandal in India in the 1980s related to defence equipment.",
+      "url": "https://en.wikipedia.org/wiki/Bofors_scandal",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Cassette Scandal",
+      "aliases": [],
+      "desc": "2000 political scandal in Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Cassette_Scandal",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Chappaquiddick incident",
+      "aliases": [],
+      "desc": "car accident in 1969 on Chappaquiddick Island",
+      "url": "https://en.wikipedia.org/wiki/Chappaquiddick_incident",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Partygate",
+      "aliases": [],
+      "desc": "Early 2020s British political scandal",
+      "url": "https://en.wikipedia.org/wiki/Partygate",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Whitewater controversy",
+      "aliases": [],
+      "desc": "United States political controversy",
+      "url": "https://en.wikipedia.org/wiki/Whitewater_controversy",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Caviar diplomacy",
+      "aliases": [],
+      "desc": "lobbying strategy of Azerbaijan, consisting of costly invitations of foreign politicians and employees of international organiz...",
+      "url": "https://en.wikipedia.org/wiki/Caviar_diplomacy",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Childcare benefits scandal",
+      "aliases": [],
+      "desc": "2005–2019 false allegations of fraud",
+      "url": "https://en.wikipedia.org/wiki/Dutch_childcare_benefits_scandal",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Saverne Affair",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Zabern_Affair",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Daily Telegraph Affair",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Daily_Telegraph_Affair",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "Harden–Eulenburg affair",
+      "aliases": [],
+      "desc": "1907–1909 political scandal about homosexuality in the cabinet of German Emperor Wilhelm II",
+      "url": "https://en.wikipedia.org/wiki/Eulenburg_affair",
+      "rank": 28,
+      "tier": "common"
+    },
+    {
+      "name": "Susurluk scandal",
+      "aliases": [],
+      "desc": "Political scandal in Turkey",
+      "url": "https://en.wikipedia.org/wiki/Susurluk_scandal",
+      "rank": 29,
+      "tier": "common"
+    },
+    {
+      "name": "2G spectrum case",
+      "aliases": [],
+      "desc": "Indian government corruption case around telecommunications spectrum auctioning",
+      "url": "https://en.wikipedia.org/wiki/2G_spectrum_case",
+      "rank": 30,
+      "tier": "common"
+    },
+    {
+      "name": "Choi Soon-sil gate",
+      "aliases": [],
+      "desc": "2016 South Korean political scandal",
+      "url": "https://en.wikipedia.org/wiki/2016_South_Korean_political_scandal",
+      "rank": 31,
+      "tier": "common"
+    },
+    {
+      "name": "British Post Office scandal",
+      "aliases": [],
+      "desc": "British legal and political scandal",
+      "url": "https://en.wikipedia.org/wiki/British_Post_Office_scandal",
+      "rank": 32,
+      "tier": "common"
+    },
+    {
+      "name": "2013 corruption scandal in Turkey",
+      "aliases": [],
+      "desc": "criminal investigation that involves several key people in the Turkish government",
+      "url": "https://en.wikipedia.org/wiki/2013_corruption_scandal_in_Turkey",
+      "rank": 33,
+      "tier": "common"
+    },
+    {
+      "name": "Gürtel case",
+      "aliases": [],
+      "desc": "Sepesito jard wasa",
+      "url": "https://en.wikipedia.org/wiki/G%C3%BCrtel_affair",
+      "rank": 34,
+      "tier": "common"
+    },
+    {
+      "name": "Távora affair",
+      "aliases": [],
+      "desc": "political scandal of the 18th century Portuguese court",
+      "url": "https://en.wikipedia.org/wiki/T%C3%A1vora_affair",
+      "rank": 35,
+      "tier": "common"
+    },
+    {
+      "name": "Trump–Raffensperger scandal",
+      "aliases": [],
+      "desc": "2021 American political scandal",
+      "url": "https://en.wikipedia.org/wiki/Trump%E2%80%93Raffensperger_phone_call",
+      "rank": 36,
+      "tier": "common"
+    },
+    {
+      "name": "Uzbek cotton scandal",
+      "aliases": [],
+      "desc": "1970s–1989 corruption scandal in Soviet Uzbekistan",
+      "url": "https://en.wikipedia.org/wiki/Uzbek_cotton_scandal",
+      "rank": 37,
+      "tier": "common"
+    },
+    {
+      "name": "Hillary Clinton email controversy",
+      "aliases": [],
+      "desc": "American political controversy surrounding Hillary Rodham Clinton's conduct while Secretary of State",
+      "url": "https://en.wikipedia.org/wiki/Hillary_Clinton_email_controversy",
+      "rank": 38,
+      "tier": "common"
+    },
+    {
+      "name": "Mitterrand–Pasqua affair",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Mitterrand%E2%80%93Pasqua_affair",
+      "rank": 39,
+      "tier": "common"
+    },
+    {
+      "name": "Patria disaster",
+      "aliases": [],
+      "desc": "1940 ship bombing in Haifa",
+      "url": "https://en.wikipedia.org/wiki/Patria_disaster",
+      "rank": 40,
+      "tier": "common"
+    },
+    {
+      "name": "Silvio Berlusconi underage prostitution charges",
+      "aliases": [],
+      "desc": "trial involving former Prime Minister of Italy Silvio Berlusconi",
+      "url": "https://en.wikipedia.org/wiki/Silvio_Berlusconi_prostitution_trial",
+      "rank": 41,
+      "tier": "common"
+    },
+    {
+      "name": "Telegramgate",
+      "aliases": [],
+      "desc": "Puerto Rican political scandal",
+      "url": "https://en.wikipedia.org/wiki/Telegramgate",
+      "rank": 42,
+      "tier": "common"
+    },
+    {
+      "name": "Affair of the Cards",
+      "aliases": [],
+      "desc": "1904-1905 French political scandal",
+      "url": "https://en.wikipedia.org/wiki/Affair_of_the_Cards",
+      "rank": 43,
+      "tier": "common"
+    },
+    {
+      "name": "Benalla affair",
+      "aliases": [],
+      "desc": "French political and judicial case",
+      "url": "https://en.wikipedia.org/wiki/Benalla_affair",
+      "rank": 44,
+      "tier": "common"
+    },
+    {
+      "name": "Guillaume Affair",
+      "aliases": [],
+      "desc": "Espionage case",
+      "url": "https://en.wikipedia.org/wiki/Guillaume_affair",
+      "rank": 45,
+      "tier": "common"
+    },
+    {
+      "name": "Recruit scandal",
+      "aliases": [],
+      "desc": "political corruption and bribery scandal involving unlisted shares in Japan, exposed in 1988",
+      "url": "https://en.wikipedia.org/wiki/Recruit_scandal",
+      "rank": 46,
+      "tier": "common"
+    },
+    {
+      "name": "Siemens scandal",
+      "aliases": [],
+      "desc": "1914 scandal in Japan",
+      "url": "https://en.wikipedia.org/wiki/Siemens_scandal",
+      "rank": 47,
+      "tier": "common"
+    },
+    {
+      "name": "2023–2024 Japanese slush fund scandal",
+      "aliases": [],
+      "desc": "2023–2024 scandal over unreported fundraising proceeds and kickbacks in Japan's LDP",
+      "url": "https://en.wikipedia.org/wiki/2023%E2%80%932024_Japanese_slush_fund_scandal",
+      "rank": 48,
+      "tier": "common"
+    },
+    {
+      "name": "Azerbaijani laundromat",
+      "aliases": [],
+      "desc": "complex money-laundering scheme organized by Azerbaijan",
+      "url": "https://en.wikipedia.org/wiki/Azerbaijani_laundromat",
+      "rank": 49,
+      "tier": "common"
+    },
+    {
+      "name": "Flick affair",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Flick_affair",
+      "rank": 50,
+      "tier": "common"
+    },
+    {
+      "name": "French football bribery scandal",
+      "aliases": [],
+      "desc": "Match-fixing scandal in 1993",
+      "url": "https://en.wikipedia.org/wiki/French_football_bribery_scandal",
+      "rank": 51,
+      "tier": "common"
+    },
+    {
+      "name": "Koreagate",
+      "aliases": [],
+      "desc": "American political scandal",
+      "url": "https://en.wikipedia.org/wiki/Koreagate",
+      "rank": 52,
+      "tier": "common"
+    },
+    {
+      "name": "Muldergate Scandal",
+      "aliases": [],
+      "desc": "South African politician scandal",
+      "url": "https://en.wikipedia.org/wiki/Muldergate",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Operation Carne Fraca",
+      "aliases": [],
+      "desc": "Scandal on food and alleged bribary",
+      "url": "https://en.wikipedia.org/wiki/Operation_Weak_Meat",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "$Libra cryptocurrency scandal",
+      "aliases": [],
+      "desc": "political scandal involving cryptocurrency",
+      "url": "https://en.wikipedia.org/wiki/$Libra_cryptocurrency_scandal",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Adarsh Housing Society scam",
+      "aliases": [],
+      "desc": "Housing allocation scheme in Mumbai",
+      "url": "https://en.wikipedia.org/wiki/Adarsh_Housing_Society_scandal",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Clearstream 2 affair",
+      "aliases": [],
+      "desc": "political scandal in France",
+      "url": "https://en.wikipedia.org/wiki/Clearstream_affair",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Donald Trump photo op at St. John's Church",
+      "aliases": [],
+      "desc": "2020 controversial presidential photo op",
+      "url": "https://en.wikipedia.org/wiki/Donald_Trump_photo_op_at_St._John%27s_Church",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gorilla scandal",
+      "aliases": [],
+      "desc": "political corruption scandal in Slovakia. It is named after a Slovak Secret Service wiretap file named Gorila from the years 20...",
+      "url": "https://en.wikipedia.org/wiki/Gorilla_scandal",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Röhm scandal",
+      "aliases": [],
+      "desc": "1931–32 political scandal in Germany",
+      "url": "https://en.wikipedia.org/wiki/R%C3%B6hm_scandal",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thorpe affair",
+      "aliases": [],
+      "desc": "British political and sex scandal of the 1970s",
+      "url": "https://en.wikipedia.org/wiki/Thorpe_affair",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Barack Obama tan suit controversy",
+      "aliases": [],
+      "desc": "2014 fashion incident",
+      "url": "https://en.wikipedia.org/wiki/Barack_Obama_tan_suit_controversy",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Cadet scandal",
+      "aliases": [],
+      "desc": "sex and political scandal that took place in September 1942 in Buenos Aires, Argentina.",
+      "url": "https://en.wikipedia.org/wiki/Cadet_scandal",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Chris Pincher scandal",
+      "aliases": [],
+      "desc": "2022 political controversy in the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Chris_Pincher_scandal",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Estraperlo",
+      "aliases": [],
+      "desc": "Scandal during the Second Spanish Republic",
+      "url": "https://en.wikipedia.org/wiki/Straperlo",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Gldani prison scandal",
+      "aliases": [],
+      "desc": "prisoner abuse scandal in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Gldani_prison_scandal",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hello Garci scandal",
+      "aliases": [],
+      "desc": "election scandal involving then-Philippine president Gloria Macapagal-Arroyo",
+      "url": "https://en.wikipedia.org/wiki/Hello_Garci_scandal",
+      "rank": 67,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pacific Scandal",
+      "aliases": [],
+      "desc": "political scandal in Canada",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Scandal",
+      "rank": 68,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sarkozy-Gaddafi case",
+      "aliases": [],
+      "desc": "international political scandal exposing the possible funding of Sarkozy's 2007 presidential campaign by Gaddafi's regime",
+      "url": "https://en.wikipedia.org/wiki/Libyan_financing_in_the_2007_French_presidential_election",
+      "rank": 69,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Vacunagate",
+      "aliases": [],
+      "desc": "political scandal in Peru and Argentina",
+      "url": "https://en.wikipedia.org/wiki/Vacunagate",
+      "rank": 70,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Whiskey Ring",
+      "aliases": [],
+      "desc": "American political scandal",
+      "url": "https://en.wikipedia.org/wiki/Whiskey_Ring",
+      "rank": 71,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Windrush scandal",
+      "aliases": [],
+      "desc": "2018 British political scandal",
+      "url": "https://en.wikipedia.org/wiki/Windrush_scandal",
+      "rank": 72,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2011 cash for influence scandal",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/2011_cash_for_influence_scandal",
+      "rank": 73,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2025 Indian electoral controversy",
+      "aliases": [],
+      "desc": "electoral controversy",
+      "url": "https://en.wikipedia.org/wiki/2025_Vote_chori_controversy",
+      "rank": 74,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ábalos case",
+      "aliases": [],
+      "desc": "corruption scandal in Spain",
+      "url": "https://en.wikipedia.org/wiki/Koldo_affair",
+      "rank": 75,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Affair of the parliamentary assistants of the National Front in the European Parliament",
+      "aliases": [],
+      "desc": "2014–2025 French political affair and legal case",
+      "url": "https://en.wikipedia.org/wiki/National_Front_assistants_affair",
+      "rank": 76,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bush–Aznar memo",
+      "aliases": [],
+      "desc": "2003 documentation of a conversation between world leaders",
+      "url": "https://en.wikipedia.org/wiki/Bush%E2%80%93Aznar_memo",
+      "rank": 77,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CatalanGate",
+      "aliases": [],
+      "desc": "2022 Spanish political scandal",
+      "url": "https://en.wikipedia.org/wiki/CatalanGate",
+      "rank": 78,
+      "tier": "uncommon"
+    },
+    {
+      "name": "CDU donations scandal",
+      "aliases": [],
+      "desc": "German political scandal of the late 1990s",
+      "url": "https://en.wikipedia.org/wiki/CDU_donations_scandal",
+      "rank": 79,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Colombian parapolitics scandal",
+      "aliases": [],
+      "desc": "2006 political scandal on paramilitary collusion",
+      "url": "https://en.wikipedia.org/wiki/Colombian_parapolitics_scandal",
+      "rank": 80,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Crédit Mobilier of America scandal",
+      "aliases": [],
+      "desc": "American political scandal of the late 1800s around the First Transcontinental Railroad",
+      "url": "https://en.wikipedia.org/wiki/Cr%C3%A9dit_Mobilier_scandal",
+      "rank": 81,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Danish mink cull",
+      "aliases": [],
+      "desc": "the killing of mink believed to be infected with the COVID-19 virus, which began in November 2020",
+      "url": "https://en.wikipedia.org/wiki/2020_Danish_mink_cull",
+      "rank": 82,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Diamonds Affair",
+      "aliases": [],
+      "desc": "1973 political scandal in France",
+      "url": "https://en.wikipedia.org/wiki/Diamonds_Affair",
+      "rank": 83,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ebbe Carlsson affair",
+      "aliases": [],
+      "desc": "1988 political scandal in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Ebbe_Carlsson_affair",
+      "rank": 84,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fillon affair",
+      "aliases": [],
+      "desc": "French political-financial scandal",
+      "url": "https://en.wikipedia.org/wiki/Fillon_affair",
+      "rank": 85,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hondurasgate",
+      "aliases": [],
+      "desc": "Honduran political scandal",
+      "url": "https://en.wikipedia.org/wiki/Hondurasgate",
+      "rank": 86,
+      "tier": "uncommon"
+    },
+    {
+      "name": "I3 Ventures case",
+      "aliases": [],
+      "desc": "defamation campaign",
+      "url": "https://en.wikipedia.org/wiki/Bar%C3%A7agate",
+      "rank": 87,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kurz corruption probe",
+      "aliases": [],
+      "desc": "investigation regarding Austrian Chancellor Sebastian Kurz",
+      "url": "https://en.wikipedia.org/wiki/Kurz_corruption_probe",
+      "rank": 88,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Polish cash-for-visa scandal",
+      "aliases": [],
+      "desc": "2023 political scandal in Poland",
+      "url": "https://en.wikipedia.org/wiki/Polish_cash-for-visa_scandal",
+      "rank": 89,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ståhlberg kidnapping",
+      "aliases": [],
+      "desc": "kidnapping of the President of Finland, Kaarlo Juho Ståhlberg",
+      "url": "https://en.wikipedia.org/wiki/St%C3%A5hlberg_kidnapping",
+      "rank": 90,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yazoo land scandal",
+      "aliases": [],
+      "desc": "1790s real estate fraud",
+      "url": "https://en.wikipedia.org/wiki/Yazoo_land_scandal",
+      "rank": 91,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2017–2018 Belgian football fraud investigation",
+      "aliases": [],
+      "desc": "association football match-fixing scandal in Belgium",
+      "url": "https://en.wikipedia.org/wiki/2017%E2%80%932019_Belgian_football_fraud_scandal",
+      "rank": 92,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2024 Thai Senate election scandal",
+      "aliases": [],
+      "desc": "Thai political scandal",
+      "url": "https://en.wikipedia.org/wiki/2024_Thai_Senate_election_scandal",
+      "rank": 93,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Arms-to-Iraq",
+      "aliases": [],
+      "desc": "UK export of weapons to Iraq (1989–1992)",
+      "url": "https://en.wikipedia.org/wiki/Arms-to-Iraq_affair",
+      "rank": 94,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bárcenas affair",
+      "aliases": [],
+      "desc": "corruption scandal in Spain",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A1rcenas_affair",
+      "rank": 95,
+      "tier": "uncommon"
+    },
+    {
+      "name": "bitcoin scandal in the Czech Republic",
+      "aliases": [],
+      "desc": "2025 Czechia political issue",
+      "url": "https://en.wikipedia.org/wiki/2025_Czech_government_Bitcoin_scandal",
+      "rank": 96,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Causa Guttenberg",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Guttenberg_plagiarism_scandal",
+      "rank": 97,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Delcygate",
+      "aliases": [],
+      "desc": "political scandal in Spain",
+      "url": "https://en.wikipedia.org/wiki/Delcygate",
+      "rank": 98,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Dibrani case",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Dibrani_case",
+      "rank": 99,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fibag scandal",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Fibag_scandal",
+      "rank": 100,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Filesa case",
+      "aliases": [],
+      "desc": "corruption scandal in Spain",
+      "url": "https://en.wikipedia.org/wiki/Filesa_affair",
+      "rank": 101,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Firepower International",
+      "aliases": [],
+      "desc": "Australian fraud case",
+      "url": "https://en.wikipedia.org/wiki/Firepower_International",
+      "rank": 102,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Flood control projects controversy in the Philippines",
+      "aliases": [],
+      "desc": "Political scandal over anomalous flood control projects",
+      "url": "https://en.wikipedia.org/wiki/Flood_control_projects_scandal_in_the_Philippines",
+      "rank": 103,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Greek wiretapping scandal of 2022",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/2022_Greek_surveillance_scandal",
+      "rank": 104,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Haijby affair",
+      "aliases": [],
+      "desc": "political scandal in Sweden in the 1950s",
+      "url": "https://en.wikipedia.org/wiki/Haijby_scandal",
+      "rank": 105,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Henri Martin Affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Henri_Martin_affair",
+      "rank": 106,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Iraq leak",
+      "aliases": [],
+      "desc": "Political scandal in Finland in 2003",
+      "url": "https://en.wikipedia.org/wiki/Iraq_leak",
+      "rank": 107,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Karachi affair",
+      "aliases": [],
+      "desc": "political scandal in France and Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Karachi_affair",
+      "rank": 108,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kitchen affair",
+      "aliases": [],
+      "desc": "corruption scandal in Spain",
+      "url": "https://en.wikipedia.org/wiki/Kitchen_affair",
+      "rank": 109,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Klaustur Affair",
+      "aliases": [],
+      "desc": "Political scandal in Iceland in 2018",
+      "url": "https://en.wikipedia.org/wiki/Klaustur_Affair",
+      "rank": 110,
+      "tier": "uncommon"
+    },
+    {
+      "name": "La Fayette-class frigate scandal",
+      "aliases": [],
+      "desc": "Bribery scandal in Taiwan and France",
+      "url": "https://en.wikipedia.org/wiki/Taiwan_frigate_scandal",
+      "rank": 111,
+      "tier": "uncommon"
+    },
+    {
+      "name": "La Linea corruption case",
+      "aliases": [],
+      "desc": "2015 Guatemalan corruption case",
+      "url": "https://en.wikipedia.org/wiki/La_L%C3%ADnea_corruption_case",
+      "rank": 112,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lettergate",
+      "aliases": [],
+      "desc": "2022 US and Pakistani political affair",
+      "url": "https://en.wikipedia.org/wiki/Cypher_No._I-0678",
+      "rank": 113,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lohmann Affair",
+      "aliases": [],
+      "desc": "German political scandal",
+      "url": "https://en.wikipedia.org/wiki/Lohmann_Affair",
+      "rank": 114,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Odebrecht case",
+      "aliases": [],
+      "desc": "corruption investigation",
+      "url": "https://en.wikipedia.org/wiki/Odebrecht_case",
+      "rank": 115,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Peng Shuai accusing Zhang Gaoli of sexual assault",
+      "aliases": [],
+      "desc": "2021 Chinese political incident",
+      "url": "https://en.wikipedia.org/wiki/Disappearance_of_Peng_Shuai",
+      "rank": 116,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Petromocho",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Petromocho",
+      "rank": 117,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Renewable Heat Incentive scandal",
+      "aliases": [],
+      "desc": "Public spending scandal in Northern Ireland involving then Department of Enterprise, Trade and Investment minister Arlene Foster",
+      "url": "https://en.wikipedia.org/wiki/Renewable_Heat_Incentive_scandal",
+      "rank": 118,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Río Tercero explosion",
+      "aliases": [],
+      "desc": "blast in Río Tercero, Córdoba, Argentina, on November 3, 1995 that happened at a munitions factory and killed seven people",
+      "url": "https://en.wikipedia.org/wiki/R%C3%ADo_Tercero_explosion",
+      "rank": 119,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sklarek scandal",
+      "aliases": [],
+      "desc": "Corruption court case in Berlin during the times of the Weimar Republic",
+      "url": "https://en.wikipedia.org/wiki/Sklarek_scandal",
+      "rank": 120,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Star route scandal",
+      "aliases": [],
+      "desc": "19th century U.S. Postal Service delivery route contract award scandal",
+      "url": "https://en.wikipedia.org/wiki/Star_Route_scandal",
+      "rank": 121,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Thailand–Cambodia phone call leak",
+      "aliases": [],
+      "desc": "political scandal in Thailand during June of 2025",
+      "url": "https://en.wikipedia.org/wiki/Cambodia%E2%80%93Thailand_phone_call_leak",
+      "rank": 122,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The dirty trick",
+      "aliases": [],
+      "desc": "Israeli political scandal",
+      "url": "https://en.wikipedia.org/wiki/The_dirty_trick",
+      "rank": 123,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Türkbank scandal",
+      "aliases": [],
+      "desc": "Turkish political scandal in 1998",
+      "url": "https://en.wikipedia.org/wiki/T%C3%BCrkbank_scandal",
+      "rank": 124,
+      "tier": "uncommon"
+    },
+    {
+      "name": "WhatsApp snooping scandal",
+      "aliases": [],
+      "desc": "2019 spying scandal",
+      "url": "https://en.wikipedia.org/wiki/WhatsApp_snooping_scandal",
+      "rank": 125,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Wittorf affair",
+      "aliases": [],
+      "desc": "publicly known embezzlement scandal in the Weimar Republic within the KPD",
+      "url": "https://en.wikipedia.org/wiki/Wittorf_affair",
+      "rank": 126,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Yangulbaev case",
+      "aliases": [],
+      "desc": "2022 sociopolitical scandal in Russia",
+      "url": "https://en.wikipedia.org/wiki/Yangulbaev_case",
+      "rank": 127,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2011 Armed Forces of the Philippines corruption scandal",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/2011_Armed_Forces_of_the_Philippines_corruption_scandal",
+      "rank": 128,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2018 opinion rigging scandal in South Korea",
+      "aliases": [],
+      "desc": "political scandal in South Korea",
+      "url": "https://en.wikipedia.org/wiki/2018_opinion_rigging_scandal_in_South_Korea",
+      "rank": 129,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2024 United Kingdom general election betting scandal",
+      "aliases": [],
+      "desc": "2024 British political scandal",
+      "url": "https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election_betting_scandal",
+      "rank": 130,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Air Mail scandal",
+      "aliases": [],
+      "desc": "political scandal resulting from a 1934 congressional investigation of the awarding of contracts to certain airlines to carry a...",
+      "url": "https://en.wikipedia.org/wiki/Air_Mail_scandal",
+      "rank": 131,
+      "tier": "rare"
+    },
+    {
+      "name": "Barmat scandal",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Barmat_scandal",
+      "rank": 132,
+      "tier": "rare"
+    },
+    {
+      "name": "Beergate",
+      "aliases": [],
+      "desc": "British political scandal",
+      "url": "https://en.wikipedia.org/wiki/Beergate",
+      "rank": 133,
+      "tier": "rare"
+    },
+    {
+      "name": "Betharram scandal",
+      "aliases": [],
+      "desc": "legal scandal relating to corporal punishment and sexual abuse in Notre-Dame de Bétharram in France",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A9tharram_scandal",
+      "rank": 134,
+      "tier": "rare"
+    },
+    {
+      "name": "Bettencourt affair",
+      "aliases": [],
+      "desc": "2010 French political scandal",
+      "url": "https://en.wikipedia.org/wiki/Bettencourt_affair",
+      "rank": 135,
+      "tier": "rare"
+    },
+    {
+      "name": "Cash-for-votes scandal",
+      "aliases": [],
+      "desc": "A 2008 North Indian political scandal",
+      "url": "https://en.wikipedia.org/wiki/Cash-for-votes_scandal",
+      "rank": 136,
+      "tier": "rare"
+    },
+    {
+      "name": "Celle Hole",
+      "aliases": [],
+      "desc": "German political scandal",
+      "url": "https://en.wikipedia.org/wiki/Celle_Hole",
+      "rank": 137,
+      "tier": "rare"
+    },
+    {
+      "name": "Coco Levy Fund Scam",
+      "aliases": [],
+      "desc": "controversy in the Philippines involving former President Ferdinand Marcos",
+      "url": "https://en.wikipedia.org/wiki/Coco_Levy_Fund_scam",
+      "rank": 138,
+      "tier": "rare"
+    },
+    {
+      "name": "Crisis of the fake letters",
+      "aliases": [],
+      "desc": "1921 Brazilian political scandal",
+      "url": "https://en.wikipedia.org/wiki/Crisis_of_the_fake_letters",
+      "rank": 139,
+      "tier": "rare"
+    },
+    {
+      "name": "Delhi liquor scam",
+      "aliases": [],
+      "desc": "Political scandal in Delhi, India",
+      "url": "https://en.wikipedia.org/wiki/2022_Delhi_liquor_policy_case",
+      "rank": 140,
+      "tier": "rare"
+    },
+    {
+      "name": "Gold Scandal",
+      "aliases": [],
+      "desc": "Ugandan political scandal in 1965",
+      "url": "https://en.wikipedia.org/wiki/Gold_Scandal",
+      "rank": 141,
+      "tier": "rare"
+    },
+    {
+      "name": "Hamilton–Reynolds affair",
+      "aliases": [],
+      "desc": "one of the first major sex scandals in American political history",
+      "url": "https://en.wikipedia.org/wiki/Hamilton%E2%80%93Reynolds_affair",
+      "rank": 142,
+      "tier": "rare"
+    },
+    {
+      "name": "Huber Matos affair",
+      "aliases": [],
+      "desc": "political scandal in Cuba",
+      "url": "https://en.wikipedia.org/wiki/Huber_Matos_affair",
+      "rank": 143,
+      "tier": "rare"
+    },
+    {
+      "name": "Kenjivideo",
+      "aliases": [],
+      "desc": "2018 vote-buying scandal in Peru",
+      "url": "https://en.wikipedia.org/wiki/Mamanivideos_scandal",
+      "rank": 144,
+      "tier": "rare"
+    },
+    {
+      "name": "Kwami Affair",
+      "aliases": [],
+      "desc": "anti-black incident in Weimar Republic",
+      "url": "https://en.wikipedia.org/wiki/Kwami_Affair",
+      "rank": 145,
+      "tier": "rare"
+    },
+    {
+      "name": "Laura Spence Affair",
+      "aliases": [],
+      "desc": "British political controversy surrounding admissions at the University of Oxford",
+      "url": "https://en.wikipedia.org/wiki/Laura_Spence_affair",
+      "rank": 146,
+      "tier": "rare"
+    },
+    {
+      "name": "Luchaire Affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Luchaire_Affair",
+      "rank": 147,
+      "tier": "rare"
+    },
+    {
+      "name": "Mirage affair",
+      "aliases": [],
+      "desc": "Swiss political scandal",
+      "url": "https://en.wikipedia.org/wiki/Mirages_affair",
+      "rank": 148,
+      "tier": "rare"
+    },
+    {
+      "name": "Moritomo scandal",
+      "aliases": [],
+      "desc": "political suspicion and scandal in Japan, 2017",
+      "url": "https://en.wikipedia.org/wiki/Moritomo_Gakuen_scandal",
+      "rank": 149,
+      "tier": "rare"
+    },
+    {
+      "name": "Moroccogate",
+      "aliases": [],
+      "desc": "political scandal in the European Union",
+      "url": "https://en.wikipedia.org/wiki/Moroccogate",
+      "rank": 150,
+      "tier": "rare"
+    },
+    {
+      "name": "Nicolas Sarkozy corruption trial",
+      "aliases": [],
+      "desc": "2020 trial of former French President",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Sarkozy_corruption_trial",
+      "rank": 151,
+      "tier": "rare"
+    },
+    {
+      "name": "Officegate",
+      "aliases": [],
+      "desc": "Scottish political scandal",
+      "url": "https://en.wikipedia.org/wiki/Officegate",
+      "rank": 152,
+      "tier": "rare"
+    },
+    {
+      "name": "Ohio nuclear bribery scandal",
+      "aliases": [],
+      "desc": "2020 political scandal in Ohio",
+      "url": "https://en.wikipedia.org/wiki/Ohio_FirstEnergy_bribery_scandal",
+      "rank": 153,
+      "tier": "rare"
+    },
+    {
+      "name": "Operation Counterattack",
+      "aliases": [],
+      "desc": "Investigation by the Brazilian Federal Police into the attempted coup d'état in Brazil in 2022",
+      "url": "https://en.wikipedia.org/wiki/Operation_Counter-coup",
+      "rank": 154,
+      "tier": "rare"
+    },
+    {
+      "name": "Orlengate",
+      "aliases": [],
+      "desc": "Polish political scandal",
+      "url": "https://en.wikipedia.org/wiki/Orlengate",
+      "rank": 155,
+      "tier": "rare"
+    },
+    {
+      "name": "Ōura scandal",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/%C5%8Cura_scandal",
+      "rank": 156,
+      "tier": "rare"
+    },
+    {
+      "name": "Pegasus Project revelations in India",
+      "aliases": [],
+      "desc": "political scandal in India",
+      "url": "https://en.wikipedia.org/wiki/Pegasus_Project_revelations_in_India",
+      "rank": 157,
+      "tier": "rare"
+    },
+    {
+      "name": "Pemexgate",
+      "aliases": [],
+      "desc": "Political scandal in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Pemexgate",
+      "rank": 158,
+      "tier": "rare"
+    },
+    {
+      "name": "Reorganisation loan affair",
+      "aliases": [],
+      "desc": "political scandal in the Republic of China when Yuan Shikai, the provisional President, attempted to resolve financial difficul...",
+      "url": "https://en.wikipedia.org/wiki/Reorganisation_loan_affair",
+      "rank": 159,
+      "tier": "rare"
+    },
+    {
+      "name": "RTÉ secret payment scandal",
+      "aliases": [],
+      "desc": "2023 scandal at Ireland's main public service broadcaster",
+      "url": "https://en.wikipedia.org/wiki/RT%C3%89_secret_payment_scandal",
+      "rank": 160,
+      "tier": "rare"
+    },
+    {
+      "name": "Rudel Scandal",
+      "aliases": [],
+      "desc": "1976 political scandal in Germany",
+      "url": "https://en.wikipedia.org/wiki/Rudel_Scandal",
+      "rank": 161,
+      "tier": "rare"
+    },
+    {
+      "name": "SNC-Lavalin affair",
+      "aliases": [],
+      "desc": "2019 political controversy or scandal in Canada",
+      "url": "https://en.wikipedia.org/wiki/SNC-Lavalin_affair",
+      "rank": 162,
+      "tier": "rare"
+    },
+    {
+      "name": "UNIOP–INUSOP affair",
+      "aliases": [],
+      "desc": "Belgian political scandal",
+      "url": "https://en.wikipedia.org/wiki/UNIOP%E2%80%93INUSOP_affair",
+      "rank": 163,
+      "tier": "rare"
+    },
+    {
+      "name": "Urba affair",
+      "aliases": [],
+      "desc": "French political corruption scandal",
+      "url": "https://en.wikipedia.org/wiki/Urba_affair",
+      "rank": 164,
+      "tier": "rare"
+    },
+    {
+      "name": "Vaza Jato",
+      "aliases": [],
+      "desc": "leaks of conversations between former judge Sérgio Moro and prosecutor Dallagnol",
+      "url": "https://en.wikipedia.org/wiki/Vaza_Jato",
+      "rank": 165,
+      "tier": "rare"
+    },
+    {
+      "name": "VIP Vaccines scandal",
+      "aliases": [],
+      "desc": "political scandal in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Argentine_COVID-19_vaccination_scandal",
+      "rank": 166,
+      "tier": "rare"
+    },
+    {
+      "name": "Witman Hung's birthday party scandal",
+      "aliases": [],
+      "desc": "Hong Kong Covid-19 party scandal",
+      "url": "https://en.wikipedia.org/wiki/Partygate_(Hong_Kong)",
+      "rank": 167,
+      "tier": "rare"
+    },
+    {
+      "name": "Workers' Youth League membership scandal",
+      "aliases": [],
+      "desc": "political scandal in Norway",
+      "url": "https://en.wikipedia.org/wiki/Workers%27_Youth_League_affair",
+      "rank": 168,
+      "tier": "rare"
+    },
+    {
+      "name": "Xerox Affair",
+      "aliases": [],
+      "desc": "Russian political controversy",
+      "url": "https://en.wikipedia.org/wiki/Xerox_affair",
+      "rank": 169,
+      "tier": "rare"
+    },
+    {
+      "name": "Zapatero affair",
+      "aliases": [],
+      "desc": "corruption investigation in Spain",
+      "url": "https://en.wikipedia.org/wiki/Zapatero_affair",
+      "rank": 170,
+      "tier": "rare"
+    },
+    {
+      "name": "1937 Liechtenstein spy affair",
+      "aliases": [],
+      "desc": "political scandal in Liechtenstein",
+      "url": "https://en.wikipedia.org/wiki/1937_Liechtenstein_spy_affair",
+      "rank": 171,
+      "tier": "rare"
+    },
+    {
+      "name": "2007 Finnish campaign finance scandal",
+      "aliases": [],
+      "desc": "finance scandal in Finland",
+      "url": "https://en.wikipedia.org/wiki/2007_Finnish_campaign_finance_scandal",
+      "rank": 172,
+      "tier": "rare"
+    },
+    {
+      "name": "2009 cash for influence scandal",
+      "aliases": [],
+      "desc": "political scandal in the United Kingdom in 2009",
+      "url": "https://en.wikipedia.org/wiki/2009_cash_for_influence_scandal",
+      "rank": 173,
+      "tier": "rare"
+    },
+    {
+      "name": "2010 cash for influence scandal",
+      "aliases": [],
+      "desc": "UK political scandal",
+      "url": "https://en.wikipedia.org/wiki/2010_cash_for_influence_scandal",
+      "rank": 174,
+      "tier": "rare"
+    },
+    {
+      "name": "2014 Irish phone tapping scandal",
+      "aliases": [],
+      "desc": "surveillance scandal in Ireland",
+      "url": "https://en.wikipedia.org/wiki/Garda_phone_recordings_scandal",
+      "rank": 175,
+      "tier": "rare"
+    },
+    {
+      "name": "26 blocks scandal",
+      "aliases": [],
+      "desc": "construction scandal in Hong Kong",
+      "url": "https://en.wikipedia.org/wiki/26_blocks_scandal",
+      "rank": 176,
+      "tier": "rare"
+    },
+    {
+      "name": "Airbus affair",
+      "aliases": [],
+      "desc": "Alleged Canadian political scandal",
+      "url": "https://en.wikipedia.org/wiki/Airbus_affair",
+      "rank": 177,
+      "tier": "rare"
+    },
+    {
+      "name": "Alternative for Germany donation scandal",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany_donation_scandal",
+      "rank": 178,
+      "tier": "rare"
+    },
+    {
+      "name": "Ballets roses",
+      "aliases": [],
+      "desc": "French sex abuse scandal",
+      "url": "https://en.wikipedia.org/wiki/Ballets_roses",
+      "rank": 179,
+      "tier": "rare"
+    },
+    {
+      "name": "BANCOOP case",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/BANCOOP_case",
+      "rank": 180,
+      "tier": "rare"
+    },
+    {
+      "name": "Bar-On–Hebron affair",
+      "aliases": [],
+      "desc": "political scandal in Israel",
+      "url": "https://en.wikipedia.org/wiki/Bar-On%E2%80%93Hebron_affair",
+      "rank": 181,
+      "tier": "rare"
+    },
+    {
+      "name": "Becket controversy",
+      "aliases": [],
+      "desc": "12th-century dispute between Thomas Becket and King Henry II of England",
+      "url": "https://en.wikipedia.org/wiki/Becket_controversy",
+      "rank": 182,
+      "tier": "rare"
+    },
+    {
+      "name": "Cahuzac scandal",
+      "aliases": [],
+      "desc": "French political and financial scandal",
+      "url": "https://en.wikipedia.org/wiki/Cahuzac_affair",
+      "rank": 183,
+      "tier": "rare"
+    },
+    {
+      "name": "Carolorégienne affair",
+      "aliases": [],
+      "desc": "political and financial scandal in Belgium",
+      "url": "https://en.wikipedia.org/wiki/Carolor%C3%A9gienne_affair",
+      "rank": 184,
+      "tier": "rare"
+    },
+    {
+      "name": "Carrusel de la contratacion (Colombia)",
+      "aliases": [],
+      "desc": "large corruption case in Bogotá, Colombia",
+      "url": "https://en.wikipedia.org/wiki/Nule_Group_corruption_scandal",
+      "rank": 185,
+      "tier": "rare"
+    },
+    {
+      "name": "Cash for Honours",
+      "aliases": [],
+      "desc": "political scandal in the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Cash-for-Honours_scandal",
+      "rank": 186,
+      "tier": "rare"
+    },
+    {
+      "name": "Cash for vote",
+      "aliases": [],
+      "desc": "Indian political scandal",
+      "url": "https://en.wikipedia.org/wiki/2015_cash-for-votes_scam",
+      "rank": 187,
+      "tier": "rare"
+    },
+    {
+      "name": "Cash-for-summit scandal",
+      "aliases": [],
+      "desc": "Korean political scandal",
+      "url": "https://en.wikipedia.org/wiki/Cash-for-summit_scandal",
+      "rank": 188,
+      "tier": "rare"
+    },
+    {
+      "name": "Causa Wulff",
+      "aliases": [],
+      "desc": "Series of scandals leading to resignation of German President Christian Wulff",
+      "url": "https://en.wikipedia.org/wiki/Causa_Wulff",
+      "rank": 189,
+      "tier": "rare"
+    },
+    {
+      "name": "Children's gulag",
+      "aliases": [],
+      "desc": "Swedish political scandal regarding children who were taken from their families by the government on weak legal grounds in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Children%27s_gulag",
+      "rank": 190,
+      "tier": "rare"
+    },
+    {
+      "name": "Combe-Ivanov affair",
+      "aliases": [],
+      "desc": "1983 political scandal in Australia",
+      "url": "https://en.wikipedia.org/wiki/Combe%E2%80%93Ivanov_affair",
+      "rank": 191,
+      "tier": "rare"
+    },
+    {
+      "name": "Corruption scandals in the Paris region",
+      "aliases": [],
+      "desc": "instances of alleged and proved political corruption in Paris, France",
+      "url": "https://en.wikipedia.org/wiki/Corruption_scandals_in_the_Paris_region",
+      "rank": 192,
+      "tier": "rare"
+    },
+    {
+      "name": "Couitéas affair",
+      "aliases": [],
+      "desc": "political scandal in Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Couit%C3%A9as_affair",
+      "rank": 193,
+      "tier": "rare"
+    },
+    {
+      "name": "Countrywide financial political loan scandal",
+      "aliases": [],
+      "desc": "political scandal in US in 2008-2009",
+      "url": "https://en.wikipedia.org/wiki/Countrywide_Financial_political_loan_scandal",
+      "rank": 194,
+      "tier": "rare"
+    },
+    {
+      "name": "Cuban packages",
+      "aliases": [],
+      "desc": "Chilean smuggling scandal",
+      "url": "https://en.wikipedia.org/wiki/Cuban_packages",
+      "rank": 195,
+      "tier": "rare"
+    },
+    {
+      "name": "Datasaab affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Datasaab_affair",
+      "rank": 196,
+      "tier": "rare"
+    },
+    {
+      "name": "Deutsche Telekom eavesdropping controversy",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Deutsche_Telekom_eavesdropping_controversy",
+      "rank": 197,
+      "tier": "rare"
+    },
+    {
+      "name": "Duna-gate",
+      "aliases": [],
+      "desc": "political scandal in Hungary",
+      "url": "https://en.wikipedia.org/wiki/Duna-gate",
+      "rank": 198,
+      "tier": "rare"
+    },
+    {
+      "name": "Errejón affair",
+      "aliases": [],
+      "desc": "political controversy in Spain",
+      "url": "https://en.wikipedia.org/wiki/Errej%C3%B3n_affair",
+      "rank": 199,
+      "tier": "rare"
+    },
+    {
+      "name": "Ferenc Gyurcsány plagiarism controversy",
+      "aliases": [],
+      "desc": "2012 political scandal in Hungary",
+      "url": "https://en.wikipedia.org/wiki/Ferenc_Gyurcs%C3%A1ny_plagiarism_controversy",
+      "rank": 200,
+      "tier": "rare"
+    },
+    {
+      "name": "Fertilizer Fund scam",
+      "aliases": [],
+      "desc": "political scandal in the Philippines",
+      "url": "https://en.wikipedia.org/wiki/Fertilizer_Fund_scam",
+      "rank": 201,
+      "tier": "rare"
+    },
+    {
+      "name": "Filbinger affair",
+      "aliases": [],
+      "desc": "1978 German political scandal",
+      "url": "https://en.wikipedia.org/wiki/Filbinger_affair",
+      "rank": 202,
+      "tier": "rare"
+    },
+    {
+      "name": "Fondation Hamon affair",
+      "aliases": [],
+      "desc": "French project for a museum of contemporary art in Issy-les-Moulineaux, abandoned",
+      "url": "https://en.wikipedia.org/wiki/Fondation_Hamon_affair",
+      "rank": 203,
+      "tier": "rare"
+    },
+    {
+      "name": "Fugitive bankers case",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Fugitive_bankers_case",
+      "rank": 204,
+      "tier": "rare"
+    },
+    {
+      "name": "German Taurus leak",
+      "aliases": [],
+      "desc": "2024 military communications leak",
+      "url": "https://en.wikipedia.org/wiki/German_Taurus_leak",
+      "rank": 205,
+      "tier": "rare"
+    },
+    {
+      "name": "German Visa Affair 2005",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/2005_German_visa_affair",
+      "rank": 206,
+      "tier": "rare"
+    },
+    {
+      "name": "Goldenberg scandal",
+      "aliases": [],
+      "desc": "1991-1993 Kenyan gold export scheme",
+      "url": "https://en.wikipedia.org/wiki/Goldenberg_scandal",
+      "rank": 207,
+      "tier": "rare"
+    },
+    {
+      "name": "Greek island affair",
+      "aliases": [],
+      "desc": "Israeli political scandal",
+      "url": "https://en.wikipedia.org/wiki/Greek_island_affair",
+      "rank": 208,
+      "tier": "rare"
+    },
+    {
+      "name": "GUBU",
+      "aliases": [],
+      "desc": "Irish politics acronym (\"grotesque, unbelievable, bizarre and unprecedented\")",
+      "url": "https://en.wikipedia.org/wiki/Malcolm_MacArthur_affair",
+      "rank": 209,
+      "tier": "deep"
+    },
+    {
+      "name": "Henry Tang illegal basement controversy",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Henry_Tang_illegal_basement_controversy",
+      "rank": 210,
+      "tier": "deep"
+    },
+    {
+      "name": "Hervé de Vathaire",
+      "aliases": [],
+      "desc": "French scandal",
+      "url": "https://en.wikipedia.org/wiki/Vathaire_affair",
+      "rank": 211,
+      "tier": "deep"
+    },
+    {
+      "name": "Hidden Supplies Incident",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Hidden_Supplies_Incident",
+      "rank": 212,
+      "tier": "deep"
+    },
+    {
+      "name": "Hong Kong 818 incident",
+      "aliases": [],
+      "desc": "Police lockdown of University of Hong Kong (2011)",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_818_incident",
+      "rank": 213,
+      "tier": "deep"
+    },
+    {
+      "name": "Hong Kong bottled water scandal",
+      "aliases": [],
+      "desc": "2025 procurement scandal",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_bottled_water_scandal",
+      "rank": 214,
+      "tier": "deep"
+    },
+    {
+      "name": "Hutchinson letters affair",
+      "aliases": [],
+      "desc": "incident that increased tensions between the colonists of the Province of Massachusetts Bay and the British government prior to...",
+      "url": "https://en.wikipedia.org/wiki/Hutchinson_letters_affair",
+      "rank": 215,
+      "tier": "deep"
+    },
+    {
+      "name": "In and Out scandal",
+      "aliases": [],
+      "desc": "political scandal in Canada",
+      "url": "https://en.wikipedia.org/wiki/In_and_Out_scandal",
+      "rank": 216,
+      "tier": "deep"
+    },
+    {
+      "name": "Irish of Vincennes",
+      "aliases": [],
+      "desc": "French political scandal",
+      "url": "https://en.wikipedia.org/wiki/Irish_of_Vincennes",
+      "rank": 217,
+      "tier": "deep"
+    },
+    {
+      "name": "Iron pipe scandal",
+      "aliases": [],
+      "desc": "political scandal in Sweden",
+      "url": "https://en.wikipedia.org/wiki/Iron_pipe_scandal",
+      "rank": 218,
+      "tier": "deep"
+    },
+    {
+      "name": "Jovanjica case",
+      "aliases": [],
+      "desc": "Serbian political scandal",
+      "url": "https://en.wikipedia.org/wiki/Jovanjica_case",
+      "rank": 219,
+      "tier": "deep"
+    },
+    {
+      "name": "Kargil coffin scam",
+      "aliases": [],
+      "desc": "1999 Indian defence procurement scandal",
+      "url": "https://en.wikipedia.org/wiki/Kargil_coffin_scam",
+      "rank": 220,
+      "tier": "deep"
+    },
+    {
+      "name": "Katalin Novák presidential pardon scandal",
+      "aliases": [],
+      "desc": "2024 political scandal in Hungary",
+      "url": "https://en.wikipedia.org/wiki/Katalin_Nov%C3%A1k_presidential_pardon_scandal",
+      "rank": 221,
+      "tier": "deep"
+    },
+    {
+      "name": "Labour party proxy and undeclared donations",
+      "aliases": [],
+      "desc": "UK political scnadal",
+      "url": "https://en.wikipedia.org/wiki/Labour_Party_proxy_and_undeclared_donations_(2007)",
+      "rank": 222,
+      "tier": "deep"
+    },
+    {
+      "name": "Larry Craig scandal",
+      "aliases": [],
+      "desc": "2007 lewd conduct scandal of Republican US Senator from Idaho",
+      "url": "https://en.wikipedia.org/wiki/Larry_Craig_scandal",
+      "rank": 223,
+      "tier": "deep"
+    },
+    {
+      "name": "Mark Foley congressional page incident",
+      "aliases": [],
+      "desc": "political scandal",
+      "url": "https://en.wikipedia.org/wiki/Mark_Foley_scandal",
+      "rank": 224,
+      "tier": "deep"
+    },
+    {
+      "name": "Mehran Bank scandal",
+      "aliases": [],
+      "desc": "major political scandal in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Mehrangate",
+      "rank": 225,
+      "tier": "deep"
+    },
+    {
+      "name": "Merrion Hotel controversy",
+      "aliases": [],
+      "desc": "political scandal in Ireland",
+      "url": "https://en.wikipedia.org/wiki/Katherine_Zappone_controversy",
+      "rank": 226,
+      "tier": "deep"
+    },
+    {
+      "name": "Minister affair at the announcement of the Reinfeldt cabinet",
+      "aliases": [],
+      "desc": "various Swedish political scandals (2006), collectively dubbed 'Nannygate'",
+      "url": "https://en.wikipedia.org/wiki/Minister_affair_at_the_announcement_of_the_Reinfeldt_cabinet",
+      "rank": 227,
+      "tier": "deep"
+    },
+    {
+      "name": "Moeckli Affair",
+      "aliases": [],
+      "desc": "1947 political crisis in Bern",
+      "url": "https://en.wikipedia.org/wiki/Moeckli_Affair",
+      "rank": 228,
+      "tier": "deep"
+    },
+    {
+      "name": "Monklandsgate",
+      "aliases": [],
+      "desc": "UK political scandal",
+      "url": "https://en.wikipedia.org/wiki/Monklandsgate",
+      "rank": 229,
+      "tier": "deep"
+    },
+    {
+      "name": "Moorer-Radford Affair",
+      "aliases": [],
+      "desc": "political scandal concerning Joint Chiefs of Staff operating an espionage operation against President Richard Nixon's Cabinet,...",
+      "url": "https://en.wikipedia.org/wiki/Moorer-Radford_Affair",
+      "rank": 230,
+      "tier": "deep"
+    },
+    {
+      "name": "Norwegian Social Security scandal",
+      "aliases": [],
+      "desc": "misinterpretation of Norwegian social security law and EEA law",
+      "url": "https://en.wikipedia.org/wiki/Norwegian_Social_Security_scandal",
+      "rank": 231,
+      "tier": "deep"
+    },
+    {
+      "name": "Nukegate scandal",
+      "aliases": [],
+      "desc": "political and legal scandal in South Carolina",
+      "url": "https://en.wikipedia.org/wiki/Nukegate_scandal",
+      "rank": 232,
+      "tier": "deep"
+    },
+    {
+      "name": "Ontario minister’s zoning orders controversy",
+      "aliases": [],
+      "desc": "Canadian provincial issue since 2019",
+      "url": "https://en.wikipedia.org/wiki/Minister%27s_zoning_orders_controversy",
+      "rank": 233,
+      "tier": "deep"
+    },
+    {
+      "name": "Operation Dozimetr",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Operation_Dozimetr",
+      "rank": 234,
+      "tier": "deep"
+    },
+    {
+      "name": "P.M. affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/P.M._affair",
+      "rank": 235,
+      "tier": "deep"
+    },
+    {
+      "name": "Pál Schmitt academic misconduct controversy",
+      "aliases": [],
+      "desc": "2012 political scandal in Hungary",
+      "url": "https://en.wikipedia.org/wiki/P%C3%A1l_Schmitt_academic_misconduct_controversy",
+      "rank": 236,
+      "tier": "deep"
+    },
+    {
+      "name": "Pharmally scandal",
+      "aliases": [],
+      "desc": "Filipino scandal",
+      "url": "https://en.wikipedia.org/wiki/Pharmally_scandal",
+      "rank": 237,
+      "tier": "deep"
+    },
+    {
+      "name": "plutonium affair",
+      "aliases": [],
+      "desc": "scandal that erupted in Germany in April 1995, following an illegal transport of more than 360 grams of plutonium on a Lufthans...",
+      "url": "https://en.wikipedia.org/wiki/Plutonium_affair",
+      "rank": 238,
+      "tier": "deep"
+    },
+    {
+      "name": "Priority Development Assistance Fund scam",
+      "aliases": [],
+      "desc": "political scandal involving the alleged misuse of PDAF",
+      "url": "https://en.wikipedia.org/wiki/Pork_barrel_scam",
+      "rank": 239,
+      "tier": "deep"
+    },
+    {
+      "name": "RECADI affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/RECADI_affair",
+      "rank": 240,
+      "tier": "deep"
+    },
+    {
+      "name": "Rose Valley financial scandal",
+      "aliases": [],
+      "desc": "Political scandal in West Bengal",
+      "url": "https://en.wikipedia.org/wiki/Rose_Valley_financial_scandal",
+      "rank": 241,
+      "tier": "deep"
+    },
+    {
+      "name": "Sachsensumpf",
+      "aliases": [],
+      "desc": "political scandal in Germany, Saxony",
+      "url": "https://en.wikipedia.org/wiki/Sachsensumpf",
+      "rank": 242,
+      "tier": "deep"
+    },
+    {
+      "name": "Scorpion scandal",
+      "aliases": [],
+      "desc": "1809 scandal in Chile",
+      "url": "https://en.wikipedia.org/wiki/Scorpion_scandal",
+      "rank": 243,
+      "tier": "deep"
+    },
+    {
+      "name": "Scott Morrison ministerial positions controversy",
+      "aliases": [],
+      "desc": "Controversy regarding Scott Morrison",
+      "url": "https://en.wikipedia.org/wiki/Scott_Morrison_ministerial_positions_controversy",
+      "rank": 244,
+      "tier": "deep"
+    },
+    {
+      "name": "Senegal hidden debt scandal",
+      "aliases": [],
+      "desc": "scandal regarding hidden national debt",
+      "url": "https://en.wikipedia.org/wiki/Senegal_hidden_debt_scandal",
+      "rank": 245,
+      "tier": "deep"
+    },
+    {
+      "name": "Shawinigate",
+      "aliases": [],
+      "desc": "1990s Canadian political scandal",
+      "url": "https://en.wikipedia.org/wiki/Shawinigate",
+      "rank": 246,
+      "tier": "deep"
+    },
+    {
+      "name": "Siniša Mali plagiarism scandal",
+      "aliases": [],
+      "desc": "political scandal in Serbia",
+      "url": "https://en.wikipedia.org/wiki/Sini%C5%A1a_Mali_plagiarism_scandal",
+      "rank": 247,
+      "tier": "deep"
+    },
+    {
+      "name": "South Korean orthographic controversy (1954–1955)",
+      "aliases": [],
+      "desc": "political controversy when the South Korean president Syngman Lee attempted to revert Korean orthographical reforms of 1933",
+      "url": "https://en.wikipedia.org/wiki/Hangul_simplification_movement",
+      "rank": 248,
+      "tier": "deep"
+    },
+    {
+      "name": "Stormontgate",
+      "aliases": [],
+      "desc": "Northern Ireland political scandal",
+      "url": "https://en.wikipedia.org/wiki/Stormontgate",
+      "rank": 249,
+      "tier": "deep"
+    },
+    {
+      "name": "Swiftgate",
+      "aliases": [],
+      "desc": "1991 scandal in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Swiftgate",
+      "rank": 250,
+      "tier": "deep"
+    },
+    {
+      "name": "Telekom Austria Affair",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Telekom_Austria_Affair",
+      "rank": 251,
+      "tier": "deep"
+    },
+    {
+      "name": "Telub affair",
+      "aliases": [],
+      "desc": "political scandal in Sweden in the early 1980s",
+      "url": "https://en.wikipedia.org/wiki/Telub_affair",
+      "rank": 252,
+      "tier": "deep"
+    },
+    {
+      "name": "Tetron Affair",
+      "aliases": [],
+      "desc": "Austrian corruption affair",
+      "url": "https://en.wikipedia.org/wiki/Tetron_Affair",
+      "rank": 253,
+      "tier": "deep"
+    },
+    {
+      "name": "The MNEF Affair",
+      "aliases": [],
+      "desc": "French fraud scandal",
+      "url": "https://en.wikipedia.org/wiki/The_MNEF_Affair",
+      "rank": 254,
+      "tier": "deep"
+    },
+    {
+      "name": "Tutti Frutti scandal",
+      "aliases": [],
+      "desc": "Portuguese political scandal",
+      "url": "https://en.wikipedia.org/wiki/Tutti_Frutti_scandal",
+      "rank": 255,
+      "tier": "deep"
+    },
+    {
+      "name": "We Charity controversy",
+      "aliases": [],
+      "desc": "ongoing political scandal in Canada",
+      "url": "https://en.wikipedia.org/wiki/WE_Charity_scandal",
+      "rank": 256,
+      "tier": "deep"
+    },
+    {
+      "name": "X-file scandal",
+      "aliases": [],
+      "desc": "South Korean political scandal",
+      "url": "https://en.wikipedia.org/wiki/X-file_scandal",
+      "rank": 257,
+      "tier": "deep"
+    },
+    {
+      "name": "Yomagate",
+      "aliases": [],
+      "desc": "political scandal that took place in Argentina in 1991",
+      "url": "https://en.wikipedia.org/wiki/Yomagate",
+      "rank": 258,
+      "tier": "deep"
+    },
+    {
+      "name": "Zsolt Semjén academic misconduct controversy",
+      "aliases": [],
+      "desc": "allegations of plagiarism and multiple submission of Zsolt Semjén",
+      "url": "https://en.wikipedia.org/wiki/Zsolt_Semj%C3%A9n_academic_misconduct_controversy",
+      "rank": 259,
+      "tier": "deep"
+    },
+    {
+      "name": "Zweibrücken scandal",
+      "aliases": [],
+      "desc": "scandal revealing Nazism and abuse in the Bundeswehr",
+      "url": "https://en.wikipedia.org/wiki/Zweibr%C3%BCcken_scandal",
+      "rank": 260,
+      "tier": "deep"
+    }
+  ]
+}

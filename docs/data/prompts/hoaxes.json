@@ -1,0 +1,1064 @@
+{
+  "id": "hoaxes",
+  "prompt": "Name a famous hoax",
+  "topic": "Strange History",
+  "answers": [
+    {
+      "name": "Piltdown Man",
+      "aliases": [],
+      "desc": "paleoanthropological hoax",
+      "url": "https://en.wikipedia.org/wiki/Piltdown_Man",
+      "rank": 1,
+      "tier": "gem",
+      "fact": "A stained orangutan jaw and human skull fooled anthropologists for 41 years until 1953."
+    },
+    {
+      "name": "dihydrogen monoxide parody",
+      "aliases": [],
+      "desc": "hoax where water is presented by an uncommon name",
+      "url": "https://en.wikipedia.org/wiki/Dihydrogen_monoxide_parody",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "John Titor",
+      "aliases": [],
+      "desc": "alleged time-traveler; fictional human described on bulletin boards",
+      "url": "https://en.wikipedia.org/wiki/John_Titor",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Ica stones",
+      "aliases": [],
+      "desc": "decorated andesite stones found in Ica Province, Peru",
+      "url": "https://en.wikipedia.org/wiki/Ica_stones",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "Sokal affair",
+      "aliases": [],
+      "desc": "1996 hoax accepted by an academic journal",
+      "url": "https://en.wikipedia.org/wiki/Sokal_affair",
+      "rank": 5,
+      "tier": "common"
+    },
+    {
+      "name": "spaghetti-tree",
+      "aliases": [],
+      "desc": "1957 April Fools' hoax report broadcast on BBC",
+      "url": "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Bonsai Kitten",
+      "aliases": [],
+      "desc": "website",
+      "url": "https://en.wikipedia.org/wiki/Bonsai_Kitten",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "Cottingley Fairies",
+      "aliases": [],
+      "desc": "series of photographs",
+      "url": "https://en.wikipedia.org/wiki/Cottingley_Fairies",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "Listenbourg",
+      "aliases": [],
+      "desc": "fictional country in Europe and Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Listenbourg",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Momo challenge hoax",
+      "aliases": [],
+      "desc": "Internet hoax",
+      "url": "https://en.wikipedia.org/wiki/Momo_Challenge_hoax",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Cardiff Giant",
+      "aliases": [],
+      "desc": "nineteenth century US hoax",
+      "url": "https://en.wikipedia.org/wiki/Cardiff_Giant",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "Tanaka Memorial",
+      "aliases": [],
+      "desc": "alleged Japanese strategic planning document from 1927 in which Prime Minister Baron Tanaka Giichi laid out for Emperor Hirohit...",
+      "url": "https://en.wikipedia.org/wiki/Tanaka_Memorial",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "Dreadnought hoax",
+      "aliases": [],
+      "desc": "1910 practical joke by Horace de Vere Cole",
+      "url": "https://en.wikipedia.org/wiki/Dreadnought_hoax",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Cock Lane ghost",
+      "aliases": [],
+      "desc": "a purported haunting that attracted mass public attention in 1762",
+      "url": "https://en.wikipedia.org/wiki/Cock_Lane_ghost",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "16 Great Turkic Empires",
+      "aliases": [],
+      "desc": "concept in Turkish ethnic nationalism",
+      "url": "https://en.wikipedia.org/wiki/16_Great_Turkic_Empires",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "Bananadine",
+      "aliases": [],
+      "desc": "fictional drug",
+      "url": "https://en.wikipedia.org/wiki/Bananadine",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Kting voar",
+      "aliases": [],
+      "desc": "fictional species of mammal",
+      "url": "https://en.wikipedia.org/wiki/Kting_voar",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "psychic surgery",
+      "aliases": [],
+      "desc": "medical fraud in which the practitioner creates the illusion of performing surgery",
+      "url": "https://en.wikipedia.org/wiki/Psychic_surgery",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "This Man",
+      "aliases": [],
+      "desc": "internet hoax",
+      "url": "https://en.wikipedia.org/wiki/This_Man",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "\"Grievance Studies\" affair",
+      "aliases": [],
+      "desc": "2018 group of bogus academic papers",
+      "url": "https://en.wikipedia.org/wiki/Grievance_studies_affair",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Fiji mermaid",
+      "aliases": [],
+      "desc": "fake mummified body of a half-mammal half-fish",
+      "url": "https://en.wikipedia.org/wiki/Fiji_mermaid",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Persian Princess",
+      "aliases": [],
+      "desc": "archaeological hoax",
+      "url": "https://en.wikipedia.org/wiki/Persian_Princess",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Skvader",
+      "aliases": [],
+      "desc": "fictional animal",
+      "url": "https://en.wikipedia.org/wiki/Skvader",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Business Plot",
+      "aliases": [],
+      "desc": "1933 alleged attempt to overthrow President Franklin Roosevelt and the United States government",
+      "url": "https://en.wikipedia.org/wiki/Business_Plot",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Go ask Alice",
+      "aliases": [],
+      "desc": "1971 novel by Beatrice Sparks",
+      "url": "https://en.wikipedia.org/wiki/Go_Ask_Alice",
+      "rank": 25,
+      "tier": "common"
+    },
+    {
+      "name": "Morristown UFO hoax",
+      "aliases": [],
+      "desc": "2009 hoax in Morristown, New Jersey",
+      "url": "https://en.wikipedia.org/wiki/Morristown_UFO_hoax",
+      "rank": 26,
+      "tier": "common"
+    },
+    {
+      "name": "Taxil hoax",
+      "aliases": [],
+      "desc": "1890s hoax of exposure by Léo Taxil",
+      "url": "https://en.wikipedia.org/wiki/Taxil_hoax",
+      "rank": 27,
+      "tier": "common"
+    },
+    {
+      "name": "The Balloon-Hoax",
+      "aliases": [],
+      "desc": "newspaper article written by Edgar Allan Poe, first published in 1844, originally presented as a true story, about Monck Mason'...",
+      "url": "https://en.wikipedia.org/wiki/The_Balloon-Hoax",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Travis Walton UFO incident",
+      "aliases": [],
+      "desc": "American alleged alien abduction",
+      "url": "https://en.wikipedia.org/wiki/Travis_Walton_incident",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Well to Hell hoax",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Well_to_Hell",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Beringer's Lying Stones",
+      "aliases": [],
+      "desc": "hoax fossils",
+      "url": "https://en.wikipedia.org/wiki/Beringer%27s_Lying_Stones",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Maury Island incident",
+      "aliases": [],
+      "desc": "alleged UFO encounter in the United States in 1947",
+      "url": "https://en.wikipedia.org/wiki/Maury_Island_incident",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pan Am Flight 914",
+      "aliases": [],
+      "desc": "hoax about a plane's disappearance",
+      "url": "https://en.wikipedia.org/wiki/Pan_Am_Flight_914",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fur-bearing trout",
+      "aliases": [],
+      "desc": "Legendary creature",
+      "url": "https://en.wikipedia.org/wiki/Fur-bearing_trout",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Hamas baby mutilation scandal",
+      "aliases": [],
+      "desc": "2023 argument of the Gaza war",
+      "url": "https://en.wikipedia.org/wiki/Hamas_baby_beheading_hoax",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Aztec, New Mexico UFO incident",
+      "aliases": [],
+      "desc": "American sighting of a UFO",
+      "url": "https://en.wikipedia.org/wiki/Aztec_crashed_saucer_hoax",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bat Creek Stone",
+      "aliases": [],
+      "desc": "inscribed stone tablet",
+      "url": "https://en.wikipedia.org/wiki/Bat_Creek_Stone",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "humanitarian bombing",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Humanitarian_bombing",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pacific Northwest tree octopus",
+      "aliases": [],
+      "desc": "Internet hoax and fictional animal",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Northwest_tree_octopus",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "2009 Latvian meteorite hoax",
+      "aliases": [],
+      "desc": "scientific hoax in Latvia",
+      "url": "https://en.wikipedia.org/wiki/2009_Latvian_meteorite_hoax",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Bowling Green massacre",
+      "aliases": [],
+      "desc": "a fictitious incident of terrorism mentioned by U.S. Counselor to the President Kellyanne Conway in interviews with Cosmopolita...",
+      "url": "https://en.wikipedia.org/wiki/Bowling_Green_massacre",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Document 12-571-3570",
+      "aliases": [],
+      "desc": "fictional NASA document",
+      "url": "https://en.wikipedia.org/wiki/Document_12-571-3570",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fortsas hoax",
+      "aliases": [],
+      "desc": "1840 hoax in Binche, Belgium",
+      "url": "https://en.wikipedia.org/wiki/Fortsas_hoax",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Kaycee Nicole",
+      "aliases": [],
+      "desc": "fictitious cancer-suffering teenager portrayed on the Internet by an American woman",
+      "url": "https://en.wikipedia.org/wiki/Kaycee_Nicole",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Lancet MMR autism fraud",
+      "aliases": [],
+      "desc": "fraudulent research claiming a link between the measles, mumps and rubella (MMR) vaccine and autistic spectrum disorder",
+      "url": "https://en.wikipedia.org/wiki/Wakefield_MMR-autism_fraud",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Morbus K",
+      "aliases": [],
+      "desc": "fictional human disease by Dr. Giovanni Borromeo",
+      "url": "https://en.wikipedia.org/wiki/Syndrome_K",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "San Serriffe",
+      "aliases": [],
+      "desc": "typography-themed April Fools' Day hoax centered around a fictional island country",
+      "url": "https://en.wikipedia.org/wiki/San_Serriffe",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Springfield pet-eating hoax",
+      "aliases": [],
+      "desc": "part of a disinformation campaign against migrants in the United States in 2024",
+      "url": "https://en.wikipedia.org/wiki/Springfield_pet-eating_hoax",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "The Strangeloves",
+      "aliases": [],
+      "desc": "US band pretending to be Australian",
+      "url": "https://en.wikipedia.org/wiki/The_Strangeloves",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1956 Olympic Flame hoax",
+      "aliases": [],
+      "desc": "1956 hoax involving a homemade Olympic flame torch",
+      "url": "https://en.wikipedia.org/wiki/1956_Olympic_flame_hoax",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Baidu 10 Mythical Creatures",
+      "aliases": [],
+      "desc": "Internet meme in China",
+      "url": "https://en.wikipedia.org/wiki/Baidu_10_Mythical_Creatures",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "burnt golf ball fungus hoax",
+      "aliases": [],
+      "desc": "mycological hoax using burnt golf balls",
+      "url": "https://en.wikipedia.org/wiki/Golfballia_ambusta",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Disappearing blonde gene",
+      "aliases": [],
+      "desc": "hoax that emerged in parts of the Western world in the early 2000s, claiming that a scientific study had estimated that blonds...",
+      "url": "https://en.wikipedia.org/wiki/Disappearing_blonde_gene",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Graggle Simpson",
+      "aliases": [],
+      "desc": "fictional character, hoax, and meme",
+      "url": "https://en.wikipedia.org/wiki/Graggle_Simpson",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Great Wall of China hoax",
+      "aliases": [],
+      "desc": "1899 faked newspaper story",
+      "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China_hoax",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Martian Monkey",
+      "aliases": [],
+      "desc": "Hoax (1953)",
+      "url": "https://en.wikipedia.org/wiki/Martian_Monkey",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Franklin child prostitution ring allegations",
+      "aliases": [],
+      "desc": "child prostitution allegations",
+      "url": "https://en.wikipedia.org/wiki/Franklin_child_prostitution_ring_allegations",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Fuente Magna",
+      "aliases": [],
+      "desc": "ceramic bowl about 1 m in diameter. Probably for religious purposes. It has zoological and anthropomorphic drawings, as well as...",
+      "url": "https://en.wikipedia.org/wiki/Fuente_Magna",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "giant penguin hoax",
+      "aliases": [],
+      "desc": "fictitious bird resulting from a hoax",
+      "url": "https://en.wikipedia.org/wiki/Giant_penguin_hoax",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Great horse manure crisis of 1894",
+      "aliases": [],
+      "desc": "historical notion in urban planning",
+      "url": "https://en.wikipedia.org/wiki/Great_horse_manure_crisis_of_1894",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Halal conspiracy theories",
+      "aliases": [],
+      "desc": "conspiracy theories about halal certification",
+      "url": "https://en.wikipedia.org/wiki/Halal_conspiracy_theories",
+      "rank": 61,
+      "tier": "uncommon"
+    },
+    {
+      "name": "jdbgmgr.exe virus hoax",
+      "aliases": [],
+      "desc": "hoax aimed at Microsoft Windows users",
+      "url": "https://en.wikipedia.org/wiki/Jdbgmgr.exe_virus_hoax",
+      "rank": 62,
+      "tier": "uncommon"
+    },
+    {
+      "name": "litter boxes in schools hoax",
+      "aliases": [],
+      "desc": "false claim that schools provide litter boxes for students identifying as cats",
+      "url": "https://en.wikipedia.org/wiki/Litter_boxes_in_schools_hoax",
+      "rank": 63,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Mustafa Letter",
+      "aliases": [],
+      "desc": "falsified letter sent to Carl I. Hagen in 1987",
+      "url": "https://en.wikipedia.org/wiki/Mustafa_Letter",
+      "rank": 64,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ompax spatuloides",
+      "aliases": [],
+      "desc": "fish species hoax",
+      "url": "https://en.wikipedia.org/wiki/Ompax_spatuloides",
+      "rank": 65,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sawing off of Manhattan Island",
+      "aliases": [],
+      "desc": "purported 19th century hoax",
+      "url": "https://en.wikipedia.org/wiki/Sawing-off_of_Manhattan_Island",
+      "rank": 66,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Sheng Long",
+      "aliases": [],
+      "desc": "fictional character based on a translation error",
+      "url": "https://en.wikipedia.org/wiki/Sheng_Long",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "Taubaté pregnancy hoax",
+      "aliases": [],
+      "desc": "2012 hoax in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Taubat%C3%A9_pregnancy_hoax",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Toothing",
+      "aliases": [],
+      "desc": "2004 Bluetooth hoax",
+      "url": "https://en.wikipedia.org/wiki/Toothing",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "Twin Falls saucer hoax",
+      "aliases": [],
+      "desc": "Flying saucer hoax (1947)",
+      "url": "https://en.wikipedia.org/wiki/Twin_Falls_saucer_hoax",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "Enigmarelle",
+      "aliases": [],
+      "desc": "fake automaton around 1905",
+      "url": "https://en.wikipedia.org/wiki/Enigmarelle",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "Good Wife's Guide",
+      "aliases": [],
+      "desc": "fake magazine article",
+      "url": "https://en.wikipedia.org/wiki/Good_Wife%27s_Guide",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "Maggie Murphy hoax",
+      "aliases": [],
+      "desc": "giant potato hoax",
+      "url": "https://en.wikipedia.org/wiki/Maggie_Murphy_hoax",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Monster of Lake Fagua",
+      "aliases": [],
+      "desc": "fictional lake creature",
+      "url": "https://en.wikipedia.org/wiki/Monster_of_Lake_Fagua",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "Prank of Bardakçı Baba",
+      "aliases": [],
+      "desc": "prank happened in Istanbul, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Prank_of_Bardak%C3%A7%C4%B1_Baba",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Sweden sex competition hoax",
+      "aliases": [],
+      "desc": "2023 fake news",
+      "url": "https://en.wikipedia.org/wiki/Sweden_sex_competition_hoax",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "Taco Liberty Bell",
+      "aliases": [],
+      "desc": "American fast food chain April Fool's joke",
+      "url": "https://en.wikipedia.org/wiki/Taco_Liberty_Bell",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "1967 British flying saucer hoax",
+      "aliases": [],
+      "desc": "UFO hoax",
+      "url": "https://en.wikipedia.org/wiki/1967_British_flying_saucer_hoax",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "2010 Georgian news report hoax",
+      "aliases": [],
+      "desc": "News hoax",
+      "url": "https://en.wikipedia.org/wiki/2010_Georgian_news_report_hoax",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "AF/91",
+      "aliases": [],
+      "desc": "hoax about a computer virus",
+      "url": "https://en.wikipedia.org/wiki/AF/91",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Aircraft of Nuremberg",
+      "aliases": [],
+      "desc": "Media hoax in World War I",
+      "url": "https://en.wikipedia.org/wiki/Aircraft_of_Nuremberg",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "AVM Runestone",
+      "aliases": [],
+      "desc": "archaeological forgery found in 2001 near Kensington, Minnesota",
+      "url": "https://en.wikipedia.org/wiki/AVM_Runestone",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "Bathtub hoax",
+      "aliases": [],
+      "desc": "fanciful story by H.L. Mencken",
+      "url": "https://en.wikipedia.org/wiki/Bathtub_hoax",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "Bombay Cyclone of 1882",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Bombay_Cyclone_of_1882_(hoax)",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "Code of Kalantiaw",
+      "aliases": [],
+      "desc": "legendary legal code in the epic story Maragtas",
+      "url": "https://en.wikipedia.org/wiki/Code_of_Kalantiaw",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Coleman Frog",
+      "aliases": [],
+      "desc": "dubious large frog",
+      "url": "https://en.wikipedia.org/wiki/Coleman_Frog",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "Columbian Chemicals Plant explosion hoax",
+      "aliases": [],
+      "desc": "2014 hoax alleging a chemical plant explosion in Louisiana, US",
+      "url": "https://en.wikipedia.org/wiki/Columbian_Chemicals_Plant_explosion_hoax",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Cough CPR",
+      "aliases": [],
+      "desc": "1999 medical hoax",
+      "url": "https://en.wikipedia.org/wiki/Cough_CPR",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Drummer of Tedworth",
+      "aliases": [],
+      "desc": "alleged poltergeist in England",
+      "url": "https://en.wikipedia.org/wiki/Drummer_of_Tedworth",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "Dundy County UFO hoax",
+      "aliases": [],
+      "desc": "1884 American hoax",
+      "url": "https://en.wikipedia.org/wiki/Dundy_County_UFO_hoax",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Edward Owens hoax",
+      "aliases": [],
+      "desc": "hoaxes",
+      "url": "https://en.wikipedia.org/wiki/George_Mason_University%27s_historical_hoaxes",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "Gay Jesus film hoax",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Gay_Jesus_film_hoax",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "Ghost of Abraham Lincoln",
+      "aliases": [],
+      "desc": "1872 hoax photograph",
+      "url": "https://en.wikipedia.org/wiki/Ghost_of_Abraham_Lincoln_(photograph)",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "Great Stock Exchange Fraud of 1814",
+      "aliases": [],
+      "desc": "Manipulation of the London Stock Exchange",
+      "url": "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "Jafr alien invasion",
+      "aliases": [],
+      "desc": "2010 Jordanian newspaper prank",
+      "url": "https://en.wikipedia.org/wiki/Jafr_alien_invasion",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Llandegley International Airport",
+      "aliases": [],
+      "desc": "spoof road sign on the A44 at Crossgates, Powys, Wales, UK",
+      "url": "https://en.wikipedia.org/wiki/Llandegley_International_Airport",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "Marlboro M hoax",
+      "aliases": [],
+      "desc": "2016 hoax about marijuana cigarettes",
+      "url": "https://en.wikipedia.org/wiki/Marlboro_M_hoax",
+      "rank": 97,
+      "tier": "rare"
+    },
+    {
+      "name": "Ramensky family hoax",
+      "aliases": [],
+      "desc": "Russian hoax",
+      "url": "https://en.wikipedia.org/wiki/Ramensky_family_hoax",
+      "rank": 98,
+      "tier": "rare"
+    },
+    {
+      "name": "Rzepin train disaster",
+      "aliases": [],
+      "desc": "Polish train disaster",
+      "url": "https://en.wikipedia.org/wiki/Rzepin_train_disaster",
+      "rank": 99,
+      "tier": "rare"
+    },
+    {
+      "name": "Sherri Papini kidnapping hoax",
+      "aliases": [],
+      "desc": "2016 kidnapping hoax perpetrated by Sherri Papini",
+      "url": "https://en.wikipedia.org/wiki/Sherri_Papini_kidnapping_hoax",
+      "rank": 100,
+      "tier": "rare"
+    },
+    {
+      "name": "Stockwell ghost",
+      "aliases": [],
+      "desc": "Poltergeist hoax in England",
+      "url": "https://en.wikipedia.org/wiki/Stockwell_ghost",
+      "rank": 101,
+      "tier": "rare"
+    },
+    {
+      "name": "The English Mercurie",
+      "aliases": [],
+      "desc": "Literary hoax",
+      "url": "https://en.wikipedia.org/wiki/The_English_Mercurie",
+      "rank": 102,
+      "tier": "rare"
+    },
+    {
+      "name": "vampire killing kit",
+      "aliases": [],
+      "desc": "box containing various items commonly associated with killing vampires",
+      "url": "https://en.wikipedia.org/wiki/Vampire_killing_kit",
+      "rank": 103,
+      "tier": "rare"
+    },
+    {
+      "name": "Walker Chess-player",
+      "aliases": [],
+      "desc": "1820s chess automaton",
+      "url": "https://en.wikipedia.org/wiki/Walker_Chess-player",
+      "rank": 104,
+      "tier": "rare"
+    },
+    {
+      "name": "White House debate competition hoax",
+      "aliases": [],
+      "desc": "2023 hoax in Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/White_House_debate_competition_hoax",
+      "rank": 105,
+      "tier": "rare"
+    },
+    {
+      "name": "2011 Mexican drug gang attack Twitter hoax",
+      "aliases": [],
+      "desc": "hoaxes on social media",
+      "url": "https://en.wikipedia.org/wiki/2011_Mexican_drug_gang_attack_Twitter_hoax",
+      "rank": 106,
+      "tier": "rare"
+    },
+    {
+      "name": "2015 Voluntary non-work day",
+      "aliases": [],
+      "desc": "internet hoax in Singapore",
+      "url": "https://en.wikipedia.org/wiki/2015_Voluntary_non-work_day",
+      "rank": 107,
+      "tier": "deep"
+    },
+    {
+      "name": "2024 Indian bomb hoaxes",
+      "aliases": [],
+      "desc": "bomb hoaxes in India in 2024",
+      "url": "https://en.wikipedia.org/wiki/2024_Indian_bomb_hoaxes",
+      "rank": 108,
+      "tier": "deep"
+    },
+    {
+      "name": "90 Day Jane",
+      "aliases": [],
+      "desc": "2008 suicide blog hoax",
+      "url": "https://en.wikipedia.org/wiki/90_Day_Jane",
+      "rank": 109,
+      "tier": "deep"
+    },
+    {
+      "name": "Chopper poltergeist case",
+      "aliases": [],
+      "desc": "alleged poltergeist case that became a sensational media event in Bavaria in 1982",
+      "url": "https://en.wikipedia.org/wiki/Chopper_(ghost)",
+      "rank": 110,
+      "tier": "deep"
+    },
+    {
+      "name": "Disumbrationism",
+      "aliases": [],
+      "desc": "parody of art movement created by Paul Jordan-Smith",
+      "url": "https://en.wikipedia.org/wiki/Disumbrationism",
+      "rank": 111,
+      "tier": "deep"
+    },
+    {
+      "name": "Facebook privacy and copyright hoaxes",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Facebook_privacy_and_copyright_hoaxes",
+      "rank": 112,
+      "tier": "deep"
+    },
+    {
+      "name": "Francis Hetling",
+      "aliases": [],
+      "desc": "hoax",
+      "url": "https://en.wikipedia.org/wiki/Francis_Hetling",
+      "rank": 113,
+      "tier": "deep"
+    },
+    {
+      "name": "Great Salt Lake whale hoax",
+      "aliases": [],
+      "desc": "hoax",
+      "url": "https://en.wikipedia.org/wiki/Great_Salt_Lake_whale_hoax",
+      "rank": 114,
+      "tier": "deep"
+    },
+    {
+      "name": "Grunge speak",
+      "aliases": [],
+      "desc": "hoax",
+      "url": "https://en.wikipedia.org/wiki/Grunge_speak",
+      "rank": 115,
+      "tier": "deep"
+    },
+    {
+      "name": "Hippo eats dwarf",
+      "aliases": [],
+      "desc": "urban legend",
+      "url": "https://en.wikipedia.org/wiki/Hippo_eats_dwarf",
+      "rank": 116,
+      "tier": "deep"
+    },
+    {
+      "name": "Holocaust teaching hoax",
+      "aliases": [],
+      "desc": "2007 chain email message",
+      "url": "https://en.wikipedia.org/wiki/Holocaust_teaching_hoax",
+      "rank": 117,
+      "tier": "deep"
+    },
+    {
+      "name": "Jacko hoax",
+      "aliases": [],
+      "desc": "Canadian newspaper hoax",
+      "url": "https://en.wikipedia.org/wiki/Jacko_hoax",
+      "rank": 118,
+      "tier": "deep"
+    },
+    {
+      "name": "Jessica Mydek hoax letter",
+      "aliases": [],
+      "desc": "widely-disseminated chain letter",
+      "url": "https://en.wikipedia.org/wiki/Jessica_Mydek_hoax_letter",
+      "rank": 119,
+      "tier": "deep"
+    },
+    {
+      "name": "John F. Kennedy document hoax",
+      "aliases": [],
+      "desc": "American political hoax",
+      "url": "https://en.wikipedia.org/wiki/John_F._Kennedy_document_hoax",
+      "rank": 120,
+      "tier": "deep"
+    },
+    {
+      "name": "Mathilde Lefebvre letter",
+      "aliases": [],
+      "desc": "hoax carried out in relation to the Titanic",
+      "url": "https://en.wikipedia.org/wiki/Mathilde_Lefebvre_letter",
+      "rank": 121,
+      "tier": "deep"
+    },
+    {
+      "name": "Mosman bomb hoax",
+      "aliases": [],
+      "desc": "2011 bomb hoax in Australia",
+      "url": "https://en.wikipedia.org/wiki/Mosman_bomb_hoax",
+      "rank": 122,
+      "tier": "deep"
+    },
+    {
+      "name": "NASA marijuana experiments hoax",
+      "aliases": [],
+      "desc": "2016–2018 internet hoax",
+      "url": "https://en.wikipedia.org/wiki/NASA_marijuana_experiments_hoax",
+      "rank": 123,
+      "tier": "deep"
+    },
+    {
+      "name": "Pishtacos",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Pishtacos",
+      "rank": 124,
+      "tier": "deep"
+    },
+    {
+      "name": "Plainfield Teacher's College",
+      "aliases": [],
+      "desc": "Fictional college created as a hoax",
+      "url": "https://en.wikipedia.org/wiki/Plainfield_Teachers_College",
+      "rank": 125,
+      "tier": "deep"
+    },
+    {
+      "name": "Port Orford meteorite hoax",
+      "aliases": [],
+      "desc": "1856 alleged meteorite fall near Port Orford, Oregon, USA",
+      "url": "https://en.wikipedia.org/wiki/Port_Orford_meteorite_hoax",
+      "rank": 126,
+      "tier": "deep"
+    },
+    {
+      "name": "Princess Sura of Parthia",
+      "aliases": [],
+      "desc": "fictitious princess invented online in the 21st century",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Princess_Sura_of_Parthia",
+      "rank": 127,
+      "tier": "deep"
+    },
+    {
+      "name": "racial hoax",
+      "aliases": [],
+      "desc": "hoax",
+      "url": "https://en.wikipedia.org/wiki/Racial_hoax",
+      "rank": 128,
+      "tier": "deep"
+    },
+    {
+      "name": "Roger Dodsworth",
+      "aliases": [],
+      "desc": "Widespread hoax in Europe (1826)",
+      "url": "https://en.wikipedia.org/wiki/Roger_Dodsworth_(hoax)",
+      "rank": 129,
+      "tier": "deep"
+    },
+    {
+      "name": "Tainan fake panda incident",
+      "aliases": [],
+      "desc": "1987 incident at a private zoo in Tainan, Taiwan",
+      "url": "https://en.wikipedia.org/wiki/Tainan_fake_panda_incident",
+      "rank": 130,
+      "tier": "deep"
+    },
+    {
+      "name": "Thatchergate",
+      "aliases": [],
+      "desc": "hoax audio recording by punk band Crass",
+      "url": "https://en.wikipedia.org/wiki/Thatchergate",
+      "rank": 131,
+      "tier": "deep"
+    },
+    {
+      "name": "Vrezh",
+      "aliases": [],
+      "desc": "Alleged Armenian militant group",
+      "url": "https://en.wikipedia.org/wiki/Vrezh",
+      "rank": 132,
+      "tier": "deep"
+    }
+  ]
+}

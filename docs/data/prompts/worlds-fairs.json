@@ -1,0 +1,968 @@
+{
+  "id": "worlds-fairs",
+  "prompt": "Name a World's Fair or Expo",
+  "topic": "Strange History",
+  "answers": [
+    {
+      "name": "Great Exhibition",
+      "aliases": [],
+      "desc": "1st World's Fair in 1851 in London, England",
+      "url": "https://en.wikipedia.org/wiki/Great_Exhibition",
+      "rank": 1,
+      "tier": "common"
+    },
+    {
+      "name": "Expo 2010 Shanghai China",
+      "aliases": [],
+      "desc": "World Expo held in Shanghai, China",
+      "url": "https://en.wikipedia.org/wiki/Expo_2010",
+      "rank": 2,
+      "tier": "common"
+    },
+    {
+      "name": "Exposition Universelle of 1900",
+      "aliases": [],
+      "desc": "World's Fair held in Paris, France",
+      "url": "https://en.wikipedia.org/wiki/Exposition_Universelle_(1900)",
+      "rank": 3,
+      "tier": "common"
+    },
+    {
+      "name": "Exposition Universelle of 1889",
+      "aliases": [],
+      "desc": "World's Fair held in Paris, France",
+      "url": "https://en.wikipedia.org/wiki/Exposition_Universelle_(1889)",
+      "rank": 4,
+      "tier": "common"
+    },
+    {
+      "name": "World's Columbian Exposition",
+      "aliases": [],
+      "desc": "1893 World's Fair held in Chicago, Illinois",
+      "url": "https://en.wikipedia.org/wiki/World%27s_Columbian_Exposition",
+      "rank": 5,
+      "tier": "gem",
+      "fact": "Chicago's 1893 fair debuted the Ferris wheel, Cracker Jack, and alternating-current lighting."
+    },
+    {
+      "name": "Expo 2015",
+      "aliases": [],
+      "desc": "World Expo hosted by Milan, Italy, from May to October 2015",
+      "url": "https://en.wikipedia.org/wiki/Expo_2015",
+      "rank": 6,
+      "tier": "common"
+    },
+    {
+      "name": "Expo 2020",
+      "aliases": [],
+      "desc": "World Expo in the United Arab Emirates",
+      "url": "https://en.wikipedia.org/wiki/Expo_2020",
+      "rank": 7,
+      "tier": "common"
+    },
+    {
+      "name": "1939 New York World's Fair",
+      "aliases": [],
+      "desc": "fair held at Flushing Meadows–Corona Park in Queens, New York",
+      "url": "https://en.wikipedia.org/wiki/1939_New_York_World%27s_Fair",
+      "rank": 8,
+      "tier": "common"
+    },
+    {
+      "name": "1873 Vienna World's Fair",
+      "aliases": [],
+      "desc": "international exhibition of the 19th century",
+      "url": "https://en.wikipedia.org/wiki/1873_Vienna_World%27s_Fair",
+      "rank": 9,
+      "tier": "common"
+    },
+    {
+      "name": "Exposition Internationale des Arts et Techniques dans la Vie Moderne (1937)",
+      "aliases": [],
+      "desc": "exhibition held in Paris in 1937",
+      "url": "https://en.wikipedia.org/wiki/Exposition_Internationale_des_Arts_et_Techniques_dans_la_Vie_Moderne",
+      "rank": 10,
+      "tier": "common"
+    },
+    {
+      "name": "Exposition Universelle of 1855",
+      "aliases": [],
+      "desc": "Paris Exposition of 1855",
+      "url": "https://en.wikipedia.org/wiki/Exposition_Universelle_(1855)",
+      "rank": 11,
+      "tier": "common"
+    },
+    {
+      "name": "1878 Paris World's Fair",
+      "aliases": [],
+      "desc": "Third “World’s Fair” to be held in Paris",
+      "url": "https://en.wikipedia.org/wiki/Exposition_Universelle_(1878)",
+      "rank": 12,
+      "tier": "common"
+    },
+    {
+      "name": "International Exposition 1867",
+      "aliases": [],
+      "desc": "world's fair held in Paris, France",
+      "url": "https://en.wikipedia.org/wiki/Exposition_Universelle_(1867)",
+      "rank": 13,
+      "tier": "common"
+    },
+    {
+      "name": "Louisiana Purchase Exposition",
+      "aliases": [],
+      "desc": "1904 world's fair in St. Louis, Missouri, US",
+      "url": "https://en.wikipedia.org/wiki/Louisiana_Purchase_Exposition",
+      "rank": 14,
+      "tier": "common"
+    },
+    {
+      "name": "Expo 2017",
+      "aliases": [],
+      "desc": "international Exposition",
+      "url": "https://en.wikipedia.org/wiki/Expo_2017",
+      "rank": 15,
+      "tier": "common"
+    },
+    {
+      "name": "1929 Barcelona International Exposition",
+      "aliases": [],
+      "desc": "international exhibition in Barcelona, Spain",
+      "url": "https://en.wikipedia.org/wiki/1929_Barcelona_International_Exposition",
+      "rank": 16,
+      "tier": "common"
+    },
+    {
+      "name": "Centennial Exposition",
+      "aliases": [],
+      "desc": "first official World's Fair in the United States, in Philadelphia, Pennsylvania",
+      "url": "https://en.wikipedia.org/wiki/Centennial_Exposition",
+      "rank": 17,
+      "tier": "common"
+    },
+    {
+      "name": "Esposizione Universale di Roma",
+      "aliases": [],
+      "desc": "project for the 1942 Rome Universal Exposition",
+      "url": "https://en.wikipedia.org/wiki/EUR,_Rome",
+      "rank": 18,
+      "tier": "common"
+    },
+    {
+      "name": "Expo '98",
+      "aliases": [],
+      "desc": "1998 World's Fair in Lisbon, Portugal",
+      "url": "https://en.wikipedia.org/wiki/Expo_%2798",
+      "rank": 19,
+      "tier": "common"
+    },
+    {
+      "name": "Expo 2008",
+      "aliases": [],
+      "desc": "international exposition in Zaragoza",
+      "url": "https://en.wikipedia.org/wiki/Expo_2008",
+      "rank": 20,
+      "tier": "common"
+    },
+    {
+      "name": "Expo 67",
+      "aliases": [],
+      "desc": "International and Universal Exposition from April 27 to October 29, 1967, in Montreal, Quebec, Canada",
+      "url": "https://en.wikipedia.org/wiki/Expo_67",
+      "rank": 21,
+      "tier": "common"
+    },
+    {
+      "name": "Expo '70",
+      "aliases": [],
+      "desc": "1970 World's fair held in Osaka, Japan",
+      "url": "https://en.wikipedia.org/wiki/Expo_%2770",
+      "rank": 22,
+      "tier": "common"
+    },
+    {
+      "name": "Expo 2005",
+      "aliases": [],
+      "desc": "World Expo held in Aichi, Japan",
+      "url": "https://en.wikipedia.org/wiki/Expo_2005",
+      "rank": 23,
+      "tier": "common"
+    },
+    {
+      "name": "Exposición Universal de Barcelona",
+      "aliases": [],
+      "desc": "world's Fair held in Barcelona, Spain in 1888",
+      "url": "https://en.wikipedia.org/wiki/1888_Barcelona_Universal_Exposition",
+      "rank": 24,
+      "tier": "common"
+    },
+    {
+      "name": "Expo 58",
+      "aliases": [],
+      "desc": "World exhibition 1958",
+      "url": "https://en.wikipedia.org/wiki/Expo_58",
+      "rank": 25,
+      "tier": "uncommon"
+    },
+    {
+      "name": "International Exhibition of Modern Decorative and Industrial Arts",
+      "aliases": [],
+      "desc": "world's fair held in Paris in 1925",
+      "url": "https://en.wikipedia.org/wiki/International_Exhibition_of_Modern_Decorative_and_Industrial_Arts",
+      "rank": 26,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 2000",
+      "aliases": [],
+      "desc": "World exposition in Hanover, Germany in 2000",
+      "url": "https://en.wikipedia.org/wiki/Expo_2000",
+      "rank": 27,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 2012",
+      "aliases": [],
+      "desc": "International exposition in Yeosu, South Korea",
+      "url": "https://en.wikipedia.org/wiki/Expo_2012",
+      "rank": 28,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Seville Expo '92",
+      "aliases": [],
+      "desc": "Universal exposition in Spain",
+      "url": "https://en.wikipedia.org/wiki/Expo_%2792",
+      "rank": 29,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1862 International Exhibition",
+      "aliases": [],
+      "desc": "World's Fair held in London",
+      "url": "https://en.wikipedia.org/wiki/1862_International_Exhibition",
+      "rank": 30,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brussels International Exposition (1897)",
+      "aliases": [],
+      "desc": "world's fair held in Brussels, Belgium in 1897",
+      "url": "https://en.wikipedia.org/wiki/Brussels_International_Exposition_(1897)",
+      "rank": 31,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Century of Progress",
+      "aliases": [],
+      "desc": "1933 world exhibition in Chicago, Illinois, USA",
+      "url": "https://en.wikipedia.org/wiki/Century_of_Progress",
+      "rank": 32,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 1906 Milan international exhibition",
+      "aliases": [],
+      "desc": "1906 world's fair held in Milan, Italy",
+      "url": "https://en.wikipedia.org/wiki/Milan_International",
+      "rank": 33,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 86",
+      "aliases": [],
+      "desc": "World's Fair held in Vancouver, British Columbia, Canada",
+      "url": "https://en.wikipedia.org/wiki/Expo_86",
+      "rank": 34,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Panama–Pacific International Exposition",
+      "aliases": [],
+      "desc": "1915 world's fair held in San Francisco, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Panama%E2%80%93Pacific_International_Exposition",
+      "rank": 35,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Century 21 Exposition",
+      "aliases": [],
+      "desc": "world's fair held in Seattle, Washington, USA in 1962",
+      "url": "https://en.wikipedia.org/wiki/Century_21_Exposition",
+      "rank": 36,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brussels International Exposition",
+      "aliases": [],
+      "desc": "world's fair in Brussels, Belgium",
+      "url": "https://en.wikipedia.org/wiki/Brussels_International_Exposition_(1935)",
+      "rank": 37,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Exposition universelle et internationale de Liège",
+      "aliases": [],
+      "desc": "World's fair held in 1905",
+      "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge_International_Exposition_(1905)",
+      "rank": 38,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Melbourne International Exhibition",
+      "aliases": [],
+      "desc": "exhibition held in 1880",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_International_Exhibition",
+      "rank": 39,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 2023",
+      "aliases": [],
+      "desc": "cancelled specialized exhibition",
+      "url": "https://en.wikipedia.org/wiki/Expo_2023_(Buenos_Aires,_Argentina)",
+      "rank": 40,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 2030",
+      "aliases": [],
+      "desc": "2030 world expo in Riyadh, Saudi Arabia",
+      "url": "https://en.wikipedia.org/wiki/Expo_2030",
+      "rank": 41,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Pan-American Exposition",
+      "aliases": [],
+      "desc": "world's fair held in Buffalo, New York, in 1901",
+      "url": "https://en.wikipedia.org/wiki/Pan-American_Exposition",
+      "rank": 42,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1964 New York World's Fair",
+      "aliases": [],
+      "desc": "showcase of mid-20th-century American culture and technology fair",
+      "url": "https://en.wikipedia.org/wiki/1964_New_York_World%27s_Fair",
+      "rank": 43,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Brussels International Exposition 1910",
+      "aliases": [],
+      "desc": "world fair held in Brussels, Belgium in 1910",
+      "url": "https://en.wikipedia.org/wiki/Brussels_International_Exposition_(1910)",
+      "rank": 44,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ghent International Exposition",
+      "aliases": [],
+      "desc": "world's fair held in Gent, Belgium, in 1913",
+      "url": "https://en.wikipedia.org/wiki/Ghent_International_Exposition_(1913)",
+      "rank": 45,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Exhibition of the Industry of All Nations",
+      "aliases": [],
+      "desc": "The first major U.S. world's fair",
+      "url": "https://en.wikipedia.org/wiki/Exhibition_of_the_Industry_of_All_Nations",
+      "rank": 46,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Exposition internationale du bicentenaire de Port-au-Prince",
+      "aliases": [],
+      "desc": "world's fair in Port-au-Prince, Haiti",
+      "url": "https://en.wikipedia.org/wiki/Exposition_internationale_du_bicentenaire_de_Port-au-Prince",
+      "rank": 47,
+      "tier": "uncommon"
+    },
+    {
+      "name": "World Expo 88",
+      "aliases": [],
+      "desc": "world's fair, held in Brisbane (Australia) in 1988",
+      "url": "https://en.wikipedia.org/wiki/World_Expo_88",
+      "rank": 48,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Turin International",
+      "aliases": [],
+      "desc": "1911 world's fair in Italy",
+      "url": "https://en.wikipedia.org/wiki/Turin_International",
+      "rank": 49,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo '74",
+      "aliases": [],
+      "desc": "world's fair held in Spokane, Washington, United States, in 1974",
+      "url": "https://en.wikipedia.org/wiki/Expo_%2774",
+      "rank": 50,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo '85",
+      "aliases": [],
+      "desc": "1985 world's fair held in Ibaraki, Japan",
+      "url": "https://en.wikipedia.org/wiki/Expo_85_(Tsukuba,_Japan)",
+      "rank": 51,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 2027",
+      "aliases": [],
+      "desc": "planned world's fair",
+      "url": "https://en.wikipedia.org/wiki/Expo_2027",
+      "rank": 52,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Genoa Expo '92",
+      "aliases": [],
+      "desc": "1992 cultural event in Italy",
+      "url": "https://en.wikipedia.org/wiki/Colombo_%2792",
+      "rank": 53,
+      "tier": "uncommon"
+    },
+    {
+      "name": "1982 World's Fair",
+      "aliases": [],
+      "desc": "1982 international exposition in Knoxville, Tennessee, United States",
+      "url": "https://en.wikipedia.org/wiki/1982_World%27s_Fair",
+      "rank": 54,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Ibero-American Exposition",
+      "aliases": [],
+      "desc": "Exposition of Spain, Portugal and countries of America",
+      "url": "https://en.wikipedia.org/wiki/Ibero-American_Exposition_of_1929",
+      "rank": 55,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Prima Esposizione Internazionale d'Arte Decorativa Moderna",
+      "aliases": [],
+      "desc": "1911 world's fair in Italy",
+      "url": "https://en.wikipedia.org/wiki/Prima_Esposizione_Internazionale_d%27Arte_Decorativa_Moderna",
+      "rank": 56,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Taejon Expo '93",
+      "aliases": [],
+      "desc": "international exposition",
+      "url": "https://en.wikipedia.org/wiki/Expo_%2793",
+      "rank": 57,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Conquest of the Desert",
+      "aliases": [],
+      "desc": "1953 exposition in Israel",
+      "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert_(exhibition)",
+      "rank": 58,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 2016",
+      "aliases": [],
+      "desc": "horticultural exposition in Antalya, Turkey",
+      "url": "https://en.wikipedia.org/wiki/Expo_2016",
+      "rank": 59,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 61",
+      "aliases": [],
+      "desc": "Specialized exhibition in Turin celebrating the centenary of Italian unification",
+      "url": "https://en.wikipedia.org/wiki/Expo_61",
+      "rank": 60,
+      "tier": "uncommon"
+    },
+    {
+      "name": "Expo 81",
+      "aliases": [],
+      "desc": "1981 exhibition in Plovdiv, Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Expo_81",
+      "rank": 61,
+      "tier": "rare"
+    },
+    {
+      "name": "Expo 91",
+      "aliases": [],
+      "desc": "International exposition in Plovdiv, Bulgaria",
+      "url": "https://en.wikipedia.org/wiki/Expo_91",
+      "rank": 62,
+      "tier": "rare"
+    },
+    {
+      "name": "Sesquicentennial Exposition",
+      "aliases": [],
+      "desc": "1926 exposition in Philadelphia, Pennsylvania, USA",
+      "url": "https://en.wikipedia.org/wiki/Sesquicentennial_Exposition",
+      "rank": 63,
+      "tier": "rare"
+    },
+    {
+      "name": "1984 Louisiana World Exposition",
+      "aliases": [],
+      "desc": "World's Fair in New Orleans",
+      "url": "https://en.wikipedia.org/wiki/1984_Louisiana_World_Exposition",
+      "rank": 64,
+      "tier": "rare"
+    },
+    {
+      "name": "Exhibition of citriculture",
+      "aliases": [],
+      "desc": "1956 exposition held in Israel",
+      "url": "https://en.wikipedia.org/wiki/Exhibition_of_Citriculture",
+      "rank": 65,
+      "tier": "rare"
+    },
+    {
+      "name": "Hemisfair '68",
+      "aliases": [],
+      "desc": "World Exposition held in San Antonio TX from April to October 1968",
+      "url": "https://en.wikipedia.org/wiki/HemisFair_%2768",
+      "rank": 66,
+      "tier": "rare"
+    },
+    {
+      "name": "Independence Centenary International Exposition",
+      "aliases": [],
+      "desc": "Exhibition in Rio de Janeiro",
+      "url": "https://en.wikipedia.org/wiki/Independence_Centenary_International_Exposition",
+      "rank": 67,
+      "tier": "rare"
+    },
+    {
+      "name": "1993 World Horticultural Exposition",
+      "aliases": [],
+      "desc": "Gardening exhibition in 1993 in the Baden-Württemberg state capital Stuttgart",
+      "url": "https://en.wikipedia.org/wiki/Internationale_Gartenbauausstellung_93",
+      "rank": 68,
+      "tier": "rare"
+    },
+    {
+      "name": "Expo '90",
+      "aliases": [],
+      "desc": "international gardening exposition held in Tsurumi Ryokuchi, Osaka",
+      "url": "https://en.wikipedia.org/wiki/Expo_%2790",
+      "rank": 69,
+      "tier": "rare"
+    },
+    {
+      "name": "Expo 71",
+      "aliases": [],
+      "desc": "1971 hunting exposition in Budapest, Hungary",
+      "url": "https://en.wikipedia.org/wiki/Expo_71",
+      "rank": 70,
+      "tier": "rare"
+    },
+    {
+      "name": "Great Industrial Exposition of Berlin",
+      "aliases": [],
+      "desc": "World fairs in Berlin",
+      "url": "https://en.wikipedia.org/wiki/Great_Industrial_Exposition_of_Berlin",
+      "rank": 71,
+      "tier": "rare"
+    },
+    {
+      "name": "IVA 65",
+      "aliases": [],
+      "desc": "transportation exhibition held in Munich",
+      "url": "https://en.wikipedia.org/wiki/IVA_65",
+      "rank": 72,
+      "tier": "rare"
+    },
+    {
+      "name": "Lviv exposition 1894",
+      "aliases": [],
+      "desc": "1894 national exposition in Lviv, Poland",
+      "url": "https://en.wikipedia.org/wiki/General_National_Exhibition_in_Lviv",
+      "rank": 73,
+      "tier": "rare"
+    },
+    {
+      "name": "Panama–California Exposition",
+      "aliases": [],
+      "desc": "exposition in San Diego, California, United States",
+      "url": "https://en.wikipedia.org/wiki/Panama%E2%80%93California_Exposition",
+      "rank": 74,
+      "tier": "rare"
+    },
+    {
+      "name": "Sydney International Exhibition",
+      "aliases": [],
+      "desc": "exhibition held in 1879",
+      "url": "https://en.wikipedia.org/wiki/Sydney_International_Exhibition",
+      "rank": 75,
+      "tier": "rare"
+    },
+    {
+      "name": "Wiener Internationale Gartenschau 74",
+      "aliases": [],
+      "desc": "Garden festival in Vienna, Austria",
+      "url": "https://en.wikipedia.org/wiki/Wiener_Internationale_Gartenschau_74",
+      "rank": 76,
+      "tier": "rare"
+    },
+    {
+      "name": "World Exhibition of Antwerp",
+      "aliases": [],
+      "desc": "1885 world's fair in Antwerp, Belgium",
+      "url": "https://en.wikipedia.org/wiki/Antwerp_International_Exposition_(1885)",
+      "rank": 77,
+      "tier": "rare"
+    },
+    {
+      "name": "Exposition Internationale d'Anvers 1894",
+      "aliases": [],
+      "desc": "world's fair held in Antwerp, Belgium",
+      "url": "https://en.wikipedia.org/wiki/Antwerp_International_Exposition_(1894)",
+      "rank": 78,
+      "tier": "rare"
+    },
+    {
+      "name": "Floralies Internationales de Montréal",
+      "aliases": [],
+      "desc": "1980 horticultural exposition",
+      "url": "https://en.wikipedia.org/wiki/Floralies_Internationales_de_Montr%C3%A9al",
+      "rank": 79,
+      "tier": "rare"
+    },
+    {
+      "name": "Franco-British Exhibition",
+      "aliases": [],
+      "desc": "1908 Franco-British Exhibition (World's Fair) held in London, England",
+      "url": "https://en.wikipedia.org/wiki/Franco-British_Exhibition",
+      "rank": 80,
+      "tier": "rare"
+    },
+    {
+      "name": "Great Industrial Exhibition",
+      "aliases": [],
+      "desc": "international exposition in Dublin",
+      "url": "https://en.wikipedia.org/wiki/Great_Industrial_Exhibition_(1853)",
+      "rank": 81,
+      "tier": "rare"
+    },
+    {
+      "name": "Hanoi exhibition",
+      "aliases": [],
+      "desc": "1902 world's fair in French Indochina",
+      "url": "https://en.wikipedia.org/wiki/Hanoi_Exhibition",
+      "rank": 82,
+      "tier": "rare"
+    },
+    {
+      "name": "International Exhibition of Science, Art and Industry",
+      "aliases": [],
+      "desc": "World's Fair in Glasgow City, Scotland, UK, 1888",
+      "url": "https://en.wikipedia.org/wiki/International_Exhibition_of_Science,_Art_and_Industry",
+      "rank": 83,
+      "tier": "rare"
+    },
+    {
+      "name": "International Exhibition on Urbanism and Housing",
+      "aliases": [],
+      "desc": "1947 exhibition held in Paris",
+      "url": "https://en.wikipedia.org/wiki/International_Exhibition_on_Urbanism_and_Housing",
+      "rank": 84,
+      "tier": "rare"
+    },
+    {
+      "name": "International Gartenbauausstellung 73",
+      "aliases": [],
+      "desc": "6th edition of the international horticultural exposition held in Hamburg, Germany, 1973",
+      "url": "https://en.wikipedia.org/wiki/Internationale_Gartenbauausstellung_73",
+      "rank": 85,
+      "tier": "rare"
+    },
+    {
+      "name": "Internationale Koloniale en Uitvoerhandel Tentoonstelling",
+      "aliases": [],
+      "desc": "tentoonstelling in Amsterdam in 1883",
+      "url": "https://en.wikipedia.org/wiki/International_Colonial_and_Export_Exhibition",
+      "rank": 86,
+      "tier": "rare"
+    },
+    {
+      "name": "WIG 64",
+      "aliases": [],
+      "desc": "garden festival held in Vienna, Austria",
+      "url": "https://en.wikipedia.org/wiki/Wiener_Internationale_Gartenschau_64",
+      "rank": 87,
+      "tier": "rare"
+    },
+    {
+      "name": "Alaska-Yukon-Pacific Exposition",
+      "aliases": [],
+      "desc": "1909 exposition in Seattle, Washington",
+      "url": "https://en.wikipedia.org/wiki/Alaska%E2%80%93Yukon%E2%80%93Pacific_Exposition",
+      "rank": 88,
+      "tier": "rare"
+    },
+    {
+      "name": "Antwerp World Exhibition of 1930",
+      "aliases": [],
+      "desc": "World exhibition in Antwerp",
+      "url": "https://en.wikipedia.org/wiki/Exposition_internationale_coloniale,_maritime_et_d%27art_flamand",
+      "rank": 89,
+      "tier": "rare"
+    },
+    {
+      "name": "California Pacific International Exposition",
+      "aliases": [],
+      "desc": "1935 and 1936 exposition in San Diego, California",
+      "url": "https://en.wikipedia.org/wiki/California_Pacific_International_Exposition",
+      "rank": 90,
+      "tier": "rare"
+    },
+    {
+      "name": "Exposition internationale urbaine de Lyon",
+      "aliases": [],
+      "desc": "exposition International urbaine de Lyon",
+      "url": "https://en.wikipedia.org/wiki/Exposition_internationale_urbaine_de_Lyon",
+      "rank": 91,
+      "tier": "rare"
+    },
+    {
+      "name": "exposition of 1930",
+      "aliases": [],
+      "desc": "world's fair in Liège, Belgium",
+      "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge_International_Exposition_(1930)",
+      "rank": 92,
+      "tier": "rare"
+    },
+    {
+      "name": "International Horticultural Expo 2023 Doha Qatar",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Expo_2023_(Doha,_Qatar)",
+      "rank": 93,
+      "tier": "rare"
+    },
+    {
+      "name": "Nanyang Industrial Exposition",
+      "aliases": [],
+      "desc": "Chinese industrial exposition held in Nanjing in 1910",
+      "url": "https://en.wikipedia.org/wiki/Nanyang_Industrial_Exposition",
+      "rank": 94,
+      "tier": "rare"
+    },
+    {
+      "name": "World Cotton Centennial",
+      "aliases": [],
+      "desc": "1884 expo held in New Orleans, Louisiana",
+      "url": "https://en.wikipedia.org/wiki/World_Cotton_Centennial",
+      "rank": 95,
+      "tier": "rare"
+    },
+    {
+      "name": "Calcutta International Exhibition",
+      "aliases": [],
+      "desc": "world's fair",
+      "url": "https://en.wikipedia.org/wiki/Calcutta_International_Exhibition",
+      "rank": 96,
+      "tier": "rare"
+    },
+    {
+      "name": "California Midwinter International Exposition of 1894",
+      "aliases": [],
+      "desc": "World's Fair in San Francisco's Golden Gate Park",
+      "url": "https://en.wikipedia.org/wiki/California_Midwinter_International_Exposition_of_1894",
+      "rank": 97,
+      "tier": "deep"
+    },
+    {
+      "name": "International Cotton Exposition",
+      "aliases": [],
+      "desc": "exposition held in Atlanta, Georgia, USA it 1881",
+      "url": "https://en.wikipedia.org/wiki/International_Cotton_Exposition",
+      "rank": 98,
+      "tier": "deep"
+    },
+    {
+      "name": "International exhibition of marine and maritime hygiene",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/International_Exhibition_of_Marine_and_Maritime_Hygiene",
+      "rank": 99,
+      "tier": "deep"
+    },
+    {
+      "name": "Irish International Exhibition",
+      "aliases": [],
+      "desc": "exposition held in Dublin (Ireland, then United Kingdom) in 1907",
+      "url": "https://en.wikipedia.org/wiki/Irish_International_Exhibition",
+      "rank": 100,
+      "tier": "deep"
+    },
+    {
+      "name": "Melbourne Centennial Exhibition",
+      "aliases": [],
+      "desc": "World's Fair in Melbourne 1888",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Centennial_Exhibition",
+      "rank": 101,
+      "tier": "deep"
+    },
+    {
+      "name": "Southern Exposition",
+      "aliases": [],
+      "desc": "series of World's fairs in the city of Louisville, Kentucky",
+      "url": "https://en.wikipedia.org/wiki/Southern_Exposition",
+      "rank": 102,
+      "tier": "deep"
+    },
+    {
+      "name": "Triennial 2016",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/Triennial_2016",
+      "rank": 103,
+      "tier": "deep"
+    },
+    {
+      "name": "Adelaide Jubilee International Exhibition",
+      "aliases": [],
+      "desc": "Exhibition",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Jubilee_International_Exhibition",
+      "rank": 104,
+      "tier": "deep"
+    },
+    {
+      "name": "Auckland Exhibition",
+      "aliases": [],
+      "desc": "world's fair held from 1913 to 1914",
+      "url": "https://en.wikipedia.org/wiki/Auckland_Exhibition",
+      "rank": 105,
+      "tier": "deep"
+    },
+    {
+      "name": "Chilean International Exhibition",
+      "aliases": [],
+      "desc": "1875–1876 world's fair in Santiago, Chile",
+      "url": "https://en.wikipedia.org/wiki/Chilean_International_Exhibition",
+      "rank": 106,
+      "tier": "deep"
+    },
+    {
+      "name": "Cork International Exhibition",
+      "aliases": [],
+      "desc": "1902 world’s fair held in Ireland",
+      "url": "https://en.wikipedia.org/wiki/Cork_International_Exhibition",
+      "rank": 107,
+      "tier": "deep"
+    },
+    {
+      "name": "EA 53",
+      "aliases": [],
+      "desc": "1953 agricultural exhibition in Italy",
+      "url": "https://en.wikipedia.org/wiki/EA_53",
+      "rank": 108,
+      "tier": "deep"
+    },
+    {
+      "name": "Glasgow International Exhibition",
+      "aliases": [],
+      "desc": "international exposition held in Glasgow in 1901",
+      "url": "https://en.wikipedia.org/wiki/Glasgow_International_Exhibition_(1901)",
+      "rank": 109,
+      "tier": "deep"
+    },
+    {
+      "name": "International Exhibition of Art",
+      "aliases": [],
+      "desc": "world's fair held in Rome",
+      "url": "https://en.wikipedia.org/wiki/International_Exhibition_of_Art_(1911)",
+      "rank": 110,
+      "tier": "deep"
+    },
+    {
+      "name": "National Ecuadorian Exposition",
+      "aliases": [],
+      "desc": "1909 world's fair in Quinto, Ecuador",
+      "url": "https://en.wikipedia.org/wiki/National_Ecuadorian_Exposition",
+      "rank": 111,
+      "tier": "deep"
+    },
+    {
+      "name": "New Zealand and South Seas International Exhibition",
+      "aliases": [],
+      "desc": "world fair held in Dunedin, New Zealand 1926/1926",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_and_South_Seas_International_Exhibition",
+      "rank": 112,
+      "tier": "deep"
+    },
+    {
+      "name": "New Zealand Exhibition",
+      "aliases": [],
+      "desc": "world fair in Dunedin, New Zealand, 1865",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Exhibition",
+      "rank": 113,
+      "tier": "deep"
+    },
+    {
+      "name": "New Zealand Industrial Exhibition (1885)",
+      "aliases": [],
+      "desc": "",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Industrial_Exhibition_(1885)",
+      "rank": 114,
+      "tier": "deep"
+    },
+    {
+      "name": "Scottish Exhibition of National History, Art and Industry",
+      "aliases": [],
+      "desc": "international exposition held in Glasgow in 1911",
+      "url": "https://en.wikipedia.org/wiki/Scottish_Exhibition_of_National_History,_Art_and_Industry",
+      "rank": 115,
+      "tier": "deep"
+    },
+    {
+      "name": "South Carolina Inter-State and West Indian Exposition",
+      "aliases": [],
+      "desc": "fair held in Charleston, South Carolina, U.S.A.",
+      "url": "https://en.wikipedia.org/wiki/South_Carolina_Inter-State_and_West_Indian_Exposition",
+      "rank": 116,
+      "tier": "deep"
+    },
+    {
+      "name": "Texas Centennial Exposition",
+      "aliases": [],
+      "desc": "1936 exhibition held in Dallas, Texas",
+      "url": "https://en.wikipedia.org/wiki/Texas_Centennial_Exposition",
+      "rank": 117,
+      "tier": "deep"
+    },
+    {
+      "name": "The International Exhibition of Navigation",
+      "aliases": [],
+      "desc": "1954 maritime expo in Naples, Italy",
+      "url": "https://en.wikipedia.org/wiki/The_International_Exhibition_of_Navigation",
+      "rank": 118,
+      "tier": "deep"
+    },
+    {
+      "name": "The International Expo of Sport",
+      "aliases": [],
+      "desc": "Exposition held in Turin, Italy",
+      "url": "https://en.wikipedia.org/wiki/The_International_Expo_of_Sport_(1955)",
+      "rank": 119,
+      "tier": "deep"
+    },
+    {
+      "name": "Victorian Intercolonial Exhibition",
+      "aliases": [],
+      "desc": "1875 world's fair",
+      "url": "https://en.wikipedia.org/wiki/Victorian_Intercolonial_Exhibition",
+      "rank": 120,
+      "tier": "deep"
+    }
+  ]
+}
